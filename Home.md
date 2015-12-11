@@ -4,6 +4,7 @@ Welcome to the Pokecube wiki!
 
 - Bulbasaur line
 - Rattata line
+- Pidgey line
 - Zubat
 - Cloyster
 - Rhyhorn
