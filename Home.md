@@ -3,8 +3,11 @@ Welcome to the Pokecube wiki!
 ##List of animated, or partially animated pokemobs:
 
 - Bulbasaur line
+- Butterfree
+- Beedrill
 - Rattata line
 - Pidgey line
+- Spearow line
 - Zubat
 - Cloyster
 - Rhyhorn
