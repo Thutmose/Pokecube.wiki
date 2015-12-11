@@ -11,6 +11,7 @@ Welcome to the Pokecube wiki!
 - Zubat
 - Cloyster
 - Rhyhorn
+- Eevee line
 - Kanto Bird trio
 - Mew
 - Wingull
