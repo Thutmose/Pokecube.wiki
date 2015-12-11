@@ -3,7 +3,7 @@ Welcome to the Pokecube wiki!
 ##List of animated, or partially animated pokemobs:
 
 - Bulbasaur line
-- Rattata
+- Rattata line
 - Zubat
 - Cloyster
 - Rhyhorn
@@ -12,3 +12,4 @@ Welcome to the Pokecube wiki!
 - Wingull
 - Ralts line
 - Shroomish line
+- Mareep
