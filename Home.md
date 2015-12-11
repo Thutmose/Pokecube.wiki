@@ -7,7 +7,7 @@ Welcome to the Pokecube wiki!
 - Zubat
 - Cloyster
 - Rhyhorn
-- Kanto Bird trio (walking amimation, no flapping animation atm)
+- Kanto Bird trio
 - Mew
 - Wingull
 - Ralts line
