@@ -16,6 +16,9 @@ Welcome to the Pokecube wiki!
 - Zubat line
 - Oddish line
 - Paras line
+- Diglett line
+- Meowth line
+- Mankey line
 - Cloyster
 - Rhyhorn
 - Eevee line
