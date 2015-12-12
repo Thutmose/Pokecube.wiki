@@ -27,6 +27,7 @@ Welcome to the Pokecube wiki!
 - Rhyhorn
 - Eevee line
 - Kanto Bird trio
+- Dratini line
 - Mew
 - Wingull
 - Ralts line
