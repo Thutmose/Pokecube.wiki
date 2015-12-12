@@ -3,6 +3,7 @@ Welcome to the Pokecube wiki!
 ##List of animated, or partially animated pokemobs:
 
 - Bulbasaur line
+- Charmander line
 - Butterfree
 - Beedrill
 - Rattata line
