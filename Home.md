@@ -23,6 +23,9 @@ Welcome to the Pokecube wiki!
 - Machop line
 - Geodude line
 - Tentacool (cruel has lots o tentacles, will do later)
+- Ponyta line
+- Slowpoke line
+- Magnemite line
 - Cloyster
 - Rhyhorn
 - Eevee line
