@@ -11,6 +11,7 @@ Welcome to the Pokecube wiki!
 - Pidgey line
 - Spearow line
 - Nido* lines
+- Clefairy line
 - Zubat
 - Cloyster
 - Rhyhorn
