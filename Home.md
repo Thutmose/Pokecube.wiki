@@ -12,7 +12,8 @@ Welcome to the Pokecube wiki!
 - Spearow line
 - Nido* lines
 - Clefairy line
-- Zubat
+- Jigglypuff line
+- Zubat line
 - Cloyster
 - Rhyhorn
 - Eevee line
