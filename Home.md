@@ -14,6 +14,8 @@ Welcome to the Pokecube wiki!
 - Clefairy line
 - Jigglypuff line
 - Zubat line
+- Oddish line
+- Paras line
 - Cloyster
 - Rhyhorn
 - Eevee line
