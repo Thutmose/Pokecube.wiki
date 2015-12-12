@@ -4,6 +4,7 @@ Welcome to the Pokecube wiki!
 
 - Bulbasaur line
 - Charmander line
+- Squirtle line
 - Butterfree
 - Beedrill
 - Rattata line
