@@ -19,6 +19,10 @@ Welcome to the Pokecube wiki!
 - Diglett line
 - Meowth line
 - Mankey line
+- Poliwag line
+- Machop line
+- Geodude line
+- Tentacool (cruel has lots o tentacles, will do later)
 - Cloyster
 - Rhyhorn
 - Eevee line
