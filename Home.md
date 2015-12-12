@@ -10,6 +10,7 @@ Welcome to the Pokecube wiki!
 - Rattata line
 - Pidgey line
 - Spearow line
+- Nido* lines
 - Zubat
 - Cloyster
 - Rhyhorn
