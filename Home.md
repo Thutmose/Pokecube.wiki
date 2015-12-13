@@ -26,7 +26,11 @@ Welcome to the Pokecube wiki!
 - Ponyta line
 - Slowpoke line
 - Magnemite line
-- Cloyster
+- Shellder line
+- Farfetch'd
+- Gastly line
+- Doduo line
+- Cubone line
 - Rhyhorn
 - Eevee line
 - Kanto Bird trio
