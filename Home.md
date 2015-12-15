@@ -4,6 +4,4 @@ Welcome to the Pokecube wiki!
 
 - Contents of Gen_1.zip
 - Contents of Gen_2.zip
-- Wingull
-- Ralts line
-- Shroomish line
+- Gen_3 contents up to trapinch by pokedex number of earliest in line.
