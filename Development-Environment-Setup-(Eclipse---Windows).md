@@ -100,10 +100,6 @@ Your Project should now look something like this:
 
 ![](http://i.imgur.com/6yT1tOM.png)
 
-Note the errors.
-
-I have eclipse set to hierarchy mode for package presentation. This can be done by pressing the downward pointing triangle on the upper right of the package explorer window, and selecting Package Presentation -> Heiarchial.
-
-Expand addons-java, and remove thut.api from the build path, It is not needed, as it is also in the source for core.  Do not delete it, as it is needed for when addons compiles.  Remove it by right clicking it, and then selecting Build Path, then Exclude
+Note any errors.
 
 If you are including the official Addons, then there will be some remaining errors under the pokecube.compat package.  These can most likely be ignored, as they are mod-compatibility things. If you wish to make the errors go away, you will need to include all of the required libraries for Addons in your build path as well.
