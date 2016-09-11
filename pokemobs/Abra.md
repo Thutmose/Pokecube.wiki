@@ -7,7 +7,9 @@
 | Type: Psychic
 Number: 063| 
 
-[[pokemobs/img/Abra.png]][[pokemobs/img/AbraS.png]]##Description
+[[pokemobs/img/Abra.png]][[pokemobs/img/AbraS.png]]
+
+##Description
 Abra is a Psychic pokemob. Abra Evolves into [Kadabra](pokemobs/Kadabra) at Level 16.
 ##Natural Moves List
 | Level | Move | 
