@@ -1,0 +1,50 @@
+| | | 
+| --- | --- | 
+| [Exeggutor](pokemobs/Exeggutor)<- | ->[Marowak](pokemobs/Marowak) |
+#Cubone
+ | 
+--- | ---
+| Type: Ground
+Number: 104| 
+
+[[pokemobs/img/Cubone.png]][[pokemobs/img/CuboneS.png]]##Description
+Cubone is a Ground pokemob. Cubone Evolves into [Marowak](pokemobs/Marowak) at Level 28.
+##Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Growl| 
+| 3| Tail Whip| 
+| 7| Bone Club| 
+| 11| Headbutt| 
+| 13| Leer| 
+| 17| Focus Energy| 
+| 21| Bonemerang| 
+| 23| Rage| 
+| 27| False Swipe| 
+| 31| Thrash| 
+| 37| Bone Rush| 
+| 43| Double-Edge| 
+| 47| Retaliate| 
+##TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Toxic| Hidden Power| Sunny Day| Ice Beam| 
+| Blizzard| Smack Down| Earthquake| Dig| 
+| Brick Break| Double Team| Flamethrower| Sandstorm| 
+| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
+| Rest| Attract| Thief| Round| 
+| Echoed Voice| Incinerate| Swords Dance| Bulldoze| 
+| Rock Slide| Swagger| Substitute| Rock Smash| 
+| Secret Power| Power-Up Punch| Confide| Strength| 
+| Ancient Power| Belly Drum| Chip Away| Double Kick| 
+| Iron Head| Perish Song| Screech| Skull Bash| 
+##Compatable for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [Cubone](pokemobs/Cubone)| [Marowak](pokemobs/Marowak)| 
+##Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Cave| 
+[List of Pokemobs](pokemobList)-------[Home](Home)
+

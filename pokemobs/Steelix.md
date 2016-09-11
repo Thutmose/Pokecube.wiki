@@ -1,0 +1,65 @@
+| | | 
+| --- | --- | 
+| [Gligar](pokemobs/Gligar)<- | ->[Snubbull](pokemobs/Snubbull) |
+#Steelix
+ | 
+--- | ---
+| Type: Steel/Ground
+Number: 208| 
+
+[[pokemobs/img/Steelix.png]][[pokemobs/img/SteelixS.png]]##Description
+Steelix is a Steel/Ground pokemob. Steelix Evolves from [Onix](pokemobs/Onix).
+##Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Thunder Fang| 
+| -| Ice Fang| 
+| -| Fire Fang| 
+| -| Mud Sport| 
+| -| Tackle| 
+| -| Harden| 
+| -| Bind| 
+| 4| Curse| 
+| 7| Rock Throw| 
+| 10| Rock Tomb| 
+| 13| Rage| 
+| 16| Stealth Rock| 
+| 19| Autotomize| 
+| 20| Gyro Ball| 
+| 22| Smack Down| 
+| 25| Dragon Breath| 
+| 28| Slam| 
+| 31| Screech| 
+| 34| Rock Slide| 
+| 37| Crunch| 
+| 40| Iron Tail| 
+| 43| Dig| 
+| 46| Stone Edge| 
+| 49| Double-Edge| 
+| 52| Sandstorm| 
+##TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Roar| Toxic| Hidden Power| Sunny Day| 
+| Hyper Beam| Earthquake| Double Team| Facade| 
+| Rest| Attract| Round| Explosion| 
+| Payback| Giga Impact| Rock Polish| Bulldoze| 
+| Dragon Tail| Swagger| Substitute| Flash Cannon| 
+| Rock Smash| Secret Power| Dark Pulse| Confide| 
+| Cut| Strength| Defense Curl| Rock Blast| 
+| Rock Climb| Rollout| 
+##Compatable for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [Onix](pokemobs/Onix)| [Steelix](pokemobs/Steelix)| 
+##Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Cave| 
+##Alternate Formes
+##Steelix Mega
+| |
+| --- |
+| Type: Steel/Ground |
+[[pokemobs/img/Steelix Mega.png]][[pokemobs/img/Steelix MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+

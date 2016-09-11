@@ -1,0 +1,51 @@
+| | | 
+| --- | --- | 
+| [Blitzle](pokemobs/Blitzle)<- | ->[Woobat](pokemobs/Woobat) |
+#Zebstrika
+ | 
+--- | ---
+| Type: Electric
+Number: 523| 
+
+[[pokemobs/img/Zebstrika.png]][[pokemobs/img/ZebstrikaS.png]]##Description
+Zebstrika is a Electric pokemob. Zebstrika Evolves from [Blitzle](pokemobs/Blitzle).
+##Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Quick Attack| 
+| -| Tail Whip| 
+| -| Charge| 
+| -| Thunder Wave| 
+| 4| Tail Whip| 
+| 8| Charge| 
+| 11| Shock Wave| 
+| 15| Thunder Wave| 
+| 18| Flame Charge| 
+| 22| Pursuit| 
+| 25| Spark| 
+| 31| Stomp| 
+| 36| Discharge| 
+| 42| Agility| 
+| 47| Wild Charge| 
+| 53| Thrash| 
+##TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Toxic| Hidden Power| Hyper Beam| Rain Dance| 
+| Thunderbolt| Thunder| Double Team| Facade| 
+| Rest| Attract| Round| Overheat| 
+| Charge Beam| Giga Impact| Flash| Volt Switch| 
+| Swagger| Substitute| Rock Smash| Secret Power| 
+| Confide| Double Kick| Double-Edge| Rage| 
+| Sand Attack| Screech| Take Down| 
+##Compatable for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [Blitzle](pokemobs/Blitzle)| [Zebstrika](pokemobs/Zebstrika)| 
+##Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| The Void| Plains| Sunflower Plains| Savanna Plateau| 
+| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+[List of Pokemobs](pokemobList)-------[Home](Home)
+
