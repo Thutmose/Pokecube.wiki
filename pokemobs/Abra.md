@@ -1,16 +1,14 @@
 | | | 
 | --- | --- | 
-| [Poliwrath](pokemobs/Poliwrath)<- | ->[Kadabra](pokemobs/Kadabra) |
+| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath)<- | ->[Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra) |
 #Abra
  | 
 --- | ---
 | Type: Psychic
 Number: 063| 
 
-[[pokemobs/img/Abra.png]][[pokemobs/img/AbraS.png]]
-
-##Description
-Abra is a Psychic pokemob. Abra Evolves into [Kadabra](pokemobs/Kadabra) at Level 16.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png]]##Description
+Abra is a Psychic pokemob. Abra Evolves into [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -29,9 +27,9 @@ Abra is a Psychic pokemob. Abra Evolves into [Kadabra](pokemobs/Kadabra) at Leve
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](pokemobs/Meowth)| [Persian](pokemobs/Persian)| [Abra](pokemobs/Abra)| [Kadabra](pokemobs/Kadabra)| 
-| [Alakazam](pokemobs/Alakazam)| [Mew](pokemobs/Mew)| [Skitty](pokemobs/Skitty)| [Delcatty](pokemobs/Delcatty)| 
-| [Absol](pokemobs/Absol)| 
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra)| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra)| 
+| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew)| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty)| 
+| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
