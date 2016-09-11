@@ -1,8 +1,8 @@
-| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwrath|Poliwrath]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kadabra|Kadabra]]
+| [Poliwrath](../blob/master/pokemobs/Poliwrath)<-|=->[Kadabra](../blob/master/pokemobs/Kadabra)
 =Abra
 | Type: Psychic\\Number: 063\\| {{/Thutmose_I/pokecube-revival/wiki/gifs/063.gif}}\\
 ##Description
-Abra is a Psychic pokemob. Abra Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kadabra|Kadabra]] at Level 16.
+Abra is a Psychic pokemob. Abra Evolves into [Kadabra](../blob/master/pokemobs/Kadabra) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -21,9 +21,9 @@ Abra is a Psychic pokemob. Abra Evolves into [[/Thutmose_I/pokecube-revival/wiki
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Meowth|Meowth]]| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Persian|Persian]]| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Abra|Abra]]| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kadabra|Kadabra]]| 
-| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alakazam|Alakazam]]| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mew|Mew]]| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skitty|Skitty]]| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delcatty|Delcatty]]| 
-| [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Absol|Absol]]| 
+| [Meowth](../blob/master/pokemobs/Meowth)| [Persian](../blob/master/pokemobs/Persian)| [Abra](../blob/master/pokemobs/Abra)| [Kadabra](../blob/master/pokemobs/Kadabra)| 
+| [Alakazam](../blob/master/pokemobs/Alakazam)| [Mew](../blob/master/pokemobs/Mew)| [Skitty](../blob/master/pokemobs/Skitty)| [Delcatty](../blob/master/pokemobs/Delcatty)| 
+| [Absol](../blob/master/pokemobs/Absol)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -43,4 +43,4 @@ Abra is a Psychic pokemob. Abra Evolves into [[/Thutmose_I/pokecube-revival/wiki
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\
+[List of Pokemobs](pokemobList)-------[Home](Home)\\
