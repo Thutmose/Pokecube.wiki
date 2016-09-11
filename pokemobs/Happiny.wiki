@@ -1,0 +1,22 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mime Jr.|Mime Jr.]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spiritomb|Spiritomb]]
+=Happiny
+|=Type: Normal\\Number: 440\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/440.gif}}\\
+==Description
+Happiny is a Normal pokemob. Happiny Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chansey|Chansey]] when given Oval Stone.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Pound|
+|=-|=Charm|
+|=12|=Sweet Kiss|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Solar Beam|=Psychic|=Shadow Ball|
+|=Double Team|=Flamethrower|=Fire Blast|=Facade|
+|=Rest|=Attract|=Round|=Echoed Voice|
+|=Incinerate|=Flash|=Thunder Wave|=Dream Eater|
+|=Grass Knot|=Swagger|=Substitute|=Secret Power|
+|=Confide|=Counter|=Last Resort|=Metronome|
+|=Mud Bomb|=Present|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chansey|Chansey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blissey|Blissey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Happiny|Happiny]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

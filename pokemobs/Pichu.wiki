@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cleffa|Cleffa]]
+=Pichu
+|=Type: Electric\\Number: 172\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/172.gif}}\\
+==Description
+Pichu is a Electric pokemob. Pichu Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pikachu|Pikachu]] when Happy.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Thunder Shock|
+|=-|=Charm|
+|=5|=Tail Whip|
+|=10|=Sweet Kiss|
+|=13|=Nasty Plot|
+|=18|=Thunder Wave|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Rain Dance|=Thunderbolt|
+|=Thunder|=Double Team|=Facade|=Rest|
+|=Attract|=Round|=Echoed Voice|=Charge Beam|
+|=Flash|=Volt Switch|=Grass Knot|=Swagger|
+|=Substitute|=Wild Charge|=Secret Power|=Confide|
+|=Bide|=Charge|=Disarming Voice|=Double Slap|
+|=Fake Out|=Present|=Thunder Punch|=Tickle|
+|=Wish|=Volt Tackle|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rattata|Rattata]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raticate|Raticate]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pikachu|Pikachu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raichu|Raichu]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandshrew|Sandshrew]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandslash|Sandslash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranF|NidoranF]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorina|Nidorina]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoqueen|Nidoqueen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranM|NidoranM]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorino|Nidorino]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoking|Nidoking]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sentret|Sentret]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pichu|Pichu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Marill|Marill]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azumarill|Azumarill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whismur|Whismur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Loudred|Loudred]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Exploud|Exploud]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azurill|Azurill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Plusle|Plusle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Minun|Minun]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bidoof|Bidoof]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bibarel|Bibarel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pachirisu|Pachirisu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emolga|Emolga]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bunnelby|Bunnelby]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Diggersby|Diggersby]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dedenne|Dedenne]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

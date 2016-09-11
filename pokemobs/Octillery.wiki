@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delibird|Delibird]]
+=Octillery
+|=Type: Water\\Number: 224\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/224.gif}}\\
+==Description
+Octillery is a Water pokemob. Octillery Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Gunk Shot|
+|=-|=Rock Blast|
+|=-|=Water Gun|
+|=-|=Constrict|
+|=-|=Psybeam|
+|=-|=Aurora Beam|
+|=6|=Constrict|
+|=10|=Psybeam|
+|=14|=Aurora Beam|
+|=18|=Bubble Beam|
+|=22|=Focus Energy|
+|=25|=Octazooka|
+|=34|=Signal Beam|
+|=40|=Ice Beam|
+|=46|=Bullet Seed|
+|=52|=Hydro Pump|
+|=58|=Hyper Beam|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Blizzard|
+|=Rain Dance|=Smack Down|=Psychic|=Double Team|
+|=Sludge Wave|=Flamethrower|=Sludge Bomb|=Fire Blast|
+|=Facade|=Rest|=Attract|=Thief|
+|=Round|=Energy Ball|=Scald|=Charge Beam|
+|=Incinerate|=Payback|=Giga Impact|=Thunder Wave|
+|=Swagger|=Substitute|=Flash Cannon|=Secret Power|
+|=Confide|=Surf|=Waterfall|=Dive|
+|=Acid Spray|=Mud Shot|=Screech|=Snore|
+|=Supersonic|=Swift|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Octillery|Octillery]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Inkay|Inkay]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Malamar|Malamar]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

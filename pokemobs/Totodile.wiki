@@ -1,0 +1,39 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Typhlosion|Typhlosion]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Croconaw|Croconaw]]
+=Totodile
+|=Type: Water\\Number: 158\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/158.gif}}\\
+==Description
+Totodile is a Water pokemob. Totodile Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Croconaw|Croconaw]] at Level 18.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Scratch|
+|=-|=Leer|
+|=6|=Water Gun|
+|=8|=Rage|
+|=13|=Bite|
+|=15|=Scary Face|
+|=20|=Ice Fang|
+|=27|=Crunch|
+|=29|=Chip Away|
+|=34|=Slash|
+|=36|=Screech|
+|=41|=Thrash|
+|=43|=Aqua Tail|
+|=48|=Superpower|
+|=50|=Hydro Pump|
+==TM or Egg Moves List
+|=Hone Claws|=Dragon Claw|=Toxic|=Hail|
+|=Hidden Power|=Ice Beam|=Blizzard|=Rain Dance|
+|=Dig|=Brick Break|=Double Team|=Rock Tomb|
+|=Aerial Ace|=Facade|=Rest|=Attract|
+|=Round|=Scald|=Shadow Claw|=Swords Dance|
+|=Rock Slide|=Swagger|=Substitute|=Secret Power|
+|=Power-Up Punch|=Confide|=Cut|=Surf|
+|=Waterfall|=Dive|=Ancient Power|=Aqua Jet|
+|=Dragon Dance|=Fake Tears|=Flatter|=Ice Punch|
+|=Metal Claw|=Mud Sport|=Water Pulse|=Water Sport|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Totodile|Totodile]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Croconaw|Croconaw]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feraligatr|Feraligatr]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandile|Sandile]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Krokorok|Krokorok]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Krookodile|Krookodile]]|
+==Biomes Found in
+|=Lake|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

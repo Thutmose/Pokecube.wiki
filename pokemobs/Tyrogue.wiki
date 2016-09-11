@@ -1,0 +1,25 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Smeargle|Smeargle]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmontop|Hitmontop]]
+=Tyrogue
+|=Type: Fighting\\Number: 236\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/236.gif}}\\
+==Description
+Tyrogue is a Fighting pokemob. Tyrogue Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonlee|Hitmonlee]] at Level 20. Tyrogue Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonchan|Hitmonchan]] at Level 20. Tyrogue Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmontop|Hitmontop]] at Level 20.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Fake Out|
+==TM or Egg Moves List
+|=Toxic|=Bulk Up|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Earthquake|=Brick Break|=Double Team|
+|=Facade|=Rest|=Attract|=Thief|
+|=Low Sweep|=Round|=Retaliate|=Bulldoze|
+|=Rock Slide|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Confide|=Strength|=Bullet Punch|
+|=Counter|=Feint|=High Jump Kick|=Mach Punch|
+|=Pursuit|=Rapid Spin|=Vacuum Wave|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machop|Machop]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machoke|Machoke]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machamp|Machamp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonlee|Hitmonlee]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonchan|Hitmonchan]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrogue|Tyrogue]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmontop|Hitmontop]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blaziken|Blaziken]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Breloom|Breloom]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combusken|Combusken]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shroomish|Shroomish]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

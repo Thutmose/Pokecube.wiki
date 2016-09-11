@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feraligatr|Feraligatr]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Furret|Furret]]
+=Sentret
+|=Type: Normal\\Number: 161\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/161.gif}}\\
+==Description
+Sentret is a Normal pokemob. Sentret Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Furret|Furret]] at Level 15.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Scratch|
+|=4|=Defense Curl|
+|=7|=Quick Attack|
+|=13|=Fury Swipes|
+|=25|=Slam|
+|=28|=Rest|
+|=31|=Sucker Punch|
+|=36|=Amnesia|
+|=47|=Hyper Voice|
+==TM or Egg Moves List
+|=Hone Claws|=Toxic|=Hidden Power|=Sunny Day|
+|=Ice Beam|=Rain Dance|=Solar Beam|=Thunderbolt|
+|=Dig|=Shadow Ball|=Brick Break|=Double Team|
+|=Flamethrower|=Facade|=Attract|=Thief|
+|=Round|=Echoed Voice|=Charge Beam|=Shadow Claw|
+|=Retaliate|=Grass Knot|=Swagger|=U-turn|
+|=Substitute|=Secret Power|=Power-Up Punch|=Confide|
+|=Cut|=Surf|=Captivate|=Charm|
+|=Covet|=Double-Edge|=Focus Energy|=Iron Tail|
+|=Last Resort|=Pursuit|=Slash|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rattata|Rattata]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raticate|Raticate]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pikachu|Pikachu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raichu|Raichu]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandshrew|Sandshrew]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandslash|Sandslash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranF|NidoranF]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorina|Nidorina]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoqueen|Nidoqueen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranM|NidoranM]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorino|Nidorino]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoking|Nidoking]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sentret|Sentret]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Furret|Furret]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pichu|Pichu]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Marill|Marill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azumarill|Azumarill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whismur|Whismur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Loudred|Loudred]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Exploud|Exploud]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azurill|Azurill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Plusle|Plusle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Minun|Minun]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bidoof|Bidoof]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bibarel|Bibarel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pachirisu|Pachirisu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emolga|Emolga]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dedenne|Dedenne]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

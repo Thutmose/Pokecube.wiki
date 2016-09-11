@@ -1,0 +1,41 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shuppet|Shuppet]]
+=Milotic
+|=Type: Water\\Number: 350\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/350.gif}}\\
+==Description
+Milotic is a Water pokemob. Milotic Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Wrap|
+|=-|=Water Gun|
+|=4|=Water Sport|
+|=11|=Disarming Voice|
+|=14|=Twister|
+|=17|=Water Pulse|
+|=24|=Captivate|
+|=27|=Dragon Tail|
+|=31|=Recover|
+|=34|=Aqua Tail|
+|=37|=Attract|
+|=44|=Coil|
+|=47|=Hydro Pump|
+|=51|=Rain Dance|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Hyper Beam|=Double Team|=Facade|
+|=Rest|=Round|=Scald|=Giga Impact|
+|=Bulldoze|=Swagger|=Substitute|=Secret Power|
+|=Confide|=Surf|=Waterfall|=Dive|
+|=Brine|=Confuse Ray|=Dragon Breath|=Dragon Pulse|
+|=Hypnosis|=Iron Tail|=Mirror Coat|=Mud Sport|
+|=Tickle|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Charizard|Charizard]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Horsea|Horsea]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seadra|Seadra]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gyarados|Gyarados]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dratini|Dratini]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dragonair|Dragonair]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dragonite|Dragonite]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kingdra|Kingdra]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flygon|Flygon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Altaria|Altaria]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Milotic|Milotic]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bagon|Bagon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shelgon|Shelgon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Salamence|Salamence]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gible|Gible]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gabite|Gabite]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Garchomp|Garchomp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Axew|Axew]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fraxure|Fraxure]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Haxorus|Haxorus]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Deino|Deino]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zweilous|Zweilous]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hydreigon|Hydreigon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sliggoo|Sliggoo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goodra|Goodra]]|
+==Biomes Found in
+|=FrozenRiver|=River|=Cave Lake|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

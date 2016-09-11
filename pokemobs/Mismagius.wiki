@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Drifblim|Drifblim]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]
+=Mismagius
+|=Type: Ghost\\Number: 429\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/429.gif}}\\
+==Description
+Mismagius is a Ghost pokemob. Mismagius Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Misdreavus|Misdreavus]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Mystical Fire|
+|=-|=Power Gem|
+|=-|=Phantom Force|
+|=-|=Magical Leaf|
+|=-|=Growl|
+|=-|=Psywave|
+|=-|=Astonish|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Rain Dance|=Thunderbolt|=Thunder|
+|=Psychic|=Shadow Ball|=Double Team|=Aerial Ace|
+|=Facade|=Rest|=Attract|=Thief|
+|=Round|=Echoed Voice|=Energy Ball|=Charge Beam|
+|=Will-O-Wisp|=Payback|=Giga Impact|=Flash|
+|=Thunder Wave|=Dream Eater|=Swagger|=Substitute|
+|=Secret Power|=Dark Pulse|=Dazzling Gleam|=Confide|
+|=Curse|=Memento|=Nasty Plot|=Ominous Wind|
+|=Screech|=Shadow Sneak|=Sucker Punch|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gastly|Gastly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Haunter|Haunter]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gengar|Gengar]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Misdreavus|Misdreavus]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Duskull|Duskull]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dusclops|Dusclops]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mismagius|Mismagius]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spiritomb|Spiritomb]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dusknoir|Dusknoir]]|
+==Biomes Found in
+|=Roofed Forest|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pichu|Pichu]]
+=Lanturn
+|=Type: Water/Electric\\Number: 171\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/171.gif}}\\
+==Description
+Lanturn is a Water/Electric pokemob. Lanturn Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Bubble|
+|=-|=Supersonic|
+|=-|=Thunder Wave|
+|=-|=Electro Ball|
+|=6|=Thunder Wave|
+|=9|=Electro Ball|
+|=12|=Water Gun|
+|=17|=Confuse Ray|
+|=20|=Bubble Beam|
+|=23|=Spark|
+|=29|=Signal Beam|
+|=37|=Discharge|
+|=43|=Take Down|
+|=51|=Hydro Pump|
+|=58|=Charge|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Hyper Beam|=Rain Dance|=Thunderbolt|
+|=Thunder|=Double Team|=Facade|=Rest|
+|=Attract|=Round|=Scald|=Charge Beam|
+|=Giga Impact|=Flash|=Volt Switch|=Swagger|
+|=Substitute|=Wild Charge|=Secret Power|=Dazzling Gleam|
+|=Confide|=Surf|=Waterfall|=Dive|
+|=Agility|=Amnesia|=Brine|=Psybeam|
+|=Screech|=Shock Wave|=Water Pulse|=Whirlpool|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

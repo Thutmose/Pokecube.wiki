@@ -1,0 +1,44 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Riolu|Riolu]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippopotas|Hippopotas]]
+=Lucario
+|=Type: Fighting/Steel\\Number: 448\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/448.gif}}\\
+==Description
+Lucario is a Fighting/Steel pokemob. Lucario Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Riolu|Riolu]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Extreme Speed|
+|=-|=Dragon Pulse|
+|=-|=Close Combat|
+|=-|=Aura Sphere|
+|=-|=Quick Attack|
+|=-|=Metal Claw|
+|=6|=Counter|
+|=11|=Feint|
+|=15|=Power-Up Punch|
+|=19|=Swords Dance|
+|=24|=Metal Sound|
+|=29|=Bone Rush|
+|=42|=Aura Sphere|
+|=47|=Calm Mind|
+|=51|=Heal Pulse|
+|=55|=Close Combat|
+|=60|=Dragon Pulse|
+|=65|=Extreme Speed|
+==TM or Egg Moves List
+|=Hone Claws|=Roar|=Toxic|=Bulk Up|
+|=Hidden Power|=Sunny Day|=Hyper Beam|=Rain Dance|
+|=Earthquake|=Dig|=Psychic|=Shadow Ball|
+|=Brick Break|=Double Team|=Rock Tomb|=Facade|
+|=Rest|=Attract|=Low Sweep|=Round|
+|=Focus Blast|=Shadow Claw|=Payback|=Retaliate|
+|=Giga Impact|=Stone Edge|=Bulldoze|=Rock Slide|
+|=Poison Jab|=Swagger|=Substitute|=Flash Cannon|
+|=Rock Smash|=Secret Power|=Dark Pulse|=Confide|
+|=Strength|=Agility|=Bite|=Blaze Kick|
+|=Bullet Punch|=Circle Throw|=Cross Chop|=Crunch|
+|=High Jump Kick|=Iron Defense|=Low Kick|=Sky Uppercut|
+|=Vacuum Wave|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Riolu|Riolu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lucario|Lucario]]|
+==Biomes Found in
+|=Extreme Hills|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

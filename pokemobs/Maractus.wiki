@@ -1,0 +1,37 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Darmanitan|Darmanitan]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]
+=Maractus
+|=Type: Grass\\Number: 556\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/556.gif}}\\
+==Description
+Maractus is a Grass pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Cotton Guard|
+|=-|=Peck|
+|=-|=Absorb|
+|=3|=Sweet Scent|
+|=6|=Growth|
+|=10|=Pin Missile|
+|=13|=Mega Drain|
+|=18|=Cotton Spore|
+|=22|=Needle Arm|
+|=26|=Giga Drain|
+|=29|=Acupressure|
+|=38|=Petal Dance|
+|=42|=Sucker Punch|
+|=45|=Sunny Day|
+|=48|=Petal Blizzard|
+|=50|=Solar Beam|
+|=55|=Cotton Guard|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Double Team|=Aerial Ace|
+|=Facade|=Rest|=Attract|=Round|
+|=Energy Ball|=Poison Jab|=Grass Knot|=Swagger|
+|=Substitute|=Secret Power|=Confide|=Bounce|
+|=Bullet Seed|=Grass Whistle|=Leech Seed|=Seed Bomb|
+|=Spikes|=Wood Hammer|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cacnea|Cacnea]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cacturne|Cacturne]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Maractus|Maractus]]|
+==Biomes Found in
+|=Desert|=Mesa Plateau|=DesertHills|=Mesa|
+|=Mesa Plateau F|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

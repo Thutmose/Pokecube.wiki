@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Politoed|Politoed]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skiploom|Skiploom]]
+=Hoppip
+|=Type: Grass/Flying\\Number: 187\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/187.gif}}\\
+==Description
+Hoppip is a Grass/Flying pokemob. Hoppip Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skiploom|Skiploom]] at Level 18.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Splash|
+|=6|=Tail Whip|
+|=8|=Tackle|
+|=10|=Fairy Wind|
+|=12|=Poison Powder|
+|=14|=Stun Spore|
+|=16|=Sleep Powder|
+|=19|=Bullet Seed|
+|=22|=Leech Seed|
+|=25|=Mega Drain|
+|=28|=Acrobatics|
+|=34|=Cotton Spore|
+|=37|=U-turn|
+|=43|=Giga Drain|
+|=46|=Bounce|
+|=49|=Memento|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Solar Beam|
+|=Double Team|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Round|=Energy Ball|=Flash|
+|=Swords Dance|=Infestation|=Grass Knot|=Swagger|
+|=Substitute|=Secret Power|=Dazzling Gleam|=Confide|
+|=Amnesia|=Confusion|=Cotton Guard|=Double-Edge|
+|=Seed Bomb|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hoppip|Hoppip]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skiploom|Skiploom]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jumpluff|Jumpluff]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cottonee|Cottonee]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whimsicott|Whimsicott]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

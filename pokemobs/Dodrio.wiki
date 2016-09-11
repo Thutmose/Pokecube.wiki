@@ -1,0 +1,45 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Doduo|Doduo]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seel|Seel]]
+=Dodrio
+|=Type: Normal/Flying\\Number: 085\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/085.gif}}\\
+==Description
+Dodrio is a Normal/Flying pokemob. Dodrio Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Doduo|Doduo]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Peck|
+|=-|=Growl|
+|=-|=Quick Attack|
+|=-|=Rage|
+|=5|=Quick Attack|
+|=9|=Rage|
+|=13|=Fury Attack|
+|=17|=Pursuit|
+|=21|=Pluck|
+|=25|=Tri Attack|
+|=29|=Acupressure|
+|=35|=Agility|
+|=41|=Drill Peck|
+|=47|=Uproar|
+|=59|=Thrash|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Hyper Beam|
+|=Roost|=Double Team|=Aerial Ace|=Facade|
+|=Rest|=Attract|=Thief|=Round|
+|=Echoed Voice|=Steel Wing|=Payback|=Giga Impact|
+|=Swagger|=Substitute|=Secret Power|=Confide|
+|=Fly|=Assurance|=Brave Bird|=Feint Attack|
+|=Mirror Move|=Supersonic|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgey|Pidgey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeotto|Pidgeotto]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeot|Pidgeot]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spearow|Spearow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fearow|Fearow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Psyduck|Psyduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golduck|Golduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Farfetch'd|Farfetch'd]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Doduo|Doduo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dodrio|Dodrio]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aerodactyl|Aerodactyl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hoothoot|Hoothoot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noctowl|Noctowl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Natu|Natu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Xatu|Xatu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delibird|Delibird]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skarmory|Skarmory]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Torchic|Torchic]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combusken|Combusken]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blaziken|Blaziken]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Taillow|Taillow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swellow|Swellow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wingull|Wingull]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pelipper|Pelipper]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swablu|Swablu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piplup|Piplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Prinplup|Prinplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Empoleon|Empoleon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Starly|Starly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staravia|Staravia]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staraptor|Staraptor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidove|Pidove]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tranquill|Tranquill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Unfezant|Unfezant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sigilyph|Sigilyph]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchling|Fletchling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchinder|Fletchinder]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Talonflame|Talonflame]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

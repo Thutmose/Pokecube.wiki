@@ -1,0 +1,28 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staryu|Staryu]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mr. Mime|Mr. Mime]]
+=Starmie
+|=Type: Water/Psychic\\Number: 121\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/121.gif}}\\
+==Description
+Starmie is a Water/Psychic pokemob. Starmie Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staryu|Staryu]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Hydro Pump|
+|=-|=Water Gun|
+|=-|=Rapid Spin|
+|=-|=Recover|
+|=-|=Swift|
+|=40|=Confuse Ray|
+==TM or Egg Moves List
+|=Psyshock|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Hyper Beam|=Rain Dance|
+|=Thunderbolt|=Thunder|=Psychic|=Double Team|
+|=Facade|=Rest|=Round|=Scald|
+|=Giga Impact|=Flash|=Thunder Wave|=Gyro Ball|
+|=Dream Eater|=Grass Knot|=Swagger|=Substitute|
+|=Flash Cannon|=Secret Power|=Dazzling Gleam|=Confide|
+|=Surf|=Waterfall|=Dive|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staryu|Staryu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Starmie|Starmie]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=MushroomIslandShore|=Stone Beach|
+|=Cold Beach|=Deep Ocean|=Beach|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

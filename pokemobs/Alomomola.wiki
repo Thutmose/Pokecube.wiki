@@ -1,0 +1,34 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amoonguss|Amoonguss]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Joltik|Joltik]]
+=Alomomola
+|=Type: Water\\Number: 594\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/594.gif}}\\
+==Description
+Alomomola is a Water pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Hydro Pump|
+|=-|=Pound|
+|=-|=Water Sport|
+|=9|=Aqua Jet|
+|=13|=Double Slap|
+|=17|=Heal Pulse|
+|=25|=Water Pulse|
+|=29|=Wake-Up Slap|
+|=37|=Wish|
+|=41|=Brine|
+|=61|=Hydro Pump|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Rain Dance|=Psychic|
+|=Shadow Ball|=Double Team|=Facade|=Rest|
+|=Attract|=Round|=Scald|=Swagger|
+|=Substitute|=Secret Power|=Confide|=Surf|
+|=Waterfall|=Dive|=Mirror Coat|=Tickle|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=MushroomIslandShore|=Stone Beach|
+|=Cold Beach|=Deep Ocean|=Beach|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

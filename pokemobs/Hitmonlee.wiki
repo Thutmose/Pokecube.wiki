@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Marowak|Marowak]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonchan|Hitmonchan]]
+=Hitmonlee
+|=Type: Fighting\\Number: 106\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/106.gif}}\\
+==Description
+Hitmonlee is a Fighting pokemob. Hitmonlee Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrogue|Tyrogue]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Close Combat|
+|=-|=Mega Kick|
+|=-|=Revenge|
+|=-|=Double Kick|
+|=5|=Meditate|
+|=9|=Rolling Kick|
+|=13|=Jump Kick|
+|=17|=Brick Break|
+|=21|=Focus Energy|
+|=25|=Feint|
+|=29|=High Jump Kick|
+|=45|=Blaze Kick|
+|=53|=Mega Kick|
+|=57|=Close Combat|
+==TM or Egg Moves List
+|=Toxic|=Bulk Up|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Earthquake|=Double Team|=Rock Tomb|
+|=Facade|=Rest|=Attract|=Thief|
+|=Low Sweep|=Round|=Focus Blast|=Retaliate|
+|=Stone Edge|=Bulldoze|=Rock Slide|=Poison Jab|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Power-Up Punch|=Confide|=Strength|=Bullet Punch|
+|=Counter|=Mach Punch|=Pursuit|=Rapid Spin|
+|=Vacuum Wave|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machop|Machop]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machoke|Machoke]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machamp|Machamp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonlee|Hitmonlee]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonchan|Hitmonchan]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blaziken|Blaziken]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Breloom|Breloom]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrogue|Tyrogue]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmontop|Hitmontop]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,31 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Growlithe|Growlithe]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwag|Poliwag]]
+=Arcanine
+|=Type: Fire\\Number: 059\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/059.gif}}\\
+==Description
+Arcanine is a Fire pokemob. Arcanine Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Growlithe|Growlithe]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Thunder Fang|
+|=-|=Bite|
+|=-|=Roar|
+|=-|=Fire Fang|
+|=34|=Extreme Speed|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Hyper Beam|
+|=Solar Beam|=Dig|=Double Team|=Flamethrower|
+|=Fire Blast|=Aerial Ace|=Facade|=Flame Charge|
+|=Rest|=Attract|=Thief|=Round|
+|=Overheat|=Incinerate|=Will-O-Wisp|=Retaliate|
+|=Giga Impact|=Bulldoze|=Swagger|=Substitute|
+|=Wild Charge|=Rock Smash|=Secret Power|=Snarl|
+|=Confide|=Strength|=Body Slam|=Close Combat|
+|=Covet|=Crunch|=Double Kick|=Double-Edge|
+|=Fire Spin|=Flare Blitz|=Heat Wave|=Howl|
+|=Iron Tail|=Thrash|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Growlithe|Growlithe]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arcanine|Arcanine]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndour|Houndour]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndoom|Houndoom]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poochyena|Poochyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mightyena|Mightyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Electrike|Electrike]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Manectric|Manectric]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

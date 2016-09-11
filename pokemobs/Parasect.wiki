@@ -1,0 +1,49 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Paras|Paras]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venonat|Venonat]]
+=Parasect
+|=Type: Bug/Grass\\Number: 047\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/047.gif}}\\
+==Description
+Parasect is a Bug/Grass pokemob. Parasect Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Paras|Paras]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Cross Poison|
+|=-|=Scratch|
+|=-|=Stun Spore|
+|=-|=Poison Powder|
+|=-|=Leech Life|
+|=6|=Stun Spore|
+|=6|=Poison Powder|
+|=11|=Leech Life|
+|=17|=Fury Cutter|
+|=22|=Spore|
+|=29|=Slash|
+|=37|=Growth|
+|=44|=Giga Drain|
+|=66|=X-Scissor|
+==TM or Egg Moves List
+|=Hone Claws|=Toxic|=Venoshock|=Hidden Power|
+|=Sunny Day|=Hyper Beam|=Solar Beam|=Dig|
+|=Brick Break|=Double Team|=Sludge Bomb|=Aerial Ace|
+|=Facade|=Rest|=Attract|=Thief|
+|=Round|=Energy Ball|=False Swipe|=Giga Impact|
+|=Flash|=Swords Dance|=Struggle Bug|=Grass Knot|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Confide|=Cut|=Agility|=Bug Bite|
+|=Counter|=Fell Stinger|=Leech Seed|=Metal Claw|
+|=Psybeam|=Pursuit|=Screech|=Sweet Scent|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Paras|Paras]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Parasect|Parasect]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venonat|Venonat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spinarak|Spinarak]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ariados|Ariados]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gligar|Gligar]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shroomish|Shroomish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Breloom|Breloom]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skorupi|Skorupi]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Drapion|Drapion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gliscor|Gliscor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Foongus|Foongus]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amoonguss|Amoonguss]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Joltik|Joltik]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Galvantula|Galvantula]]|
+==Biomes Found in
+|=Birch Forest Hills|=Extreme Hills Edge|=Swampland M|=Forest|
+|=Extreme Hills M|=Extreme Hills+|=The Void|=Plains|
+|=Flower Forest|=River|=Redwood Taiga Hills M|=Roofed Forest M|
+|=Sunflower Plains|=Ocean|=Birch Forest M|=MushroomIslandShore|
+|=Savanna Plateau|=Stone Beach|=Swampland|=JungleHills|
+|=Mesa Plateau|=Taiga M|=Extreme Hills|=ForestHills|
+|=Birch Forest Hills M|=Roofed Forest|=JungleEdge M|=Deep Ocean|
+|=Extreme Hills+ M|=Mega Spruce Taiga|=Mesa|=Jungle|
+|=Birch Forest|=MushroomIsland|=Savanna|=Mesa Plateau F|
+|=Beach|=Jungle M|=JungleEdge|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

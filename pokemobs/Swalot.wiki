@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gulpin|Gulpin]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]
+=Swalot
+|=Type: Poison\\Number: 317\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/317.gif}}\\
+==Description
+Swalot is a Poison pokemob. Swalot Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gulpin|Gulpin]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Gunk Shot|
+|=-|=Pound|
+|=-|=Yawn|
+|=-|=Poison Gas|
+|=-|=Sludge|
+|=5|=Yawn|
+|=8|=Poison Gas|
+|=10|=Sludge|
+|=12|=Amnesia|
+|=17|=Acid Spray|
+|=25|=Toxic|
+|=26|=Body Slam|
+|=37|=Sludge Bomb|
+|=49|=Belch|
+|=61|=Gunk Shot|
+==TM or Egg Moves List
+|=Venoshock|=Hidden Power|=Sunny Day|=Ice Beam|
+|=Hyper Beam|=Rain Dance|=Solar Beam|=Earthquake|
+|=Shadow Ball|=Double Team|=Sludge Wave|=Facade|
+|=Rest|=Attract|=Round|=Explosion|
+|=Giga Impact|=Bulldoze|=Infestation|=Dream Eater|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Power-Up Punch|=Confide|=Strength|=Acid Armor|
+|=Curse|=Mud-Slap|=Smog|=Venom Drench|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Muk|Muk]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gulpin|Gulpin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swalot|Swalot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Duosion|Duosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Reuniclus|Reuniclus]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goomy|Goomy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sliggoo|Sliggoo]]|
+==Biomes Found in
+|=Swampland M|=Swampland|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

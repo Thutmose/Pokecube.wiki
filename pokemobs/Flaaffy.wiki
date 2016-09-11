@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mareep|Mareep]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ampharos|Ampharos]]
+=Flaaffy
+|=Type: Electric\\Number: 180\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/180.gif}}\\
+==Description
+Flaaffy is a Electric pokemob. Flaaffy Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ampharos|Ampharos]] at Level 30. Flaaffy Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mareep|Mareep]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Growl|
+|=-|=Thunder Wave|
+|=-|=Thunder Shock|
+|=4|=Thunder Wave|
+|=8|=Thunder Shock|
+|=11|=Cotton Spore|
+|=16|=Charge|
+|=20|=Take Down|
+|=25|=Electro Ball|
+|=29|=Confuse Ray|
+|=34|=Power Gem|
+|=38|=Discharge|
+|=43|=Cotton Guard|
+|=47|=Signal Beam|
+|=56|=Thunder|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Rain Dance|=Thunderbolt|
+|=Brick Break|=Double Team|=Facade|=Rest|
+|=Attract|=Round|=Echoed Voice|=Charge Beam|
+|=Flash|=Volt Switch|=Swagger|=Substitute|
+|=Wild Charge|=Rock Smash|=Secret Power|=Power-Up Punch|
+|=Confide|=Strength|=Agility|=Body Slam|
+|=Flatter|=Iron Tail|=Sand Attack|=Screech|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowpoke|Slowpoke]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowbro|Slowbro]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mareep|Mareep]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flaaffy|Flaaffy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ampharos|Ampharos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Girafarig|Girafarig]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stantler|Stantler]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Numel|Numel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Camerupt|Camerupt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippopotas|Hippopotas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippowdon|Hippowdon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Deerling|Deerling]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sawsbuck|Sawsbuck]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

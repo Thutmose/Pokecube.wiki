@@ -1,0 +1,35 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailord|Wailord]]
+=Wailmer
+|=Type: Water\\Number: 320\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/320.gif}}\\
+==Description
+Wailmer is a Water pokemob. Wailmer Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailord|Wailord]] at Level 40.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Splash|
+|=4|=Growl|
+|=7|=Water Gun|
+|=10|=Rollout|
+|=13|=Whirlpool|
+|=16|=Astonish|
+|=19|=Water Pulse|
+|=25|=Brine|
+|=29|=Rest|
+|=33|=Dive|
+|=37|=Amnesia|
+|=45|=Bounce|
+|=49|=Hydro Pump|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Rain Dance|=Earthquake|
+|=Double Team|=Rock Tomb|=Facade|=Attract|
+|=Round|=Echoed Voice|=Scald|=Bulldoze|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Confide|=Surf|=Strength|=Waterfall|
+|=Body Slam|=Clear Smog|=Curse|=Defense Curl|
+|=Double-Edge|=Fissure|=Snore|=Thrash|
+|=Tickle|=Zen Headbutt|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailmer|Wailmer]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailord|Wailord]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kyogre|Kyogre]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

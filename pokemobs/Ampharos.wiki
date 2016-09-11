@@ -1,0 +1,46 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flaaffy|Flaaffy]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bellossom|Bellossom]]
+=Ampharos
+|=Type: Electric\\Number: 181\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/181.gif}}\\
+==Description
+Ampharos is a Electric pokemob. Ampharos Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flaaffy|Flaaffy]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Zap Cannon|
+|=-|=Dragon Pulse|
+|=-|=Fire Punch|
+|=-|=Tackle|
+|=-|=Growl|
+|=-|=Thunder Wave|
+|=-|=Thunder Shock|
+|=4|=Thunder Wave|
+|=8|=Thunder Shock|
+|=11|=Cotton Spore|
+|=16|=Charge|
+|=20|=Take Down|
+|=25|=Electro Ball|
+|=29|=Confuse Ray|
+|=30|=Thunder Punch|
+|=35|=Power Gem|
+|=40|=Discharge|
+|=46|=Cotton Guard|
+|=51|=Signal Beam|
+|=62|=Thunder|
+|=65|=Dragon Pulse|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Hyper Beam|=Rain Dance|
+|=Thunderbolt|=Brick Break|=Double Team|=Facade|
+|=Rest|=Attract|=Round|=Echoed Voice|
+|=Focus Blast|=Charge Beam|=Giga Impact|=Flash|
+|=Volt Switch|=Bulldoze|=Swagger|=Substitute|
+|=Wild Charge|=Rock Smash|=Secret Power|=Power-Up Punch|
+|=Confide|=Strength|=Agility|=Body Slam|
+|=Flatter|=Iron Tail|=Sand Attack|=Screech|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowpoke|Slowpoke]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowbro|Slowbro]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mareep|Mareep]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flaaffy|Flaaffy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ampharos|Ampharos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Girafarig|Girafarig]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stantler|Stantler]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Numel|Numel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Camerupt|Camerupt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippopotas|Hippopotas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippowdon|Hippowdon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Deerling|Deerling]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sawsbuck|Sawsbuck]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

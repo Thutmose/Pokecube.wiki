@@ -1,0 +1,35 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Murkrow|Murkrow]]
+=Umbreon
+|=Type: Dark\\Number: 197\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/197.gif}}\\
+==Description
+Umbreon is a Dark pokemob. Umbreon Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Tail Whip|
+|=5|=Sand Attack|
+|=9|=Pursuit|
+|=13|=Quick Attack|
+|=17|=Confuse Ray|
+|=20|=Feint Attack|
+|=25|=Assurance|
+|=29|=Screech|
+|=41|=Last Resort|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Hyper Beam|
+|=Rain Dance|=Dig|=Psychic|=Shadow Ball|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Round|=Echoed Voice|=Payback|=Retaliate|
+|=Giga Impact|=Flash|=Dream Eater|=Swagger|
+|=Substitute|=Secret Power|=Snarl|=Dark Pulse|
+|=Confide|=Cut|=Captivate|=Charm|
+|=Covet|=Curse|=Fake Tears|=Stored Power|
+|=Synchronoise|=Tickle|=Wish|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninetales|Ninetales]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jolteon|Jolteon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Leafeon|Leafeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fennekin|Fennekin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delphox|Delphox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,33 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cloyster|Cloyster]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Haunter|Haunter]]
+=Gastly
+|=Type: Ghost/Poison\\Number: 092\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/092.gif}}\\
+==Description
+Gastly is a Ghost/Poison pokemob. Gastly Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Haunter|Haunter]] at Level 25.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Hypnosis|
+|=-|=Lick|
+|=12|=Curse|
+|=15|=Night Shade|
+|=19|=Confuse Ray|
+|=22|=Sucker Punch|
+|=26|=Payback|
+|=29|=Shadow Ball|
+|=33|=Dream Eater|
+|=36|=Dark Pulse|
+|=43|=Hex|
+==TM or Egg Moves List
+|=Toxic|=Venoshock|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Thunderbolt|=Psychic|=Double Team|
+|=Sludge Bomb|=Facade|=Rest|=Attract|
+|=Thief|=Round|=Energy Ball|=Will-O-Wisp|
+|=Explosion|=Infestation|=Swagger|=Substitute|
+|=Secret Power|=Dazzling Gleam|=Confide|=Astonish|
+|=Clear Smog|=Fire Punch|=Ice Punch|=Perish Song|
+|=Psywave|=Scary Face|=Smog|=Thunder Punch|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gastly|Gastly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Haunter|Haunter]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gengar|Gengar]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Duskull|Duskull]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dusclops|Dusclops]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mismagius|Mismagius]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spiritomb|Spiritomb]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dusknoir|Dusknoir]]|
+==Biomes Found in
+|=Roofed Forest|=Hell|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

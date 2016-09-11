@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Klang|Klang]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tynamo|Tynamo]]
+=Klinklang
+|=Type: Steel\\Number: 601\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/601.gif}}\\
+==Description
+Klinklang is a Steel pokemob. Klinklang Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Klang|Klang]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Zap Cannon|
+|=-|=Vice Grip|
+|=-|=Charge|
+|=-|=Thunder Shock|
+|=-|=Gear Grind|
+|=6|=Charge|
+|=11|=Thunder Shock|
+|=16|=Gear Grind|
+|=21|=Bind|
+|=25|=Charge Beam|
+|=31|=Autotomize|
+|=36|=Mirror Shot|
+|=40|=Screech|
+|=44|=Discharge|
+|=48|=Metal Sound|
+|=54|=Shift Gear|
+|=66|=Zap Cannon|
+|=72|=Hyper Beam|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Thunderbolt|=Thunder|
+|=Double Team|=Sandstorm|=Facade|=Rest|
+|=Round|=Giga Impact|=Rock Polish|=Volt Switch|
+|=Thunder Wave|=Swagger|=Substitute|=Flash Cannon|
+|=Wild Charge|=Rock Smash|=Secret Power|=Confide|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Klink|Klink]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Klang|Klang]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Klinklang|Klinklang]]|
+==Biomes Found in
+|=Industrial Area|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

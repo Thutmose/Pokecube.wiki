@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chesnaught|Chesnaught]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]
+=Fennekin
+|=Type: Fire\\Number: 653\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/653.gif}}\\
+==Description
+Fennekin is a Fire pokemob. Fennekin Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]] at Level 16.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Scratch|
+|=-|=Tail Whip|
+|=5|=Ember|
+|=11|=Howl|
+|=14|=Flame Charge|
+|=17|=Psybeam|
+|=20|=Fire Spin|
+|=31|=Psyshock|
+|=35|=Flamethrower|
+|=38|=Will-O-Wisp|
+|=41|=Psychic|
+|=43|=Sunny Day|
+|=48|=Fire Blast|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Rain Dance|=Solar Beam|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Thief|=Round|=Echoed Voice|=Overheat|
+|=Incinerate|=Dream Eater|=Grass Knot|=Swagger|
+|=Substitute|=Secret Power|=Power-Up Punch|=Confide|
+|=Cut|=Heat Wave|=Hypnosis|=Wish|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninetales|Ninetales]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jolteon|Jolteon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Leafeon|Leafeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fennekin|Fennekin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delphox|Delphox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Cold Taiga M|=Redwood Taiga Hills M|=Birch Forest M|=Mega Taiga Hills|
+|=Taiga M|=ForestHills|=Birch Forest Hills M|=Mesa Plateau F M|
+|=Roofed Forest|=TaigaHills|=Cold Taiga Hills|=Cold Taiga|
+|=Mega Spruce Taiga|=Mega Taiga|=Birch Forest|=Taiga|
+|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

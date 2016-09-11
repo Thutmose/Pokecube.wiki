@@ -1,0 +1,43 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shellder|Shellder]]
+=Muk
+|=Type: Poison\\Number: 089\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/089.gif}}\\
+==Description
+Muk is a Poison pokemob. Muk Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Pound|
+|=-|=Poison Gas|
+|=-|=Harden|
+|=-|=Mud-Slap|
+|=4|=Harden|
+|=7|=Mud-Slap|
+|=15|=Sludge|
+|=18|=Mud Bomb|
+|=21|=Minimize|
+|=29|=Sludge Bomb|
+|=32|=Sludge Wave|
+|=37|=Screech|
+|=38|=Venom Drench|
+|=40|=Gunk Shot|
+|=46|=Acid Armor|
+|=52|=Belch|
+|=57|=Memento|
+==TM or Egg Moves List
+|=Toxic|=Venoshock|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Rain Dance|=Thunderbolt|=Thunder|
+|=Dig|=Shadow Ball|=Brick Break|=Double Team|
+|=Flamethrower|=Fire Blast|=Rock Tomb|=Facade|
+|=Rest|=Attract|=Thief|=Round|
+|=Focus Blast|=Incinerate|=Explosion|=Payback|
+|=Giga Impact|=Rock Slide|=Infestation|=Poison Jab|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Dark Pulse|=Power-Up Punch|=Confide|=Strength|
+|=Acid Spray|=Curse|=Lick|=Scary Face|
+|=Shadow Punch|=Shadow Sneak|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Muk|Muk]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gulpin|Gulpin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swalot|Swalot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Duosion|Duosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Reuniclus|Reuniclus]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goomy|Goomy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sliggoo|Sliggoo]]|
+==Biomes Found in
+|=Industrial Area|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

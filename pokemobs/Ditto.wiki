@@ -1,0 +1,13 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lapras|Lapras]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]
+=Ditto
+|=Type: Normal\\Number: 132\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/132.gif}}\\
+==Description
+Ditto is a Normal pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Transform|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ditto|Ditto]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

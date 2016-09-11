@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zubat|Zubat]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oddish|Oddish]]
+=Golbat
+|=Type: Poison/Flying\\Number: 042\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/042.gif}}\\
+==Description
+Golbat is a Poison/Flying pokemob. Golbat Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crobat|Crobat]] when Happy. Golbat Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zubat|Zubat]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Screech|
+|=-|=Leech Life|
+|=-|=Supersonic|
+|=-|=Astonish|
+|=-|=Bite|
+|=5|=Supersonic|
+|=7|=Astonish|
+|=11|=Bite|
+|=13|=Wing Attack|
+|=17|=Confuse Ray|
+|=19|=Air Cutter|
+|=24|=Swift|
+|=27|=Poison Fang|
+|=35|=Acrobatics|
+|=43|=Venoshock|
+|=48|=Air Slash|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Hyper Beam|
+|=Rain Dance|=Roost|=Shadow Ball|=Double Team|
+|=Sludge Bomb|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Steel Wing|
+|=Payback|=Giga Impact|=Swagger|=U-turn|
+|=Substitute|=Secret Power|=Confide|=Fly|
+|=Brave Bird|=Curse|=Defog|=Feint Attack|
+|=Giga Drain|=Gust|=Hypnosis|=Nasty Plot|
+|=Pursuit|=Quick Attack|=Venom Drench|=Whirlwind|
+|=Zen Headbutt|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zubat|Zubat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golbat|Golbat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crobat|Crobat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Woobat|Woobat]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swoobat|Swoobat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noibat|Noibat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noivern|Noivern]]|
+==Biomes Found in
+|=All|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

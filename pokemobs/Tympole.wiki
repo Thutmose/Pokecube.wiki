@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swoobat|Swoobat]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]]
+=Tympole
+|=Type: Water\\Number: 535\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/535.gif}}\\
+==Description
+Tympole is a Water pokemob. Tympole Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]] at Level 25.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Bubble|
+|=-|=Growl|
+|=5|=Supersonic|
+|=9|=Round|
+|=12|=Bubble Beam|
+|=16|=Mud Shot|
+|=23|=Uproar|
+|=27|=Muddy Water|
+|=31|=Rain Dance|
+|=38|=Echoed Voice|
+|=42|=Hydro Pump|
+|=45|=Hyper Voice|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Double Team|
+|=Sludge Wave|=Sludge Bomb|=Facade|=Rest|
+|=Attract|=Scald|=Infestation|=Swagger|
+|=Substitute|=Secret Power|=Confide|=Surf|
+|=Earth Power|=Mud Bomb|=Mud Sport|=Snore|
+|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwag|Poliwag]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwhirl|Poliwhirl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwrath|Poliwrath]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tympole|Tympole]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seismitoad|Seismitoad]]|
+==Biomes Found in
+|=Swampland M|=Swampland|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

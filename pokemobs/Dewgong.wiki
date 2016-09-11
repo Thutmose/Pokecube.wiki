@@ -1,0 +1,39 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seel|Seel]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]]
+=Dewgong
+|=Type: Water/Ice\\Number: 087\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/087.gif}}\\
+==Description
+Dewgong is a Water/Ice pokemob. Dewgong Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seel|Seel]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Headbutt|
+|=-|=Growl|
+|=-|=Signal Beam|
+|=-|=Icy Wind|
+|=3|=Growl|
+|=7|=Signal Beam|
+|=11|=Icy Wind|
+|=17|=Ice Shard|
+|=21|=Rest|
+|=27|=Aurora Beam|
+|=31|=Aqua Jet|
+|=33|=Brine|
+|=39|=Take Down|
+|=45|=Dive|
+|=49|=Aqua Tail|
+|=55|=Ice Beam|
+|=65|=Hail|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Blizzard|=Hyper Beam|
+|=Rain Dance|=Double Team|=Facade|=Attract|
+|=Thief|=Round|=Echoed Voice|=Giga Impact|
+|=Frost Breath|=Swagger|=Substitute|=Secret Power|
+|=Confide|=Surf|=Waterfall|=Belch|
+|=Fake Out|=Horn Drill|=Icicle Spear|=Iron Tail|
+|=Lick|=Perish Song|=Slam|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seel|Seel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewgong|Dewgong]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spheal|Spheal]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sealeo|Sealeo]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Walrein|Walrein]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=MushroomIslandShore|=Stone Beach|
+|=Cold Beach|=Deep Ocean|=Beach|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

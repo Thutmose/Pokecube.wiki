@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Froakie|Froakie]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Greninja|Greninja]]
+=Frogadier
+|=Type: Water\\Number: 657\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/657.gif}}\\
+==Description
+Frogadier is a Water pokemob. Frogadier Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Greninja|Greninja]] at Level 36. Frogadier Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Froakie|Froakie]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Pound|
+|=-|=Growl|
+|=5|=Bubble|
+|=8|=Quick Attack|
+|=10|=Lick|
+|=14|=Water Pulse|
+|=20|=Smokescreen|
+|=23|=Round|
+|=33|=Smack Down|
+|=38|=Substitute|
+|=44|=Bounce|
+|=48|=Double Team|
+|=55|=Hydro Pump|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Ice Beam|=Blizzard|
+|=Rain Dance|=Dig|=Rock Tomb|=Aerial Ace|
+|=Facade|=Rest|=Attract|=Thief|
+|=Echoed Voice|=Scald|=Acrobatics|=Rock Slide|
+|=Grass Knot|=Swagger|=U-turn|=Rock Smash|
+|=Secret Power|=Dark Pulse|=Power-Up Punch|=Confide|
+|=Cut|=Surf|=Strength|=Waterfall|
+|=Dive|=Mud Sport|=Toxic Spikes|=Water Sport|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bulbasaur|Bulbasaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ivysaur|Ivysaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venusaur|Venusaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Politoed|Politoed]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Croagunk|Croagunk]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Toxicroak|Toxicroak]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Froakie|Froakie]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Frogadier|Frogadier]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Greninja|Greninja]]|
+==Biomes Found in
+|=Swampland M|=Swampland|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

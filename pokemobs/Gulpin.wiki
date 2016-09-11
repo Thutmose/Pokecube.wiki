@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Roselia|Roselia]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swalot|Swalot]]
+=Gulpin
+|=Type: Poison\\Number: 316\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/316.gif}}\\
+==Description
+Gulpin is a Poison pokemob. Gulpin Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swalot|Swalot]] at Level 26.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Pound|
+|=5|=Yawn|
+|=8|=Poison Gas|
+|=10|=Sludge|
+|=12|=Amnesia|
+|=17|=Acid Spray|
+|=25|=Toxic|
+|=33|=Sludge Bomb|
+|=41|=Belch|
+|=49|=Gunk Shot|
+==TM or Egg Moves List
+|=Venoshock|=Hidden Power|=Sunny Day|=Ice Beam|
+|=Rain Dance|=Solar Beam|=Shadow Ball|=Double Team|
+|=Sludge Wave|=Facade|=Rest|=Attract|
+|=Round|=Explosion|=Infestation|=Dream Eater|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Power-Up Punch|=Confide|=Strength|=Acid Armor|
+|=Curse|=Mud-Slap|=Smog|=Venom Drench|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Muk|Muk]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gulpin|Gulpin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swalot|Swalot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Duosion|Duosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Reuniclus|Reuniclus]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goomy|Goomy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sliggoo|Sliggoo]]|
+==Biomes Found in
+|=Swampland M|=Swampland|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

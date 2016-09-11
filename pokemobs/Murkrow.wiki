@@ -1,0 +1,34 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowking|Slowking]]
+=Murkrow
+|=Type: Dark/Flying\\Number: 198\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/198.gif}}\\
+==Description
+Murkrow is a Dark/Flying pokemob. Murkrow Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]] when given Dusk Stone.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Peck|
+|=-|=Astonish|
+|=5|=Pursuit|
+|=15|=Wing Attack|
+|=21|=Night Shade|
+|=25|=Assurance|
+|=35|=Feint Attack|
+|=45|=Foul Play|
+|=55|=Sucker Punch|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Roost|=Psychic|=Shadow Ball|
+|=Double Team|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Steel Wing|
+|=Payback|=Retaliate|=Thunder Wave|=Dream Eater|
+|=Swagger|=Substitute|=Secret Power|=Snarl|
+|=Dark Pulse|=Confide|=Fly|=Brave Bird|
+|=Confuse Ray|=Drill Peck|=Flatter|=Mirror Move|
+|=Perish Song|=Screech|=Sky Attack|=Whirlwind|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Murkrow|Murkrow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sableye|Sableye]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Redwood Taiga Hills M|=Birch Forest M|=Taiga M|=ForestHills|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=Mega Spruce Taiga|
+|=Birch Forest|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

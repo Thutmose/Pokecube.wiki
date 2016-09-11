@@ -1,0 +1,30 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jigglypuff|Jigglypuff]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zubat|Zubat]]
+=Wigglytuff
+|=Type: Normal/Fairy\\Number: 040\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/040.gif}}\\
+==Description
+Wigglytuff is a Normal/Fairy pokemob. Wigglytuff Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jigglypuff|Jigglypuff]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Double-Edge|
+|=-|=Play Rough|
+|=-|=Sing|
+|=-|=Defense Curl|
+|=-|=Double Slap|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Ice Beam|
+|=Blizzard|=Hyper Beam|=Rain Dance|=Solar Beam|
+|=Thunderbolt|=Thunder|=Dig|=Psychic|
+|=Shadow Ball|=Brick Break|=Double Team|=Flamethrower|
+|=Fire Blast|=Facade|=Rest|=Attract|
+|=Round|=Echoed Voice|=Focus Blast|=Charge Beam|
+|=Incinerate|=Retaliate|=Giga Impact|=Flash|
+|=Thunder Wave|=Gyro Ball|=Dream Eater|=Grass Knot|
+|=Swagger|=Substitute|=Wild Charge|=Secret Power|
+|=Power-Up Punch|=Dazzling Gleam|=Confide|=Strength|
+|=Captivate|=Covet|=Fake Tears|=Feint Attack|
+|=Heal Pulse|=Last Resort|=Perish Song|=Present|
+|=Wish|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jigglypuff|Jigglypuff]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wigglytuff|Wigglytuff]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Igglybuff|Igglybuff]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Drifloon|Drifloon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Drifblim|Drifblim]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

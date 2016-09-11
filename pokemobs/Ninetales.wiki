@@ -1,0 +1,31 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jigglypuff|Jigglypuff]]
+=Ninetales
+|=Type: Fire\\Number: 038\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/038.gif}}\\
+==Description
+Ninetales is a Fire pokemob. Ninetales Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Nasty Plot|
+|=-|=Flamethrower|
+|=-|=Quick Attack|
+|=-|=Confuse Ray|
+==TM or Egg Moves List
+|=Psyshock|=Calm Mind|=Roar|=Toxic|
+|=Hidden Power|=Sunny Day|=Hyper Beam|=Solar Beam|
+|=Dig|=Double Team|=Fire Blast|=Facade|
+|=Flame Charge|=Rest|=Attract|=Round|
+|=Overheat|=Energy Ball|=Incinerate|=Will-O-Wisp|
+|=Payback|=Giga Impact|=Dream Eater|=Swagger|
+|=Substitute|=Secret Power|=Dark Pulse|=Confide|
+|=Captivate|=Extrasensory|=Feint Attack|=Flare Blitz|
+|=Heat Wave|=Hex|=Howl|=Hypnosis|
+|=Tail Slap|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninetales|Ninetales]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jolteon|Jolteon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Leafeon|Leafeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fennekin|Fennekin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delphox|Delphox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

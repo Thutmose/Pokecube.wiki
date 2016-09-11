@@ -1,0 +1,34 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cradily|Cradily]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Armaldo|Armaldo]]
+=Anorith
+|=Type: Rock/Bug\\Number: 347\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/347.gif}}\\
+==Description
+Anorith is a Rock/Bug pokemob. Anorith Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Armaldo|Armaldo]] at Level 40.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Scratch|
+|=-|=Harden|
+|=4|=Mud Sport|
+|=7|=Water Gun|
+|=10|=Fury Cutter|
+|=13|=Smack Down|
+|=17|=Metal Claw|
+|=21|=Ancient Power|
+|=25|=Bug Bite|
+|=29|=Brine|
+|=34|=Slash|
+|=39|=Crush Claw|
+|=44|=X-Scissor|
+|=55|=Rock Blast|
+==TM or Egg Moves List
+|=Hone Claws|=Toxic|=Hidden Power|=Sunny Day|
+|=Dig|=Brick Break|=Double Team|=Sandstorm|
+|=Rock Tomb|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Round|=False Swipe|=Rock Polish|
+|=Swords Dance|=Struggle Bug|=Rock Slide|=Swagger|
+|=Substitute|=Rock Smash|=Secret Power|=Confide|
+|=Cut|=Aqua Jet|=Cross Poison|=Curse|
+|=Iron Defense|=Knock Off|=Rapid Spin|=Sand Attack|
+|=Screech|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kabuto|Kabuto]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kabutops|Kabutops]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Anorith|Anorith]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Armaldo|Armaldo]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

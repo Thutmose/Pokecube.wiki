@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cofagrigus|Cofagrigus]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]
+=Zorua
+|=Type: Dark\\Number: 570\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/570.gif}}\\
+==Description
+Zorua is a Dark pokemob. Zorua Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]] at Level 30.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Scratch|
+|=-|=Leer|
+|=5|=Pursuit|
+|=9|=Fake Tears|
+|=13|=Fury Swipes|
+|=17|=Feint Attack|
+|=21|=Scary Face|
+|=29|=Foul Play|
+|=37|=Agility|
+|=49|=Nasty Plot|
+|=57|=Night Daze|
+==TM or Egg Moves List
+|=Hone Claws|=Calm Mind|=Roar|=Toxic|
+|=Hidden Power|=Sunny Day|=Rain Dance|=Dig|
+|=Shadow Ball|=Double Team|=Aerial Ace|=Facade|
+|=Rest|=Attract|=Thief|=Round|
+|=Incinerate|=Payback|=Retaliate|=Swords Dance|
+|=Grass Knot|=Swagger|=U-turn|=Substitute|
+|=Secret Power|=Snarl|=Dark Pulse|=Confide|
+|=Cut|=Captivate|=Counter|=Extrasensory|
+|=Memento|=Sucker Punch|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninetales|Ninetales]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jolteon|Jolteon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Leafeon|Leafeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fennekin|Fennekin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delphox|Delphox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]|
+==Biomes Found in
+|=Roofed Forest|=Hell|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

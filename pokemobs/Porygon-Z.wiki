@@ -1,0 +1,31 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mamoswine|Mamoswine]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gallade|Gallade]]
+=Porygon-Z
+|=Type: Normal\\Number: 474\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/474.gif}}\\
+==Description
+Porygon-Z is a Normal pokemob. Porygon-Z Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon2|Porygon2]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Zap Cannon|
+|=-|=Tackle|
+|=-|=Nasty Plot|
+|=7|=Psybeam|
+|=12|=Agility|
+|=18|=Recover|
+|=29|=Signal Beam|
+|=40|=Discharge|
+|=50|=Tri Attack|
+|=62|=Zap Cannon|
+|=67|=Hyper Beam|
+==TM or Egg Moves List
+|=Psyshock|=Toxic|=Hidden Power|=Sunny Day|
+|=Ice Beam|=Blizzard|=Rain Dance|=Solar Beam|
+|=Thunderbolt|=Thunder|=Psychic|=Shadow Ball|
+|=Double Team|=Aerial Ace|=Facade|=Rest|
+|=Thief|=Round|=Charge Beam|=Giga Impact|
+|=Flash|=Thunder Wave|=Dream Eater|=Swagger|
+|=Substitute|=Secret Power|=Dark Pulse|=Confide|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon|Porygon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon2|Porygon2]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon-Z|Porygon-Z]]|
+==Biomes Found in
+|=Industrial Area|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

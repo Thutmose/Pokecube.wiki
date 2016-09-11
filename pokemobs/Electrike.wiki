@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aggron|Aggron]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Manectric|Manectric]]
+=Electrike
+|=Type: Electric\\Number: 309\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/309.gif}}\\
+==Description
+Electrike is a Electric pokemob. Electrike Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Manectric|Manectric]] at Level 26.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Thunder Wave|
+|=4|=Leer|
+|=7|=Howl|
+|=10|=Quick Attack|
+|=13|=Spark|
+|=19|=Thunder Fang|
+|=24|=Bite|
+|=29|=Discharge|
+|=34|=Roar|
+|=39|=Wild Charge|
+|=44|=Charge|
+|=49|=Thunder|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Rain Dance|=Thunderbolt|
+|=Double Team|=Flamethrower|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Charge Beam|
+|=Flash|=Volt Switch|=Swagger|=Substitute|
+|=Secret Power|=Snarl|=Confide|=Strength|
+|=Crunch|=Curse|=Electro Ball|=Fire Fang|
+|=Flame Burst|=Headbutt|=Ice Fang|=Shock Wave|
+|=Swift|=Uproar|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Growlithe|Growlithe]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arcanine|Arcanine]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndour|Houndour]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndoom|Houndoom]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poochyena|Poochyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mightyena|Mightyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Electrike|Electrike]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Manectric|Manectric]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

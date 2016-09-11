@@ -1,0 +1,43 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carbink|Carbink]]
+=Dedenne
+|=Type: Electric/Fairy\\Number: 702\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/702.gif}}\\
+==Description
+Dedenne is a Electric/Fairy pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Tail Whip|
+|=7|=Thunder Shock|
+|=11|=Charge|
+|=14|=Charm|
+|=17|=Parabolic Charge|
+|=20|=Nuzzle|
+|=23|=Thunder Wave|
+|=26|=Volt Switch|
+|=30|=Rest|
+|=31|=Snore|
+|=34|=Charge Beam|
+|=42|=Play Rough|
+|=45|=Thunder|
+|=50|=Discharge|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Rain Dance|
+|=Thunderbolt|=Dig|=Double Team|=Aerial Ace|
+|=Facade|=Attract|=Thief|=Round|
+|=Retaliate|=Giga Impact|=Flash|=Grass Knot|
+|=Swagger|=U-turn|=Substitute|=Wild Charge|
+|=Secret Power|=Confide|=Cut|=Covet|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rattata|Rattata]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raticate|Raticate]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pikachu|Pikachu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raichu|Raichu]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandshrew|Sandshrew]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandslash|Sandslash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranF|NidoranF]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorina|Nidorina]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoqueen|Nidoqueen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranM|NidoranM]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorino|Nidorino]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoking|Nidoking]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sentret|Sentret]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pichu|Pichu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Marill|Marill]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azumarill|Azumarill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whismur|Whismur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Loudred|Loudred]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Exploud|Exploud]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azurill|Azurill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Plusle|Plusle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Minun|Minun]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bidoof|Bidoof]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bibarel|Bibarel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pachirisu|Pachirisu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emolga|Emolga]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dedenne|Dedenne]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Redwood Taiga Hills M|=Birch Forest M|=Taiga M|=ForestHills|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=Mega Spruce Taiga|
+|=Birch Forest|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

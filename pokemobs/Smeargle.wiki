@@ -1,0 +1,12 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stantler|Stantler]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrogue|Tyrogue]]
+=Smeargle
+|=Type: Normal\\Number: 235\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/235.gif}}\\
+==Description
+Smeargle is a Normal pokemob.
+==Natural Moves List
+|=Level|=Move|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Smeargle|Smeargle]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

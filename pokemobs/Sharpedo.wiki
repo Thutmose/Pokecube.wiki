@@ -1,0 +1,46 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailmer|Wailmer]]
+=Sharpedo
+|=Type: Water/Dark\\Number: 319\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/319.gif}}\\
+==Description
+Sharpedo is a Water/Dark pokemob. Sharpedo Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Night Slash|
+|=-|=Feint|
+|=-|=Leer|
+|=-|=Bite|
+|=-|=Rage|
+|=-|=Focus Energy|
+|=4|=Rage|
+|=8|=Focus Energy|
+|=11|=Aqua Jet|
+|=15|=Assurance|
+|=18|=Screech|
+|=22|=Swagger|
+|=25|=Ice Fang|
+|=29|=Scary Face|
+|=30|=Slash|
+|=34|=Poison Fang|
+|=40|=Crunch|
+|=45|=Agility|
+|=51|=Skull Bash|
+|=62|=Night Slash|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Hyper Beam|=Rain Dance|
+|=Earthquake|=Double Team|=Rock Tomb|=Facade|
+|=Rest|=Attract|=Thief|=Round|
+|=Scald|=Payback|=Retaliate|=Giga Impact|
+|=Bulldoze|=Poison Jab|=Substitute|=Rock Smash|
+|=Secret Power|=Snarl|=Dark Pulse|=Confide|
+|=Surf|=Strength|=Waterfall|=Dive|
+|=Ancient Power|=Brine|=Double-Edge|=Hydro Pump|
+|=Swift|=Thrash|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

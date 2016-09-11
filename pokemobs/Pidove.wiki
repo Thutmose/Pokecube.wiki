@@ -1,0 +1,50 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Musharna|Musharna]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tranquill|Tranquill]]
+=Pidove
+|=Type: Normal/Flying\\Number: 519\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/519.gif}}\\
+==Description
+Pidove is a Normal/Flying pokemob. Pidove Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tranquill|Tranquill]] at Level 21.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Gust|
+|=4|=Growl|
+|=8|=Leer|
+|=11|=Quick Attack|
+|=15|=Air Cutter|
+|=18|=Roost|
+|=29|=Air Slash|
+|=32|=Razor Wind|
+|=39|=Swagger|
+|=43|=Facade|
+|=50|=Sky Attack|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Rain Dance|
+|=Double Team|=Aerial Ace|=Rest|=Attract|
+|=Round|=Echoed Voice|=Steel Wing|=U-turn|
+|=Substitute|=Secret Power|=Confide|=Fly|
+|=Hypnosis|=Night Slash|=Uproar|=Wish|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgey|Pidgey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeotto|Pidgeotto]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeot|Pidgeot]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spearow|Spearow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fearow|Fearow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Psyduck|Psyduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golduck|Golduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Farfetch'd|Farfetch'd]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Doduo|Doduo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dodrio|Dodrio]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aerodactyl|Aerodactyl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hoothoot|Hoothoot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noctowl|Noctowl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Natu|Natu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Xatu|Xatu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delibird|Delibird]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skarmory|Skarmory]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Torchic|Torchic]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combusken|Combusken]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blaziken|Blaziken]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Taillow|Taillow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swellow|Swellow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wingull|Wingull]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pelipper|Pelipper]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swablu|Swablu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piplup|Piplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Prinplup|Prinplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Empoleon|Empoleon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Starly|Starly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staravia|Staravia]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staraptor|Staraptor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidove|Pidove]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tranquill|Tranquill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Unfezant|Unfezant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sigilyph|Sigilyph]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchling|Fletchling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchinder|Fletchinder]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Talonflame|Talonflame]]|
+==Biomes Found in
+|=Savanna M|=Birch Forest Hills|=Extreme Hills Edge|=Swampland M|
+|=Forest|=Extreme Hills M|=Savanna Plateau M|=Extreme Hills+|
+|=The Void|=Plains|=Flower Forest|=River|
+|=Redwood Taiga Hills M|=Roofed Forest M|=Sunflower Plains|=Ocean|
+|=Birch Forest M|=MushroomIslandShore|=Savanna Plateau|=Stone Beach|
+|=Swampland|=Desert|=JungleHills|=Mesa Plateau|
+|=Taiga M|=Extreme Hills|=ForestHills|=Desert M|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=JungleEdge M|
+|=Deep Ocean|=DesertHills|=Extreme Hills+ M|=Mega Spruce Taiga|
+|=Mesa|=Mesa (Bryce)|=Jungle|=Mesa Plateau M|
+|=Birch Forest|=MushroomIsland|=Hell|=Savanna|
+|=Mesa Plateau F|=Beach|=Jungle M|=JungleEdge|
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

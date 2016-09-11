@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venipede|Venipede]]
+=Seismitoad
+|=Type: Water/Ground\\Number: 537\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/537.gif}}\\
+==Description
+Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Bubble|
+|=-|=Growl|
+|=-|=Supersonic|
+|=-|=Round|
+|=5|=Supersonic|
+|=9|=Round|
+|=12|=Bubble Beam|
+|=16|=Mud Shot|
+|=23|=Uproar|
+|=28|=Muddy Water|
+|=33|=Rain Dance|
+|=36|=Acid|
+|=44|=Drain Punch|
+|=49|=Echoed Voice|
+|=53|=Hydro Pump|
+|=59|=Hyper Voice|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Venoshock|=Hidden Power|
+|=Hyper Beam|=Earthquake|=Dig|=Brick Break|
+|=Double Team|=Sludge Wave|=Sludge Bomb|=Rock Tomb|
+|=Facade|=Rest|=Attract|=Focus Blast|
+|=Scald|=Payback|=Giga Impact|=Bulldoze|
+|=Rock Slide|=Infestation|=Poison Jab|=Grass Knot|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Power-Up Punch|=Confide|=Surf|=Strength|
+|=Earth Power|=Mud Bomb|=Mud Sport|=Snore|
+|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwag|Poliwag]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwhirl|Poliwhirl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwrath|Poliwrath]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tympole|Tympole]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seismitoad|Seismitoad]]|
+==Biomes Found in
+|=Swampland M|=Swampland|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,37 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tropius|Tropius]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Absol|Absol]]
+=Chimecho
+|=Type: Psychic\\Number: 358\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/358.gif}}\\
+==Description
+Chimecho is a Psychic pokemob. Chimecho Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chingling|Chingling]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Synchronoise|
+|=-|=Wrap|
+|=-|=Growl|
+|=-|=Astonish|
+|=-|=Confusion|
+|=4|=Growl|
+|=7|=Astonish|
+|=10|=Confusion|
+|=13|=Yawn|
+|=16|=Psywave|
+|=19|=Take Down|
+|=22|=Extrasensory|
+|=32|=Uproar|
+|=42|=Double-Edge|
+|=47|=Heal Pulse|
+|=52|=Synchronoise|
+==TM or Egg Moves List
+|=Psyshock|=Calm Mind|=Toxic|=Hidden Power|
+|=Sunny Day|=Rain Dance|=Psychic|=Shadow Ball|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Round|=Echoed Voice|=Energy Ball|=Charge Beam|
+|=Flash|=Thunder Wave|=Dream Eater|=Grass Knot|
+|=Swagger|=Substitute|=Secret Power|=Dazzling Gleam|
+|=Confide|=Cosmic Power|=Curse|=Future Sight|
+|=Hypnosis|=Recover|=Stored Power|=Wish|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chimecho|Chimecho]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chingling|Chingling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bronzong|Bronzong]]|
+==Biomes Found in
+|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

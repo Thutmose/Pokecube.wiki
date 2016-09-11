@@ -1,0 +1,49 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mantine|Mantine]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndour|Houndour]]
+=Skarmory
+|=Type: Steel/Flying\\Number: 227\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/227.gif}}\\
+==Description
+Skarmory is a Steel/Flying pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Leer|
+|=-|=Peck|
+|=6|=Sand Attack|
+|=9|=Metal Claw|
+|=12|=Air Cutter|
+|=17|=Fury Attack|
+|=20|=Feint|
+|=23|=Swift|
+|=28|=Spikes|
+|=31|=Agility|
+|=34|=Steel Wing|
+|=39|=Slash|
+|=42|=Metal Sound|
+|=45|=Air Slash|
+|=50|=Autotomize|
+|=53|=Night Slash|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hidden Power|=Sunny Day|
+|=Roost|=Double Team|=Sandstorm|=Rock Tomb|
+|=Aerial Ace|=Facade|=Rest|=Attract|
+|=Thief|=Round|=Sky Drop|=Payback|
+|=Flash|=Swords Dance|=Rock Slide|=X-Scissor|
+|=Swagger|=Substitute|=Flash Cannon|=Rock Smash|
+|=Secret Power|=Dark Pulse|=Confide|=Cut|
+|=Fly|=Assurance|=Brave Bird|=Curse|
+|=Drill Peck|=Pursuit|=Sky Attack|=Stealth Rock|
+|=Whirlwind|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgey|Pidgey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeotto|Pidgeotto]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeot|Pidgeot]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spearow|Spearow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fearow|Fearow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Psyduck|Psyduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golduck|Golduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Farfetch'd|Farfetch'd]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Doduo|Doduo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dodrio|Dodrio]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aerodactyl|Aerodactyl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hoothoot|Hoothoot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noctowl|Noctowl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Natu|Natu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Xatu|Xatu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delibird|Delibird]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skarmory|Skarmory]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Torchic|Torchic]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combusken|Combusken]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blaziken|Blaziken]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Taillow|Taillow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swellow|Swellow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wingull|Wingull]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pelipper|Pelipper]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swablu|Swablu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piplup|Piplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Prinplup|Prinplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Empoleon|Empoleon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Starly|Starly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staravia|Staravia]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staraptor|Staraptor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidove|Pidove]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tranquill|Tranquill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Unfezant|Unfezant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sigilyph|Sigilyph]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchling|Fletchling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchinder|Fletchinder]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Talonflame|Talonflame]]|
+==Biomes Found in
+|=Extreme Hills Edge|=Extreme Hills+|=Extreme Hills|=Ice Mountains|
+|=Ice Plains|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

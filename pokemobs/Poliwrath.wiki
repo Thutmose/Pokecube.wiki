@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwhirl|Poliwhirl]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Abra|Abra]]
+=Poliwrath
+|=Type: Water/Fighting\\Number: 062\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/062.gif}}\\
+==Description
+Poliwrath is a Water/Fighting pokemob. Poliwrath Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwhirl|Poliwhirl]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Circle Throw|
+|=-|=Bubble Beam|
+|=-|=Hypnosis|
+|=-|=Double Slap|
+|=-|=Submission|
+|=32|=Dynamic Punch|
+|=53|=Circle Throw|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Bulk Up|=Hidden Power|
+|=Ice Beam|=Blizzard|=Hyper Beam|=Rain Dance|
+|=Earthquake|=Dig|=Psychic|=Brick Break|
+|=Double Team|=Rock Tomb|=Facade|=Rest|
+|=Attract|=Thief|=Low Sweep|=Round|
+|=Focus Blast|=Scald|=Payback|=Giga Impact|
+|=Bulldoze|=Rock Slide|=Poison Jab|=Swagger|
+|=Substitute|=Rock Smash|=Secret Power|=Power-Up Punch|
+|=Confide|=Surf|=Strength|=Waterfall|
+|=Dive|=Ice Ball|=Mud Shot|=Splash|
+|=Water Pulse|=Water Sport|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwag|Poliwag]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwhirl|Poliwhirl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwrath|Poliwrath]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Politoed|Politoed]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tympole|Tympole]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seismitoad|Seismitoad]]|
+==Biomes Found in
+|=Swampland M|=River|=Swampland|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

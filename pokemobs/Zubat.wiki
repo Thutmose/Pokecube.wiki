@@ -1,0 +1,35 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wigglytuff|Wigglytuff]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golbat|Golbat]]
+=Zubat
+|=Type: Poison/Flying\\Number: 041\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/041.gif}}\\
+==Description
+Zubat is a Poison/Flying pokemob. Zubat Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golbat|Golbat]] at Level 22.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Leech Life|
+|=5|=Supersonic|
+|=7|=Astonish|
+|=11|=Bite|
+|=13|=Wing Attack|
+|=17|=Confuse Ray|
+|=19|=Air Cutter|
+|=23|=Swift|
+|=25|=Poison Fang|
+|=31|=Acrobatics|
+|=37|=Venoshock|
+|=41|=Air Slash|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Rain Dance|
+|=Roost|=Shadow Ball|=Double Team|=Sludge Bomb|
+|=Aerial Ace|=Facade|=Rest|=Attract|
+|=Thief|=Round|=Steel Wing|=Payback|
+|=Swagger|=U-turn|=Substitute|=Secret Power|
+|=Confide|=Fly|=Brave Bird|=Curse|
+|=Defog|=Feint Attack|=Giga Drain|=Gust|
+|=Hypnosis|=Nasty Plot|=Pursuit|=Quick Attack|
+|=Venom Drench|=Whirlwind|=Zen Headbutt|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zubat|Zubat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golbat|Golbat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crobat|Crobat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Woobat|Woobat]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swoobat|Swoobat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noibat|Noibat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noivern|Noivern]]|
+==Biomes Found in
+|=All|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

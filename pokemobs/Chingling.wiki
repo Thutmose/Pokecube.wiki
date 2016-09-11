@@ -1,0 +1,26 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bronzor|Bronzor]]
+=Chingling
+|=Type: Psychic\\Number: 433\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/433.gif}}\\
+==Description
+Chingling is a Psychic pokemob. Chingling Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chimecho|Chimecho]] when Happy.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Wrap|
+|=4|=Growl|
+|=7|=Astonish|
+|=10|=Confusion|
+|=13|=Yawn|
+|=16|=Last Resort|
+|=32|=Uproar|
+==TM or Egg Moves List
+|=Psyshock|=Calm Mind|=Toxic|=Hidden Power|
+|=Sunny Day|=Rain Dance|=Psychic|=Shadow Ball|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Round|=Echoed Voice|=Charge Beam|=Flash|
+|=Thunder Wave|=Dream Eater|=Grass Knot|=Swagger|
+|=Substitute|=Secret Power|=Dazzling Gleam|=Confide|
+|=Cosmic Power|=Curse|=Future Sight|=Hypnosis|
+|=Recover|=Stored Power|=Wish|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chimecho|Chimecho]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chingling|Chingling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bronzong|Bronzong]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bronzor|Bronzor]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

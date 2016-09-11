@@ -1,0 +1,35 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pangoro|Pangoro]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Malamar|Malamar]]
+=Inkay
+|=Type: Dark/Psychic\\Number: 686\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/686.gif}}\\
+==Description
+Inkay is a Dark/Psychic pokemob. Inkay Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Malamar|Malamar]] at Level 30.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Peck|
+|=-|=Constrict|
+|=8|=Foul Play|
+|=12|=Swagger|
+|=13|=Psywave|
+|=18|=Hypnosis|
+|=21|=Psybeam|
+|=27|=Payback|
+|=35|=Pluck|
+|=39|=Psycho Cut|
+|=43|=Slash|
+|=46|=Night Slash|
+|=48|=Superpower|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Thunderbolt|=Psychic|=Double Team|
+|=Flamethrower|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Retaliate|
+|=Flash|=Rock Slide|=Substitute|=Secret Power|
+|=Dark Pulse|=Confide|=Cut|=Flatter|
+|=Power Split|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Octillery|Octillery]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Inkay|Inkay]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Malamar|Malamar]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=MushroomIslandShore|=Stone Beach|
+|=Cold Beach|=Deep Ocean|=Beach|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

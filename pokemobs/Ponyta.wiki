@@ -1,0 +1,35 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golem|Golem]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rapidash|Rapidash]]
+=Ponyta
+|=Type: Fire\\Number: 077\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/077.gif}}\\
+==Description
+Ponyta is a Fire pokemob. Ponyta Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rapidash|Rapidash]] at Level 40.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Growl|
+|=-|=Tackle|
+|=4|=Tail Whip|
+|=9|=Ember|
+|=13|=Flame Wheel|
+|=17|=Stomp|
+|=21|=Flame Charge|
+|=25|=Fire Spin|
+|=29|=Take Down|
+|=33|=Inferno|
+|=37|=Agility|
+|=41|=Fire Blast|
+|=45|=Bounce|
+|=49|=Flare Blitz|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Solar Beam|
+|=Double Team|=Flamethrower|=Facade|=Rest|
+|=Attract|=Round|=Echoed Voice|=Overheat|
+|=Incinerate|=Will-O-Wisp|=Swagger|=Substitute|
+|=Wild Charge|=Secret Power|=Confide|=Strength|
+|=Captivate|=Charm|=Double Kick|=Double-Edge|
+|=Horn Drill|=Hypnosis|=Low Kick|=Thrash|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ponyta|Ponyta]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rapidash|Rapidash]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

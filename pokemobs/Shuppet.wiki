@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Milotic|Milotic]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Banette|Banette]]
+=Shuppet
+|=Type: Ghost\\Number: 353\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/353.gif}}\\
+==Description
+Shuppet is a Ghost pokemob. Shuppet Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Banette|Banette]] at Level 37.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Knock Off|
+|=4|=Screech|
+|=7|=Night Shade|
+|=13|=Shadow Sneak|
+|=16|=Will-O-Wisp|
+|=19|=Feint Attack|
+|=22|=Hex|
+|=26|=Curse|
+|=30|=Shadow Ball|
+|=38|=Sucker Punch|
+|=54|=Phantom Force|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Thunderbolt|=Thunder|=Psychic|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Thief|=Round|=Charge Beam|=Payback|
+|=Flash|=Thunder Wave|=Dream Eater|=Swagger|
+|=Substitute|=Secret Power|=Dark Pulse|=Dazzling Gleam|
+|=Confide|=Astonish|=Confuse Ray|=Gunk Shot|
+|=Ominous Wind|=Pursuit|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Baltoy|Baltoy]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Claydol|Claydol]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shuppet|Shuppet]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Banette|Banette]]|
+==Biomes Found in
+|=Roofed Forest|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,64 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pineco|Pineco]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dunsparce|Dunsparce]]
+=Forretress
+|=Type: Bug/Steel\\Number: 205\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/205.gif}}\\
+==Description
+Forretress is a Bug/Steel pokemob. Forretress Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pineco|Pineco]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Zap Cannon|
+|=-|=Toxic Spikes|
+|=-|=Tackle|
+|=-|=Self-Destruct|
+|=-|=Bug Bite|
+|=12|=Take Down|
+|=17|=Rapid Spin|
+|=20|=Bide|
+|=28|=Spikes|
+|=31|=Mirror Shot|
+|=32|=Autotomize|
+|=36|=Payback|
+|=42|=Explosion|
+|=46|=Iron Defense|
+|=50|=Gyro Ball|
+|=56|=Double-Edge|
+|=64|=Zap Cannon|
+==TM or Egg Moves List
+|=Toxic|=Venoshock|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Solar Beam|=Earthquake|=Dig|
+|=Double Team|=Sandstorm|=Rock Tomb|=Facade|
+|=Rest|=Attract|=Round|=Giga Impact|
+|=Rock Polish|=Volt Switch|=Struggle Bug|=Bulldoze|
+|=Rock Slide|=Swagger|=Substitute|=Flash Cannon|
+|=Rock Smash|=Secret Power|=Confide|=Strength|
+|=Counter|=Pin Missile|=Power Trick|=Revenge|
+|=Sand Tomb|=Stealth Rock|=Swift|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bulbasaur|Bulbasaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ivysaur|Ivysaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venusaur|Venusaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Caterpie|Caterpie]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Metapod|Metapod]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Butterfree|Butterfree]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weedle|Weedle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kakuna|Kakuna]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beedrill|Beedrill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vileplume|Vileplume]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venomoth|Venomoth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bellsprout|Bellsprout]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weepinbell|Weepinbell]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Victreebel|Victreebel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Exeggcute|Exeggcute]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Exeggutor|Exeggutor]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tangela|Tangela]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scyther|Scyther]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pinsir|Pinsir]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledyba|Ledyba]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledian|Ledian]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bellossom|Bellossom]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sunkern|Sunkern]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sunflora|Sunflora]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanma|Yanma]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pineco|Pineco]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Forretress|Forretress]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scizor|Scizor]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Heracross|Heracross]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Treecko|Treecko]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grovyle|Grovyle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sceptile|Sceptile]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wurmple|Wurmple]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Silcoon|Silcoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beautifly|Beautifly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cascoon|Cascoon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dustox|Dustox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lotad|Lotad]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lombre|Lombre]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ludicolo|Ludicolo]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seedot|Seedot]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nuzleaf|Nuzleaf]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shiftry|Shiftry]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Surskit|Surskit]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Masquerain|Masquerain]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nincada|Nincada]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninjask|Ninjask]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shedinja|Shedinja]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Roselia|Roselia]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vibrava|Vibrava]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tropius|Tropius]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Budew|Budew]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Roserade|Roserade]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Burmy|Burmy]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wormadam|Wormadam]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mothim|Mothim]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vespiquen|Vespiquen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cherubi|Cherubi]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cherrim|Cherrim]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Snover|Snover]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Abomasnow|Abomasnow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanmega|Yanmega]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Petilil|Petilil]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lilligant|Lilligant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crustle|Crustle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ferroseed|Ferroseed]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ferrothorn|Ferrothorn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Durant|Durant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Larvesta|Larvesta]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Volcarona|Volcarona]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Genesect|Genesect]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chespin|Chespin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Quilladin|Quilladin]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chesnaught|Chesnaught]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scatterbug|Scatterbug]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spewpa|Spewpa]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vivillon|Vivillon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Phantump|Phantump]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trevenant|Trevenant]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Cold Taiga M|=Redwood Taiga Hills M|=Birch Forest M|=Mega Taiga Hills|
+|=Taiga M|=ForestHills|=Birch Forest Hills M|=Mesa Plateau F M|
+|=Roofed Forest|=TaigaHills|=Cold Taiga Hills|=Cold Taiga|
+|=Mega Spruce Taiga|=Mega Taiga|=Birch Forest|=Taiga|
+|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skarmory|Skarmory]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndoom|Houndoom]]
+=Houndour
+|=Type: Dark/Fire\\Number: 228\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/228.gif}}\\
+==Description
+Houndour is a Dark/Fire pokemob. Houndour Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndoom|Houndoom]] at Level 24.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Leer|
+|=-|=Ember|
+|=4|=Howl|
+|=8|=Smog|
+|=13|=Roar|
+|=16|=Bite|
+|=28|=Fire Fang|
+|=32|=Feint Attack|
+|=40|=Foul Play|
+|=44|=Flamethrower|
+|=49|=Crunch|
+|=52|=Nasty Plot|
+|=56|=Inferno|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Solar Beam|
+|=Shadow Ball|=Double Team|=Sludge Bomb|=Fire Blast|
+|=Facade|=Flame Charge|=Rest|=Attract|
+|=Thief|=Round|=Overheat|=Incinerate|
+|=Will-O-Wisp|=Payback|=Retaliate|=Dream Eater|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Snarl|=Dark Pulse|=Confide|=Counter|
+|=Feint|=Fire Spin|=Pursuit|=Rage|
+|=Sucker Punch|=Thunder Fang|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Growlithe|Growlithe]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arcanine|Arcanine]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndour|Houndour]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndoom|Houndoom]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poochyena|Poochyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mightyena|Mightyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Electrike|Electrike]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Manectric|Manectric]]|
+==Biomes Found in
+|=Hell|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

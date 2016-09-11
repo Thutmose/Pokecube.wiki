@@ -1,0 +1,42 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]]
+=Zoroark
+|=Type: Dark\\Number: 571\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/571.gif}}\\
+==Description
+Zoroark is a Dark pokemob. Zoroark Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Night Daze|
+|=-|=U-turn|
+|=-|=Scratch|
+|=-|=Leer|
+|=-|=Pursuit|
+|=-|=Hone Claws|
+|=5|=Pursuit|
+|=9|=Hone Claws|
+|=13|=Fury Swipes|
+|=17|=Feint Attack|
+|=21|=Scary Face|
+|=29|=Foul Play|
+|=30|=Night Slash|
+|=39|=Agility|
+|=54|=Nasty Plot|
+|=64|=Night Daze|
+==TM or Egg Moves List
+|=Calm Mind|=Roar|=Toxic|=Hidden Power|
+|=Sunny Day|=Hyper Beam|=Rain Dance|=Dig|
+|=Shadow Ball|=Double Team|=Flamethrower|=Aerial Ace|
+|=Facade|=Rest|=Attract|=Thief|
+|=Low Sweep|=Round|=Focus Blast|=Incinerate|
+|=Shadow Claw|=Payback|=Retaliate|=Giga Impact|
+|=Swords Dance|=Grass Knot|=Swagger|=Substitute|
+|=Rock Smash|=Secret Power|=Snarl|=Dark Pulse|
+|=Confide|=Cut|=Captivate|=Counter|
+|=Extrasensory|=Memento|=Sucker Punch|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninetales|Ninetales]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jolteon|Jolteon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Leafeon|Leafeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fennekin|Fennekin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delphox|Delphox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]|
+==Biomes Found in
+|=Roofed Forest|=Hell|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

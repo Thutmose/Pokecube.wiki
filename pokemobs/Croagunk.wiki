@@ -1,0 +1,42 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Drapion|Drapion]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Toxicroak|Toxicroak]]
+=Croagunk
+|=Type: Poison/Fighting\\Number: 453\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/453.gif}}\\
+==Description
+Croagunk is a Poison/Fighting pokemob. Croagunk Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Toxicroak|Toxicroak]] at Level 37.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Astonish|
+|=3|=Mud-Slap|
+|=8|=Poison Sting|
+|=15|=Pursuit|
+|=17|=Feint Attack|
+|=22|=Revenge|
+|=24|=Swagger|
+|=29|=Mud Bomb|
+|=31|=Sucker Punch|
+|=36|=Venoshock|
+|=38|=Nasty Plot|
+|=43|=Poison Jab|
+|=45|=Sludge Bomb|
+|=47|=Belch|
+|=50|=Flatter|
+==TM or Egg Moves List
+|=Toxic|=Bulk Up|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Earthquake|=Dig|=Shadow Ball|
+|=Brick Break|=Double Team|=Sludge Wave|=Rock Tomb|
+|=Facade|=Rest|=Attract|=Thief|
+|=Low Sweep|=Round|=Focus Blast|=Payback|
+|=Retaliate|=Bulldoze|=Rock Slide|=X-Scissor|
+|=Substitute|=Rock Smash|=Secret Power|=Dark Pulse|
+|=Power-Up Punch|=Confide|=Strength|=Acupressure|
+|=Bullet Punch|=Counter|=Cross Chop|=Drain Punch|
+|=Dynamic Punch|=Fake Out|=Feint|=Headbutt|
+|=Meditate|=Smelling Salts|=Vacuum Wave|=Wake-Up Slap|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bulbasaur|Bulbasaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ivysaur|Ivysaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venusaur|Venusaur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Politoed|Politoed]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Croagunk|Croagunk]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Toxicroak|Toxicroak]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Froakie|Froakie]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Frogadier|Frogadier]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Greninja|Greninja]]|
+==Biomes Found in
+|=Swampland M|=Swampland|=JungleHills|=Jungle|
+|=Jungle M|=JungleEdge|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

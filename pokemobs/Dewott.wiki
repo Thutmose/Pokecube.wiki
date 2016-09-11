@@ -1,0 +1,41 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oshawott|Oshawott]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Samurott|Samurott]]
+=Dewott
+|=Type: Water\\Number: 502\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/502.gif}}\\
+==Description
+Dewott is a Water pokemob. Dewott Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Samurott|Samurott]] at Level 36. Dewott Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oshawott|Oshawott]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Tail Whip|
+|=-|=Water Gun|
+|=-|=Water Sport|
+|=5|=Tail Whip|
+|=7|=Water Gun|
+|=11|=Water Sport|
+|=13|=Focus Energy|
+|=17|=Razor Shell|
+|=20|=Fury Cutter|
+|=25|=Water Pulse|
+|=28|=Revenge|
+|=33|=Aqua Jet|
+|=41|=Aqua Tail|
+|=44|=Retaliate|
+|=49|=Swords Dance|
+|=52|=Hydro Pump|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Rain Dance|=Dig|=Double Team|
+|=Aerial Ace|=Facade|=Rest|=Attract|
+|=Round|=False Swipe|=Scald|=X-Scissor|
+|=Grass Knot|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Confide|=Cut|=Surf|
+|=Waterfall|=Dive|=Air Slash|=Assurance|
+|=Brine|=Night Slash|=Screech|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Quilava|Quilava]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Typhlosion|Typhlosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Furret|Furret]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sneasel|Sneasel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zigzagoon|Zigzagoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Linoone|Linoone]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Buizel|Buizel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Floatzel|Floatzel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weavile|Weavile]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oshawott|Oshawott]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewott|Dewott]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Samurott|Samurott]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Patrat|Patrat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Watchog|Watchog]]|
+==Biomes Found in
+|=FrozenRiver|=River|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

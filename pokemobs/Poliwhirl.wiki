@@ -1,0 +1,37 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwag|Poliwag]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwrath|Poliwrath]]
+=Poliwhirl
+|=Type: Water\\Number: 061\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/061.gif}}\\
+==Description
+Poliwhirl is a Water pokemob. Poliwhirl Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwrath|Poliwrath]] when given Water Stone. Poliwhirl Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Politoed|Politoed]] when given King's Rock. Poliwhirl Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwag|Poliwag]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Water Sport|
+|=-|=Water Gun|
+|=-|=Hypnosis|
+|=5|=Water Gun|
+|=8|=Hypnosis|
+|=11|=Bubble|
+|=15|=Double Slap|
+|=18|=Rain Dance|
+|=21|=Body Slam|
+|=27|=Bubble Beam|
+|=32|=Mud Shot|
+|=37|=Belly Drum|
+|=43|=Wake-Up Slap|
+|=48|=Hydro Pump|
+|=53|=Mud Bomb|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Earthquake|=Dig|=Psychic|
+|=Brick Break|=Double Team|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Scald|
+|=Bulldoze|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Power-Up Punch|=Confide|=Surf|
+|=Strength|=Waterfall|=Dive|=Ice Ball|
+|=Splash|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwag|Poliwag]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwhirl|Poliwhirl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poliwrath|Poliwrath]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Politoed|Politoed]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tympole|Tympole]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Palpitoad|Palpitoad]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seismitoad|Seismitoad]]|
+==Biomes Found in
+|=Swampland M|=River|=Swampland|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

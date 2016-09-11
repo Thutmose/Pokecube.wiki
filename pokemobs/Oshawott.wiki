@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emboar|Emboar]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewott|Dewott]]
+=Oshawott
+|=Type: Water\\Number: 501\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/501.gif}}\\
+==Description
+Oshawott is a Water pokemob. Oshawott Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewott|Dewott]] at Level 17.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=5|=Tail Whip|
+|=7|=Water Gun|
+|=11|=Water Sport|
+|=13|=Focus Energy|
+|=17|=Razor Shell|
+|=19|=Fury Cutter|
+|=23|=Water Pulse|
+|=25|=Revenge|
+|=29|=Aqua Jet|
+|=35|=Aqua Tail|
+|=37|=Retaliate|
+|=41|=Swords Dance|
+|=43|=Hydro Pump|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Rain Dance|=Dig|=Double Team|
+|=Aerial Ace|=Facade|=Rest|=Attract|
+|=Round|=False Swipe|=Scald|=X-Scissor|
+|=Grass Knot|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Confide|=Cut|=Surf|
+|=Waterfall|=Dive|=Air Slash|=Assurance|
+|=Brine|=Night Slash|=Screech|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Quilava|Quilava]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Typhlosion|Typhlosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Furret|Furret]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sneasel|Sneasel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zigzagoon|Zigzagoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Linoone|Linoone]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Buizel|Buizel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Floatzel|Floatzel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weavile|Weavile]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oshawott|Oshawott]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewott|Dewott]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Samurott|Samurott]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Patrat|Patrat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Watchog|Watchog]]|
+==Biomes Found in
+|=FrozenRiver|=River|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

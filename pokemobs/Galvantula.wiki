@@ -1,0 +1,41 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Joltik|Joltik]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ferroseed|Ferroseed]]
+=Galvantula
+|=Type: Bug/Electric\\Number: 596\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/596.gif}}\\
+==Description
+Galvantula is a Bug/Electric pokemob. Galvantula Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Joltik|Joltik]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Sticky Web|
+|=-|=String Shot|
+|=-|=Leech Life|
+|=-|=Thunder Wave|
+|=4|=Thunder Wave|
+|=7|=Screech|
+|=12|=Fury Cutter|
+|=15|=Electroweb|
+|=18|=Bug Bite|
+|=26|=Slash|
+|=29|=Electro Ball|
+|=34|=Signal Beam|
+|=40|=Agility|
+|=46|=Sucker Punch|
+|=54|=Discharge|
+|=60|=Bug Buzz|
+|=65|=Sticky Web|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Hyper Beam|=Rain Dance|
+|=Thunderbolt|=Thunder|=Double Team|=Facade|
+|=Rest|=Attract|=Thief|=Round|
+|=Energy Ball|=Charge Beam|=Giga Impact|=Flash|
+|=Volt Switch|=Struggle Bug|=X-Scissor|=Infestation|
+|=Poison Jab|=Swagger|=Substitute|=Wild Charge|
+|=Secret Power|=Confide|=Cut|=Cross Poison|
+|=Feint Attack|=Pin Missile|=Poison Sting|=Pursuit|
+|=Rock Climb|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Paras|Paras]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Parasect|Parasect]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venonat|Venonat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spinarak|Spinarak]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ariados|Ariados]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gligar|Gligar]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skorupi|Skorupi]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Drapion|Drapion]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gliscor|Gliscor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Joltik|Joltik]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Galvantula|Galvantula]]|
+==Biomes Found in
+|=Industrial Area|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

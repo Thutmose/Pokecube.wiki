@@ -1,0 +1,44 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azurill|Azurill]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delcatty|Delcatty]]
+=Skitty
+|=Type: Normal\\Number: 300\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/300.gif}}\\
+==Description
+Skitty is a Normal pokemob. Skitty Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delcatty|Delcatty]] when given Moon Stone.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Fake Out|
+|=-|=Growl|
+|=-|=Tail Whip|
+|=-|=Tackle|
+|=7|=Sing|
+|=10|=Attract|
+|=13|=Disarming Voice|
+|=16|=Double Slap|
+|=22|=Feint Attack|
+|=25|=Charm|
+|=28|=Wake-Up Slap|
+|=34|=Covet|
+|=40|=Double-Edge|
+|=43|=Captivate|
+|=46|=Play Rough|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hidden Power|=Sunny Day|
+|=Ice Beam|=Blizzard|=Rain Dance|=Solar Beam|
+|=Thunderbolt|=Thunder|=Dig|=Shadow Ball|
+|=Double Team|=Facade|=Rest|=Round|
+|=Echoed Voice|=Charge Beam|=Payback|=Retaliate|
+|=Flash|=Thunder Wave|=Dream Eater|=Grass Knot|
+|=Swagger|=Substitute|=Wild Charge|=Secret Power|
+|=Confide|=Cosmic Power|=Fake Tears|=Last Resort|
+|=Mud Bomb|=Sucker Punch|=Tickle|=Uproar|
+|=Wish|=Zen Headbutt|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Meowth|Meowth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Persian|Persian]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Abra|Abra]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mew|Mew]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skitty|Skitty]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delcatty|Delcatty]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Absol|Absol]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Cold Taiga M|=Redwood Taiga Hills M|=Birch Forest M|=Mega Taiga Hills|
+|=Taiga M|=ForestHills|=Birch Forest Hills M|=Mesa Plateau F M|
+|=Roofed Forest|=TaigaHills|=Cold Taiga Hills|=Cold Taiga|
+|=Mega Spruce Taiga|=Mega Taiga|=Birch Forest|=Taiga|
+|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

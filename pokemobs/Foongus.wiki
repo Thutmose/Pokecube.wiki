@@ -1,0 +1,33 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emolga|Emolga]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amoonguss|Amoonguss]]
+=Foongus
+|=Type: Grass/Poison\\Number: 590\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/590.gif}}\\
+==Description
+Foongus is a Grass/Poison pokemob. Foongus Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amoonguss|Amoonguss]] at Level 39.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Absorb|
+|=6|=Growth|
+|=8|=Astonish|
+|=12|=Bide|
+|=15|=Mega Drain|
+|=20|=Feint Attack|
+|=24|=Sweet Scent|
+|=28|=Giga Drain|
+|=32|=Toxic|
+|=39|=Clear Smog|
+|=43|=Solar Beam|
+|=50|=Spore|
+==TM or Egg Moves List
+|=Venoshock|=Hidden Power|=Sunny Day|=Rain Dance|
+|=Double Team|=Sludge Bomb|=Facade|=Rest|
+|=Attract|=Round|=Energy Ball|=Payback|
+|=Flash|=Grass Knot|=Swagger|=Substitute|
+|=Secret Power|=Confide|=Body Slam|=Defense Curl|
+|=Poison Powder|=Rollout|=Stun Spore|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Paras|Paras]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Parasect|Parasect]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shroomish|Shroomish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Breloom|Breloom]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Foongus|Foongus]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amoonguss|Amoonguss]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=MushroomIslandShore|
+|=MushroomIsland|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

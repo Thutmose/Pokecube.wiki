@@ -1,0 +1,42 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Walrein|Walrein]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bagon|Bagon]]
+=Relicanth
+|=Type: Water/Rock\\Number: 369\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/369.gif}}\\
+==Description
+Relicanth is a Water/Rock pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Head Smash|
+|=-|=Tackle|
+|=-|=Harden|
+|=-|=Mud Sport|
+|=-|=Water Gun|
+|=6|=Mud Sport|
+|=10|=Water Gun|
+|=15|=Rock Tomb|
+|=21|=Ancient Power|
+|=26|=Dive|
+|=31|=Take Down|
+|=35|=Yawn|
+|=41|=Rest|
+|=46|=Hydro Pump|
+|=50|=Double-Edge|
+|=56|=Head Smash|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Hyper Beam|=Rain Dance|
+|=Smack Down|=Earthquake|=Double Team|=Sandstorm|
+|=Facade|=Attract|=Round|=Scald|
+|=Giga Impact|=Rock Polish|=Stone Edge|=Bulldoze|
+|=Rock Slide|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Confide|=Surf|=Waterfall|
+|=Amnesia|=Aqua Tail|=Brine|=Magnitude|
+|=Mud Shot|=Mud-Slap|=Muddy Water|=Skull Bash|
+|=Snore|=Water Sport|=Zen Headbutt|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

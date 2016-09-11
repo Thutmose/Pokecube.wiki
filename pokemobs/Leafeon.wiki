@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanmega|Yanmega]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]
+=Leafeon
+|=Type: Grass\\Number: 470\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/470.gif}}\\
+==Description
+Leafeon is a Grass pokemob. Leafeon Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tail Whip|
+|=-|=Tackle|
+|=5|=Sand Attack|
+|=9|=Razor Leaf|
+|=13|=Quick Attack|
+|=17|=Grass Whistle|
+|=20|=Magical Leaf|
+|=25|=Giga Drain|
+|=29|=Swords Dance|
+|=37|=Sunny Day|
+|=41|=Last Resort|
+|=45|=Leaf Blade|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hidden Power|=Hyper Beam|
+|=Rain Dance|=Solar Beam|=Dig|=Shadow Ball|
+|=Double Team|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Round|=Echoed Voice|=Energy Ball|
+|=Retaliate|=Giga Impact|=Flash|=X-Scissor|
+|=Grass Knot|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Confide|=Strength|=Captivate|
+|=Charm|=Covet|=Curse|=Fake Tears|
+|=Stored Power|=Synchronoise|=Tickle|=Wish|
+|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninetales|Ninetales]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jolteon|Jolteon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Leafeon|Leafeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fennekin|Fennekin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delphox|Delphox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

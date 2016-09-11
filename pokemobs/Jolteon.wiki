@@ -1,0 +1,39 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]
+=Jolteon
+|=Type: Electric\\Number: 135\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/135.gif}}\\
+==Description
+Jolteon is a Electric pokemob. Jolteon Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Tail Whip|
+|=5|=Sand Attack|
+|=9|=Thunder Shock|
+|=13|=Quick Attack|
+|=17|=Double Kick|
+|=20|=Thunder Fang|
+|=25|=Pin Missile|
+|=29|=Agility|
+|=33|=Thunder Wave|
+|=37|=Discharge|
+|=41|=Last Resort|
+|=45|=Thunder|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Rain Dance|=Thunderbolt|=Dig|
+|=Shadow Ball|=Double Team|=Facade|=Rest|
+|=Attract|=Round|=Echoed Voice|=Charge Beam|
+|=Retaliate|=Giga Impact|=Flash|=Volt Switch|
+|=Swagger|=Substitute|=Wild Charge|=Rock Smash|
+|=Secret Power|=Confide|=Strength|=Captivate|
+|=Charm|=Covet|=Curse|=Fake Tears|
+|=Stored Power|=Synchronoise|=Tickle|=Wish|
+|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vulpix|Vulpix]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninetales|Ninetales]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eevee|Eevee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vaporeon|Vaporeon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jolteon|Jolteon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flareon|Flareon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Espeon|Espeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Umbreon|Umbreon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Leafeon|Leafeon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glaceon|Glaceon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zorua|Zorua]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zoroark|Zoroark]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fennekin|Fennekin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Braixen|Braixen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delphox|Delphox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

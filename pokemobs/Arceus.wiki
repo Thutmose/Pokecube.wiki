@@ -1,0 +1,37 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Darkrai|Darkrai]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Victini|Victini]]
+=Arceus
+|=Type: Normal\\Number: 493\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/493.gif}}\\
+==Description
+Arceus is a Normal pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Seismic Toss|
+|=-|=Cosmic Power|
+|=20|=Earth Power|
+|=30|=Hyper Voice|
+|=40|=Extreme Speed|
+|=60|=Future Sight|
+|=70|=Recover|
+|=80|=Hyper Beam|
+|=90|=Perish Song|
+|=100|=Judgment|
+==TM or Egg Moves List
+|=Hone Claws|=Dragon Claw|=Psyshock|=Calm Mind|
+|=Roar|=Toxic|=Hail|=Hidden Power|
+|=Sunny Day|=Ice Beam|=Blizzard|=Rain Dance|
+|=Solar Beam|=Thunderbolt|=Thunder|=Earthquake|
+|=Psychic|=Shadow Ball|=Brick Break|=Double Team|
+|=Flamethrower|=Sludge Bomb|=Sandstorm|=Fire Blast|
+|=Rock Tomb|=Aerial Ace|=Facade|=Rest|
+|=Round|=Echoed Voice|=Overheat|=Focus Blast|
+|=Energy Ball|=Charge Beam|=Incinerate|=Will-O-Wisp|
+|=Shadow Claw|=Payback|=Retaliate|=Giga Impact|
+|=Flash|=Stone Edge|=Thunder Wave|=Swords Dance|
+|=Bulldoze|=Rock Slide|=X-Scissor|=Poison Jab|
+|=Dream Eater|=Grass Knot|=Swagger|=Substitute|
+|=Flash Cannon|=Rock Smash|=Secret Power|=Snarl|
+|=Dark Pulse|=Confide|=Cut|=Fly|
+|=Surf|=Strength|=Waterfall|=Dive|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arceus|Arceus]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

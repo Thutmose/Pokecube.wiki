@@ -1,0 +1,39 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Primeape|Primeape]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arcanine|Arcanine]]
+=Growlithe
+|=Type: Fire\\Number: 058\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/058.gif}}\\
+==Description
+Growlithe is a Fire pokemob. Growlithe Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arcanine|Arcanine]] when given Fire Stone.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Bite|
+|=-|=Roar|
+|=6|=Ember|
+|=8|=Leer|
+|=17|=Flame Wheel|
+|=21|=Fire Fang|
+|=23|=Take Down|
+|=28|=Flame Burst|
+|=30|=Agility|
+|=32|=Retaliate|
+|=34|=Flamethrower|
+|=39|=Crunch|
+|=41|=Heat Wave|
+|=43|=Outrage|
+|=45|=Flare Blitz|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Dig|
+|=Double Team|=Fire Blast|=Aerial Ace|=Facade|
+|=Flame Charge|=Rest|=Attract|=Thief|
+|=Round|=Overheat|=Incinerate|=Will-O-Wisp|
+|=Swagger|=Substitute|=Wild Charge|=Rock Smash|
+|=Secret Power|=Snarl|=Confide|=Strength|
+|=Body Slam|=Close Combat|=Covet|=Double Kick|
+|=Double-Edge|=Fire Spin|=Howl|=Iron Tail|
+|=Thrash|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Growlithe|Growlithe]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arcanine|Arcanine]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndour|Houndour]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndoom|Houndoom]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poochyena|Poochyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mightyena|Mightyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Electrike|Electrike]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Manectric|Manectric]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,49 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magmar|Magmar]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tauros|Tauros]]
+=Pinsir
+|=Type: Bug\\Number: 127\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/127.gif}}\\
+==Description
+Pinsir is a Bug pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Vice Grip|
+|=-|=Focus Energy|
+|=4|=Bind|
+|=8|=Seismic Toss|
+|=11|=Harden|
+|=15|=Revenge|
+|=18|=Vital Throw|
+|=22|=Double Hit|
+|=26|=Brick Break|
+|=29|=Submission|
+|=33|=X-Scissor|
+|=36|=Storm Throw|
+|=40|=Swords Dance|
+|=43|=Thrash|
+|=47|=Superpower|
+|=50|=Guillotine|
+==TM or Egg Moves List
+|=Toxic|=Bulk Up|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Rain Dance|=Smack Down|=Earthquake|
+|=Dig|=Double Team|=Rock Tomb|=Facade|
+|=Rest|=Attract|=Thief|=Round|
+|=Focus Blast|=False Swipe|=Giga Impact|=Stone Edge|
+|=Struggle Bug|=Bulldoze|=Rock Slide|=Swagger|
+|=Substitute|=Rock Smash|=Secret Power|=Confide|
+|=Cut|=Strength|=Bug Bite|=Close Combat|
+|=Feint|=Feint Attack|=Fury Attack|=Quick Attack|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Caterpie|Caterpie]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Metapod|Metapod]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Butterfree|Butterfree]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weedle|Weedle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kakuna|Kakuna]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beedrill|Beedrill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venomoth|Venomoth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scyther|Scyther]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pinsir|Pinsir]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledyba|Ledyba]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledian|Ledian]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanma|Yanma]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pineco|Pineco]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Forretress|Forretress]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scizor|Scizor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Heracross|Heracross]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wurmple|Wurmple]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Silcoon|Silcoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beautifly|Beautifly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cascoon|Cascoon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dustox|Dustox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Surskit|Surskit]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Masquerain|Masquerain]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nincada|Nincada]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninjask|Ninjask]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shedinja|Shedinja]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vibrava|Vibrava]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Burmy|Burmy]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wormadam|Wormadam]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mothim|Mothim]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vespiquen|Vespiquen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanmega|Yanmega]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crustle|Crustle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Durant|Durant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Larvesta|Larvesta]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Volcarona|Volcarona]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Genesect|Genesect]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scatterbug|Scatterbug]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spewpa|Spewpa]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vivillon|Vivillon]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

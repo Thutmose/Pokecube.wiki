@@ -1,0 +1,34 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrogue|Tyrogue]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Smoochum|Smoochum]]
+=Hitmontop
+|=Type: Fighting\\Number: 237\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/237.gif}}\\
+==Description
+Hitmontop is a Fighting pokemob. Hitmontop Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrogue|Tyrogue]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Close Combat|
+|=-|=Revenge|
+|=-|=Rolling Kick|
+|=6|=Focus Energy|
+|=10|=Pursuit|
+|=15|=Quick Attack|
+|=19|=Triple Kick|
+|=24|=Rapid Spin|
+|=28|=Counter|
+|=33|=Feint|
+|=37|=Agility|
+|=42|=Gyro Ball|
+|=55|=Close Combat|
+==TM or Egg Moves List
+|=Toxic|=Bulk Up|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Earthquake|=Dig|=Brick Break|
+|=Double Team|=Sandstorm|=Aerial Ace|=Facade|
+|=Rest|=Attract|=Thief|=Low Sweep|
+|=Round|=Retaliate|=Stone Edge|=Bulldoze|
+|=Rock Slide|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Confide|=Strength|=Bullet Punch|
+|=High Jump Kick|=Mach Punch|=Vacuum Wave|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonlee|Hitmonlee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmonchan|Hitmonchan]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrogue|Tyrogue]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hitmontop|Hitmontop]]|
+==Biomes Found in
+|=Village|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

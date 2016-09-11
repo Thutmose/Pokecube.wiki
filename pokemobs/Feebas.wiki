@@ -1,0 +1,26 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Armaldo|Armaldo]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Milotic|Milotic]]
+=Feebas
+|=Type: Water\\Number: 349\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/349.gif}}\\
+==Description
+Feebas is a Water pokemob. Feebas Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Milotic|Milotic]] when given Prism Scale.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Splash|
+|=15|=Tackle|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Rain Dance|=Double Team|=Facade|
+|=Rest|=Attract|=Round|=Scald|
+|=Swagger|=Substitute|=Secret Power|=Confide|
+|=Surf|=Waterfall|=Dive|=Brine|
+|=Captivate|=Confuse Ray|=Dragon Breath|=Dragon Pulse|
+|=Hypnosis|=Iron Tail|=Mirror Coat|=Mud Sport|
+|=Tickle|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Milotic|Milotic]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenRiver|=River|=Cave Lake|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,45 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Typhlosion|Typhlosion]]
+=Quilava
+|=Type: Fire\\Number: 156\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/156.gif}}\\
+==Description
+Quilava is a Fire pokemob. Quilava Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Typhlosion|Typhlosion]] at Level 36. Quilava Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Leer|
+|=-|=Smokescreen|
+|=6|=Smokescreen|
+|=10|=Ember|
+|=13|=Quick Attack|
+|=20|=Flame Wheel|
+|=24|=Defense Curl|
+|=31|=Swift|
+|=35|=Flame Charge|
+|=42|=Lava Plume|
+|=46|=Flamethrower|
+|=53|=Inferno|
+|=57|=Rollout|
+|=64|=Double-Edge|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hidden Power|=Sunny Day|
+|=Dig|=Brick Break|=Double Team|=Fire Blast|
+|=Aerial Ace|=Facade|=Rest|=Attract|
+|=Round|=Overheat|=Incinerate|=Will-O-Wisp|
+|=Swagger|=Substitute|=Wild Charge|=Rock Smash|
+|=Secret Power|=Confide|=Cut|=Strength|
+|=Covet|=Crush Claw|=Double Kick|=Extrasensory|
+|=Flame Burst|=Flare Blitz|=Fury Swipes|=Howl|
+|=Thrash|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Quilava|Quilava]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Typhlosion|Typhlosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Furret|Furret]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sneasel|Sneasel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zigzagoon|Zigzagoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Linoone|Linoone]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Buizel|Buizel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Floatzel|Floatzel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weavile|Weavile]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oshawott|Oshawott]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewott|Dewott]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Samurott|Samurott]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Patrat|Patrat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Watchog|Watchog]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Cold Taiga M|=Redwood Taiga Hills M|=Birch Forest M|=Mega Taiga Hills|
+|=Taiga M|=ForestHills|=Birch Forest Hills M|=Mesa Plateau F M|
+|=Roofed Forest|=TaigaHills|=Cold Taiga Hills|=Cold Taiga|
+|=Mega Spruce Taiga|=Mega Taiga|=Birch Forest|=Taiga|
+|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

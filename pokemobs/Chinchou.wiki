@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crobat|Crobat]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]
+=Chinchou
+|=Type: Water/Electric\\Number: 170\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/170.gif}}\\
+==Description
+Chinchou is a Water/Electric pokemob. Chinchou Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]] at Level 27.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Bubble|
+|=-|=Supersonic|
+|=6|=Thunder Wave|
+|=9|=Electro Ball|
+|=12|=Water Gun|
+|=17|=Confuse Ray|
+|=20|=Bubble Beam|
+|=23|=Spark|
+|=28|=Signal Beam|
+|=34|=Discharge|
+|=39|=Take Down|
+|=45|=Hydro Pump|
+|=50|=Charge|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Rain Dance|=Thunderbolt|=Thunder|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Round|=Scald|=Charge Beam|=Flash|
+|=Volt Switch|=Swagger|=Substitute|=Wild Charge|
+|=Secret Power|=Dazzling Gleam|=Confide|=Surf|
+|=Waterfall|=Dive|=Agility|=Amnesia|
+|=Brine|=Psybeam|=Screech|=Shock Wave|
+|=Water Pulse|=Whirlpool|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

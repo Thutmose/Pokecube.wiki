@@ -1,0 +1,34 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lucario|Lucario]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippowdon|Hippowdon]]
+=Hippopotas
+|=Type: Ground\\Number: 449\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/449.gif}}\\
+==Description
+Hippopotas is a Ground pokemob. Hippopotas Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippowdon|Hippowdon]] at Level 34.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Sand Attack|
+|=7|=Bite|
+|=13|=Yawn|
+|=19|=Take Down|
+|=19|=Dig|
+|=25|=Sand Tomb|
+|=31|=Crunch|
+|=37|=Earthquake|
+|=44|=Double-Edge|
+|=50|=Fissure|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hidden Power|=Sunny Day|
+|=Double Team|=Sandstorm|=Rock Tomb|=Facade|
+|=Rest|=Attract|=Round|=Bulldoze|
+|=Rock Slide|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Confide|=Strength|=Body Slam|
+|=Curse|=Revenge|=Slack Off|=Whirlwind|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowpoke|Slowpoke]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowbro|Slowbro]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mareep|Mareep]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flaaffy|Flaaffy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ampharos|Ampharos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Girafarig|Girafarig]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stantler|Stantler]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Numel|Numel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Camerupt|Camerupt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippopotas|Hippopotas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippowdon|Hippowdon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Deerling|Deerling]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sawsbuck|Sawsbuck]]|
+==Biomes Found in
+|=Desert|=Mesa Plateau|=DesertHills|=Mesa|
+|=Mesa Plateau F|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

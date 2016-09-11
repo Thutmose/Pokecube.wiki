@@ -1,0 +1,42 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poochyena|Poochyena]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Zigzagoon|Zigzagoon]]
+=Mightyena
+|=Type: Dark\\Number: 262\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/262.gif}}\\
+==Description
+Mightyena is a Dark pokemob. Mightyena Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poochyena|Poochyena]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Crunch|
+|=-|=Thief|
+|=-|=Tackle|
+|=-|=Howl|
+|=-|=Sand Attack|
+|=-|=Bite|
+|=4|=Howl|
+|=7|=Sand Attack|
+|=10|=Bite|
+|=16|=Roar|
+|=18|=Snarl|
+|=20|=Swagger|
+|=24|=Assurance|
+|=28|=Scary Face|
+|=40|=Take Down|
+|=44|=Crunch|
+|=48|=Sucker Punch|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Hyper Beam|
+|=Rain Dance|=Dig|=Shadow Ball|=Double Team|
+|=Facade|=Rest|=Attract|=Round|
+|=Incinerate|=Payback|=Retaliate|=Giga Impact|
+|=Substitute|=Rock Smash|=Secret Power|=Dark Pulse|
+|=Confide|=Strength|=Astonish|=Covet|
+|=Fire Fang|=Ice Fang|=Leer|=Play Rough|
+|=Poison Fang|=Thunder Fang|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Growlithe|Growlithe]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Arcanine|Arcanine]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndour|Houndour]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Houndoom|Houndoom]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Poochyena|Poochyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mightyena|Mightyena]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Electrike|Electrike]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Manectric|Manectric]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Redwood Taiga Hills M|=Birch Forest M|=Taiga M|=ForestHills|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=Mega Spruce Taiga|
+|=Birch Forest|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

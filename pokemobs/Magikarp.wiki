@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tauros|Tauros]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gyarados|Gyarados]]
+=Magikarp
+|=Type: Water\\Number: 129\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/129.gif}}\\
+==Description
+Magikarp is a Water pokemob. Magikarp Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gyarados|Gyarados]] at Level 20.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Splash|
+|=15|=Tackle|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gyarados|Gyarados]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=Savanna M|=Birch Forest Hills|=Extreme Hills Edge|=FrozenRiver|
+|=Swampland M|=Forest|=Extreme Hills M|=Savanna Plateau M|
+|=Extreme Hills+|=The Void|=FrozenOcean|=Plains|
+|=Flower Forest|=River|=Cold Taiga M|=Redwood Taiga Hills M|
+|=Roofed Forest M|=The End|=Sunflower Plains|=Ocean|
+|=Birch Forest M|=MushroomIslandShore|=Ice Plains Spikes|=Savanna Plateau|
+|=Mega Taiga Hills|=Stone Beach|=Cold Beach|=Swampland|
+|=Desert|=JungleHills|=Mesa Plateau|=Taiga M|
+|=Extreme Hills|=ForestHills|=Desert M|=Ice Mountains|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=JungleEdge M|
+|=Deep Ocean|=TaigaHills|=Ice Plains|=Cold Taiga Hills|
+|=Cold Taiga|=DesertHills|=Extreme Hills+ M|=Mega Spruce Taiga|
+|=Mesa|=Mesa (Bryce)|=Jungle|=Mesa Plateau M|
+|=Mega Taiga|=Birch Forest|=MushroomIsland|=Hell|
+|=Taiga|=Savanna|=Mesa Plateau F|=Beach|
+|=Jungle M|=JungleEdge|=Lake|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

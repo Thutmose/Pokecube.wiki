@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Reuniclus|Reuniclus]]
+=Duosion
+|=Type: Psychic\\Number: 578\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/578.gif}}\\
+==Description
+Duosion is a Psychic pokemob. Duosion Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Reuniclus|Reuniclus]] at Level 41. Duosion Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Psywave|
+|=-|=Rollout|
+|=7|=Rollout|
+|=14|=Hidden Power|
+|=19|=Charm|
+|=24|=Recover|
+|=25|=Psyshock|
+|=31|=Future Sight|
+|=39|=Psychic|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Rain Dance|=Thunder|
+|=Shadow Ball|=Double Team|=Rock Tomb|=Facade|
+|=Rest|=Attract|=Round|=Energy Ball|
+|=Explosion|=Flash|=Thunder Wave|=Gyro Ball|
+|=Rock Slide|=Infestation|=Dream Eater|=Swagger|
+|=Substitute|=Flash Cannon|=Secret Power|=Confide|
+|=Acid Armor|=Astonish|=Confuse Ray|=Night Shade|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Muk|Muk]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gulpin|Gulpin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swalot|Swalot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Duosion|Duosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Reuniclus|Reuniclus]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goomy|Goomy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sliggoo|Sliggoo]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailmer|Wailmer]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Numel|Numel]]
+=Wailord
+|=Type: Water\\Number: 321\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/321.gif}}\\
+==Description
+Wailord is a Water pokemob. Wailord Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailmer|Wailmer]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Splash|
+|=-|=Growl|
+|=-|=Water Gun|
+|=-|=Rollout|
+|=4|=Growl|
+|=7|=Water Gun|
+|=10|=Rollout|
+|=13|=Whirlpool|
+|=16|=Astonish|
+|=19|=Water Pulse|
+|=25|=Rest|
+|=29|=Brine|
+|=37|=Amnesia|
+|=44|=Dive|
+|=51|=Bounce|
+|=58|=Hydro Pump|
+==TM or Egg Moves List
+|=Roar|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Hyper Beam|=Rain Dance|
+|=Earthquake|=Double Team|=Rock Tomb|=Facade|
+|=Attract|=Round|=Echoed Voice|=Scald|
+|=Giga Impact|=Bulldoze|=Swagger|=Substitute|
+|=Rock Smash|=Secret Power|=Confide|=Surf|
+|=Strength|=Waterfall|=Body Slam|=Clear Smog|
+|=Curse|=Defense Curl|=Double-Edge|=Fissure|
+|=Snore|=Thrash|=Tickle|=Zen Headbutt|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailmer|Wailmer]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wailord|Wailord]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kyogre|Kyogre]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

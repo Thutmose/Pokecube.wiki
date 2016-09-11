@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glalie|Glalie]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sealeo|Sealeo]]
+=Spheal
+|=Type: Ice/Water\\Number: 363\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/363.gif}}\\
+==Description
+Spheal is a Ice/Water pokemob. Spheal Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sealeo|Sealeo]] at Level 32.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Defense Curl|
+|=-|=Powder Snow|
+|=-|=Growl|
+|=-|=Water Gun|
+|=5|=Rollout|
+|=13|=Ice Ball|
+|=17|=Brine|
+|=21|=Aurora Beam|
+|=26|=Body Slam|
+|=31|=Rest|
+|=31|=Snore|
+|=36|=Hail|
+|=41|=Blizzard|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Ice Beam|=Rain Dance|
+|=Earthquake|=Double Team|=Rock Tomb|=Facade|
+|=Attract|=Round|=Echoed Voice|=Bulldoze|
+|=Frost Breath|=Rock Slide|=Swagger|=Substitute|
+|=Rock Smash|=Secret Power|=Confide|=Surf|
+|=Strength|=Waterfall|=Dive|=Belly Drum|
+|=Curse|=Fissure|=Signal Beam|=Water Pulse|
+|=Water Sport|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seel|Seel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewgong|Dewgong]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spheal|Spheal]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sealeo|Sealeo]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Walrein|Walrein]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=MushroomIslandShore|=Stone Beach|
+|=Cold Beach|=Deep Ocean|=Beach|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

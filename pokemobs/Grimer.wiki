@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewgong|Dewgong]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Muk|Muk]]
+=Grimer
+|=Type: Poison\\Number: 088\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/088.gif}}\\
+==Description
+Grimer is a Poison pokemob. Grimer Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Muk|Muk]] at Level 38.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Pound|
+|=-|=Poison Gas|
+|=4|=Harden|
+|=7|=Mud-Slap|
+|=15|=Sludge|
+|=18|=Mud Bomb|
+|=21|=Minimize|
+|=29|=Sludge Bomb|
+|=32|=Sludge Wave|
+|=37|=Screech|
+|=40|=Gunk Shot|
+|=43|=Acid Armor|
+|=46|=Belch|
+|=48|=Memento|
+==TM or Egg Moves List
+|=Toxic|=Venoshock|=Hidden Power|=Sunny Day|
+|=Rain Dance|=Thunderbolt|=Thunder|=Dig|
+|=Shadow Ball|=Double Team|=Flamethrower|=Fire Blast|
+|=Rock Tomb|=Facade|=Rest|=Attract|
+|=Thief|=Round|=Incinerate|=Explosion|
+|=Payback|=Rock Slide|=Infestation|=Poison Jab|
+|=Swagger|=Substitute|=Secret Power|=Power-Up Punch|
+|=Confide|=Strength|=Acid Spray|=Curse|
+|=Lick|=Scary Face|=Shadow Punch|=Shadow Sneak|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grimer|Grimer]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Muk|Muk]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gulpin|Gulpin]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swalot|Swalot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Solosis|Solosis]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Duosion|Duosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Reuniclus|Reuniclus]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goomy|Goomy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sliggoo|Sliggoo]]|
+==Biomes Found in
+|=Industrial Area|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

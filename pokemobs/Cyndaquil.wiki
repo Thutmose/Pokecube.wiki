@@ -1,0 +1,47 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Meganium|Meganium]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Quilava|Quilava]]
+=Cyndaquil
+|=Type: Fire\\Number: 155\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/155.gif}}\\
+==Description
+Cyndaquil is a Fire pokemob. Cyndaquil Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Quilava|Quilava]] at Level 14.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Leer|
+|=6|=Smokescreen|
+|=10|=Ember|
+|=13|=Quick Attack|
+|=19|=Flame Wheel|
+|=22|=Defense Curl|
+|=28|=Flame Charge|
+|=31|=Swift|
+|=37|=Lava Plume|
+|=40|=Flamethrower|
+|=46|=Inferno|
+|=49|=Rollout|
+|=55|=Double-Edge|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Dig|
+|=Double Team|=Fire Blast|=Aerial Ace|=Facade|
+|=Rest|=Attract|=Round|=Overheat|
+|=Incinerate|=Will-O-Wisp|=Swagger|=Substitute|
+|=Wild Charge|=Secret Power|=Confide|=Cut|
+|=Covet|=Crush Claw|=Double Kick|=Extrasensory|
+|=Flame Burst|=Flare Blitz|=Fury Swipes|=Howl|
+|=Thrash|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rattata|Rattata]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raticate|Raticate]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pikachu|Pikachu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raichu|Raichu]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandshrew|Sandshrew]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandslash|Sandslash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranF|NidoranF]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorina|Nidorina]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoqueen|Nidoqueen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranM|NidoranM]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorino|Nidorino]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoking|Nidoking]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Quilava|Quilava]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Typhlosion|Typhlosion]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sentret|Sentret]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pichu|Pichu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Marill|Marill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azumarill|Azumarill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whismur|Whismur]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Loudred|Loudred]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Exploud|Exploud]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azurill|Azurill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Plusle|Plusle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Minun|Minun]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bidoof|Bidoof]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bibarel|Bibarel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pachirisu|Pachirisu]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emolga|Emolga]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dedenne|Dedenne]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Cold Taiga M|=Redwood Taiga Hills M|=Birch Forest M|=Mega Taiga Hills|
+|=Taiga M|=ForestHills|=Birch Forest Hills M|=Mesa Plateau F M|
+|=Roofed Forest|=TaigaHills|=Cold Taiga Hills|=Cold Taiga|
+|=Mega Spruce Taiga|=Mega Taiga|=Birch Forest|=Taiga|
+|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

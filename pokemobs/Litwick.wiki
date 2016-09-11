@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eelektross|Eelektross]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lampent|Lampent]]
+=Litwick
+|=Type: Ghost/Fire\\Number: 607\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/607.gif}}\\
+==Description
+Litwick is a Ghost/Fire pokemob. Litwick Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lampent|Lampent]] at Level 41.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Ember|
+|=-|=Astonish|
+|=3|=Minimize|
+|=5|=Smog|
+|=7|=Fire Spin|
+|=10|=Confuse Ray|
+|=13|=Night Shade|
+|=16|=Will-O-Wisp|
+|=20|=Flame Burst|
+|=28|=Hex|
+|=33|=Memento|
+|=38|=Inferno|
+|=43|=Curse|
+|=49|=Shadow Ball|
+|=61|=Overheat|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hidden Power|=Sunny Day|
+|=Solar Beam|=Psychic|=Double Team|=Flamethrower|
+|=Fire Blast|=Facade|=Flame Charge|=Rest|
+|=Attract|=Thief|=Round|=Energy Ball|
+|=Incinerate|=Payback|=Flash|=Dream Eater|
+|=Swagger|=Substitute|=Secret Power|=Dark Pulse|
+|=Confide|=Acid|=Acid Armor|=Captivate|
+|=Clear Smog|=Heat Wave|=Power Split|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Litwick|Litwick]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lampent|Lampent]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chandelure|Chandelure]]|
+==Biomes Found in
+|=Roofed Forest|=Hell|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

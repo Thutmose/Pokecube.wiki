@@ -1,0 +1,39 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shedinja|Shedinja]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Loudred|Loudred]]
+=Whismur
+|=Type: Normal\\Number: 293\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/293.gif}}\\
+==Description
+Whismur is a Normal pokemob. Whismur Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Loudred|Loudred]] at Level 20.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Pound|
+|=4|=Echoed Voice|
+|=8|=Astonish|
+|=11|=Howl|
+|=15|=Screech|
+|=18|=Supersonic|
+|=22|=Stomp|
+|=25|=Uproar|
+|=29|=Roar|
+|=32|=Rest|
+|=39|=Hyper Voice|
+|=43|=Synchronoise|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Ice Beam|
+|=Blizzard|=Rain Dance|=Solar Beam|=Shadow Ball|
+|=Double Team|=Flamethrower|=Fire Blast|=Facade|
+|=Attract|=Round|=Incinerate|=Retaliate|
+|=Swagger|=Substitute|=Secret Power|=Confide|
+|=Circle Throw|=Disarming Voice|=Extrasensory|=Fake Tears|
+|=Hammer Arm|=Smelling Salts|=Smokescreen|=Snore|
+|=Take Down|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rattata|Rattata]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raticate|Raticate]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pikachu|Pikachu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Raichu|Raichu]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandshrew|Sandshrew]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sandslash|Sandslash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranF|NidoranF]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorina|Nidorina]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoqueen|Nidoqueen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/NidoranM|NidoranM]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidorino|Nidorino]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nidoking|Nidoking]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cyndaquil|Cyndaquil]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sentret|Sentret]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pichu|Pichu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Marill|Marill]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azumarill|Azumarill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whismur|Whismur]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Loudred|Loudred]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Exploud|Exploud]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Azurill|Azurill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Plusle|Plusle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Minun|Minun]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bidoof|Bidoof]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bibarel|Bibarel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pachirisu|Pachirisu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emolga|Emolga]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dedenne|Dedenne]]|
+==Biomes Found in
+|=Meteor Area|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

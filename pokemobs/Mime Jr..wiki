@@ -1,0 +1,29 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bonsly|Bonsly]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Happiny|Happiny]]
+=Mime Jr.
+|=Type: Psychic/Fairy\\Number: 439\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/439.gif}}\\
+==Description
+Mime Jr. is a Psychic/Fairy pokemob. Mime Jr. Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mr. Mime|Mr. Mime]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tickle|
+|=-|=Confusion|
+|=8|=Meditate|
+|=11|=Double Slap|
+|=25|=Psybeam|
+|=29|=Substitute|
+|=39|=Psychic|
+==TM or Egg Moves List
+|=Psyshock|=Calm Mind|=Toxic|=Hidden Power|
+|=Sunny Day|=Rain Dance|=Solar Beam|=Thunderbolt|
+|=Thunder|=Shadow Ball|=Brick Break|=Double Team|
+|=Facade|=Rest|=Attract|=Thief|
+|=Round|=Charge Beam|=Flash|=Thunder Wave|
+|=Infestation|=Dream Eater|=Grass Knot|=Swagger|
+|=Secret Power|=Confide|=Charm|=Confuse Ray|
+|=Fake Out|=Future Sight|=Hypnosis|=Icy Wind|
+|=Nasty Plot|=Power Split|=Teeter Dance|=Wake-Up Slap|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kadabra|Kadabra]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alakazam|Alakazam]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machop|Machop]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machoke|Machoke]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Machamp|Machamp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mr. Mime|Mr. Mime]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Jynx|Jynx]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Smoochum|Smoochum]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ralts|Ralts]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kirlia|Kirlia]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gardevoir|Gardevoir]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mime Jr.|Mime Jr.]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

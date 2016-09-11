@@ -1,0 +1,47 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wormadam|Wormadam]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]]
+=Mothim
+|=Type: Bug/Flying\\Number: 414\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/414.gif}}\\
+==Description
+Mothim is a Bug/Flying pokemob. Mothim Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Burmy|Burmy]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=15|=Bug Bite|
+|=20|=Hidden Power|
+|=23|=Confusion|
+|=26|=Gust|
+|=29|=Poison Powder|
+|=32|=Psybeam|
+|=38|=Silver Wind|
+|=41|=Air Slash|
+|=44|=Psychic|
+|=47|=Bug Buzz|
+|=50|=Quiver Dance|
+==TM or Egg Moves List
+|=Toxic|=Venoshock|=Sunny Day|=Hyper Beam|
+|=Rain Dance|=Roost|=Solar Beam|=Shadow Ball|
+|=Double Team|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Energy Ball|
+|=Acrobatics|=Giga Impact|=Flash|=Struggle Bug|
+|=Infestation|=Dream Eater|=Swagger|=U-turn|
+|=Substitute|=Secret Power|=Confide|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Caterpie|Caterpie]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Metapod|Metapod]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Butterfree|Butterfree]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weedle|Weedle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kakuna|Kakuna]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beedrill|Beedrill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venomoth|Venomoth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scyther|Scyther]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pinsir|Pinsir]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledyba|Ledyba]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledian|Ledian]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanma|Yanma]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pineco|Pineco]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Forretress|Forretress]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scizor|Scizor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Heracross|Heracross]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wurmple|Wurmple]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Silcoon|Silcoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beautifly|Beautifly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cascoon|Cascoon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dustox|Dustox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Surskit|Surskit]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Masquerain|Masquerain]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nincada|Nincada]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninjask|Ninjask]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shedinja|Shedinja]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vibrava|Vibrava]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Burmy|Burmy]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wormadam|Wormadam]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mothim|Mothim]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vespiquen|Vespiquen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanmega|Yanmega]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crustle|Crustle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Durant|Durant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Larvesta|Larvesta]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Volcarona|Volcarona]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Genesect|Genesect]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scatterbug|Scatterbug]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spewpa|Spewpa]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vivillon|Vivillon]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Cold Taiga M|=Redwood Taiga Hills M|=Birch Forest M|=Mega Taiga Hills|
+|=Taiga M|=ForestHills|=Birch Forest Hills M|=Mesa Plateau F M|
+|=Roofed Forest|=TaigaHills|=Cold Taiga Hills|=Cold Taiga|
+|=Mega Spruce Taiga|=Mega Taiga|=Birch Forest|=Taiga|
+|=JungleEdge|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

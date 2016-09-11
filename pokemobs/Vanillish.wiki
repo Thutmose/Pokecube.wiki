@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanillite|Vanillite]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanilluxe|Vanilluxe]]
+=Vanillish
+|=Type: Ice\\Number: 583\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/583.gif}}\\
+==Description
+Vanillish is a Ice pokemob. Vanillish Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanilluxe|Vanilluxe]] at Level 47. Vanillish Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanillite|Vanillite]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Icicle Spear|
+|=-|=Harden|
+|=-|=Astonish|
+|=-|=Uproar|
+|=4|=Harden|
+|=7|=Astonish|
+|=10|=Uproar|
+|=13|=Icy Wind|
+|=19|=Avalanche|
+|=26|=Mirror Shot|
+|=31|=Acid Armor|
+|=36|=Ice Beam|
+|=42|=Hail|
+|=47|=Mirror Coat|
+|=53|=Blizzard|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Rain Dance|=Double Team|
+|=Facade|=Rest|=Attract|=Round|
+|=Explosion|=Frost Breath|=Swagger|=Substitute|
+|=Flash Cannon|=Secret Power|=Confide|=Autotomize|
+|=Ice Shard|=Iron Defense|=Powder Snow|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Snorunt|Snorunt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Glalie|Glalie]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Froslass|Froslass]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanillite|Vanillite]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanillish|Vanillish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanilluxe|Vanilluxe]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bergmite|Bergmite]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Avalugg|Avalugg]]|
+==Biomes Found in
+|=FrozenRiver|=FrozenOcean|=Cold Taiga M|=Ice Plains Spikes|
+|=Cold Beach|=Ice Mountains|=Ice Plains|=Cold Taiga Hills|
+|=Cold Taiga|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

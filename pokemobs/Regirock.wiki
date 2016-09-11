@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Metagross|Metagross]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Regice|Regice]]
+=Regirock
+|=Type: Rock\\Number: 377\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/377.gif}}\\
+==Description
+Regirock is a Rock pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Explosion|
+|=-|=Stomp|
+|=-|=Rock Throw|
+|=-|=Charge Beam|
+|=-|=Bulldoze|
+|=7|=Rock Throw|
+|=13|=Charge Beam|
+|=19|=Bulldoze|
+|=25|=Curse|
+|=31|=Ancient Power|
+|=37|=Iron Defense|
+|=43|=Stone Edge|
+|=49|=Hammer Arm|
+|=55|=Zap Cannon|
+|=61|=Superpower|
+|=67|=Hyper Beam|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Smack Down|
+|=Thunderbolt|=Thunder|=Earthquake|=Dig|
+|=Brick Break|=Double Team|=Sandstorm|=Rock Tomb|
+|=Facade|=Rest|=Round|=Focus Blast|
+|=Giga Impact|=Rock Polish|=Thunder Wave|=Rock Slide|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Power-Up Punch|=Confide|=Strength|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Regirock|Regirock]]|
+==Biomes Found in
+|=Extreme Hills Edge|=Extreme Hills+|=Extreme Hills|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

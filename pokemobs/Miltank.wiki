@@ -1,0 +1,37 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magby|Magby]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blissey|Blissey]]
+=Miltank
+|=Type: Normal\\Number: 241\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/241.gif}}\\
+==Description
+Miltank is a Normal pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=3|=Growl|
+|=5|=Defense Curl|
+|=8|=Stomp|
+|=11|=Milk Drink|
+|=15|=Bide|
+|=19|=Rollout|
+|=24|=Body Slam|
+|=29|=Zen Headbutt|
+|=35|=Captivate|
+|=41|=Gyro Ball|
+|=50|=Wake-Up Slap|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Ice Beam|
+|=Blizzard|=Hyper Beam|=Rain Dance|=Solar Beam|
+|=Thunderbolt|=Thunder|=Earthquake|=Shadow Ball|
+|=Brick Break|=Double Team|=Sandstorm|=Rock Tomb|
+|=Facade|=Rest|=Attract|=Round|
+|=Echoed Voice|=Focus Blast|=Retaliate|=Giga Impact|
+|=Thunder Wave|=Bulldoze|=Rock Slide|=Swagger|
+|=Substitute|=Rock Smash|=Secret Power|=Power-Up Punch|
+|=Confide|=Surf|=Strength|=Belch|
+|=Curse|=Dizzy Punch|=Double-Edge|=Hammer Arm|
+|=Heart Stamp|=Present|=Seismic Toss|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Miltank|Miltank]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|=Savanna Plateau|
+|=Desert M|=Mesa (Bryce)|=Mesa Plateau M|=Savanna|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

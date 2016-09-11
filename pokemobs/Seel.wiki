@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dodrio|Dodrio]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewgong|Dewgong]]
+=Seel
+|=Type: Water\\Number: 086\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/086.gif}}\\
+==Description
+Seel is a Water pokemob. Seel Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewgong|Dewgong]] at Level 34.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Headbutt|
+|=3|=Growl|
+|=7|=Water Sport|
+|=11|=Icy Wind|
+|=17|=Ice Shard|
+|=21|=Rest|
+|=27|=Aurora Beam|
+|=31|=Aqua Jet|
+|=33|=Brine|
+|=37|=Take Down|
+|=41|=Dive|
+|=43|=Aqua Tail|
+|=47|=Ice Beam|
+|=53|=Hail|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Blizzard|=Rain Dance|
+|=Double Team|=Facade|=Attract|=Thief|
+|=Round|=Echoed Voice|=Swagger|=Substitute|
+|=Secret Power|=Confide|=Surf|=Waterfall|
+|=Belch|=Fake Out|=Horn Drill|=Icicle Spear|
+|=Iron Tail|=Lick|=Perish Song|=Signal Beam|
+|=Slam|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seel|Seel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dewgong|Dewgong]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spheal|Spheal]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sealeo|Sealeo]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Walrein|Walrein]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=MushroomIslandShore|=Stone Beach|
+|=Cold Beach|=Deep Ocean|=Beach|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

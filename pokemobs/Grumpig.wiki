@@ -1,0 +1,39 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spoink|Spoink]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]]
+=Grumpig
+|=Type: Psychic\\Number: 326\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/326.gif}}\\
+==Description
+Grumpig is a Psychic pokemob. Grumpig Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spoink|Spoink]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Splash|
+|=-|=Psywave|
+|=-|=Psybeam|
+|=7|=Psywave|
+|=14|=Psybeam|
+|=18|=Confuse Ray|
+|=26|=Zen Headbutt|
+|=29|=Power Gem|
+|=32|=Teeter Dance|
+|=35|=Rest|
+|=35|=Snore|
+|=42|=Psyshock|
+|=46|=Payback|
+|=52|=Psychic|
+|=60|=Bounce|
+==TM or Egg Moves List
+|=Calm Mind|=Toxic|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Rain Dance|=Shadow Ball|=Brick Break|
+|=Double Team|=Facade|=Attract|=Thief|
+|=Round|=Focus Blast|=Energy Ball|=Charge Beam|
+|=Giga Impact|=Flash|=Thunder Wave|=Bulldoze|
+|=Dream Eater|=Grass Knot|=Swagger|=Substitute|
+|=Secret Power|=Power-Up Punch|=Confide|=Amnesia|
+|=Extrasensory|=Future Sight|=Mirror Coat|=Whirlwind|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mankey|Mankey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Primeape|Primeape]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swinub|Swinub]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piloswine|Piloswine]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spoink|Spoink]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grumpig|Grumpig]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mamoswine|Mamoswine]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tepig|Tepig]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pignite|Pignite]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Emboar|Emboar]]|
+==Biomes Found in
+|=Extreme Hills Edge|=Extreme Hills+|=Extreme Hills|=Hell|
+|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,44 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Granbull|Granbull]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scizor|Scizor]]
+=Qwilfish
+|=Type: Water/Poison\\Number: 211\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/211.gif}}\\
+==Description
+Qwilfish is a Water/Poison pokemob.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Fell Stinger|
+|=-|=Hydro Pump|
+|=-|=Water Gun|
+|=-|=Spikes|
+|=-|=Tackle|
+|=-|=Poison Sting|
+|=9|=Harden|
+|=9|=Minimize|
+|=13|=Bubble|
+|=17|=Rollout|
+|=21|=Toxic Spikes|
+|=29|=Revenge|
+|=33|=Brine|
+|=37|=Pin Missile|
+|=41|=Take Down|
+|=45|=Aqua Tail|
+|=49|=Poison Jab|
+|=57|=Hydro Pump|
+|=60|=Fell Stinger|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Venoshock|=Hidden Power|
+|=Ice Beam|=Blizzard|=Rain Dance|=Shadow Ball|
+|=Double Team|=Sludge Wave|=Sludge Bomb|=Facade|
+|=Rest|=Attract|=Round|=Scald|
+|=Explosion|=Payback|=Thunder Wave|=Gyro Ball|
+|=Swagger|=Substitute|=Secret Power|=Confide|
+|=Surf|=Waterfall|=Dive|=Acid Spray|
+|=Aqua Jet|=Astonish|=Bubble Beam|=Signal Beam|
+|=Supersonic|=Water Pulse|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

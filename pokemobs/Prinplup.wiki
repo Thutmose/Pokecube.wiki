@@ -1,0 +1,46 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piplup|Piplup]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Empoleon|Empoleon]]
+=Prinplup
+|=Type: Water\\Number: 394\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/394.gif}}\\
+==Description
+Prinplup is a Water pokemob. Prinplup Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Empoleon|Empoleon]] at Level 36. Prinplup Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piplup|Piplup]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=-|=Growl|
+|=4|=Growl|
+|=8|=Bubble|
+|=11|=Water Sport|
+|=15|=Peck|
+|=16|=Metal Claw|
+|=19|=Bubble Beam|
+|=24|=Bide|
+|=28|=Fury Attack|
+|=33|=Brine|
+|=37|=Whirlpool|
+|=46|=Drill Peck|
+|=50|=Hydro Pump|
+==TM or Egg Moves List
+|=Hone Claws|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Rain Dance|=Dig|
+|=Brick Break|=Double Team|=Rock Tomb|=Aerial Ace|
+|=Facade|=Rest|=Attract|=Round|
+|=Echoed Voice|=Scald|=Shadow Claw|=Grass Knot|
+|=Swagger|=Substitute|=Rock Smash|=Secret Power|
+|=Confide|=Cut|=Surf|=Strength|
+|=Waterfall|=Dive|=Agility|=Double Hit|
+|=Icy Wind|=Mud Sport|=Mud-Slap|=Snore|
+|=Supersonic|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgey|Pidgey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeotto|Pidgeotto]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeot|Pidgeot]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spearow|Spearow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fearow|Fearow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Psyduck|Psyduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golduck|Golduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Farfetch'd|Farfetch'd]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Doduo|Doduo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dodrio|Dodrio]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aerodactyl|Aerodactyl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hoothoot|Hoothoot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noctowl|Noctowl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Natu|Natu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Xatu|Xatu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delibird|Delibird]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skarmory|Skarmory]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Torchic|Torchic]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combusken|Combusken]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blaziken|Blaziken]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Taillow|Taillow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swellow|Swellow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wingull|Wingull]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pelipper|Pelipper]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swablu|Swablu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piplup|Piplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Prinplup|Prinplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Empoleon|Empoleon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Starly|Starly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staravia|Staravia]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staraptor|Staraptor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidove|Pidove]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tranquill|Tranquill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Unfezant|Unfezant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sigilyph|Sigilyph]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchling|Fletchling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchinder|Fletchinder]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Talonflame|Talonflame]]|
+==Biomes Found in
+|=MushroomIslandShore|=Stone Beach|=Cold Beach|=Beach|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

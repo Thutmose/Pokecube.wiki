@@ -1,0 +1,39 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vanilluxe|Vanilluxe]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sawsbuck|Sawsbuck]]
+=Deerling
+|=Type: Normal/Grass\\Number: 585\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/585.gif}}\\
+==Description
+Deerling is a Normal/Grass pokemob. Deerling Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sawsbuck|Sawsbuck]] at Level 34.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=4|=Growl|
+|=7|=Sand Attack|
+|=10|=Double Kick|
+|=13|=Leech Seed|
+|=16|=Feint Attack|
+|=20|=Take Down|
+|=24|=Jump Kick|
+|=32|=Energy Ball|
+|=36|=Charm|
+|=46|=Double-Edge|
+|=51|=Solar Beam|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Rain Dance|
+|=Shadow Ball|=Double Team|=Facade|=Rest|
+|=Attract|=Round|=Echoed Voice|=Retaliate|
+|=Flash|=Thunder Wave|=Grass Knot|=Swagger|
+|=Substitute|=Wild Charge|=Secret Power|=Confide|
+|=Agility|=Fake Tears|=Grass Whistle|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowpoke|Slowpoke]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowbro|Slowbro]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mareep|Mareep]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flaaffy|Flaaffy]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ampharos|Ampharos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Girafarig|Girafarig]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stantler|Stantler]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Numel|Numel]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Camerupt|Camerupt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippopotas|Hippopotas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippowdon|Hippowdon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Deerling|Deerling]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sawsbuck|Sawsbuck]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=Flower Forest|
+|=Cold Taiga M|=Redwood Taiga Hills M|=Birch Forest M|=Mega Taiga Hills|
+|=Taiga M|=ForestHills|=Birch Forest Hills M|=Mesa Plateau F M|
+|=Roofed Forest|=TaigaHills|=Cold Taiga Hills|=Cold Taiga|
+|=Mega Spruce Taiga|=Mega Taiga|=Birch Forest|=Taiga|
+|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

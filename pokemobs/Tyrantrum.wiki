@@ -1,0 +1,40 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrunt|Tyrunt]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amaura|Amaura]]
+=Tyrantrum
+|=Type: Rock/Dragon\\Number: 697\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/697.gif}}\\
+==Description
+Tyrantrum is a Rock/Dragon pokemob. Tyrantrum Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrunt|Tyrunt]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Head Smash|
+|=-|=Tail Whip|
+|=-|=Tackle|
+|=6|=Roar|
+|=10|=Stomp|
+|=12|=Bide|
+|=15|=Stealth Rock|
+|=17|=Bite|
+|=20|=Charm|
+|=26|=Ancient Power|
+|=30|=Dragon Tail|
+|=34|=Crunch|
+|=37|=Dragon Claw|
+|=42|=Thrash|
+|=47|=Earthquake|
+|=53|=Horn Drill|
+|=58|=Head Smash|
+|=68|=Rock Slide|
+|=75|=Giga Impact|
+==TM or Egg Moves List
+|=Hone Claws|=Toxic|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Dig|=Brick Break|=Double Team|
+|=Sandstorm|=Rock Tomb|=Aerial Ace|=Facade|
+|=Rest|=Attract|=Round|=Rock Polish|
+|=Stone Edge|=Bulldoze|=Swagger|=Substitute|
+|=Rock Smash|=Secret Power|=Dark Pulse|=Confide|
+|=Strength|=Curse|=Dragon Dance|=Fire Fang|
+|=Ice Fang|=Poison Fang|=Thunder Fang|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tropius|Tropius]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cranidos|Cranidos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rampardos|Rampardos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shieldon|Shieldon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bastiodon|Bastiodon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrunt|Tyrunt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrantrum|Tyrantrum]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amaura|Amaura]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aurorus|Aurorus]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

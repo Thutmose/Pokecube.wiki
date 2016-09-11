@@ -1,0 +1,32 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tynamo|Tynamo]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eelektross|Eelektross]]
+=Eelektrik
+|=Type: Electric\\Number: 603\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/603.gif}}\\
+==Description
+Eelektrik is a Electric pokemob. Eelektrik Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eelektross|Eelektross]] when given Thunder Stone. Eelektrik Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tynamo|Tynamo]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Headbutt|
+|=-|=Thunder Wave|
+|=-|=Spark|
+|=-|=Charge Beam|
+|=9|=Bind|
+|=19|=Acid|
+|=29|=Discharge|
+|=39|=Crunch|
+|=44|=Thunderbolt|
+|=49|=Acid Spray|
+|=54|=Coil|
+|=59|=Wild Charge|
+|=69|=Zap Cannon|
+|=74|=Thrash|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Rain Dance|=Thunder|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Round|=Acrobatics|=Flash|=Volt Switch|
+|=Swagger|=U-turn|=Substitute|=Flash Cannon|
+|=Secret Power|=Confide|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tynamo|Tynamo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eelektrik|Eelektrik]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Eelektross|Eelektross]]|
+==Biomes Found in
+|=Extreme Hills|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

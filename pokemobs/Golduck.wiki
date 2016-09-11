@@ -1,0 +1,60 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Psyduck|Psyduck]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mankey|Mankey]]
+=Golduck
+|=Type: Water\\Number: 055\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/055.gif}}\\
+==Description
+Golduck is a Water pokemob. Golduck Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Psyduck|Psyduck]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Aqua Jet|
+|=-|=Water Sport|
+|=-|=Scratch|
+|=-|=Tail Whip|
+|=-|=Water Gun|
+|=4|=Tail Whip|
+|=8|=Water Gun|
+|=11|=Confusion|
+|=15|=Fury Swipes|
+|=18|=Water Pulse|
+|=25|=Zen Headbutt|
+|=29|=Screech|
+|=32|=Aqua Tail|
+|=49|=Amnesia|
+|=54|=Hydro Pump|
+==TM or Egg Moves List
+|=Hone Claws|=Psyshock|=Calm Mind|=Toxic|
+|=Hail|=Hidden Power|=Ice Beam|=Blizzard|
+|=Hyper Beam|=Rain Dance|=Dig|=Psychic|
+|=Brick Break|=Double Team|=Aerial Ace|=Facade|
+|=Rest|=Attract|=Low Sweep|=Round|
+|=Focus Blast|=Scald|=Shadow Claw|=Giga Impact|
+|=Flash|=Swagger|=Substitute|=Rock Smash|
+|=Secret Power|=Power-Up Punch|=Confide|=Surf|
+|=Strength|=Waterfall|=Dive|=Clear Smog|
+|=Confuse Ray|=Cross Chop|=Future Sight|=Hypnosis|
+|=Mud Bomb|=Psybeam|=Synchronoise|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgey|Pidgey]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeotto|Pidgeotto]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidgeot|Pidgeot]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spearow|Spearow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fearow|Fearow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Psyduck|Psyduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Golduck|Golduck]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Farfetch'd|Farfetch'd]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Doduo|Doduo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dodrio|Dodrio]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aerodactyl|Aerodactyl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hoothoot|Hoothoot]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Noctowl|Noctowl]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Natu|Natu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Xatu|Xatu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Delibird|Delibird]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skarmory|Skarmory]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Torchic|Torchic]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combusken|Combusken]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blaziken|Blaziken]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Taillow|Taillow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swellow|Swellow]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wingull|Wingull]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pelipper|Pelipper]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Swablu|Swablu]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Piplup|Piplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Prinplup|Prinplup]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Empoleon|Empoleon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Starly|Starly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staravia|Staravia]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Staraptor|Staraptor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Honchkrow|Honchkrow]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pidove|Pidove]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tranquill|Tranquill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Unfezant|Unfezant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sigilyph|Sigilyph]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchling|Fletchling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Fletchinder|Fletchinder]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Talonflame|Talonflame]]|
+==Biomes Found in
+|=Savanna M|=Birch Forest Hills|=Extreme Hills Edge|=Swampland M|
+|=Forest|=Extreme Hills M|=Savanna Plateau M|=Extreme Hills+|
+|=The Void|=Plains|=Flower Forest|=River|
+|=Redwood Taiga Hills M|=Roofed Forest M|=Sunflower Plains|=Ocean|
+|=Birch Forest M|=MushroomIslandShore|=Savanna Plateau|=Stone Beach|
+|=Swampland|=Desert|=JungleHills|=Mesa Plateau|
+|=Taiga M|=Extreme Hills|=ForestHills|=Desert M|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=JungleEdge M|
+|=Deep Ocean|=DesertHills|=Extreme Hills+ M|=Mega Spruce Taiga|
+|=Mesa|=Mesa (Bryce)|=Jungle|=Mesa Plateau M|
+|=Birch Forest|=MushroomIsland|=Hell|=Savanna|
+|=Mesa Plateau F|=Beach|=Jungle M|=JungleEdge|
+|=Lake|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

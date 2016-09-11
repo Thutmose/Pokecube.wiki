@@ -1,0 +1,33 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oddish|Oddish]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vileplume|Vileplume]]
+=Gloom
+|=Type: Grass/Poison\\Number: 044\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/044.gif}}\\
+==Description
+Gloom is a Grass/Poison pokemob. Gloom Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vileplume|Vileplume]] when given Leaf Stone. Gloom Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bellossom|Bellossom]] when given Sun Stone. Gloom Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oddish|Oddish]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Absorb|
+|=-|=Sweet Scent|
+|=-|=Acid|
+|=5|=Sweet Scent|
+|=9|=Acid|
+|=13|=Poison Powder|
+|=14|=Stun Spore|
+|=15|=Sleep Powder|
+|=19|=Mega Drain|
+|=34|=Giga Drain|
+|=39|=Toxic|
+|=49|=Petal Blizzard|
+|=59|=Petal Dance|
+==TM or Egg Moves List
+|=Venoshock|=Hidden Power|=Sunny Day|=Solar Beam|
+|=Double Team|=Sludge Bomb|=Facade|=Rest|
+|=Attract|=Round|=Energy Ball|=Flash|
+|=Swords Dance|=Infestation|=Grass Knot|=Swagger|
+|=Substitute|=Secret Power|=Dazzling Gleam|=Confide|
+|=Cut|=Charm|=Razor Leaf|=Teeter Dance|
+|=Tickle|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Oddish|Oddish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gloom|Gloom]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vileplume|Vileplume]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bellossom|Bellossom]]|
+==Biomes Found in
+|=The Void|=Plains|=Sunflower Plains|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

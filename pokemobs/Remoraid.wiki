@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Corsola|Corsola]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Octillery|Octillery]]
+=Remoraid
+|=Type: Water\\Number: 223\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/223.gif}}\\
+==Description
+Remoraid is a Water pokemob. Remoraid Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Octillery|Octillery]] at Level 25.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Water Gun|
+|=10|=Psybeam|
+|=14|=Aurora Beam|
+|=18|=Bubble Beam|
+|=22|=Focus Energy|
+|=26|=Water Pulse|
+|=30|=Signal Beam|
+|=34|=Ice Beam|
+|=38|=Bullet Seed|
+|=42|=Hydro Pump|
+|=46|=Hyper Beam|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Blizzard|
+|=Rain Dance|=Smack Down|=Psychic|=Double Team|
+|=Flamethrower|=Fire Blast|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Scald|
+|=Charge Beam|=Incinerate|=Thunder Wave|=Swagger|
+|=Substitute|=Secret Power|=Confide|=Surf|
+|=Waterfall|=Dive|=Acid Spray|=Mud Shot|
+|=Octazooka|=Rock Blast|=Screech|=Snore|
+|=Supersonic|=Swift|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Goldeen|Goldeen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Seaking|Seaking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magikarp|Magikarp]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Chinchou|Chinchou]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Lanturn|Lanturn]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Qwilfish|Qwilfish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Remoraid|Remoraid]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Octillery|Octillery]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Carvanha|Carvanha]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sharpedo|Sharpedo]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Barboach|Barboach]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Whiscash|Whiscash]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Feebas|Feebas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Relicanth|Relicanth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stunfisk|Stunfisk]]|
+==Biomes Found in
+|=FrozenOcean|=Ocean|=Deep Ocean|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,50 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flygon|Flygon]]
+=Vibrava
+|=Type: Ground/Dragon\\Number: 329\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/329.gif}}\\
+==Description
+Vibrava is a Ground/Dragon pokemob. Vibrava Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flygon|Flygon]] at Level 45. Vibrava Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Sand Attack|
+|=-|=Sonic Boom|
+|=-|=Feint Attack|
+|=-|=Bide|
+|=5|=Mud-Slap|
+|=8|=Bulldoze|
+|=12|=Sand Tomb|
+|=15|=Rock Slide|
+|=19|=Supersonic|
+|=22|=Screech|
+|=26|=Earth Power|
+|=29|=Bug Buzz|
+|=33|=Earthquake|
+|=35|=Dragon Breath|
+|=36|=Sandstorm|
+|=40|=Uproar|
+|=43|=Hyper Beam|
+|=47|=Boomburst|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Sunny Day|=Roost|
+|=Solar Beam|=Dig|=Double Team|=Rock Tomb|
+|=Facade|=Rest|=Attract|=Round|
+|=Steel Wing|=Struggle Bug|=Swagger|=U-turn|
+|=Substitute|=Rock Smash|=Secret Power|=Confide|
+|=Fly|=Strength|=Bug Bite|=Focus Energy|
+|=Fury Cutter|=Gust|=Mud Shot|=Quick Attack|
+|=Signal Beam|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Caterpie|Caterpie]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Metapod|Metapod]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Butterfree|Butterfree]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weedle|Weedle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kakuna|Kakuna]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beedrill|Beedrill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venomoth|Venomoth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scyther|Scyther]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pinsir|Pinsir]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledyba|Ledyba]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledian|Ledian]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanma|Yanma]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pineco|Pineco]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Forretress|Forretress]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scizor|Scizor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Heracross|Heracross]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wurmple|Wurmple]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Silcoon|Silcoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beautifly|Beautifly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cascoon|Cascoon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dustox|Dustox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Surskit|Surskit]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Masquerain|Masquerain]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nincada|Nincada]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninjask|Ninjask]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shedinja|Shedinja]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vibrava|Vibrava]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flygon|Flygon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Burmy|Burmy]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wormadam|Wormadam]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mothim|Mothim]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vespiquen|Vespiquen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanmega|Yanmega]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crustle|Crustle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Durant|Durant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Larvesta|Larvesta]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Volcarona|Volcarona]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Genesect|Genesect]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scatterbug|Scatterbug]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spewpa|Spewpa]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vivillon|Vivillon]]|
+==Biomes Found in
+|=Desert|=Mesa Plateau|=DesertHills|=Mesa|
+|=Mesa Plateau F|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

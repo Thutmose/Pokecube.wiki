@@ -1,0 +1,36 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Charizard|Charizard]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wartortle|Wartortle]]
+=Squirtle
+|=Type: Water\\Number: 007\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/007.gif}}\\
+==Description
+Squirtle is a Water pokemob. Squirtle Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wartortle|Wartortle]] at Level 16.
+==Natural Moves List
+|=Level|=Move|
+|=-|=Tackle|
+|=4|=Tail Whip|
+|=7|=Water Gun|
+|=10|=Withdraw|
+|=13|=Bubble|
+|=16|=Bite|
+|=19|=Rapid Spin|
+|=25|=Water Pulse|
+|=28|=Aqua Tail|
+|=31|=Skull Bash|
+|=34|=Iron Defense|
+|=37|=Rain Dance|
+|=40|=Hydro Pump|
+==TM or Egg Moves List
+|=Toxic|=Hail|=Hidden Power|=Ice Beam|
+|=Blizzard|=Dig|=Brick Break|=Double Team|
+|=Rock Tomb|=Facade|=Rest|=Attract|
+|=Round|=Scald|=Gyro Ball|=Swagger|
+|=Substitute|=Rock Smash|=Secret Power|=Power-Up Punch|
+|=Confide|=Surf|=Strength|=Waterfall|
+|=Dive|=Aqua Jet|=Aura Sphere|=Brine|
+|=Dragon Pulse|=Fake Out|=Mirror Coat|=Mud Sport|
+|=Muddy Water|=Yawn|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Squirtle|Squirtle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wartortle|Wartortle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Blastoise|Blastoise]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Torkoal|Torkoal]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Turtwig|Turtwig]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grotle|Grotle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Torterra|Torterra]]|
+==Biomes Found in
+|=Lake|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,38 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amaura|Amaura]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sylveon|Sylveon]]
+=Aurorus
+|=Type: Rock/Ice\\Number: 699\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/699.gif}}\\
+==Description
+Aurorus is a Rock/Ice pokemob. Aurorus Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amaura|Amaura]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Freeze-Dry|
+|=-|=Growl|
+|=-|=Powder Snow|
+|=5|=Thunder Wave|
+|=10|=Rock Throw|
+|=13|=Icy Wind|
+|=15|=Take Down|
+|=20|=Aurora Beam|
+|=26|=Ancient Power|
+|=30|=Round|
+|=34|=Avalanche|
+|=38|=Hail|
+|=56|=Ice Beam|
+|=63|=Hyper Beam|
+|=74|=Blizzard|
+|=77|=Freeze-Dry|
+==TM or Egg Moves List
+|=Calm Mind|=Roar|=Toxic|=Hidden Power|
+|=Rain Dance|=Thunderbolt|=Thunder|=Earthquake|
+|=Psychic|=Double Team|=Sandstorm|=Rock Tomb|
+|=Facade|=Rest|=Attract|=Echoed Voice|
+|=Charge Beam|=Giga Impact|=Rock Polish|=Flash|
+|=Stone Edge|=Bulldoze|=Frost Breath|=Rock Slide|
+|=Dragon Tail|=Dream Eater|=Swagger|=Substitute|
+|=Flash Cannon|=Rock Smash|=Secret Power|=Dark Pulse|
+|=Confide|=Discharge|=Mirror Coat|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tropius|Tropius]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cranidos|Cranidos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Rampardos|Rampardos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shieldon|Shieldon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Bastiodon|Bastiodon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrunt|Tyrunt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Tyrantrum|Tyrantrum]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Amaura|Amaura]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Aurorus|Aurorus]]|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,63 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowpoke|Slowpoke]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Magnemite|Magnemite]]
+=Slowbro
+|=Type: Water/Psychic\\Number: 080\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/080.gif}}\\
+==Description
+Slowbro is a Water/Psychic pokemob. Slowbro Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowpoke|Slowpoke]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Heal Pulse|
+|=-|=Curse|
+|=-|=Yawn|
+|=-|=Tackle|
+|=-|=Growl|
+|=5|=Growl|
+|=9|=Water Gun|
+|=14|=Confusion|
+|=23|=Headbutt|
+|=28|=Water Pulse|
+|=32|=Zen Headbutt|
+|=36|=Slack Off|
+|=37|=Withdraw|
+|=43|=Amnesia|
+|=49|=Psychic|
+|=55|=Rain Dance|
+|=68|=Heal Pulse|
+==TM or Egg Moves List
+|=Psyshock|=Calm Mind|=Toxic|=Hail|
+|=Hidden Power|=Sunny Day|=Ice Beam|=Blizzard|
+|=Hyper Beam|=Earthquake|=Dig|=Shadow Ball|
+|=Brick Break|=Double Team|=Flamethrower|=Fire Blast|
+|=Aerial Ace|=Facade|=Rest|=Attract|
+|=Round|=Echoed Voice|=Focus Blast|=Scald|
+|=Incinerate|=Giga Impact|=Flash|=Thunder Wave|
+|=Bulldoze|=Dream Eater|=Grass Knot|=Swagger|
+|=Substitute|=Rock Smash|=Secret Power|=Confide|
+|=Surf|=Strength|=Dive|=Belch|
+|=Belly Drum|=Future Sight|=Mud Sport|=Snore|
+|=Stomp|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Charmander|Charmander]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Charmeleon|Charmeleon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Charizard|Charizard]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowpoke|Slowpoke]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowbro|Slowbro]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Krabby|Krabby]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kingler|Kingler]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mareep|Mareep]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Flaaffy|Flaaffy]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ampharos|Ampharos]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowking|Slowking]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Girafarig|Girafarig]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stantler|Stantler]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Treecko|Treecko]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Grovyle|Grovyle]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sceptile|Sceptile]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Numel|Numel]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Camerupt|Camerupt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Corphish|Corphish]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crawdaunt|Crawdaunt]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippopotas|Hippopotas]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Hippowdon|Hippowdon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crustle|Crustle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Deerling|Deerling]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Sawsbuck|Sawsbuck]]|
+==Biomes Found in
+|=Savanna M|=Birch Forest Hills|=Extreme Hills Edge|=FrozenRiver|
+|=Swampland M|=Forest|=Extreme Hills M|=Savanna Plateau M|
+|=Extreme Hills+|=The Void|=FrozenOcean|=Plains|
+|=Flower Forest|=River|=Cold Taiga M|=Redwood Taiga Hills M|
+|=Roofed Forest M|=The End|=Sunflower Plains|=Ocean|
+|=Birch Forest M|=MushroomIslandShore|=Ice Plains Spikes|=Savanna Plateau|
+|=Mega Taiga Hills|=Stone Beach|=Cold Beach|=Swampland|
+|=Desert|=JungleHills|=Mesa Plateau|=Taiga M|
+|=Extreme Hills|=ForestHills|=Desert M|=Ice Mountains|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=JungleEdge M|
+|=Deep Ocean|=TaigaHills|=Ice Plains|=Cold Taiga Hills|
+|=Cold Taiga|=DesertHills|=Extreme Hills+ M|=Mega Spruce Taiga|
+|=Mesa|=Mesa (Bryce)|=Jungle|=Mesa Plateau M|
+|=Mega Taiga|=Birch Forest|=MushroomIsland|=Hell|
+|=Taiga|=Savanna|=Mesa Plateau F|=Beach|
+|=Jungle M|=JungleEdge|=Lake|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

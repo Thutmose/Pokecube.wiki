@@ -1,0 +1,31 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Donphan|Donphan]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Stantler|Stantler]]
+=Porygon2
+|=Type: Normal\\Number: 233\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/233.gif}}\\
+==Description
+Porygon2 is a Normal pokemob. Porygon2 Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon-Z|Porygon-Z]] when given Dubious disc. Porygon2 Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon|Porygon]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Zap Cannon|
+|=-|=Tackle|
+|=-|=Defense Curl|
+|=7|=Psybeam|
+|=12|=Agility|
+|=18|=Recover|
+|=29|=Signal Beam|
+|=40|=Discharge|
+|=50|=Tri Attack|
+|=62|=Zap Cannon|
+|=67|=Hyper Beam|
+==TM or Egg Moves List
+|=Psyshock|=Toxic|=Hidden Power|=Sunny Day|
+|=Ice Beam|=Blizzard|=Rain Dance|=Solar Beam|
+|=Thunderbolt|=Thunder|=Psychic|=Shadow Ball|
+|=Double Team|=Aerial Ace|=Facade|=Rest|
+|=Thief|=Round|=Charge Beam|=Giga Impact|
+|=Flash|=Thunder Wave|=Dream Eater|=Swagger|
+|=Substitute|=Secret Power|=Confide|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon|Porygon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon2|Porygon2]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Porygon-Z|Porygon-Z]]|
+==Biomes Found in
+|=Industrial Area|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

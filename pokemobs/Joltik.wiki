@@ -1,0 +1,37 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Alomomola|Alomomola]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Galvantula|Galvantula]]
+=Joltik
+|=Type: Bug/Electric\\Number: 595\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/595.gif}}\\
+==Description
+Joltik is a Bug/Electric pokemob. Joltik Evolves into [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Galvantula|Galvantula]] at Level 36.
+==Natural Moves List
+|=Level|=Move|
+|=-|=String Shot|
+|=-|=Leech Life|
+|=4|=Thunder Wave|
+|=7|=Screech|
+|=12|=Fury Cutter|
+|=15|=Electroweb|
+|=18|=Bug Bite|
+|=26|=Slash|
+|=29|=Electro Ball|
+|=34|=Signal Beam|
+|=37|=Agility|
+|=40|=Sucker Punch|
+|=45|=Discharge|
+|=48|=Bug Buzz|
+==TM or Egg Moves List
+|=Toxic|=Hidden Power|=Rain Dance|=Thunderbolt|
+|=Double Team|=Facade|=Rest|=Attract|
+|=Thief|=Round|=Energy Ball|=Charge Beam|
+|=Flash|=Volt Switch|=Struggle Bug|=X-Scissor|
+|=Infestation|=Poison Jab|=Swagger|=Substitute|
+|=Wild Charge|=Secret Power|=Confide|=Cut|
+|=Cross Poison|=Feint Attack|=Pin Missile|=Poison Sting|
+|=Pursuit|=Rock Climb|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Paras|Paras]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Parasect|Parasect]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venonat|Venonat]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spinarak|Spinarak]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ariados|Ariados]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gligar|Gligar]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Skorupi|Skorupi]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Drapion|Drapion]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Gliscor|Gliscor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Joltik|Joltik]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Galvantula|Galvantula]]|
+==Biomes Found in
+|=Industrial Area|=Cave|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

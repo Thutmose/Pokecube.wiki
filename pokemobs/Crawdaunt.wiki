@@ -1,0 +1,55 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Corphish|Corphish]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Baltoy|Baltoy]]
+=Crawdaunt
+|=Type: Water/Dark\\Number: 342\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/342.gif}}\\
+==Description
+Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Corphish|Corphish]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Bubble|
+|=-|=Harden|
+|=-|=Vice Grip|
+|=-|=Leer|
+|=5|=Harden|
+|=7|=Vice Grip|
+|=10|=Leer|
+|=14|=Bubble Beam|
+|=20|=Double Hit|
+|=23|=Knock Off|
+|=26|=Night Slash|
+|=30|=Swift|
+|=32|=Razor Shell|
+|=40|=Swords Dance|
+|=43|=Crunch|
+|=48|=Crabhammer|
+|=54|=Guillotine|
+==TM or Egg Moves List
+|=Hone Claws|=Toxic|=Hail|=Hidden Power|
+|=Ice Beam|=Blizzard|=Hyper Beam|=Rain Dance|
+|=Dig|=Brick Break|=Double Team|=Sludge Wave|
+|=Sludge Bomb|=Rock Tomb|=Aerial Ace|=Facade|
+|=Rest|=Attract|=Round|=False Swipe|
+|=Scald|=Payback|=Retaliate|=Giga Impact|
+|=Rock Slide|=X-Scissor|=Swagger|=Substitute|
+|=Rock Smash|=Secret Power|=Snarl|=Dark Pulse|
+|=Confide|=Cut|=Surf|=Strength|
+|=Waterfall|=Dive|=Ancient Power|=Aqua Jet|
+|=Body Slam|=Chip Away|=Double-Edge|=Dragon Dance|
+|=Metal Claw|=Mud Sport|=Superpower|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Slowbro|Slowbro]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Krabby|Krabby]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kingler|Kingler]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Corphish|Corphish]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crawdaunt|Crawdaunt]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crustle|Crustle]]|
+==Biomes Found in
+|=Savanna M|=Birch Forest Hills|=Extreme Hills Edge|=Swampland M|
+|=Forest|=Extreme Hills M|=Savanna Plateau M|=Extreme Hills+|
+|=The Void|=Plains|=Flower Forest|=River|
+|=Redwood Taiga Hills M|=Roofed Forest M|=Sunflower Plains|=Ocean|
+|=Birch Forest M|=MushroomIslandShore|=Savanna Plateau|=Stone Beach|
+|=Swampland|=Desert|=JungleHills|=Mesa Plateau|
+|=Taiga M|=Extreme Hills|=ForestHills|=Desert M|
+|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|=JungleEdge M|
+|=Deep Ocean|=DesertHills|=Extreme Hills+ M|=Mega Spruce Taiga|
+|=Mesa|=Mesa (Bryce)|=Jungle|=Mesa Plateau M|
+|=Birch Forest|=MushroomIsland|=Hell|=Savanna|
+|=Mesa Plateau F|=Beach|=Jungle M|=JungleEdge|
+|=Lake|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\

@@ -1,0 +1,53 @@
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]]<-|=->[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pachirisu|Pachirisu]]
+=Vespiquen
+|=Type: Bug/Flying\\Number: 416\\|={{/Thutmose_I/pokecube-revival/wiki/gifs/416.gif}}\\
+==Description
+Vespiquen is a Bug/Flying pokemob. Vespiquen Evolves from [[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]].
+==Natural Moves List
+|=Level|=Move|
+|=-|=Fell Stinger|
+|=-|=Sweet Scent|
+|=-|=Gust|
+|=-|=Poison Sting|
+|=-|=Confuse Ray|
+|=5|=Fury Cutter|
+|=9|=Pursuit|
+|=13|=Fury Swipes|
+|=17|=Defend Order|
+|=21|=Slash|
+|=25|=Power Gem|
+|=29|=Heal Order|
+|=33|=Toxic|
+|=37|=Air Slash|
+|=41|=Captivate|
+|=45|=Attack Order|
+|=49|=Swagger|
+|=57|=Fell Stinger|
+==TM or Egg Moves List
+|=Hone Claws|=Venoshock|=Hidden Power|=Sunny Day|
+|=Hyper Beam|=Rain Dance|=Roost|=Double Team|
+|=Sludge Bomb|=Aerial Ace|=Facade|=Rest|
+|=Attract|=Thief|=Round|=Acrobatics|
+|=Giga Impact|=Flash|=Struggle Bug|=X-Scissor|
+|=Infestation|=U-turn|=Substitute|=Secret Power|
+|=Confide|=Cut|
+==Compatable for Breeding
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Caterpie|Caterpie]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Metapod|Metapod]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Butterfree|Butterfree]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Weedle|Weedle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Kakuna|Kakuna]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beedrill|Beedrill]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Venomoth|Venomoth]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scyther|Scyther]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pinsir|Pinsir]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledyba|Ledyba]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ledian|Ledian]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanma|Yanma]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Pineco|Pineco]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Forretress|Forretress]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scizor|Scizor]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Heracross|Heracross]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wurmple|Wurmple]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Silcoon|Silcoon]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Beautifly|Beautifly]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Cascoon|Cascoon]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dustox|Dustox]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Surskit|Surskit]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Masquerain|Masquerain]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Nincada|Nincada]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Ninjask|Ninjask]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Shedinja|Shedinja]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Trapinch|Trapinch]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vibrava|Vibrava]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Burmy|Burmy]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Wormadam|Wormadam]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Mothim|Mothim]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Combee|Combee]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vespiquen|Vespiquen]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Yanmega|Yanmega]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Dwebble|Dwebble]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Crustle|Crustle]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Durant|Durant]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Larvesta|Larvesta]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Volcarona|Volcarona]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Genesect|Genesect]]|
+|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Scatterbug|Scatterbug]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Spewpa|Spewpa]]|=[[/Thutmose_I/pokecube-revival/wiki/pokemobs/Vivillon|Vivillon]]|
+==Biomes Found in
+|=Birch Forest Hills|=Forest|=Extreme Hills+|=The Void|
+|=Plains|=Flower Forest|=Redwood Taiga Hills M|=Sunflower Plains|
+|=Birch Forest M|=Savanna Plateau|=Taiga M|=ForestHills|
+|=Desert M|=Birch Forest Hills M|=Mesa Plateau F M|=Roofed Forest|
+|=Mega Spruce Taiga|=Mesa (Bryce)|=Mesa Plateau M|=Birch Forest|
+|=Savanna|=JungleEdge|
+[[pokemobList|List of Pokemobs]]-------[[Home|Home]]\\
