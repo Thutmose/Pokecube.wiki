@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)<- | ->[Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md) |
+| [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath.md)<- | ->[Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra.md) |
 #Abra
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 063|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png]]
 ##Description
-Abra is a Psychic pokemob. Abra Evolves into [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md) at Level 16.
+Abra is a Psychic pokemob. Abra Evolves into [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra.md) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -28,9 +28,9 @@ Abra is a Psychic pokemob. Abra Evolves into [Kadabra](https://raw.githubusercon
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| 
-| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| 
-| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
+| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth.md)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian.md)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra.md)| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra.md)| 
+| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam.md)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew.md)| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty.md)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty.md)| 
+| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
