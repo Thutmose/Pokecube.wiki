@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Dunsparce](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dunsparce.md)<- | ->[Steelix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Steelix.md) |
+| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)<- | ->[Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix) |
 #Gligar
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 207|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gligar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GligarS.png]]
 ##Description
-Gligar is a Ground/Flying pokemob. Gligar Evolves into [Gliscor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gliscor.md) when given Iron Pickaxe.
+Gligar is a Ground/Flying pokemob. Gligar Evolves into [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor) when given Iron Pickaxe.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,9 +47,9 @@ Gligar is a Ground/Flying pokemob. Gligar Evolves into [Gliscor](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Venonat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venonat.md)| [Spinarak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spinarak.md)| 
-| [Ariados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ariados.md)| [Gligar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gligar.md)| [Skorupi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skorupi.md)| [Drapion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drapion.md)| 
-| [Gliscor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gliscor.md)| [Joltik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Joltik.md)| [Galvantula](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Galvantula.md)| 
+| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat)| [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak)| 
+| [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados)| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)| [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi)| [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion)| 
+| [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor)| [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik)| [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

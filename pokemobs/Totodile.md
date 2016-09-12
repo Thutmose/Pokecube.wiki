@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Typhlosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Typhlosion.md)<- | ->[Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md) |
+| [Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typhlosion)<- | ->[Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw) |
 #Totodile
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 158|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Totodile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TotodileS.png]]
 ##Description
-Totodile is a Water pokemob. Totodile Evolves into [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md) at Level 18.
+Totodile is a Water pokemob. Totodile Evolves into [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw) at Level 18.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +44,8 @@ Totodile is a Water pokemob. Totodile Evolves into [Croconaw](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
-| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
+| [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile)| [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw)| [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr)| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)| 
+| [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok)| [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

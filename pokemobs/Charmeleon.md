@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)<- | ->[Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md) |
+| [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander)<- | ->[Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard) |
 #Charmeleon
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 005|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmeleon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmeleonS.png]]
 ##Description
-Charmeleon is a Fire pokemob. Charmeleon Evolves into [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md) at Level 36. Charmeleon Evolves from [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md).
+Charmeleon is a Fire pokemob. Charmeleon Evolves into [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard) at Level 36. Charmeleon Evolves from [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Charmeleon is a Fire pokemob. Charmeleon Evolves into [Charizard](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)| [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md)| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| 
-| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md)| [Grovyle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grovyle.md)| [Sceptile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sceptile.md)| 
+| [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander)| [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon)| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| 
+| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko)| [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle)| [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

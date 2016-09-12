@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Tentacool](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tentacool.md)<- | ->[Geodude](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Geodude.md) |
+| [Tentacool](https://github.com/Thutmose/Pokecube/wiki/Tentacool)<- | ->[Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude) |
 #Tentacruel
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 073|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tentacruel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TentacruelS.png]]
 ##Description
-Tentacruel is a Water/Poison pokemob. Tentacruel Evolves from [Tentacool](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tentacool.md).
+Tentacruel is a Water/Poison pokemob. Tentacruel Evolves from [Tentacool](https://github.com/Thutmose/Pokecube/wiki/Tentacool).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,7 +47,7 @@ Tentacruel is a Water/Poison pokemob. Tentacruel Evolves from [Tentacool](https:
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tentacool](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tentacool.md)| [Tentacruel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tentacruel.md)| 
+| [Tentacool](https://github.com/Thutmose/Pokecube/wiki/Tentacool)| [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

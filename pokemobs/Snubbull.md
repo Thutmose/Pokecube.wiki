@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Steelix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Steelix.md)<- | ->[Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md) |
+| [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix)<- | ->[Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull) |
 #Snubbull
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 209|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snubbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnubbullS.png]]
 ##Description
-Snubbull is a Fairy pokemob. Snubbull Evolves into [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md) at Level 23.
+Snubbull is a Fairy pokemob. Snubbull Evolves into [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull) at Level 23.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +46,8 @@ Snubbull is a Fairy pokemob. Snubbull Evolves into [Granbull](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)| [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md)| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)| 
-| [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md)| 
+| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| 
+| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

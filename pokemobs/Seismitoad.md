@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)<- | ->[Venipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venipede.md) |
+| [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad)<- | ->[Venipede](https://github.com/Thutmose/Pokecube/wiki/Venipede) |
 #Seismitoad
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 537|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seismitoad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeismitoadS.png]]
 ##Description
-Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md).
+Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +45,8 @@ Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [Palpitoad](https:
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| 
-| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
+| [Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag)| [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl)| [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath)| [Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole)| 
+| [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad)| [Seismitoad](https://github.com/Thutmose/Pokecube/wiki/Seismitoad)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Azumarill](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Azumarill.md)<- | ->[Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md) |
+| [Azumarill](https://github.com/Thutmose/Pokecube/wiki/Azumarill)<- | ->[Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed) |
 #Sudowoodo
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 185|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sudowoodo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SudowoodoS.png]]
 ##Description
-Sudowoodo is a Rock pokemob. Sudowoodo Evolves from [Bonsly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bonsly.md).
+Sudowoodo is a Rock pokemob. Sudowoodo Evolves from [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Sudowoodo is a Rock pokemob. Sudowoodo Evolves from [Bonsly](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Sudowoodo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sudowoodo.md)| [Bonsly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bonsly.md)| 
+| [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowoodo)| [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

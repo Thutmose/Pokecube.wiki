@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Manaphy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manaphy.md)<- | ->[Arceus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arceus.md) |
+| [Manaphy](https://github.com/Thutmose/Pokecube/wiki/Manaphy)<- | ->[Arceus](https://github.com/Thutmose/Pokecube/wiki/Arceus) |
 #Darkrai
  | 
 --- | ---
@@ -38,7 +38,7 @@ Darkrai is a Dark pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darkrai](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darkrai.md)| 
+| [Darkrai](https://github.com/Thutmose/Pokecube/wiki/Darkrai)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

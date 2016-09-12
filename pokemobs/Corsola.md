@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)<- | ->[Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md) |
+| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)<- | ->[Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid) |
 #Corsola
  | 
 --- | ---
@@ -42,7 +42,7 @@ Corsola is a Water/Rock pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Corsola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corsola.md)| 
+| [Corsola](https://github.com/Thutmose/Pokecube/wiki/Corsola)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

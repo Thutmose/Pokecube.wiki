@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)<- | ->[Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md) |
+| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)<- | ->[Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam) |
 #Kadabra
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 064|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kadabra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KadabraS.png]]
 ##Description
-Kadabra is a Psychic pokemob. Kadabra Evolves into [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md) when traded. Kadabra Evolves from [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md).
+Kadabra is a Psychic pokemob. Kadabra Evolves into [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam) when traded. Kadabra Evolves from [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,10 +36,10 @@ Kadabra is a Psychic pokemob. Kadabra Evolves into [Alakazam](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| 
-| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| 
-| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| 
-| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
+| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| 
+| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime)| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)| 
+| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)| 
+| [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)<- | ->[Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md) |
+| [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy)<- | ->[Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra) |
 #Sliggoo
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 705|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sliggoo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SliggooS.png]]
 ##Description
-Sliggoo is a Dragon pokemob. Sliggoo Evolves into [Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md) at Level 50. Sliggoo Evolves from [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md).
+Sliggoo is a Dragon pokemob. Sliggoo Evolves into [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra) at Level 50. Sliggoo Evolves from [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,15 +34,15 @@ Sliggoo is a Dragon pokemob. Sliggoo Evolves into [Goodra](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)| [Horsea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Horsea.md)| 
-| [Seadra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seadra.md)| [Gyarados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gyarados.md)| [Dratini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dratini.md)| [Dragonair](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonair.md)| 
-| [Dragonite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonite.md)| [Kingdra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingdra.md)| [Gulpin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gulpin.md)| [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md)| 
-| [Flygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flygon.md)| [Altaria](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Altaria.md)| [Milotic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Milotic.md)| [Bagon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bagon.md)| 
-| [Shelgon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shelgon.md)| [Salamence](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Salamence.md)| [Gible](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gible.md)| [Gabite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gabite.md)| 
-| [Garchomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Garchomp.md)| [Solosis](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solosis.md)| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)| [Reuniclus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reuniclus.md)| 
-| [Axew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Axew.md)| [Fraxure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fraxure.md)| [Haxorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haxorus.md)| [Deino](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deino.md)| 
-| [Zweilous](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zweilous.md)| [Hydreigon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hydreigon.md)| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| 
-| [Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md)| 
+| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer)| [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk)| [Horsea](https://github.com/Thutmose/Pokecube/wiki/Horsea)| 
+| [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra)| [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados)| [Dratini](https://github.com/Thutmose/Pokecube/wiki/Dratini)| [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair)| 
+| [Dragonite](https://github.com/Thutmose/Pokecube/wiki/Dragonite)| [Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra)| [Gulpin](https://github.com/Thutmose/Pokecube/wiki/Gulpin)| [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot)| 
+| [Flygon](https://github.com/Thutmose/Pokecube/wiki/Flygon)| [Altaria](https://github.com/Thutmose/Pokecube/wiki/Altaria)| [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic)| [Bagon](https://github.com/Thutmose/Pokecube/wiki/Bagon)| 
+| [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon)| [Salamence](https://github.com/Thutmose/Pokecube/wiki/Salamence)| [Gible](https://github.com/Thutmose/Pokecube/wiki/Gible)| [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite)| 
+| [Garchomp](https://github.com/Thutmose/Pokecube/wiki/Garchomp)| [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis)| [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion)| [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus)| 
+| [Axew](https://github.com/Thutmose/Pokecube/wiki/Axew)| [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure)| [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus)| [Deino](https://github.com/Thutmose/Pokecube/wiki/Deino)| 
+| [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous)| [Hydreigon](https://github.com/Thutmose/Pokecube/wiki/Hydreigon)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy)| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| 
+| [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

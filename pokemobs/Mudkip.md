@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Blaziken](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blaziken.md)<- | ->[Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md) |
+| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)<- | ->[Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp) |
 #Mudkip
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 258|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mudkip.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MudkipS.png]]
 ##Description
-Mudkip is a Water pokemob. Mudkip Evolves into [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md) at Level 16.
+Mudkip is a Water pokemob. Mudkip Evolves into [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Mudkip is a Water pokemob. Mudkip Evolves into [Marshtomp](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md)| [Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md)| [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md)| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)| 
-| [Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md)| 
+| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
+| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

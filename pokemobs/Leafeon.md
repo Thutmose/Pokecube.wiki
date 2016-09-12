@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Yanmega](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yanmega.md)<- | ->[Glaceon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glaceon.md) |
+| [Yanmega](https://github.com/Thutmose/Pokecube/wiki/Yanmega)<- | ->[Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon) |
 #Leafeon
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 470|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Leafeon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LeafeonS.png]]
 ##Description
-Leafeon is a Grass pokemob. Leafeon Evolves from [Eevee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eevee.md).
+Leafeon is a Grass pokemob. Leafeon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,10 +41,10 @@ Leafeon is a Grass pokemob. Leafeon Evolves from [Eevee](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Vulpix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vulpix.md)| [Ninetales](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ninetales.md)| [Eevee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eevee.md)| [Vaporeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vaporeon.md)| 
-| [Jolteon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jolteon.md)| [Flareon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flareon.md)| [Espeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Espeon.md)| [Umbreon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Umbreon.md)| 
-| [Leafeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Leafeon.md)| [Glaceon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glaceon.md)| [Zorua](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zorua.md)| [Zoroark](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zoroark.md)| 
-| [Fennekin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fennekin.md)| [Braixen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Braixen.md)| [Delphox](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delphox.md)| [Sylveon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sylveon.md)| 
+| [Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix)| [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales)| [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee)| [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon)| 
+| [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon)| [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon)| [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon)| [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon)| 
+| [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon)| [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon)| [Zorua](https://github.com/Thutmose/Pokecube/wiki/Zorua)| [Zoroark](https://github.com/Thutmose/Pokecube/wiki/Zoroark)| 
+| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

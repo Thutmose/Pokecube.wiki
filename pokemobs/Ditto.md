@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Lapras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lapras.md)<- | ->[Eevee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eevee.md) |
+| [Lapras](https://github.com/Thutmose/Pokecube/wiki/Lapras)<- | ->[Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee) |
 #Ditto
  | 
 --- | ---
@@ -17,7 +17,7 @@ Ditto is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ditto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ditto.md)| 
+| [Ditto](https://github.com/Thutmose/Pokecube/wiki/Ditto)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

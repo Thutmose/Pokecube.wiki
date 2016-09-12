@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Zekrom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zekrom.md)<- | ->[Keldeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Keldeo.md) |
+| [Zekrom](https://github.com/Thutmose/Pokecube/wiki/Zekrom)<- | ->[Keldeo](https://github.com/Thutmose/Pokecube/wiki/Keldeo) |
 #Kyurem
  | 
 --- | ---
@@ -41,7 +41,7 @@ Kyurem is a Dragon/Ice pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kyurem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyurem.md)| 
+| [Kyurem](https://github.com/Thutmose/Pokecube/wiki/Kyurem)| 
 ##Alternate Formes
 ##Kyurem White
 | |

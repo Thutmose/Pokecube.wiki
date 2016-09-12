@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Rotom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rotom.md)<- | ->[Mesprit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mesprit.md) |
+| [Rotom](https://github.com/Thutmose/Pokecube/wiki/Rotom)<- | ->[Mesprit](https://github.com/Thutmose/Pokecube/wiki/Mesprit) |
 #Uxie
  | 
 --- | ---
@@ -36,7 +36,7 @@ Uxie is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Uxie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Uxie.md)| 
+| [Uxie](https://github.com/Thutmose/Pokecube/wiki/Uxie)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

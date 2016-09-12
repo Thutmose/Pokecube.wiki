@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md)<- | ->[Minun](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Minun.md) |
+| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)<- | ->[Minun](https://github.com/Thutmose/Pokecube/wiki/Minun) |
 #Plusle
  | 
 --- | ---
@@ -40,13 +40,13 @@ Plusle is a Electric pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rattata](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rattata.md)| [Raticate](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raticate.md)| [Pikachu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pikachu.md)| [Raichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raichu.md)| 
-| [Sandshrew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandshrew.md)| [Sandslash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandslash.md)| [NidoranF](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/NidoranF.md)| [Nidorina](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidorina.md)| 
-| [Nidoqueen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoqueen.md)| [NidoranM](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/NidoranM.md)| [Nidorino](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidorino.md)| [Nidoking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoking.md)| 
-| [Cyndaquil](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cyndaquil.md)| [Sentret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sentret.md)| [Pichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pichu.md)| [Marill](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marill.md)| 
-| [Azumarill](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Azumarill.md)| [Whismur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whismur.md)| [Loudred](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Loudred.md)| [Exploud](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Exploud.md)| 
-| [Azurill](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Azurill.md)| [Plusle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Plusle.md)| [Minun](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Minun.md)| [Bidoof](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bidoof.md)| 
-| [Bibarel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bibarel.md)| [Pachirisu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pachirisu.md)| [Emolga](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emolga.md)| [Dedenne](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dedenne.md)| 
+| [Rattata](https://github.com/Thutmose/Pokecube/wiki/Rattata)| [Raticate](https://github.com/Thutmose/Pokecube/wiki/Raticate)| [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu)| [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu)| 
+| [Sandshrew](https://github.com/Thutmose/Pokecube/wiki/Sandshrew)| [Sandslash](https://github.com/Thutmose/Pokecube/wiki/Sandslash)| [NidoranF](https://github.com/Thutmose/Pokecube/wiki/NidoranF)| [Nidorina](https://github.com/Thutmose/Pokecube/wiki/Nidorina)| 
+| [Nidoqueen](https://github.com/Thutmose/Pokecube/wiki/Nidoqueen)| [NidoranM](https://github.com/Thutmose/Pokecube/wiki/NidoranM)| [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino)| [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking)| 
+| [Cyndaquil](https://github.com/Thutmose/Pokecube/wiki/Cyndaquil)| [Sentret](https://github.com/Thutmose/Pokecube/wiki/Sentret)| [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu)| [Marill](https://github.com/Thutmose/Pokecube/wiki/Marill)| 
+| [Azumarill](https://github.com/Thutmose/Pokecube/wiki/Azumarill)| [Whismur](https://github.com/Thutmose/Pokecube/wiki/Whismur)| [Loudred](https://github.com/Thutmose/Pokecube/wiki/Loudred)| [Exploud](https://github.com/Thutmose/Pokecube/wiki/Exploud)| 
+| [Azurill](https://github.com/Thutmose/Pokecube/wiki/Azurill)| [Plusle](https://github.com/Thutmose/Pokecube/wiki/Plusle)| [Minun](https://github.com/Thutmose/Pokecube/wiki/Minun)| [Bidoof](https://github.com/Thutmose/Pokecube/wiki/Bidoof)| 
+| [Bibarel](https://github.com/Thutmose/Pokecube/wiki/Bibarel)| [Pachirisu](https://github.com/Thutmose/Pokecube/wiki/Pachirisu)| [Emolga](https://github.com/Thutmose/Pokecube/wiki/Emolga)| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/Dedenne)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

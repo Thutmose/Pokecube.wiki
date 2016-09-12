@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md)<- | ->[Emolga](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emolga.md) |
+| [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling)<- | ->[Emolga](https://github.com/Thutmose/Pokecube/wiki/Emolga) |
 #Sawsbuck
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 586|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sawsbuck.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SawsbuckS.png]]
 ##Description
-Sawsbuck is a Normal/Grass pokemob. Sawsbuck Evolves from [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md).
+Sawsbuck is a Normal/Grass pokemob. Sawsbuck Evolves from [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,10 +42,10 @@ Sawsbuck is a Normal/Grass pokemob. Sawsbuck Evolves from [Deerling](https://raw
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Mareep](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mareep.md)| [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md)| 
-| [Ampharos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ampharos.md)| [Girafarig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Girafarig.md)| [Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md)| [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md)| 
-| [Camerupt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Camerupt.md)| [Hippopotas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippopotas.md)| [Hippowdon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippowdon.md)| [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md)| 
-| [Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md)| 
+| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep)| [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy)| 
+| [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos)| [Girafarig](https://github.com/Thutmose/Pokecube/wiki/Girafarig)| [Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler)| [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel)| 
+| [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt)| [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas)| [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon)| [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling)| 
+| [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

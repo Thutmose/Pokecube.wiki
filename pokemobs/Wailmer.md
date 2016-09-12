@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Sharpedo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sharpedo.md)<- | ->[Wailord](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wailord.md) |
+| [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)<- | ->[Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord) |
 #Wailmer
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 320|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailmer.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailmerS.png]]
 ##Description
-Wailmer is a Water pokemob. Wailmer Evolves into [Wailord](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wailord.md) at Level 40.
+Wailmer is a Water pokemob. Wailmer Evolves into [Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord) at Level 40.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Wailmer is a Water pokemob. Wailmer Evolves into [Wailord](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wailmer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wailmer.md)| [Wailord](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wailord.md)| [Kyogre](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyogre.md)| 
+| [Wailmer](https://github.com/Thutmose/Pokecube/wiki/Wailmer)| [Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord)| [Kyogre](https://github.com/Thutmose/Pokecube/wiki/Kyogre)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

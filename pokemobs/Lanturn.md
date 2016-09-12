@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Chinchou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chinchou.md)<- | ->[Pichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pichu.md) |
+| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)<- | ->[Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu) |
 #Lanturn
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 171|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lanturn.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LanturnS.png]]
 ##Description
-Lanturn is a Water/Electric pokemob. Lanturn Evolves from [Chinchou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chinchou.md).
+Lanturn is a Water/Electric pokemob. Lanturn Evolves from [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,10 +43,10 @@ Lanturn is a Water/Electric pokemob. Lanturn Evolves from [Chinchou](https://raw
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goldeen.md)| [Seaking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seaking.md)| [Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md)| [Chinchou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chinchou.md)| 
-| [Lanturn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lanturn.md)| [Qwilfish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Qwilfish.md)| [Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md)| [Carvanha](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Carvanha.md)| 
-| [Sharpedo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sharpedo.md)| [Barboach](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Barboach.md)| [Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md)| [Feebas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feebas.md)| 
-| [Relicanth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Relicanth.md)| [Alomomola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alomomola.md)| [Stunfisk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stunfisk.md)| 
+| [Goldeen](https://github.com/Thutmose/Pokecube/wiki/Goldeen)| [Seaking](https://github.com/Thutmose/Pokecube/wiki/Seaking)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)| 
+| [Lanturn](https://github.com/Thutmose/Pokecube/wiki/Lanturn)| [Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish)| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)| 
+| [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)| [Barboach](https://github.com/Thutmose/Pokecube/wiki/Barboach)| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| 
+| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

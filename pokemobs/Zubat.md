@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md)<- | ->[Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md) |
+| [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff)<- | ->[Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat) |
 #Zubat
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 041|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zubat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZubatS.png]]
 ##Description
-Zubat is a Poison/Flying pokemob. Zubat Evolves into [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md) at Level 22.
+Zubat is a Poison/Flying pokemob. Zubat Evolves into [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat) at Level 22.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Zubat is a Poison/Flying pokemob. Zubat Evolves into [Golbat](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
-| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
+| [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat)| [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat)| [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat)| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)| 
+| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

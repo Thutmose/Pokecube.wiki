@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)<- | ->[Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md) |
+| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)<- | ->[Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile) |
 #Krokorok
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 552|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png]]
 ##Description
-Krokorok is a Ground/Dark pokemob. Krokorok Evolves into [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md) at Level 40. Krokorok Evolves from [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md).
+Krokorok is a Ground/Dark pokemob. Krokorok Evolves into [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile) at Level 40. Krokorok Evolves from [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +46,8 @@ Krokorok is a Ground/Dark pokemob. Krokorok Evolves into [Krookodile](https://ra
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
-| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
+| [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile)| [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw)| [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr)| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)| 
+| [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok)| [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

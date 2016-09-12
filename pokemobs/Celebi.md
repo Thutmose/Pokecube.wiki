@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Ho-Oh](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ho-Oh.md)<- | ->[Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md) |
+| [Ho-Oh](https://github.com/Thutmose/Pokecube/wiki/Ho-Oh)<- | ->[Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko) |
 #Celebi
  | 
 --- | ---
@@ -35,7 +35,7 @@ Celebi is a Psychic/Grass pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Celebi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Celebi.md)| 
+| [Celebi](https://github.com/Thutmose/Pokecube/wiki/Celebi)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

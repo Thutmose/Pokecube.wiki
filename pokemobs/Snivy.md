@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Victini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Victini.md)<- | ->[Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md) |
+| [Victini](https://github.com/Thutmose/Pokecube/wiki/Victini)<- | ->[Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) |
 #Snivy
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 495|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snivy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnivyS.png]]
 ##Description
-Snivy is a Grass pokemob. Snivy Evolves into [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md) at Level 17.
+Snivy is a Grass pokemob. Snivy Evolves into [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) at Level 17.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Snivy is a Grass pokemob. Snivy Evolves into [Servine](https://raw.githubusercon
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md)| [Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md)| [Dunsparce](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dunsparce.md)| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)| 
-| [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md)| [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md)| 
+| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)| 
+| [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine)| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

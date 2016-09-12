@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Drapion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drapion.md)<- | ->[Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md) |
+| [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion)<- | ->[Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak) |
 #Croagunk
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 453|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croagunk.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroagunkS.png]]
 ##Description
-Croagunk is a Poison/Fighting pokemob. Croagunk Evolves into [Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md) at Level 37.
+Croagunk is a Poison/Fighting pokemob. Croagunk Evolves into [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak) at Level 37.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,9 +45,9 @@ Croagunk is a Poison/Fighting pokemob. Croagunk Evolves into [Toxicroak](https:/
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bulbasaur.md)| [Ivysaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ivysaur.md)| [Venusaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venusaur.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
-| [Croagunk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croagunk.md)| [Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md)| [Froakie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froakie.md)| [Frogadier](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Frogadier.md)| 
-| [Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md)| 
+| [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur)| [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur)| [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur)| [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed)| 
+| [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk)| [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier)| 
+| [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

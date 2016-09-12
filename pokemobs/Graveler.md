@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Geodude](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Geodude.md)<- | ->[Golem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golem.md) |
+| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)<- | ->[Golem](https://github.com/Thutmose/Pokecube/wiki/Golem) |
 #Graveler
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 075|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GravelerS.png]]
 ##Description
-Graveler is a Rock/Ground pokemob. Graveler Evolves into [Golem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golem.md) when traded. Graveler Evolves from [Geodude](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Geodude.md).
+Graveler is a Rock/Ground pokemob. Graveler Evolves into [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem) when traded. Graveler Evolves from [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,7 +45,7 @@ Graveler is a Rock/Ground pokemob. Graveler Evolves into [Golem](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Geodude.md)| [Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md)| [Golem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golem.md)| [Shuckle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuckle.md)| 
+| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)| [Shuckle](https://github.com/Thutmose/Pokecube/wiki/Shuckle)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

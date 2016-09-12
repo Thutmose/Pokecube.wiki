@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Mesprit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mesprit.md)<- | ->[Dialga](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dialga.md) |
+| [Mesprit](https://github.com/Thutmose/Pokecube/wiki/Mesprit)<- | ->[Dialga](https://github.com/Thutmose/Pokecube/wiki/Dialga) |
 #Azelf
  | 
 --- | ---
@@ -38,7 +38,7 @@ Azelf is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Azelf](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Azelf.md)| 
+| [Azelf](https://github.com/Thutmose/Pokecube/wiki/Azelf)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

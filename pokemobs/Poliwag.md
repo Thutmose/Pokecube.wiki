@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md)<- | ->[Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md) |
+| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)<- | ->[Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl) |
 #Poliwag
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 060|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwag.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwagS.png]]
 ##Description
-Poliwag is a Water pokemob. Poliwag Evolves into [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md) at Level 25.
+Poliwag is a Water pokemob. Poliwag Evolves into [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,8 +38,8 @@ Poliwag is a Water pokemob. Poliwag Evolves into [Poliwhirl](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
-| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
+| [Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag)| [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl)| [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath)| [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed)| 
+| [Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole)| [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad)| [Seismitoad](https://github.com/Thutmose/Pokecube/wiki/Seismitoad)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

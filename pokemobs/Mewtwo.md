@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Dragonite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonite.md)<- | ->[Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md) |
+| [Dragonite](https://github.com/Thutmose/Pokecube/wiki/Dragonite)<- | ->[Mew](https://github.com/Thutmose/Pokecube/wiki/Mew) |
 #Mewtwo
  | 
 --- | ---
@@ -41,7 +41,7 @@ Mewtwo is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mewtwo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mewtwo.md)| 
+| [Mewtwo](https://github.com/Thutmose/Pokecube/wiki/Mewtwo)| 
 ##Alternate Formes
 ##Mewtwo Mega-Y
 | |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Drifblim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifblim.md)<- | ->[Honchkrow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Honchkrow.md) |
+| [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim)<- | ->[Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow) |
 #Mismagius
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 429|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mismagius.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MismagiusS.png]]
 ##Description
-Mismagius is a Ghost pokemob. Mismagius Evolves from [Misdreavus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Misdreavus.md).
+Mismagius is a Ghost pokemob. Mismagius Evolves from [Misdreavus](https://github.com/Thutmose/Pokecube/wiki/Misdreavus).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,9 +36,9 @@ Mismagius is a Ghost pokemob. Mismagius Evolves from [Misdreavus](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)| [Misdreavus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Misdreavus.md)| 
-| [Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md)| [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| [Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md)| 
-| [Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md)| 
+| [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly)| [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)| [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar)| [Misdreavus](https://github.com/Thutmose/Pokecube/wiki/Misdreavus)| 
+| [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull)| [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops)| [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius)| [Spiritomb](https://github.com/Thutmose/Pokecube/wiki/Spiritomb)| 
+| [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

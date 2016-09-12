@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)<- | ->[Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md) |
+| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)<- | ->[Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine) |
 #Growlithe
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 058|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Growlithe.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrowlitheS.png]]
 ##Description
-Growlithe is a Fire pokemob. Growlithe Evolves into [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md) when given Fire Stone.
+Growlithe is a Fire pokemob. Growlithe Evolves into [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine) when given Fire Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Growlithe is a Fire pokemob. Growlithe Evolves into [Arcanine](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md)| [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md)| [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md)| [Houndoom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndoom.md)| 
-| [Poochyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poochyena.md)| [Mightyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mightyena.md)| [Electrike](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electrike.md)| [Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md)| 
+| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
+| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

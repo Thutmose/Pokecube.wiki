@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Onix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Onix.md)<- | ->[Hypno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hypno.md) |
+| [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix)<- | ->[Hypno](https://github.com/Thutmose/Pokecube/wiki/Hypno) |
 #Drowzee
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 096|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drowzee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrowzeeS.png]]
 ##Description
-Drowzee is a Psychic pokemob. Drowzee Evolves into [Hypno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hypno.md) at Level 26.
+Drowzee is a Psychic pokemob. Drowzee Evolves into [Hypno](https://github.com/Thutmose/Pokecube/wiki/Hypno) at Level 26.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Drowzee is a Psychic pokemob. Drowzee Evolves into [Hypno](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Drowzee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drowzee.md)| [Hypno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hypno.md)| 
+| [Drowzee](https://github.com/Thutmose/Pokecube/wiki/Drowzee)| [Hypno](https://github.com/Thutmose/Pokecube/wiki/Hypno)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

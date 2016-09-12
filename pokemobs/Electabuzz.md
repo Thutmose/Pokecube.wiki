@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)<- | ->[Magmar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magmar.md) |
+| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)<- | ->[Magmar](https://github.com/Thutmose/Pokecube/wiki/Magmar) |
 #Electabuzz
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 125|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electabuzz.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectabuzzS.png]]
 ##Description
-Electabuzz is a Electric pokemob. Electabuzz Evolves into [Electivire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electivire.md) when given Electirizer. Electabuzz Evolves from [Elekid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Elekid.md).
+Electabuzz is a Electric pokemob. Electabuzz Evolves into [Electivire](https://github.com/Thutmose/Pokecube/wiki/Electivire) when given Electirizer. Electabuzz Evolves from [Elekid](https://github.com/Thutmose/Pokecube/wiki/Elekid).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Electabuzz is a Electric pokemob. Electabuzz Evolves into [Electivire](https://r
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Electabuzz](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electabuzz.md)| [Zapdos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zapdos.md)| [Elekid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Elekid.md)| [Electivire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electivire.md)| 
+| [Electabuzz](https://github.com/Thutmose/Pokecube/wiki/Electabuzz)| [Zapdos](https://github.com/Thutmose/Pokecube/wiki/Zapdos)| [Elekid](https://github.com/Thutmose/Pokecube/wiki/Elekid)| [Electivire](https://github.com/Thutmose/Pokecube/wiki/Electivire)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

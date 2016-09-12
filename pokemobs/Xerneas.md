@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)<- | ->[Yveltal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yveltal.md) |
+| [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern)<- | ->[Yveltal](https://github.com/Thutmose/Pokecube/wiki/Yveltal) |
 #Xerneas
  | 
 --- | ---
@@ -38,7 +38,7 @@ Xerneas is a Fairy pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Xerneas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Xerneas.md)| 
+| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/Xerneas)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

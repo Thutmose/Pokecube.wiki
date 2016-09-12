@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)<- | ->[Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md) |
+| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)<- | ->[Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad) |
 #Tympole
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 535|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tympole.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TympoleS.png]]
 ##Description
-Tympole is a Water pokemob. Tympole Evolves into [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md) at Level 25.
+Tympole is a Water pokemob. Tympole Evolves into [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +37,8 @@ Tympole is a Water pokemob. Tympole Evolves into [Palpitoad](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| 
-| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
+| [Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag)| [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl)| [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath)| [Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole)| 
+| [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad)| [Seismitoad](https://github.com/Thutmose/Pokecube/wiki/Seismitoad)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

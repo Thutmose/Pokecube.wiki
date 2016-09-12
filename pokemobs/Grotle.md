@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)<- | ->[Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md) |
+| [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig)<- | ->[Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra) |
 #Grotle
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 388|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grotle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrotleS.png]]
 ##Description
-Grotle is a Grass pokemob. Grotle Evolves into [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md) at Level 32. Grotle Evolves from [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md).
+Grotle is a Grass pokemob. Grotle Evolves into [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra) at Level 32. Grotle Evolves from [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Grotle is a Grass pokemob. Grotle Evolves into [Torterra](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)| [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md)| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)| 
-| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)| [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md)| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)| 
+| [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle)| [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle)| [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise)| [Torkoal](https://github.com/Thutmose/Pokecube/wiki/Torkoal)| 
+| [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig)| [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)| [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

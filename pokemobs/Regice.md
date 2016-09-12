@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Regirock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regirock.md)<- | ->[Registeel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Registeel.md) |
+| [Regirock](https://github.com/Thutmose/Pokecube/wiki/Regirock)<- | ->[Registeel](https://github.com/Thutmose/Pokecube/wiki/Registeel) |
 #Regice
  | 
 --- | ---
@@ -42,7 +42,7 @@ Regice is a Ice pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regice](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regice.md)| 
+| [Regice](https://github.com/Thutmose/Pokecube/wiki/Regice)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

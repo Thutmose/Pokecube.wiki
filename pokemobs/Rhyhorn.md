@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Weezing](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weezing.md)<- | ->[Rhydon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhydon.md) |
+| [Weezing](https://github.com/Thutmose/Pokecube/wiki/Weezing)<- | ->[Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon) |
 #Rhyhorn
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 111|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png]]
 ##Description
-Rhyhorn is a Ground/Rock pokemob. Rhyhorn Evolves into [Rhydon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhydon.md) at Level 42.
+Rhyhorn is a Ground/Rock pokemob. Rhyhorn Evolves into [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon) at Level 42.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,7 +46,7 @@ Rhyhorn is a Ground/Rock pokemob. Rhyhorn Evolves into [Rhydon](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md)| [Rhydon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhydon.md)| [Rhyperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyperior.md)| 
+| [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn)| [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon)| [Rhyperior](https://github.com/Thutmose/Pokecube/wiki/Rhyperior)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

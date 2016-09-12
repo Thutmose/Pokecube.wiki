@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)<- | ->[Sableye](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sableye.md) |
+| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)<- | ->[Sableye](https://github.com/Thutmose/Pokecube/wiki/Sableye) |
 #Delcatty
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 301|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delcatty.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelcattyS.png]]
 ##Description
-Delcatty is a Normal pokemob. Delcatty Evolves from [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md).
+Delcatty is a Normal pokemob. Delcatty Evolves from [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,8 +34,8 @@ Delcatty is a Normal pokemob. Delcatty Evolves from [Skitty](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
-| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
+| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
+| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

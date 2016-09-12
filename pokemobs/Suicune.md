@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Entei](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Entei.md)<- | ->[Larvitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvitar.md) |
+| [Entei](https://github.com/Thutmose/Pokecube/wiki/Entei)<- | ->[Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar) |
 #Suicune
  | 
 --- | ---
@@ -40,7 +40,7 @@ Suicune is a Water pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Suicune](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Suicune.md)| 
+| [Suicune](https://github.com/Thutmose/Pokecube/wiki/Suicune)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

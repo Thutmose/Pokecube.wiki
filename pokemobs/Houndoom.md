@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md)<- | ->[Kingdra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingdra.md) |
+| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)<- | ->[Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra) |
 #Houndoom
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 229|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundoomS.png]]
 ##Description
-Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md).
+Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +46,8 @@ Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md)| [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md)| [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md)| [Houndoom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndoom.md)| 
-| [Poochyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poochyena.md)| [Mightyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mightyena.md)| [Electrike](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electrike.md)| [Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md)| 
+| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
+| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

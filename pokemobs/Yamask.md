@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Sigilyph](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sigilyph.md)<- | ->[Cofagrigus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cofagrigus.md) |
+| [Sigilyph](https://github.com/Thutmose/Pokecube/wiki/Sigilyph)<- | ->[Cofagrigus](https://github.com/Thutmose/Pokecube/wiki/Cofagrigus) |
 #Yamask
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 562|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yamask.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YamaskS.png]]
 ##Description
-Yamask is a Ghost pokemob. Yamask Evolves into [Cofagrigus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cofagrigus.md) at Level 34.
+Yamask is a Ghost pokemob. Yamask Evolves into [Cofagrigus](https://github.com/Thutmose/Pokecube/wiki/Cofagrigus) at Level 34.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,7 +35,7 @@ Yamask is a Ghost pokemob. Yamask Evolves into [Cofagrigus](https://raw.githubus
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Yamask](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yamask.md)| [Cofagrigus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cofagrigus.md)| 
+| [Yamask](https://github.com/Thutmose/Pokecube/wiki/Yamask)| [Cofagrigus](https://github.com/Thutmose/Pokecube/wiki/Cofagrigus)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

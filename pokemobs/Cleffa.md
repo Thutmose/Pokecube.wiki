@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pichu.md)<- | ->[Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md) |
+| [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu)<- | ->[Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff) |
 #Cleffa
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 173|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cleffa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CleffaS.png]]
 ##Description
-Cleffa is a Fairy pokemob. Cleffa Evolves into [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md) when Happy.
+Cleffa is a Fairy pokemob. Cleffa Evolves into [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy) when Happy.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,7 +34,7 @@ Cleffa is a Fairy pokemob. Cleffa Evolves into [Clefairy](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)| [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md)| [Staryu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Staryu.md)| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)| 
-| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)| [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md)| 
+| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Staryu](https://github.com/Thutmose/Pokecube/wiki/Staryu)| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| 
+| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

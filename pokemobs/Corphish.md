@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md)<- | ->[Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md) |
+| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)<- | ->[Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt) |
 #Corphish
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 341|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Corphish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CorphishS.png]]
 ##Description
-Corphish is a Water pokemob. Corphish Evolves into [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md) at Level 30.
+Corphish is a Water pokemob. Corphish Evolves into [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Corphish is a Water pokemob. Corphish Evolves into [Crawdaunt](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| 
-| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
+| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)| [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler)| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)| 
+| [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

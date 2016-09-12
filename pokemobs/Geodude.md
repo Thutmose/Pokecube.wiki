@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Tentacruel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tentacruel.md)<- | ->[Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md) |
+| [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel)<- | ->[Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler) |
 #Geodude
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 074|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png]]
 ##Description
-Geodude is a Rock/Ground pokemob. Geodude Evolves into [Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md) at Level 25.
+Geodude is a Rock/Ground pokemob. Geodude Evolves into [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Geodude is a Rock/Ground pokemob. Geodude Evolves into [Graveler](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Geodude.md)| [Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md)| [Golem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golem.md)| [Shuckle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuckle.md)| 
+| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)| [Shuckle](https://github.com/Thutmose/Pokecube/wiki/Shuckle)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Magnemite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnemite.md)<- | ->[Farfetch'd](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Farfetch'd.md) |
+| [Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite)<- | ->[Farfetch'd](https://github.com/Thutmose/Pokecube/wiki/Farfetch'd) |
 #Magneton
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 082|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magneton.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnetonS.png]]
 ##Description
-Magneton is a Electric/Steel pokemob. Magneton Evolves into [Magnezone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnezone.md). Magneton Evolves from [Magnemite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnemite.md).
+Magneton is a Electric/Steel pokemob. Magneton Evolves into [Magnezone](https://github.com/Thutmose/Pokecube/wiki/Magnezone). Magneton Evolves from [Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,7 +45,7 @@ Magneton is a Electric/Steel pokemob. Magneton Evolves into [Magnezone](https://
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magnemite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnemite.md)| [Magneton](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magneton.md)| [Magnezone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnezone.md)| 
+| [Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite)| [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton)| [Magnezone](https://github.com/Thutmose/Pokecube/wiki/Magnezone)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

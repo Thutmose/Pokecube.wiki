@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)<- | ->[Mawile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mawile.md) |
+| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)<- | ->[Mawile](https://github.com/Thutmose/Pokecube/wiki/Mawile) |
 #Sableye
  | 
 --- | ---
@@ -45,7 +45,7 @@ Sableye is a Dark/Ghost pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Murkrow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Murkrow.md)| [Sableye](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sableye.md)| 
+| [Murkrow](https://github.com/Thutmose/Pokecube/wiki/Murkrow)| [Sableye](https://github.com/Thutmose/Pokecube/wiki/Sableye)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

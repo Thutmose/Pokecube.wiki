@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Slowking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowking.md)<- | ->[Unown](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Unown.md) |
+| [Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking)<- | ->[Unown](https://github.com/Thutmose/Pokecube/wiki/Unown) |
 #Misdreavus
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 200|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Misdreavus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MisdreavusS.png]]
 ##Description
-Misdreavus is a Ghost pokemob. Misdreavus Evolves into [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md) when given Dusk Stone.
+Misdreavus is a Ghost pokemob. Misdreavus Evolves into [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius) when given Dusk Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Misdreavus is a Ghost pokemob. Misdreavus Evolves into [Mismagius](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Misdreavus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Misdreavus.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| 
+| [Misdreavus](https://github.com/Thutmose/Pokecube/wiki/Misdreavus)| [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

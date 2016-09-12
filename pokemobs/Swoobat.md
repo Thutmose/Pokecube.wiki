@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)<- | ->[Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md) |
+| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)<- | ->[Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole) |
 #Swoobat
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 528|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swoobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwoobatS.png]]
 ##Description
-Swoobat is a Psychic/Flying pokemob. Swoobat Evolves from [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md).
+Swoobat is a Psychic/Flying pokemob. Swoobat Evolves from [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Swoobat is a Psychic/Flying pokemob. Swoobat Evolves from [Woobat](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
-| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
+| [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat)| [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat)| [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat)| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)| 
+| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

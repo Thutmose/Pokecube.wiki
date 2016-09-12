@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)<- | ->[Voltorb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Voltorb.md) |
+| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)<- | ->[Voltorb](https://github.com/Thutmose/Pokecube/wiki/Voltorb) |
 #Kingler
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 099|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kingler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KinglerS.png]]
 ##Description
-Kingler is a Water pokemob. Kingler Evolves from [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md).
+Kingler is a Water pokemob. Kingler Evolves from [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +44,8 @@ Kingler is a Water pokemob. Kingler Evolves from [Krabby](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| 
-| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
+| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)| [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler)| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)| 
+| [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

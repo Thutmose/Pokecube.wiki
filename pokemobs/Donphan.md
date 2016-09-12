@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Phanpy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phanpy.md)<- | ->[Porygon2](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon2.md) |
+| [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy)<- | ->[Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2) |
 #Donphan
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 232|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Donphan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DonphanS.png]]
 ##Description
-Donphan is a Ground pokemob. Donphan Evolves from [Phanpy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phanpy.md).
+Donphan is a Ground pokemob. Donphan Evolves from [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Donphan is a Ground pokemob. Donphan Evolves from [Phanpy](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Phanpy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phanpy.md)| [Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md)| [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md)| 
+| [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy)| [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan)| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

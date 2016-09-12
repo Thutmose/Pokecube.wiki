@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Gligar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gligar.md)<- | ->[Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md) |
+| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)<- | ->[Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull) |
 #Steelix
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 208|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SteelixS.png]]
 ##Description
-Steelix is a Steel/Ground pokemob. Steelix Evolves from [Onix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Onix.md).
+Steelix is a Steel/Ground pokemob. Steelix Evolves from [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,7 +52,7 @@ Steelix is a Steel/Ground pokemob. Steelix Evolves from [Onix](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Onix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Onix.md)| [Steelix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Steelix.md)| 
+| [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix)| [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

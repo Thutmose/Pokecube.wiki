@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Volcarona](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Volcarona.md)<- | ->[Zekrom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zekrom.md) |
+| [Volcarona](https://github.com/Thutmose/Pokecube/wiki/Volcarona)<- | ->[Zekrom](https://github.com/Thutmose/Pokecube/wiki/Zekrom) |
 #Reshiram
  | 
 --- | ---
@@ -42,6 +42,6 @@ Reshiram is a Dragon/Fire pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Reshiram](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reshiram.md)| 
+| [Reshiram](https://github.com/Thutmose/Pokecube/wiki/Reshiram)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

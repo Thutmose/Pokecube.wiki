@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Blissey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blissey.md)<- | ->[Entei](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Entei.md) |
+| [Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey)<- | ->[Entei](https://github.com/Thutmose/Pokecube/wiki/Entei) |
 #Raikou
  | 
 --- | ---
@@ -41,7 +41,7 @@ Raikou is a Electric pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Raikou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raikou.md)| 
+| [Raikou](https://github.com/Thutmose/Pokecube/wiki/Raikou)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

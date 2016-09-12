@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Teddiursa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Teddiursa.md)<- | ->[Slugma](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slugma.md) |
+| [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa)<- | ->[Slugma](https://github.com/Thutmose/Pokecube/wiki/Slugma) |
 #Ursaring
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 217|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ursaring.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UrsaringS.png]]
 ##Description
-Ursaring is a Normal pokemob. Ursaring Evolves from [Teddiursa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Teddiursa.md).
+Ursaring is a Normal pokemob. Ursaring Evolves from [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,7 +48,7 @@ Ursaring is a Normal pokemob. Ursaring Evolves from [Teddiursa](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Teddiursa.md)| [Ursaring](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ursaring.md)| [Cubchoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubchoo.md)| [Beartic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beartic.md)| 
+| [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa)| [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring)| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)| [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

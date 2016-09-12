@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Flareon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flareon.md)<- | ->[Omanyte](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Omanyte.md) |
+| [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon)<- | ->[Omanyte](https://github.com/Thutmose/Pokecube/wiki/Omanyte) |
 #Porygon
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 137|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PorygonS.png]]
 ##Description
-Porygon is a Normal pokemob. Porygon Evolves into [Porygon2](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon2.md) when given Up grade.
+Porygon is a Normal pokemob. Porygon Evolves into [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2) when given Up grade.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,7 +35,7 @@ Porygon is a Normal pokemob. Porygon Evolves into [Porygon2](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Porygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon.md)| [Porygon2](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon2.md)| [Porygon-Z](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon-Z.md)| 
+| [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon)| [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2)| [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

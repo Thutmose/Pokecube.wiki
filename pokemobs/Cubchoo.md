@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Haxorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haxorus.md)<- | ->[Beartic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beartic.md) |
+| [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus)<- | ->[Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic) |
 #Cubchoo
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 613|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubchoo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CubchooS.png]]
 ##Description
-Cubchoo is a Ice pokemob. Cubchoo Evolves into [Beartic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beartic.md) at Level 37.
+Cubchoo is a Ice pokemob. Cubchoo Evolves into [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic) at Level 37.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,7 +40,7 @@ Cubchoo is a Ice pokemob. Cubchoo Evolves into [Beartic](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Teddiursa.md)| [Ursaring](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ursaring.md)| [Cubchoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubchoo.md)| [Beartic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beartic.md)| 
+| [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa)| [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring)| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)| [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

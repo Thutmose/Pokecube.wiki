@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md)<- | ->[Phantump](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phantump.md) |
+| [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra)<- | ->[Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump) |
 #Klefki
  | 
 --- | ---
@@ -34,7 +34,7 @@ Klefki is a Steel/Fairy pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klefki](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klefki.md)| 
+| [Klefki](https://github.com/Thutmose/Pokecube/wiki/Klefki)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

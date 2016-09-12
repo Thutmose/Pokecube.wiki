@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)<- | ->[Vanillite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillite.md) |
+| [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion)<- | ->[Vanillite](https://github.com/Thutmose/Pokecube/wiki/Vanillite) |
 #Reuniclus
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 579|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Reuniclus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ReuniclusS.png]]
 ##Description
-Reuniclus is a Psychic pokemob. Reuniclus Evolves from [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md).
+Reuniclus is a Psychic pokemob. Reuniclus Evolves from [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,9 +38,9 @@ Reuniclus is a Psychic pokemob. Reuniclus Evolves from [Duosion](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)| [Gulpin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gulpin.md)| [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md)| 
-| [Solosis](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solosis.md)| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)| [Reuniclus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reuniclus.md)| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)| 
-| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| 
+| [Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer)| [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk)| [Gulpin](https://github.com/Thutmose/Pokecube/wiki/Gulpin)| [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot)| 
+| [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis)| [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion)| [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy)| 
+| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

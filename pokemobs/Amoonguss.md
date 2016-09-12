@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)<- | ->[Alomomola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alomomola.md) |
+| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)<- | ->[Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola) |
 #Amoonguss
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 591|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amoonguss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmoongussS.png]]
 ##Description
-Amoonguss is a Grass/Poison pokemob. Amoonguss Evolves from [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md).
+Amoonguss is a Grass/Poison pokemob. Amoonguss Evolves from [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Amoonguss is a Grass/Poison pokemob. Amoonguss Evolves from [Foongus](https://ra
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| 
-| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| 
+| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| 
+| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)| [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

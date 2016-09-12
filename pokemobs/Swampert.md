@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)<- | ->[Poochyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poochyena.md) |
+| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)<- | ->[Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena) |
 #Swampert
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 260|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwampertS.png]]
 ##Description
-Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md).
+Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +46,8 @@ Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](https://ra
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md)| [Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md)| [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md)| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)| 
-| [Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md)| 
+| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
+| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

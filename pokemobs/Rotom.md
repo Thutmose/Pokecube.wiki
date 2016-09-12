@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md)<- | ->[Uxie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Uxie.md) |
+| [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass)<- | ->[Uxie](https://github.com/Thutmose/Pokecube/wiki/Uxie) |
 #Rotom
  | 
 --- | ---
@@ -39,7 +39,7 @@ Rotom is a Electric/Ghost pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rotom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rotom.md)| 
+| [Rotom](https://github.com/Thutmose/Pokecube/wiki/Rotom)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

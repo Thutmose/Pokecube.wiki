@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md)<- | ->[Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md) |
+| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)<- | ->[Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert) |
 #Marshtomp
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 259|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marshtomp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarshtompS.png]]
 ##Description
-Marshtomp is a Water/Ground pokemob. Marshtomp Evolves into [Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md) at Level 36. Marshtomp Evolves from [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md).
+Marshtomp is a Water/Ground pokemob. Marshtomp Evolves into [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert) at Level 36. Marshtomp Evolves from [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Marshtomp is a Water/Ground pokemob. Marshtomp Evolves into [Swampert](https://r
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md)| [Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md)| [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md)| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)| 
-| [Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md)| 
+| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
+| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

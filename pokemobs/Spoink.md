@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)<- | ->[Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md) |
+| [Torkoal](https://github.com/Thutmose/Pokecube/wiki/Torkoal)<- | ->[Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig) |
 #Spoink
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 325|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spoink.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpoinkS.png]]
 ##Description
-Spoink is a Psychic pokemob. Spoink Evolves into [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md) at Level 32.
+Spoink is a Psychic pokemob. Spoink Evolves into [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig) at Level 32.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,9 +38,9 @@ Spoink is a Psychic pokemob. Spoink Evolves into [Grumpig](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| 
-| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| 
-| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
+| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| 
+| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| 
+| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

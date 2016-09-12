@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Cherrim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cherrim.md)<- | ->[Drifloon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifloon.md) |
+| [Cherrim](https://github.com/Thutmose/Pokecube/wiki/Cherrim)<- | ->[Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon) |
 #Ambipom
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 424|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ambipom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmbipomS.png]]
 ##Description
-Ambipom is a Normal pokemob. Ambipom Evolves from [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md).
+Ambipom is a Normal pokemob. Ambipom Evolves from [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +45,8 @@ Ambipom is a Normal pokemob. Ambipom Evolves from [Aipom](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md)| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)| 
-| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)| [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md)| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)| 
+| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom)| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)| 
+| [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno)| [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape)| [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

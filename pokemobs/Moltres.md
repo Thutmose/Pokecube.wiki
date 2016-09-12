@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Zapdos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zapdos.md)<- | ->[Dratini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dratini.md) |
+| [Zapdos](https://github.com/Thutmose/Pokecube/wiki/Zapdos)<- | ->[Dratini](https://github.com/Thutmose/Pokecube/wiki/Dratini) |
 #Moltres
  | 
 --- | ---
@@ -43,7 +43,7 @@ Moltres is a Fire/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Moltres](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Moltres.md)| 
+| [Moltres](https://github.com/Thutmose/Pokecube/wiki/Moltres)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

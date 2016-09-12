@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Golem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golem.md)<- | ->[Rapidash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rapidash.md) |
+| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)<- | ->[Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidash) |
 #Ponyta
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 077|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ponyta.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PonytaS.png]]
 ##Description
-Ponyta is a Fire pokemob. Ponyta Evolves into [Rapidash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rapidash.md) at Level 40.
+Ponyta is a Fire pokemob. Ponyta Evolves into [Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidash) at Level 40.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,7 +40,7 @@ Ponyta is a Fire pokemob. Ponyta Evolves into [Rapidash](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ponyta](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ponyta.md)| [Rapidash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rapidash.md)| 
+| [Ponyta](https://github.com/Thutmose/Pokecube/wiki/Ponyta)| [Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidash)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

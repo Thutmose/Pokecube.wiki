@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Riolu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Riolu.md)<- | ->[Hippopotas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippopotas.md) |
+| [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu)<- | ->[Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas) |
 #Lucario
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 448|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LucarioS.png]]
 ##Description
-Lucario is a Fighting/Steel pokemob. Lucario Evolves from [Riolu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Riolu.md).
+Lucario is a Fighting/Steel pokemob. Lucario Evolves from [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,7 +50,7 @@ Lucario is a Fighting/Steel pokemob. Lucario Evolves from [Riolu](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Riolu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Riolu.md)| [Lucario](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lucario.md)| 
+| [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu)| [Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

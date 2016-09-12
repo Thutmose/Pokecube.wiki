@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)<- | ->[Baltoy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Baltoy.md) |
+| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)<- | ->[Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy) |
 #Crawdaunt
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 342|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png]]
 ##Description
-Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md).
+Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,8 +48,8 @@ Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [Corphish](https://raw
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| 
-| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
+| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)| [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler)| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)| 
+| [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Miltank](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Miltank.md)<- | ->[Raikou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raikou.md) |
+| [Miltank](https://github.com/Thutmose/Pokecube/wiki/Miltank)<- | ->[Raikou](https://github.com/Thutmose/Pokecube/wiki/Raikou) |
 #Blissey
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 242|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blissey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlisseyS.png]]
 ##Description
-Blissey is a Normal pokemob. Blissey Evolves from [Chansey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chansey.md).
+Blissey is a Normal pokemob. Blissey Evolves from [Chansey](https://github.com/Thutmose/Pokecube/wiki/Chansey).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,6 +45,6 @@ Blissey is a Normal pokemob. Blissey Evolves from [Chansey](https://raw.githubus
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chansey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chansey.md)| [Togetic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togetic.md)| [Blissey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blissey.md)| [Happiny](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Happiny.md)| 
+| [Chansey](https://github.com/Thutmose/Pokecube/wiki/Chansey)| [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic)| [Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey)| [Happiny](https://github.com/Thutmose/Pokecube/wiki/Happiny)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

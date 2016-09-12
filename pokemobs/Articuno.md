@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Snorlax](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorlax.md)<- | ->[Zapdos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zapdos.md) |
+| [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorlax)<- | ->[Zapdos](https://github.com/Thutmose/Pokecube/wiki/Zapdos) |
 #Articuno
  | 
 --- | ---
@@ -38,7 +38,7 @@ Articuno is a Ice/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Articuno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Articuno.md)| 
+| [Articuno](https://github.com/Thutmose/Pokecube/wiki/Articuno)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

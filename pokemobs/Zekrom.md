@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Reshiram](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reshiram.md)<- | ->[Kyurem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyurem.md) |
+| [Reshiram](https://github.com/Thutmose/Pokecube/wiki/Reshiram)<- | ->[Kyurem](https://github.com/Thutmose/Pokecube/wiki/Kyurem) |
 #Zekrom
  | 
 --- | ---
@@ -42,6 +42,6 @@ Zekrom is a Dragon/Electric pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zekrom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zekrom.md)| 
+| [Zekrom](https://github.com/Thutmose/Pokecube/wiki/Zekrom)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

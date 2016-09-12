@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Frogadier](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Frogadier.md)<- | ->[Bunnelby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bunnelby.md) |
+| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier)<- | ->[Bunnelby](https://github.com/Thutmose/Pokecube/wiki/Bunnelby) |
 #Greninja
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 658|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GreninjaS.png]]
 ##Description
-Greninja is a Water/Dark pokemob. Greninja Evolves from [Frogadier](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Frogadier.md).
+Greninja is a Water/Dark pokemob. Greninja Evolves from [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,9 +46,9 @@ Greninja is a Water/Dark pokemob. Greninja Evolves from [Frogadier](https://raw.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bulbasaur.md)| [Ivysaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ivysaur.md)| [Venusaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venusaur.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
-| [Croagunk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croagunk.md)| [Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md)| [Froakie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froakie.md)| [Frogadier](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Frogadier.md)| 
-| [Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md)| 
+| [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur)| [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur)| [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur)| [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed)| 
+| [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk)| [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier)| 
+| [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

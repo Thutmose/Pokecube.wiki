@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Misdreavus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Misdreavus.md)<- | ->[Wobbuffet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wobbuffet.md) |
+| [Misdreavus](https://github.com/Thutmose/Pokecube/wiki/Misdreavus)<- | ->[Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuffet) |
 #Unown
  | 
 --- | ---
@@ -17,7 +17,7 @@ Unown is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Unown](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Unown.md)| 
+| [Unown](https://github.com/Thutmose/Pokecube/wiki/Unown)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

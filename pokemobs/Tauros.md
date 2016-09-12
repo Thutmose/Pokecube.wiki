@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pinsir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pinsir.md)<- | ->[Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md) |
+| [Pinsir](https://github.com/Thutmose/Pokecube/wiki/Pinsir)<- | ->[Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp) |
 #Tauros
  | 
 --- | ---
@@ -41,7 +41,7 @@ Tauros is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tauros](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tauros.md)| 
+| [Tauros](https://github.com/Thutmose/Pokecube/wiki/Tauros)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Sudowoodo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sudowoodo.md)<- | ->[Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md) |
+| [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowoodo)<- | ->[Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip) |
 #Politoed
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 186|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Politoed.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PolitoedS.png]]
 ##Description
-Politoed is a Water pokemob. Politoed Evolves from [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md).
+Politoed is a Water pokemob. Politoed Evolves from [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,9 +36,9 @@ Politoed is a Water pokemob. Politoed Evolves from [Poliwhirl](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bulbasaur.md)| [Ivysaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ivysaur.md)| [Venusaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venusaur.md)| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| 
-| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| [Croagunk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croagunk.md)| 
-| [Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md)| [Froakie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froakie.md)| [Frogadier](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Frogadier.md)| [Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md)| 
+| [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur)| [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur)| [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur)| [Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag)| 
+| [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl)| [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath)| [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed)| [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk)| 
+| [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier)| [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

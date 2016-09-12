@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Togepi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togepi.md)<- | ->[Natu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Natu.md) |
+| [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi)<- | ->[Natu](https://github.com/Thutmose/Pokecube/wiki/Natu) |
 #Togetic
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 176|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togetic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogeticS.png]]
 ##Description
-Togetic is a Fairy/Flying pokemob. Togetic Evolves into [Togekiss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togekiss.md) when given Shiny Stone. Togetic Evolves from [Togepi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togepi.md).
+Togetic is a Fairy/Flying pokemob. Togetic Evolves into [Togekiss](https://github.com/Thutmose/Pokecube/wiki/Togekiss) when given Shiny Stone. Togetic Evolves from [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Togetic is a Fairy/Flying pokemob. Togetic Evolves into [Togekiss](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Togepi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togepi.md)| [Togetic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togetic.md)| [Blissey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blissey.md)| [Togekiss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togekiss.md)| 
+| [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi)| [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic)| [Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey)| [Togekiss](https://github.com/Thutmose/Pokecube/wiki/Togekiss)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

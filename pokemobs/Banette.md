@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md)<- | ->[Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md) |
+| [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet)<- | ->[Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull) |
 #Banette
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 354|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BanetteS.png]]
 ##Description
-Banette is a Ghost pokemob. Banette Evolves from [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md).
+Banette is a Ghost pokemob. Banette Evolves from [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Banette is a Ghost pokemob. Banette Evolves from [Shuppet](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Baltoy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Baltoy.md)| [Claydol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Claydol.md)| [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md)| [Banette](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Banette.md)| 
+| [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy)| [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol)| [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet)| [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

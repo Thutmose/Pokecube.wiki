@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Anorith](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Anorith.md)<- | ->[Feebas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feebas.md) |
+| [Anorith](https://github.com/Thutmose/Pokecube/wiki/Anorith)<- | ->[Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas) |
 #Armaldo
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 348|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Armaldo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArmaldoS.png]]
 ##Description
-Armaldo is a Rock/Bug pokemob. Armaldo Evolves from [Anorith](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Anorith.md).
+Armaldo is a Rock/Bug pokemob. Armaldo Evolves from [Anorith](https://github.com/Thutmose/Pokecube/wiki/Anorith).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,6 +46,6 @@ Armaldo is a Rock/Bug pokemob. Armaldo Evolves from [Anorith](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabuto.md)| [Kabutops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabutops.md)| [Anorith](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Anorith.md)| [Armaldo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Armaldo.md)| 
+| [Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto)| [Kabutops](https://github.com/Thutmose/Pokecube/wiki/Kabutops)| [Anorith](https://github.com/Thutmose/Pokecube/wiki/Anorith)| [Armaldo](https://github.com/Thutmose/Pokecube/wiki/Armaldo)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

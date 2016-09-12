@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Happiny](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Happiny.md)<- | ->[Gible](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gible.md) |
+| [Happiny](https://github.com/Thutmose/Pokecube/wiki/Happiny)<- | ->[Gible](https://github.com/Thutmose/Pokecube/wiki/Gible) |
 #Spiritomb
  | 
 --- | ---
@@ -38,8 +38,8 @@ Spiritomb is a Ghost/Dark pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)| [Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md)| 
-| [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| [Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md)| [Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md)| 
+| [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly)| [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)| [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar)| [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull)| 
+| [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops)| [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius)| [Spiritomb](https://github.com/Thutmose/Pokecube/wiki/Spiritomb)| [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Phione](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phione.md)<- | ->[Darkrai](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darkrai.md) |
+| [Phione](https://github.com/Thutmose/Pokecube/wiki/Phione)<- | ->[Darkrai](https://github.com/Thutmose/Pokecube/wiki/Darkrai) |
 #Manaphy
  | 
 --- | ---
@@ -37,7 +37,7 @@ Manaphy is a Water pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Manaphy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manaphy.md)| 
+| [Manaphy](https://github.com/Thutmose/Pokecube/wiki/Manaphy)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

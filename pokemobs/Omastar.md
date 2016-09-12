@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Omanyte](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Omanyte.md)<- | ->[Kabuto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabuto.md) |
+| [Omanyte](https://github.com/Thutmose/Pokecube/wiki/Omanyte)<- | ->[Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto) |
 #Omastar
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 139|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Omastar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OmastarS.png]]
 ##Description
-Omastar is a Rock/Water pokemob. Omastar Evolves from [Omanyte](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Omanyte.md).
+Omastar is a Rock/Water pokemob. Omastar Evolves from [Omanyte](https://github.com/Thutmose/Pokecube/wiki/Omanyte).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,6 +46,6 @@ Omastar is a Rock/Water pokemob. Omastar Evolves from [Omanyte](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Omanyte](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Omanyte.md)| [Omastar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Omastar.md)| 
+| [Omanyte](https://github.com/Thutmose/Pokecube/wiki/Omanyte)| [Omastar](https://github.com/Thutmose/Pokecube/wiki/Omastar)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

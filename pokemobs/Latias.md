@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Registeel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Registeel.md)<- | ->[Latios](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Latios.md) |
+| [Registeel](https://github.com/Thutmose/Pokecube/wiki/Registeel)<- | ->[Latios](https://github.com/Thutmose/Pokecube/wiki/Latios) |
 #Latias
  | 
 --- | ---
@@ -43,7 +43,7 @@ Latias is a Dragon/Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Latias](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Latias.md)| [Latios](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Latios.md)| 
+| [Latias](https://github.com/Thutmose/Pokecube/wiki/Latias)| [Latios](https://github.com/Thutmose/Pokecube/wiki/Latios)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

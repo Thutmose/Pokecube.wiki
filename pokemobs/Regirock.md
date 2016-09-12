@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Metagross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metagross.md)<- | ->[Regice](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regice.md) |
+| [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross)<- | ->[Regice](https://github.com/Thutmose/Pokecube/wiki/Regice) |
 #Regirock
  | 
 --- | ---
@@ -42,7 +42,7 @@ Regirock is a Rock pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regirock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regirock.md)| 
+| [Regirock](https://github.com/Thutmose/Pokecube/wiki/Regirock)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)<- | ->[Magneton](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magneton.md) |
+| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)<- | ->[Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton) |
 #Magnemite
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 081|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magnemite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnemiteS.png]]
 ##Description
-Magnemite is a Electric/Steel pokemob. Magnemite Evolves into [Magneton](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magneton.md) at Level 30.
+Magnemite is a Electric/Steel pokemob. Magnemite Evolves into [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Magnemite is a Electric/Steel pokemob. Magnemite Evolves into [Magneton](https:/
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magnemite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnemite.md)| [Magneton](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magneton.md)| [Magnezone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnezone.md)| 
+| [Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite)| [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton)| [Magnezone](https://github.com/Thutmose/Pokecube/wiki/Magnezone)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

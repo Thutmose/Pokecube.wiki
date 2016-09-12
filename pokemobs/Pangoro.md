@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pancham](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pancham.md)<- | ->[Inkay](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Inkay.md) |
+| [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham)<- | ->[Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay) |
 #Pangoro
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 675|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png]]
 ##Description
-Pangoro is a Fighting/Dark pokemob. Pangoro Evolves from [Pancham](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pancham.md).
+Pangoro is a Fighting/Dark pokemob. Pangoro Evolves from [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,7 +47,7 @@ Pangoro is a Fighting/Dark pokemob. Pangoro Evolves from [Pancham](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pancham](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pancham.md)| [Pangoro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pangoro.md)| 
+| [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham)| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Vivillon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon.md)<- | ->[Pangoro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pangoro.md) |
+| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon)<- | ->[Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro) |
 #Pancham
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 674|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pancham.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PanchamS.png]]
 ##Description
-Pancham is a Fighting pokemob. Pancham Evolves into [Pangoro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pangoro.md) when given Dusk Stone.
+Pancham is a Fighting pokemob. Pancham Evolves into [Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro) when given Dusk Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Pancham is a Fighting pokemob. Pancham Evolves into [Pangoro](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pancham](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pancham.md)| [Pangoro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pangoro.md)| 
+| [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham)| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

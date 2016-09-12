@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Dialga](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dialga.md)<- | ->[Regigigas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regigigas.md) |
+| [Dialga](https://github.com/Thutmose/Pokecube/wiki/Dialga)<- | ->[Regigigas](https://github.com/Thutmose/Pokecube/wiki/Regigigas) |
 #Palkia
  | 
 --- | ---
@@ -43,6 +43,6 @@ Palkia is a Water/Dragon pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Palkia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palkia.md)| 
+| [Palkia](https://github.com/Thutmose/Pokecube/wiki/Palkia)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

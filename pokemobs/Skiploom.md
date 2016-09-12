@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md)<- | ->[Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md) |
+| [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip)<- | ->[Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff) |
 #Skiploom
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 188|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skiploom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkiploomS.png]]
 ##Description
-Skiploom is a Grass/Flying pokemob. Skiploom Evolves into [Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md) at Level 27. Skiploom Evolves from [Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md).
+Skiploom is a Grass/Flying pokemob. Skiploom Evolves into [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff) at Level 27. Skiploom Evolves from [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +44,8 @@ Skiploom is a Grass/Flying pokemob. Skiploom Evolves into [Jumpluff](https://raw
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md)| [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md)| [Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md)| [Cottonee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cottonee.md)| 
-| [Whimsicott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whimsicott.md)| 
+| [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip)| [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom)| [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff)| [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee)| 
+| [Whimsicott](https://github.com/Thutmose/Pokecube/wiki/Whimsicott)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

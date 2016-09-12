@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)<- | ->[Gloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gloom.md) |
+| [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat)<- | ->[Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom) |
 #Oddish
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 043|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oddish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OddishS.png]]
 ##Description
-Oddish is a Grass/Poison pokemob. Oddish Evolves into [Gloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gloom.md) at Level 21.
+Oddish is a Grass/Poison pokemob. Oddish Evolves into [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom) at Level 21.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,7 +37,7 @@ Oddish is a Grass/Poison pokemob. Oddish Evolves into [Gloom](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Oddish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oddish.md)| [Gloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gloom.md)| [Vileplume](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vileplume.md)| [Bellossom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bellossom.md)| 
+| [Oddish](https://github.com/Thutmose/Pokecube/wiki/Oddish)| [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom)| [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume)| [Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

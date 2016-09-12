@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)<- | ->[Surskit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Surskit.md) |
+| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)<- | ->[Surskit](https://github.com/Thutmose/Pokecube/wiki/Surskit) |
 #Gardevoir
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 282|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gardevoir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GardevoirS.png]]
 ##Description
-Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md).
+Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,10 +49,10 @@ Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](https://ra
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| 
-| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| 
-| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md)| 
-| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
+| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| 
+| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime)| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)| 
+| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Gallade](https://github.com/Thutmose/Pokecube/wiki/Gallade)| 
+| [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

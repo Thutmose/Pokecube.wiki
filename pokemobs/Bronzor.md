@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Chingling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chingling.md)<- | ->[Bronzong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bronzong.md) |
+| [Chingling](https://github.com/Thutmose/Pokecube/wiki/Chingling)<- | ->[Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong) |
 #Bronzor
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 436|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bronzor.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BronzorS.png]]
 ##Description
-Bronzor is a Steel/Psychic pokemob. Bronzor Evolves into [Bronzong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bronzong.md) at Level 33.
+Bronzor is a Steel/Psychic pokemob. Bronzor Evolves into [Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong) at Level 33.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Bronzor is a Steel/Psychic pokemob. Bronzor Evolves into [Bronzong](https://raw.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chingling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chingling.md)| [Bronzor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bronzor.md)| [Bronzong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bronzong.md)| 
+| [Chingling](https://github.com/Thutmose/Pokecube/wiki/Chingling)| [Bronzor](https://github.com/Thutmose/Pokecube/wiki/Bronzor)| [Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pupitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pupitar.md)<- | ->[Lugia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lugia.md) |
+| [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar)<- | ->[Lugia](https://github.com/Thutmose/Pokecube/wiki/Lugia) |
 #Tyranitar
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 248|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png]]
 ##Description
-Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pupitar.md).
+Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,7 +53,7 @@ Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md)| [Larvitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvitar.md)| [Pupitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pupitar.md)| [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md)| 
+| [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan)| [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar)| [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar)| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

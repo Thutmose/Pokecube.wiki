@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Starmie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Starmie.md)<- | ->[Scyther](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scyther.md) |
+| [Starmie](https://github.com/Thutmose/Pokecube/wiki/Starmie)<- | ->[Scyther](https://github.com/Thutmose/Pokecube/wiki/Scyther) |
 #Mr. Mime
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 122|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mr. Mime.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mr. MimeS.png]]
 ##Description
-Mr. Mime is a Psychic/Fairy pokemob. Mr. Mime Evolves from [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md).
+Mr. Mime is a Psychic/Fairy pokemob. Mr. Mime Evolves from [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,9 +38,9 @@ Mr. Mime is a Psychic/Fairy pokemob. Mr. Mime Evolves from [Mime Jr.](https://ra
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| 
-| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| 
-| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
+| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| 
+| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime)| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| 
+| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)| [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

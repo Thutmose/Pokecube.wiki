@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Kyurem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyurem.md)<- | ->[Meloetta Aria](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meloetta Aria.md) |
+| [Kyurem](https://github.com/Thutmose/Pokecube/wiki/Kyurem)<- | ->[Meloetta Aria](https://github.com/Thutmose/Pokecube/wiki/Meloetta Aria) |
 #Keldeo
  | 
 --- | ---
@@ -38,7 +38,7 @@ Keldeo is a Water/Fighting pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Keldeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Keldeo.md)| 
+| [Keldeo](https://github.com/Thutmose/Pokecube/wiki/Keldeo)| 
 ##Alternate Formes
 ##Keldeo Resolute
 | |

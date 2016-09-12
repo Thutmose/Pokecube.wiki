@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Regice](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regice.md)<- | ->[Latias](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Latias.md) |
+| [Regice](https://github.com/Thutmose/Pokecube/wiki/Regice)<- | ->[Latias](https://github.com/Thutmose/Pokecube/wiki/Latias) |
 #Registeel
  | 
 --- | ---
@@ -45,7 +45,7 @@ Registeel is a Steel pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Registeel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Registeel.md)| 
+| [Registeel](https://github.com/Thutmose/Pokecube/wiki/Registeel)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

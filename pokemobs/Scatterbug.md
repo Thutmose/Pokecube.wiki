@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Talonflame](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Talonflame.md)<- | ->[Spewpa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spewpa.md) |
+| [Talonflame](https://github.com/Thutmose/Pokecube/wiki/Talonflame)<- | ->[Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa) |
 #Scatterbug
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 664|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scatterbug.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScatterbugS.png]]
 ##Description
-Scatterbug is a Bug pokemob. Scatterbug Evolves into [Spewpa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spewpa.md) at Level 9.
+Scatterbug is a Bug pokemob. Scatterbug Evolves into [Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa) at Level 9.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -24,20 +24,20 @@ Scatterbug is a Bug pokemob. Scatterbug Evolves into [Spewpa](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Caterpie.md)| [Metapod](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metapod.md)| [Butterfree](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Butterfree.md)| [Weedle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weedle.md)| 
-| [Kakuna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kakuna.md)| [Beedrill](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beedrill.md)| [Venomoth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venomoth.md)| [Scyther](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scyther.md)| 
-| [Pinsir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pinsir.md)| [Ledyba](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ledyba.md)| [Ledian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ledian.md)| [Yanma](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yanma.md)| 
-| [Pineco](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pineco.md)| [Forretress](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Forretress.md)| [Scizor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scizor.md)| [Heracross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Heracross.md)| 
-| [Wurmple](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wurmple.md)| [Silcoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Silcoon.md)| [Beautifly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beautifly.md)| [Cascoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cascoon.md)| 
-| [Dustox](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dustox.md)| [Surskit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Surskit.md)| [Masquerain](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Masquerain.md)| [Nincada](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nincada.md)| 
-| [Ninjask](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ninjask.md)| [Shedinja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shedinja.md)| [Trapinch](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Trapinch.md)| [Vibrava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vibrava.md)| 
-| [Burmy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Burmy.md)| [Wormadam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wormadam.md)| [Mothim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mothim.md)| [Combee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Combee.md)| 
-| [Vespiquen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vespiquen.md)| [Yanmega](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yanmega.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
-| [Durant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Durant.md)| [Larvesta](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvesta.md)| [Volcarona](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Volcarona.md)| [Genesect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Genesect.md)| 
-| [Scatterbug](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scatterbug.md)| [Spewpa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spewpa.md)| [Vivillon Sun](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Sun.md)| [Vivillon Modern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Modern.md)| 
-| [Vivillon Highplains](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Highplains.md)| [Vivillon Polar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Polar.md)| [Vivillon IcySnow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon IcySnow.md)| [Vivillon Monsoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Monsoon.md)| 
-| [Vivillon End](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon End.md)| [Vivillon Elegant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Elegant.md)| [Vivillon Ocean](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Ocean.md)| [Vivillon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon.md)| 
-| [Vivillon Sandstorm](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Sandstorm.md)| [Vivillon Hell](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Hell.md)| 
+| [Caterpie](https://github.com/Thutmose/Pokecube/wiki/Caterpie)| [Metapod](https://github.com/Thutmose/Pokecube/wiki/Metapod)| [Butterfree](https://github.com/Thutmose/Pokecube/wiki/Butterfree)| [Weedle](https://github.com/Thutmose/Pokecube/wiki/Weedle)| 
+| [Kakuna](https://github.com/Thutmose/Pokecube/wiki/Kakuna)| [Beedrill](https://github.com/Thutmose/Pokecube/wiki/Beedrill)| [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth)| [Scyther](https://github.com/Thutmose/Pokecube/wiki/Scyther)| 
+| [Pinsir](https://github.com/Thutmose/Pokecube/wiki/Pinsir)| [Ledyba](https://github.com/Thutmose/Pokecube/wiki/Ledyba)| [Ledian](https://github.com/Thutmose/Pokecube/wiki/Ledian)| [Yanma](https://github.com/Thutmose/Pokecube/wiki/Yanma)| 
+| [Pineco](https://github.com/Thutmose/Pokecube/wiki/Pineco)| [Forretress](https://github.com/Thutmose/Pokecube/wiki/Forretress)| [Scizor](https://github.com/Thutmose/Pokecube/wiki/Scizor)| [Heracross](https://github.com/Thutmose/Pokecube/wiki/Heracross)| 
+| [Wurmple](https://github.com/Thutmose/Pokecube/wiki/Wurmple)| [Silcoon](https://github.com/Thutmose/Pokecube/wiki/Silcoon)| [Beautifly](https://github.com/Thutmose/Pokecube/wiki/Beautifly)| [Cascoon](https://github.com/Thutmose/Pokecube/wiki/Cascoon)| 
+| [Dustox](https://github.com/Thutmose/Pokecube/wiki/Dustox)| [Surskit](https://github.com/Thutmose/Pokecube/wiki/Surskit)| [Masquerain](https://github.com/Thutmose/Pokecube/wiki/Masquerain)| [Nincada](https://github.com/Thutmose/Pokecube/wiki/Nincada)| 
+| [Ninjask](https://github.com/Thutmose/Pokecube/wiki/Ninjask)| [Shedinja](https://github.com/Thutmose/Pokecube/wiki/Shedinja)| [Trapinch](https://github.com/Thutmose/Pokecube/wiki/Trapinch)| [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava)| 
+| [Burmy](https://github.com/Thutmose/Pokecube/wiki/Burmy)| [Wormadam](https://github.com/Thutmose/Pokecube/wiki/Wormadam)| [Mothim](https://github.com/Thutmose/Pokecube/wiki/Mothim)| [Combee](https://github.com/Thutmose/Pokecube/wiki/Combee)| 
+| [Vespiquen](https://github.com/Thutmose/Pokecube/wiki/Vespiquen)| [Yanmega](https://github.com/Thutmose/Pokecube/wiki/Yanmega)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
+| [Durant](https://github.com/Thutmose/Pokecube/wiki/Durant)| [Larvesta](https://github.com/Thutmose/Pokecube/wiki/Larvesta)| [Volcarona](https://github.com/Thutmose/Pokecube/wiki/Volcarona)| [Genesect](https://github.com/Thutmose/Pokecube/wiki/Genesect)| 
+| [Scatterbug](https://github.com/Thutmose/Pokecube/wiki/Scatterbug)| [Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa)| [Vivillon Sun](https://github.com/Thutmose/Pokecube/wiki/Vivillon Sun)| [Vivillon Modern](https://github.com/Thutmose/Pokecube/wiki/Vivillon Modern)| 
+| [Vivillon Highplains](https://github.com/Thutmose/Pokecube/wiki/Vivillon Highplains)| [Vivillon Polar](https://github.com/Thutmose/Pokecube/wiki/Vivillon Polar)| [Vivillon IcySnow](https://github.com/Thutmose/Pokecube/wiki/Vivillon IcySnow)| [Vivillon Monsoon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Monsoon)| 
+| [Vivillon End](https://github.com/Thutmose/Pokecube/wiki/Vivillon End)| [Vivillon Elegant](https://github.com/Thutmose/Pokecube/wiki/Vivillon Elegant)| [Vivillon Ocean](https://github.com/Thutmose/Pokecube/wiki/Vivillon Ocean)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon)| 
+| [Vivillon Sandstorm](https://github.com/Thutmose/Pokecube/wiki/Vivillon Sandstorm)| [Vivillon Hell](https://github.com/Thutmose/Pokecube/wiki/Vivillon Hell)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

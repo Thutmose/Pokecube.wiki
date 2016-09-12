@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Roselia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Roselia.md)<- | ->[Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md) |
+| [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia)<- | ->[Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot) |
 #Gulpin
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 316|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gulpin.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GulpinS.png]]
 ##Description
-Gulpin is a Poison pokemob. Gulpin Evolves into [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md) at Level 26.
+Gulpin is a Poison pokemob. Gulpin Evolves into [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot) at Level 26.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,9 +36,9 @@ Gulpin is a Poison pokemob. Gulpin Evolves into [Swalot](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)| [Gulpin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gulpin.md)| [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md)| 
-| [Solosis](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solosis.md)| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)| [Reuniclus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reuniclus.md)| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)| 
-| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| 
+| [Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer)| [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk)| [Gulpin](https://github.com/Thutmose/Pokecube/wiki/Gulpin)| [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot)| 
+| [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis)| [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion)| [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy)| 
+| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

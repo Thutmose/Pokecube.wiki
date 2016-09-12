@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md)<- | ->[Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md) |
+| [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal)<- | ->[Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein) |
 #Sealeo
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 364|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png]]
 ##Description
-Sealeo is a Ice/Water pokemob. Sealeo Evolves into [Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md) at Level 44. Sealeo Evolves from [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md).
+Sealeo is a Ice/Water pokemob. Sealeo Evolves into [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein) at Level 44. Sealeo Evolves from [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Sealeo is a Ice/Water pokemob. Sealeo Evolves into [Walrein](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seel.md)| [Dewgong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewgong.md)| [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md)| [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md)| 
-| [Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md)| 
+| [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel)| [Dewgong](https://github.com/Thutmose/Pokecube/wiki/Dewgong)| [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal)| [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo)| 
+| [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

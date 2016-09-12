@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Uxie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Uxie.md)<- | ->[Azelf](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Azelf.md) |
+| [Uxie](https://github.com/Thutmose/Pokecube/wiki/Uxie)<- | ->[Azelf](https://github.com/Thutmose/Pokecube/wiki/Azelf) |
 #Mesprit
  | 
 --- | ---
@@ -33,7 +33,7 @@ Mesprit is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mesprit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mesprit.md)| 
+| [Mesprit](https://github.com/Thutmose/Pokecube/wiki/Mesprit)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)<- | ->[Togepi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togepi.md) |
+| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)<- | ->[Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi) |
 #Igglybuff
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 174|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Igglybuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/IgglybuffS.png]]
 ##Description
-Igglybuff is a Normal/Fairy pokemob. Igglybuff Evolves into [Jigglypuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jigglypuff.md) when Happy.
+Igglybuff is a Normal/Fairy pokemob. Igglybuff Evolves into [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff) when Happy.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,7 +33,7 @@ Igglybuff is a Normal/Fairy pokemob. Igglybuff Evolves into [Jigglypuff](https:/
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jigglypuff.md)| [Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md)| [Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md)| [Drifloon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifloon.md)| 
-| [Drifblim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifblim.md)| 
+| [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff)| [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff)| [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff)| [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon)| 
+| [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

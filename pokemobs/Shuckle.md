@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Scizor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scizor.md)<- | ->[Heracross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Heracross.md) |
+| [Scizor](https://github.com/Thutmose/Pokecube/wiki/Scizor)<- | ->[Heracross](https://github.com/Thutmose/Pokecube/wiki/Heracross) |
 #Shuckle
  | 
 --- | ---
@@ -45,7 +45,7 @@ Shuckle is a Bug/Rock pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Geodude.md)| [Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md)| [Golem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golem.md)| [Shuckle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuckle.md)| 
+| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)| [Shuckle](https://github.com/Thutmose/Pokecube/wiki/Shuckle)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

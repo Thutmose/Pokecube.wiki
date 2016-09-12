@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)<- | ->[Venomoth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venomoth.md) |
+| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)<- | ->[Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth) |
 #Venonat
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 048|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venonat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenonatS.png]]
 ##Description
-Venonat is a Bug/Poison pokemob. Venonat Evolves into [Venomoth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venomoth.md) at Level 31.
+Venonat is a Bug/Poison pokemob. Venonat Evolves into [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth) at Level 31.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,9 +37,9 @@ Venonat is a Bug/Poison pokemob. Venonat Evolves into [Venomoth](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Venonat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venonat.md)| [Venomoth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venomoth.md)| 
-| [Spinarak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spinarak.md)| [Ariados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ariados.md)| [Gligar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gligar.md)| [Skorupi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skorupi.md)| 
-| [Drapion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drapion.md)| [Gliscor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gliscor.md)| [Joltik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Joltik.md)| [Galvantula](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Galvantula.md)| 
+| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat)| [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth)| 
+| [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak)| [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados)| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)| [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi)| 
+| [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion)| [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor)| [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik)| [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

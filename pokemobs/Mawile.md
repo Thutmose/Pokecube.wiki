@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Sableye](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sableye.md)<- | ->[Aron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aron.md) |
+| [Sableye](https://github.com/Thutmose/Pokecube/wiki/Sableye)<- | ->[Aron](https://github.com/Thutmose/Pokecube/wiki/Aron) |
 #Mawile
  | 
 --- | ---
@@ -46,7 +46,7 @@ Mawile is a Steel/Fairy pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mawile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mawile.md)| 
+| [Mawile](https://github.com/Thutmose/Pokecube/wiki/Mawile)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

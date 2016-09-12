@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)<- | ->[Joltik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Joltik.md) |
+| [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss)<- | ->[Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik) |
 #Alomomola
  | 
 --- | ---
@@ -36,10 +36,10 @@ Alomomola is a Water pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goldeen.md)| [Seaking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seaking.md)| [Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md)| [Chinchou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chinchou.md)| 
-| [Lanturn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lanturn.md)| [Qwilfish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Qwilfish.md)| [Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md)| [Carvanha](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Carvanha.md)| 
-| [Sharpedo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sharpedo.md)| [Barboach](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Barboach.md)| [Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md)| [Feebas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feebas.md)| 
-| [Relicanth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Relicanth.md)| [Alomomola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alomomola.md)| [Stunfisk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stunfisk.md)| 
+| [Goldeen](https://github.com/Thutmose/Pokecube/wiki/Goldeen)| [Seaking](https://github.com/Thutmose/Pokecube/wiki/Seaking)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)| 
+| [Lanturn](https://github.com/Thutmose/Pokecube/wiki/Lanturn)| [Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish)| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)| 
+| [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)| [Barboach](https://github.com/Thutmose/Pokecube/wiki/Barboach)| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| 
+| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

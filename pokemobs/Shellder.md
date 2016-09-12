@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)<- | ->[Cloyster](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cloyster.md) |
+| [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk)<- | ->[Cloyster](https://github.com/Thutmose/Pokecube/wiki/Cloyster) |
 #Shellder
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 090|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shellder.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShellderS.png]]
 ##Description
-Shellder is a Water pokemob. Shellder Evolves into [Cloyster](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cloyster.md) when given Water Stone.
+Shellder is a Water pokemob. Shellder Evolves into [Cloyster](https://github.com/Thutmose/Pokecube/wiki/Cloyster) when given Water Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Shellder is a Water pokemob. Shellder Evolves into [Cloyster](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Shellder](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shellder.md)| [Cloyster](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cloyster.md)| 
+| [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder)| [Cloyster](https://github.com/Thutmose/Pokecube/wiki/Cloyster)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)<- | ->[Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md) |
+| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)<- | ->[Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior) |
 #Servine
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 496|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png]]
 ##Description
-Servine is a Grass pokemob. Servine Evolves into [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md) at Level 36. Servine Evolves from [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md).
+Servine is a Grass pokemob. Servine Evolves into [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior) at Level 36. Servine Evolves from [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Servine is a Grass pokemob. Servine Evolves into [Serperior](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md)| [Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md)| [Dunsparce](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dunsparce.md)| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)| 
-| [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md)| [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md)| 
+| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)| 
+| [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine)| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

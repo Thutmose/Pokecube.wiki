@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Ditto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ditto.md)<- | ->[Vaporeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vaporeon.md) |
+| [Ditto](https://github.com/Thutmose/Pokecube/wiki/Ditto)<- | ->[Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon) |
 #Eevee
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 133|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eevee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EeveeS.png]]
 ##Description
-Eevee is a Normal pokemob. Eevee Evolves into [Vaporeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vaporeon.md) when given Water Stone. Eevee Evolves into [Jolteon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jolteon.md) when given Thunder Stone. Eevee Evolves into [Flareon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flareon.md) when given Fire Stone. Eevee Evolves into [Espeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Espeon.md) when Happy. Eevee Evolves into [Umbreon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Umbreon.md) when Happy. Eevee Evolves into [Leafeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Leafeon.md) when given Moss Stone. Eevee Evolves into [Glaceon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glaceon.md) when given Packed Ice. Eevee Evolves into [Sylveon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sylveon.md) when given Enigma Berry.
+Eevee is a Normal pokemob. Eevee Evolves into [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon) when given Water Stone. Eevee Evolves into [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon) when given Thunder Stone. Eevee Evolves into [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon) when given Fire Stone. Eevee Evolves into [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon) when Happy. Eevee Evolves into [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon) when Happy. Eevee Evolves into [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon) when given Moss Stone. Eevee Evolves into [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon) when given Packed Ice. Eevee Evolves into [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon) when given Enigma Berry.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,10 +39,10 @@ Eevee is a Normal pokemob. Eevee Evolves into [Vaporeon](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Vulpix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vulpix.md)| [Ninetales](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ninetales.md)| [Eevee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eevee.md)| [Vaporeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vaporeon.md)| 
-| [Jolteon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jolteon.md)| [Flareon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flareon.md)| [Espeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Espeon.md)| [Umbreon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Umbreon.md)| 
-| [Leafeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Leafeon.md)| [Glaceon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glaceon.md)| [Zorua](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zorua.md)| [Zoroark](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zoroark.md)| 
-| [Fennekin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fennekin.md)| [Braixen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Braixen.md)| [Delphox](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delphox.md)| [Sylveon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sylveon.md)| 
+| [Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix)| [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales)| [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee)| [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon)| 
+| [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon)| [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon)| [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon)| [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon)| 
+| [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon)| [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon)| [Zorua](https://github.com/Thutmose/Pokecube/wiki/Zorua)| [Zoroark](https://github.com/Thutmose/Pokecube/wiki/Zoroark)| 
+| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)<- | ->[Xerneas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Xerneas.md) |
+| [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat)<- | ->[Xerneas](https://github.com/Thutmose/Pokecube/wiki/Xerneas) |
 #Noivern
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 715|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noivern.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoivernS.png]]
 ##Description
-Noivern is a Flying/Dragon pokemob. Noivern Evolves from [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md).
+Noivern is a Flying/Dragon pokemob. Noivern Evolves from [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,8 +48,8 @@ Noivern is a Flying/Dragon pokemob. Noivern Evolves from [Noibat](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
-| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
+| [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat)| [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat)| [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat)| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)| 
+| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

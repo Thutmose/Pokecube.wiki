@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)<- | ->[Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md) |
+| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)<- | ->[Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott) |
 #Emboar
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 500|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emboar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmboarS.png]]
 ##Description
-Emboar is a Fire/Fighting pokemob. Emboar Evolves from [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md).
+Emboar is a Fire/Fighting pokemob. Emboar Evolves from [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,9 +48,9 @@ Emboar is a Fire/Fighting pokemob. Emboar Evolves from [Pignite](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| 
-| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| 
-| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
+| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| 
+| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| 
+| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)<- | ->[Magby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magby.md) |
+| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)<- | ->[Magby](https://github.com/Thutmose/Pokecube/wiki/Magby) |
 #Elekid
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 239|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Elekid.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElekidS.png]]
 ##Description
-Elekid is a Electric pokemob. Elekid Evolves into [Electabuzz](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electabuzz.md) at Level 30.
+Elekid is a Electric pokemob. Elekid Evolves into [Electabuzz](https://github.com/Thutmose/Pokecube/wiki/Electabuzz) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,6 +40,6 @@ Elekid is a Electric pokemob. Elekid Evolves into [Electabuzz](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Electabuzz](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electabuzz.md)| [Zapdos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zapdos.md)| [Elekid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Elekid.md)| [Electivire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electivire.md)| 
+| [Electabuzz](https://github.com/Thutmose/Pokecube/wiki/Electabuzz)| [Zapdos](https://github.com/Thutmose/Pokecube/wiki/Zapdos)| [Elekid](https://github.com/Thutmose/Pokecube/wiki/Elekid)| [Electivire](https://github.com/Thutmose/Pokecube/wiki/Electivire)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

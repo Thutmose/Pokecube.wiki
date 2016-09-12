@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md)<- | ->[Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md) |
+| [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom)<- | ->[Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom) |
 #Jumpluff
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 189|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jumpluff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JumpluffS.png]]
 ##Description
-Jumpluff is a Grass/Flying pokemob. Jumpluff Evolves from [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md).
+Jumpluff is a Grass/Flying pokemob. Jumpluff Evolves from [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +44,8 @@ Jumpluff is a Grass/Flying pokemob. Jumpluff Evolves from [Skiploom](https://raw
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md)| [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md)| [Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md)| [Cottonee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cottonee.md)| 
-| [Whimsicott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whimsicott.md)| 
+| [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip)| [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom)| [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff)| [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee)| 
+| [Whimsicott](https://github.com/Thutmose/Pokecube/wiki/Whimsicott)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

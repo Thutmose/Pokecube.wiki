@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Regigigas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regigigas.md)<- | ->[Cresselia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cresselia.md) |
+| [Regigigas](https://github.com/Thutmose/Pokecube/wiki/Regigigas)<- | ->[Cresselia](https://github.com/Thutmose/Pokecube/wiki/Cresselia) |
 #Giratina
  | 
 --- | ---
@@ -41,7 +41,7 @@ Giratina is a Ghost/Dragon pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Giratina](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Giratina.md)| 
+| [Giratina](https://github.com/Thutmose/Pokecube/wiki/Giratina)| 
 ##Alternate Formes
 ##Giratina Origin
 | |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Klinklang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klinklang.md)<- | ->[Eelektrik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektrik.md) |
+| [Klinklang](https://github.com/Thutmose/Pokecube/wiki/Klinklang)<- | ->[Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik) |
 #Tynamo
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 602|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tynamo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TynamoS.png]]
 ##Description
-Tynamo is a Electric pokemob. Tynamo Evolves into [Eelektrik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektrik.md) at Level 39.
+Tynamo is a Electric pokemob. Tynamo Evolves into [Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik) at Level 39.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -20,7 +20,7 @@ Tynamo is a Electric pokemob. Tynamo Evolves into [Eelektrik](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tynamo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tynamo.md)| [Eelektrik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektrik.md)| [Eelektross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektross.md)| 
+| [Tynamo](https://github.com/Thutmose/Pokecube/wiki/Tynamo)| [Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik)| [Eelektross](https://github.com/Thutmose/Pokecube/wiki/Eelektross)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

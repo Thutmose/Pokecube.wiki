@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)<- | ->[Bayleef](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bayleef.md) |
+| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)<- | ->[Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef) |
 #Chikorita
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 152|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chikorita.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChikoritaS.png]]
 ##Description
-Chikorita is a Grass pokemob. Chikorita Evolves into [Bayleef](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bayleef.md) at Level 16.
+Chikorita is a Grass pokemob. Chikorita Evolves into [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,7 +34,7 @@ Chikorita is a Grass pokemob. Chikorita Evolves into [Bayleef](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chikorita](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chikorita.md)| [Bayleef](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bayleef.md)| [Meganium](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meganium.md)| 
+| [Chikorita](https://github.com/Thutmose/Pokecube/wiki/Chikorita)| [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef)| [Meganium](https://github.com/Thutmose/Pokecube/wiki/Meganium)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

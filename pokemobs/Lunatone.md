@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Altaria](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Altaria.md)<- | ->[Solrock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solrock.md) |
+| [Altaria](https://github.com/Thutmose/Pokecube/wiki/Altaria)<- | ->[Solrock](https://github.com/Thutmose/Pokecube/wiki/Solrock) |
 #Lunatone
  | 
 --- | ---
@@ -41,7 +41,7 @@ Lunatone is a Rock/Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lunatone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lunatone.md)| [Solrock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solrock.md)| 
+| [Lunatone](https://github.com/Thutmose/Pokecube/wiki/Lunatone)| [Solrock](https://github.com/Thutmose/Pokecube/wiki/Solrock)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

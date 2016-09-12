@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)<- | ->[Qwilfish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Qwilfish.md) |
+| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)<- | ->[Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish) |
 #Granbull
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 210|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Granbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GranbullS.png]]
 ##Description
-Granbull is a Fairy pokemob. Granbull Evolves from [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md).
+Granbull is a Fairy pokemob. Granbull Evolves from [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,8 +49,8 @@ Granbull is a Fairy pokemob. Granbull Evolves from [Snubbull](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)| [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md)| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)| 
-| [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md)| 
+| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| 
+| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

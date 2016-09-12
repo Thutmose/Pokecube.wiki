@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Cubchoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubchoo.md)<- | ->[Stunfisk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stunfisk.md) |
+| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)<- | ->[Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk) |
 #Beartic
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 614|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beartic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BearticS.png]]
 ##Description
-Beartic is a Ice pokemob. Beartic Evolves from [Cubchoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubchoo.md).
+Beartic is a Ice pokemob. Beartic Evolves from [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,7 +48,7 @@ Beartic is a Ice pokemob. Beartic Evolves from [Cubchoo](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Teddiursa.md)| [Ursaring](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ursaring.md)| [Cubchoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubchoo.md)| [Beartic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beartic.md)| 
+| [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa)| [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring)| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)| [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

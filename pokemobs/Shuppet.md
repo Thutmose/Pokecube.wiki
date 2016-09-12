@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Milotic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Milotic.md)<- | ->[Banette](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Banette.md) |
+| [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic)<- | ->[Banette](https://github.com/Thutmose/Pokecube/wiki/Banette) |
 #Shuppet
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 353|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuppet.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuppetS.png]]
 ##Description
-Shuppet is a Ghost pokemob. Shuppet Evolves into [Banette](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Banette.md) at Level 37.
+Shuppet is a Ghost pokemob. Shuppet Evolves into [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette) at Level 37.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Shuppet is a Ghost pokemob. Shuppet Evolves into [Banette](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Baltoy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Baltoy.md)| [Claydol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Claydol.md)| [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md)| [Banette](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Banette.md)| 
+| [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy)| [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol)| [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet)| [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

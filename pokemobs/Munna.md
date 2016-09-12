@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Watchog](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Watchog.md)<- | ->[Musharna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Musharna.md) |
+| [Watchog](https://github.com/Thutmose/Pokecube/wiki/Watchog)<- | ->[Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna) |
 #Munna
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 517|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunnaS.png]]
 ##Description
-Munna is a Psychic pokemob. Munna Evolves into [Musharna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Musharna.md) when given Moon Stone.
+Munna is a Psychic pokemob. Munna Evolves into [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna) when given Moon Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Munna is a Psychic pokemob. Munna Evolves into [Musharna](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Munna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Munna.md)| [Musharna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Musharna.md)| 
+| [Munna](https://github.com/Thutmose/Pokecube/wiki/Munna)| [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

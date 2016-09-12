@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Kabuto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabuto.md)<- | ->[Aerodactyl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aerodactyl.md) |
+| [Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto)<- | ->[Aerodactyl](https://github.com/Thutmose/Pokecube/wiki/Aerodactyl) |
 #Kabutops
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 141|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kabutops.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KabutopsS.png]]
 ##Description
-Kabutops is a Rock/Water pokemob. Kabutops Evolves from [Kabuto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabuto.md).
+Kabutops is a Rock/Water pokemob. Kabutops Evolves from [Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,6 +47,6 @@ Kabutops is a Rock/Water pokemob. Kabutops Evolves from [Kabuto](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabuto.md)| [Kabutops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabutops.md)| [Anorith](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Anorith.md)| [Armaldo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Armaldo.md)| 
+| [Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto)| [Kabutops](https://github.com/Thutmose/Pokecube/wiki/Kabutops)| [Anorith](https://github.com/Thutmose/Pokecube/wiki/Anorith)| [Armaldo](https://github.com/Thutmose/Pokecube/wiki/Armaldo)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

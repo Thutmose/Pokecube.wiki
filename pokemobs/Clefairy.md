@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Nidoking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoking.md)<- | ->[Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md) |
+| [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking)<- | ->[Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable) |
 #Clefairy
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 035|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefairy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefairyS.png]]
 ##Description
-Clefairy is a Fairy pokemob. Clefairy Evolves into [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md) when given Moon Stone. Clefairy Evolves from [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md).
+Clefairy is a Fairy pokemob. Clefairy Evolves into [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable) when given Moon Stone. Clefairy Evolves from [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +45,8 @@ Clefairy is a Fairy pokemob. Clefairy Evolves into [Clefable](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)| [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md)| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)| [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md)| 
-| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)| 
+| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
+| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

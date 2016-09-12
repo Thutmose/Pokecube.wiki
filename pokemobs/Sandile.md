@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Lilligant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lilligant.md)<- | ->[Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md) |
+| [Lilligant](https://github.com/Thutmose/Pokecube/wiki/Lilligant)<- | ->[Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok) |
 #Sandile
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 551|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandileS.png]]
 ##Description
-Sandile is a Ground/Dark pokemob. Sandile Evolves into [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md) at Level 29.
+Sandile is a Ground/Dark pokemob. Sandile Evolves into [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok) at Level 29.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Sandile is a Ground/Dark pokemob. Sandile Evolves into [Krokorok](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
-| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
+| [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile)| [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw)| [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr)| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)| 
+| [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok)| [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

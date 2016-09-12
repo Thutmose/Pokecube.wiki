@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Exeggutor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Exeggutor.md)<- | ->[Marowak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marowak.md) |
+| [Exeggutor](https://github.com/Thutmose/Pokecube/wiki/Exeggutor)<- | ->[Marowak](https://github.com/Thutmose/Pokecube/wiki/Marowak) |
 #Cubone
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 104|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CuboneS.png]]
 ##Description
-Cubone is a Ground pokemob. Cubone Evolves into [Marowak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marowak.md) at Level 28.
+Cubone is a Ground pokemob. Cubone Evolves into [Marowak](https://github.com/Thutmose/Pokecube/wiki/Marowak) at Level 28.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Cubone is a Ground pokemob. Cubone Evolves into [Marowak](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cubone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubone.md)| [Marowak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marowak.md)| 
+| [Cubone](https://github.com/Thutmose/Pokecube/wiki/Cubone)| [Marowak](https://github.com/Thutmose/Pokecube/wiki/Marowak)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

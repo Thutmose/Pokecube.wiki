@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Omastar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Omastar.md)<- | ->[Kabutops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabutops.md) |
+| [Omastar](https://github.com/Thutmose/Pokecube/wiki/Omastar)<- | ->[Kabutops](https://github.com/Thutmose/Pokecube/wiki/Kabutops) |
 #Kabuto
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 140|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kabuto.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KabutoS.png]]
 ##Description
-Kabuto is a Rock/Water pokemob. Kabuto Evolves into [Kabutops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabutops.md) at Level 40.
+Kabuto is a Rock/Water pokemob. Kabuto Evolves into [Kabutops](https://github.com/Thutmose/Pokecube/wiki/Kabutops) at Level 40.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,6 +38,6 @@ Kabuto is a Rock/Water pokemob. Kabuto Evolves into [Kabutops](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabuto.md)| [Kabutops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabutops.md)| [Anorith](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Anorith.md)| [Armaldo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Armaldo.md)| 
+| [Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto)| [Kabutops](https://github.com/Thutmose/Pokecube/wiki/Kabutops)| [Anorith](https://github.com/Thutmose/Pokecube/wiki/Anorith)| [Armaldo](https://github.com/Thutmose/Pokecube/wiki/Armaldo)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

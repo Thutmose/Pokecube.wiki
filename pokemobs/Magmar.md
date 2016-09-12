@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Electabuzz](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electabuzz.md)<- | ->[Pinsir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pinsir.md) |
+| [Electabuzz](https://github.com/Thutmose/Pokecube/wiki/Electabuzz)<- | ->[Pinsir](https://github.com/Thutmose/Pokecube/wiki/Pinsir) |
 #Magmar
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 126|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magmar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagmarS.png]]
 ##Description
-Magmar is a Fire pokemob. Magmar Evolves into [Magmortar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magmortar.md) when given Magmarizer. Magmar Evolves from [Magby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magby.md).
+Magmar is a Fire pokemob. Magmar Evolves into [Magmortar](https://github.com/Thutmose/Pokecube/wiki/Magmortar) when given Magmarizer. Magmar Evolves from [Magby](https://github.com/Thutmose/Pokecube/wiki/Magby).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Magmar is a Fire pokemob. Magmar Evolves into [Magmortar](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magmar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magmar.md)| [Magmortar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magmortar.md)| [Magby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magby.md)| 
+| [Magmar](https://github.com/Thutmose/Pokecube/wiki/Magmar)| [Magmortar](https://github.com/Thutmose/Pokecube/wiki/Magmortar)| [Magby](https://github.com/Thutmose/Pokecube/wiki/Magby)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

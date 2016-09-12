@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md)<- | ->[Koffing](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Koffing.md) |
+| [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan)<- | ->[Koffing](https://github.com/Thutmose/Pokecube/wiki/Koffing) |
 #Lickitung
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 108|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickitung.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickitungS.png]]
 ##Description
-Lickitung is a Normal pokemob. Lickitung Evolves into [Lickilicky](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lickilicky.md).
+Lickitung is a Normal pokemob. Lickitung Evolves into [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Lickilicky).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Lickitung is a Normal pokemob. Lickitung Evolves into [Lickilicky](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lickitung](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lickitung.md)| [Lickilicky](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lickilicky.md)| 
+| [Lickitung](https://github.com/Thutmose/Pokecube/wiki/Lickitung)| [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Lickilicky)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

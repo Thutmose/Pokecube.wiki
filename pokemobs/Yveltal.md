@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Xerneas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Xerneas.md)<- | ->[Zygarde](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zygarde.md) |
+| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/Xerneas)<- | ->[Zygarde](https://github.com/Thutmose/Pokecube/wiki/Zygarde) |
 #Yveltal
  | 
 --- | ---
@@ -42,7 +42,7 @@ Yveltal is a Dark/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Yveltal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yveltal.md)| 
+| [Yveltal](https://github.com/Thutmose/Pokecube/wiki/Yveltal)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

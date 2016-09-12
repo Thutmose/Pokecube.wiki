@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Palkia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palkia.md)<- | ->[Giratina](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Giratina.md) |
+| [Palkia](https://github.com/Thutmose/Pokecube/wiki/Palkia)<- | ->[Giratina](https://github.com/Thutmose/Pokecube/wiki/Giratina) |
 #Regigigas
  | 
 --- | ---
@@ -37,6 +37,6 @@ Regigigas is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regigigas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regigigas.md)| 
+| [Regigigas](https://github.com/Thutmose/Pokecube/wiki/Regigigas)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Raikou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raikou.md)<- | ->[Suicune](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Suicune.md) |
+| [Raikou](https://github.com/Thutmose/Pokecube/wiki/Raikou)<- | ->[Suicune](https://github.com/Thutmose/Pokecube/wiki/Suicune) |
 #Entei
  | 
 --- | ---
@@ -42,7 +42,7 @@ Entei is a Fire pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Entei](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Entei.md)| 
+| [Entei](https://github.com/Thutmose/Pokecube/wiki/Entei)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

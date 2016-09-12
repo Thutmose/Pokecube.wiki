@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Cubone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubone.md)<- | ->[Hitmonlee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonlee.md) |
+| [Cubone](https://github.com/Thutmose/Pokecube/wiki/Cubone)<- | ->[Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee) |
 #Marowak
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 105|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarowakS.png]]
 ##Description
-Marowak is a Ground pokemob. Marowak Evolves from [Cubone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubone.md).
+Marowak is a Ground pokemob. Marowak Evolves from [Cubone](https://github.com/Thutmose/Pokecube/wiki/Cubone).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,7 +46,7 @@ Marowak is a Ground pokemob. Marowak Evolves from [Cubone](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cubone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubone.md)| [Marowak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marowak.md)| 
+| [Cubone](https://github.com/Thutmose/Pokecube/wiki/Cubone)| [Marowak](https://github.com/Thutmose/Pokecube/wiki/Marowak)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

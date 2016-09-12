@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)<- | ->[Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md) |
+| [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra)<- | ->[Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno) |
 #Chimchar
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 390|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chimchar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChimcharS.png]]
 ##Description
-Chimchar is a Fire pokemob. Chimchar Evolves into [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md) at Level 14.
+Chimchar is a Fire pokemob. Chimchar Evolves into [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno) at Level 14.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Chimchar is a Fire pokemob. Chimchar Evolves into [Monferno](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md)| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)| 
-| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)| [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md)| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)| 
+| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom)| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)| 
+| [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno)| [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape)| [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md)<- | ->[Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md) |
+| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite)<- | ->[Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat) |
 #Avalugg
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 713|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png]]
 ##Description
-Avalugg is a Ice pokemob. Avalugg Evolves from [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md).
+Avalugg is a Ice pokemob. Avalugg Evolves from [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,8 +47,8 @@ Avalugg is a Ice pokemob. Avalugg Evolves from [Bergmite](https://raw.githubuser
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorunt.md)| [Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md)| [Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md)| [Vanillite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillite.md)| 
-| [Vanillish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillish.md)| [Vanilluxe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanilluxe.md)| [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md)| [Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md)| 
+| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt)| [Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie)| [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass)| [Vanillite](https://github.com/Thutmose/Pokecube/wiki/Vanillite)| 
+| [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish)| [Vanilluxe](https://github.com/Thutmose/Pokecube/wiki/Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/Avalugg)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

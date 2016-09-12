@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Magby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magby.md)<- | ->[Blissey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blissey.md) |
+| [Magby](https://github.com/Thutmose/Pokecube/wiki/Magby)<- | ->[Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey) |
 #Miltank
  | 
 --- | ---
@@ -42,7 +42,7 @@ Miltank is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Miltank](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Miltank.md)| 
+| [Miltank](https://github.com/Thutmose/Pokecube/wiki/Miltank)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

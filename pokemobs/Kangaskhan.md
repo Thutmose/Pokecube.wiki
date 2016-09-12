@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Tangela](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tangela.md)<- | ->[Horsea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Horsea.md) |
+| [Tangela](https://github.com/Thutmose/Pokecube/wiki/Tangela)<- | ->[Horsea](https://github.com/Thutmose/Pokecube/wiki/Horsea) |
 #Kangaskhan
  | 
 --- | ---
@@ -45,7 +45,7 @@ Kangaskhan is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kangaskhan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kangaskhan.md)| 
+| [Kangaskhan](https://github.com/Thutmose/Pokecube/wiki/Kangaskhan)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Tropius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tropius.md)<- | ->[Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md) |
+| [Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius)<- | ->[Absol](https://github.com/Thutmose/Pokecube/wiki/Absol) |
 #Chimecho
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 358|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chimecho.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChimechoS.png]]
 ##Description
-Chimecho is a Psychic pokemob. Chimecho Evolves from [Chingling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chingling.md).
+Chimecho is a Psychic pokemob. Chimecho Evolves from [Chingling](https://github.com/Thutmose/Pokecube/wiki/Chingling).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Chimecho is a Psychic pokemob. Chimecho Evolves from [Chingling](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chimecho](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimecho.md)| [Chingling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chingling.md)| [Bronzong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bronzong.md)| 
+| [Chimecho](https://github.com/Thutmose/Pokecube/wiki/Chimecho)| [Chingling](https://github.com/Thutmose/Pokecube/wiki/Chingling)| [Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

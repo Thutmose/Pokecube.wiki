@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Masquerain](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Masquerain.md)<- | ->[Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md) |
+| [Masquerain](https://github.com/Thutmose/Pokecube/wiki/Masquerain)<- | ->[Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom) |
 #Shroomish
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 285|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shroomish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShroomishS.png]]
 ##Description
-Shroomish is a Grass pokemob. Shroomish Evolves into [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md) at Level 23.
+Shroomish is a Grass pokemob. Shroomish Evolves into [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom) at Level 23.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,8 +38,8 @@ Shroomish is a Grass pokemob. Shroomish Evolves into [Breloom](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| 
-| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| 
+| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue)| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)| 
+| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)| [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

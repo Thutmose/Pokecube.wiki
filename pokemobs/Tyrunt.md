@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Malamar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Malamar.md)<- | ->[Tyrantrum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrantrum.md) |
+| [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar)<- | ->[Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum) |
 #Tyrunt
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 696|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyruntS.png]]
 ##Description
-Tyrunt is a Rock/Dragon pokemob. Tyrunt Evolves into [Tyrantrum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrantrum.md) at Level 39.
+Tyrunt is a Rock/Dragon pokemob. Tyrunt Evolves into [Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum) at Level 39.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Tyrunt is a Rock/Dragon pokemob. Tyrunt Evolves into [Tyrantrum](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tropius.md)| [Cranidos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cranidos.md)| [Rampardos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rampardos.md)| [Shieldon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shieldon.md)| 
-| [Bastiodon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bastiodon.md)| [Tyrunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrunt.md)| [Tyrantrum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrantrum.md)| [Amaura](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amaura.md)| 
-| [Aurorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aurorus.md)| 
+| [Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius)| [Cranidos](https://github.com/Thutmose/Pokecube/wiki/Cranidos)| [Rampardos](https://github.com/Thutmose/Pokecube/wiki/Rampardos)| [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shieldon)| 
+| [Bastiodon](https://github.com/Thutmose/Pokecube/wiki/Bastiodon)| [Tyrunt](https://github.com/Thutmose/Pokecube/wiki/Tyrunt)| [Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum)| [Amaura](https://github.com/Thutmose/Pokecube/wiki/Amaura)| 
+| [Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

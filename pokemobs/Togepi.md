@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md)<- | ->[Togetic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togetic.md) |
+| [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff)<- | ->[Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic) |
 #Togepi
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 175|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togepi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogepiS.png]]
 ##Description
-Togepi is a Fairy pokemob. Togepi Evolves into [Togetic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togetic.md) when Happy.
+Togepi is a Fairy pokemob. Togepi Evolves into [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic) when Happy.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,7 +37,7 @@ Togepi is a Fairy pokemob. Togepi Evolves into [Togetic](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Togepi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togepi.md)| [Togetic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togetic.md)| [Togekiss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togekiss.md)| 
+| [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi)| [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic)| [Togekiss](https://github.com/Thutmose/Pokecube/wiki/Togekiss)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)<- | ->[Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md) |
+| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)<- | ->[Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle) |
 #Squirtle
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 007|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Squirtle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SquirtleS.png]]
 ##Description
-Squirtle is a Water pokemob. Squirtle Evolves into [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md) at Level 16.
+Squirtle is a Water pokemob. Squirtle Evolves into [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Squirtle is a Water pokemob. Squirtle Evolves into [Wartortle](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)| [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md)| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)| 
-| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)| [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md)| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)| 
+| [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle)| [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle)| [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise)| [Torkoal](https://github.com/Thutmose/Pokecube/wiki/Torkoal)| 
+| [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig)| [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)| [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

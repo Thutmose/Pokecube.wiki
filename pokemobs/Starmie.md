@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Staryu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Staryu.md)<- | ->[Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md) |
+| [Staryu](https://github.com/Thutmose/Pokecube/wiki/Staryu)<- | ->[Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime) |
 #Starmie
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 121|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Starmie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StarmieS.png]]
 ##Description
-Starmie is a Water/Psychic pokemob. Starmie Evolves from [Staryu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Staryu.md).
+Starmie is a Water/Psychic pokemob. Starmie Evolves from [Staryu](https://github.com/Thutmose/Pokecube/wiki/Staryu).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,7 +33,7 @@ Starmie is a Water/Psychic pokemob. Starmie Evolves from [Staryu](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Staryu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Staryu.md)| [Starmie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Starmie.md)| 
+| [Staryu](https://github.com/Thutmose/Pokecube/wiki/Staryu)| [Starmie](https://github.com/Thutmose/Pokecube/wiki/Starmie)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

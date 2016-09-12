@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md)<- | ->[Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md) |
+| [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan)<- | ->[Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler) |
 #Porygon2
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 233|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2S.png]]
 ##Description
-Porygon2 is a Normal pokemob. Porygon2 Evolves into [Porygon-Z](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon-Z.md) when given Dubious disc. Porygon2 Evolves from [Porygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon.md).
+Porygon2 is a Normal pokemob. Porygon2 Evolves into [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z) when given Dubious disc. Porygon2 Evolves from [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,7 +37,7 @@ Porygon2 is a Normal pokemob. Porygon2 Evolves into [Porygon-Z](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Porygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon.md)| [Porygon2](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon2.md)| [Porygon-Z](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon-Z.md)| 
+| [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon)| [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2)| [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Wynaut](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wynaut.md)<- | ->[Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md) |
+| [Wynaut](https://github.com/Thutmose/Pokecube/wiki/Wynaut)<- | ->[Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie) |
 #Snorunt
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 361|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnoruntS.png]]
 ##Description
-Snorunt is a Ice pokemob. Snorunt Evolves into [Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md) at Level 42. Snorunt Evolves into [Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md) when female and given Dawn Stone.
+Snorunt is a Ice pokemob. Snorunt Evolves into [Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie) at Level 42. Snorunt Evolves into [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass) when female and given Dawn Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +37,8 @@ Snorunt is a Ice pokemob. Snorunt Evolves into [Glalie](https://raw.githubuserco
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorunt.md)| [Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md)| [Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md)| [Vanillite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillite.md)| 
-| [Vanillish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillish.md)| [Vanilluxe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanilluxe.md)| [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md)| [Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md)| 
+| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt)| [Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie)| [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass)| [Vanillite](https://github.com/Thutmose/Pokecube/wiki/Vanillite)| 
+| [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish)| [Vanilluxe](https://github.com/Thutmose/Pokecube/wiki/Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/Avalugg)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

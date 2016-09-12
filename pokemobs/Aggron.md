@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Lairon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lairon.md)<- | ->[Electrike](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electrike.md) |
+| [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon)<- | ->[Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike) |
 #Aggron
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 306|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AggronS.png]]
 ##Description
-Aggron is a Steel/Rock pokemob. Aggron Evolves from [Lairon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lairon.md).
+Aggron is a Steel/Rock pokemob. Aggron Evolves from [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,7 +50,7 @@ Aggron is a Steel/Rock pokemob. Aggron Evolves from [Lairon](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Aron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aron.md)| [Lairon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lairon.md)| [Aggron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aggron.md)| 
+| [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron)| [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon)| [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Porygon-Z](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon-Z.md)<- | ->[Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md) |
+| [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z)<- | ->[Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir) |
 #Gallade
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 475|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png]]
 ##Description
-Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md).
+Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,7 +52,7 @@ Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](https://raw
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md)| 
+| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Gallade](https://github.com/Thutmose/Pokecube/wiki/Gallade)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md)<- | ->[Delibird](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delibird.md) |
+| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)<- | ->[Delibird](https://github.com/Thutmose/Pokecube/wiki/Delibird) |
 #Octillery
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 224|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Octillery.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OctilleryS.png]]
 ##Description
-Octillery is a Water pokemob. Octillery Evolves from [Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md).
+Octillery is a Water pokemob. Octillery Evolves from [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,7 +46,7 @@ Octillery is a Water pokemob. Octillery Evolves from [Remoraid](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md)| [Octillery](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Octillery.md)| [Inkay](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Inkay.md)| [Malamar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Malamar.md)| 
+| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| [Octillery](https://github.com/Thutmose/Pokecube/wiki/Octillery)| [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay)| [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

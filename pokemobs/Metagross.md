@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Metang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metang.md)<- | ->[Regirock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regirock.md) |
+| [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang)<- | ->[Regirock](https://github.com/Thutmose/Pokecube/wiki/Regirock) |
 #Metagross
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 376|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetagrossS.png]]
 ##Description
-Metagross is a Steel/Psychic pokemob. Metagross Evolves from [Metang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metang.md).
+Metagross is a Steel/Psychic pokemob. Metagross Evolves from [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Metagross is a Steel/Psychic pokemob. Metagross Evolves from [Metang](https://ra
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Beldum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beldum.md)| [Metang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metang.md)| [Metagross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metagross.md)| 
+| [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum)| [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang)| [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pawniard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pawniard.md)<- | ->[Durant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Durant.md) |
+| [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard)<- | ->[Durant](https://github.com/Thutmose/Pokecube/wiki/Durant) |
 #Bisharp
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 625|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bisharp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BisharpS.png]]
 ##Description
-Bisharp is a Dark/Steel pokemob. Bisharp Evolves from [Pawniard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pawniard.md).
+Bisharp is a Dark/Steel pokemob. Bisharp Evolves from [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,7 +48,7 @@ Bisharp is a Dark/Steel pokemob. Bisharp Evolves from [Pawniard](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pawniard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pawniard.md)| [Bisharp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bisharp.md)| 
+| [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard)| [Bisharp](https://github.com/Thutmose/Pokecube/wiki/Bisharp)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

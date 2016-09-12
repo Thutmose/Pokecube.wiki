@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md)<- | ->[Espeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Espeon.md) |
+| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)<- | ->[Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon) |
 #Quagsire
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 195|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quagsire.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuagsireS.png]]
 ##Description
-Quagsire is a Water/Ground pokemob. Quagsire Evolves from [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md).
+Quagsire is a Water/Ground pokemob. Quagsire Evolves from [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Quagsire is a Water/Ground pokemob. Quagsire Evolves from [Wooper](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md)| [Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md)| [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md)| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)| 
-| [Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md)| 
+| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
+| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

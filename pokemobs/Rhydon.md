@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md)<- | ->[Chansey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chansey.md) |
+| [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn)<- | ->[Chansey](https://github.com/Thutmose/Pokecube/wiki/Chansey) |
 #Rhydon
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 112|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhydon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhydonS.png]]
 ##Description
-Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyperior.md) when given Protector. Rhydon Evolves from [Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md).
+Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](https://github.com/Thutmose/Pokecube/wiki/Rhyperior) when given Protector. Rhydon Evolves from [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,8 +52,8 @@ Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](https://raw.git
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Nidoqueen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoqueen.md)| [Nidoking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoking.md)| [Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md)| [Rhydon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhydon.md)| 
-| [Rhyperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyperior.md)| 
+| [Nidoqueen](https://github.com/Thutmose/Pokecube/wiki/Nidoqueen)| [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking)| [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn)| [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon)| 
+| [Rhyperior](https://github.com/Thutmose/Pokecube/wiki/Rhyperior)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

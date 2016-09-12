@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Larvitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvitar.md)<- | ->[Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md) |
+| [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar)<- | ->[Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar) |
 #Pupitar
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 247|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pupitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png]]
 ##Description
-Pupitar is a Rock/Ground pokemob. Pupitar Evolves into [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md) at Level 55. Pupitar Evolves from [Larvitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvitar.md).
+Pupitar is a Rock/Ground pokemob. Pupitar Evolves into [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar) at Level 55. Pupitar Evolves from [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Pupitar is a Rock/Ground pokemob. Pupitar Evolves into [Tyranitar](https://raw.g
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Larvitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvitar.md)| [Pupitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pupitar.md)| [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md)| 
+| [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar)| [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar)| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Lugia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lugia.md)<- | ->[Celebi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Celebi.md) |
+| [Lugia](https://github.com/Thutmose/Pokecube/wiki/Lugia)<- | ->[Celebi](https://github.com/Thutmose/Pokecube/wiki/Celebi) |
 #Ho-Oh
  | 
 --- | ---
@@ -42,7 +42,7 @@ Ho-Oh is a Fire/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ho-Oh](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ho-Oh.md)| 
+| [Ho-Oh](https://github.com/Thutmose/Pokecube/wiki/Ho-Oh)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

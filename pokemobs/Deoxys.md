@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Jirachi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jirachi.md)<- | ->[Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md) |
+| [Jirachi](https://github.com/Thutmose/Pokecube/wiki/Jirachi)<- | ->[Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig) |
 #Deoxys
  | 
 --- | ---
@@ -45,7 +45,7 @@ Deoxys is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Deoxys](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deoxys.md)| 
+| [Deoxys](https://github.com/Thutmose/Pokecube/wiki/Deoxys)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

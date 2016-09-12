@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Stunfisk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stunfisk.md)<- | ->[Bisharp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bisharp.md) |
+| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)<- | ->[Bisharp](https://github.com/Thutmose/Pokecube/wiki/Bisharp) |
 #Pawniard
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 624|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pawniard.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PawniardS.png]]
 ##Description
-Pawniard is a Dark/Steel pokemob. Pawniard Evolves into [Bisharp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bisharp.md) at Level 52.
+Pawniard is a Dark/Steel pokemob. Pawniard Evolves into [Bisharp](https://github.com/Thutmose/Pokecube/wiki/Bisharp) at Level 52.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Pawniard is a Dark/Steel pokemob. Pawniard Evolves into [Bisharp](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pawniard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pawniard.md)| [Bisharp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bisharp.md)| 
+| [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard)| [Bisharp](https://github.com/Thutmose/Pokecube/wiki/Bisharp)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

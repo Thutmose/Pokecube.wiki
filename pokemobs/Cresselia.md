@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Giratina](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Giratina.md)<- | ->[Phione](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phione.md) |
+| [Giratina](https://github.com/Thutmose/Pokecube/wiki/Giratina)<- | ->[Phione](https://github.com/Thutmose/Pokecube/wiki/Phione) |
 #Cresselia
  | 
 --- | ---
@@ -35,7 +35,7 @@ Cresselia is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cresselia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cresselia.md)| 
+| [Cresselia](https://github.com/Thutmose/Pokecube/wiki/Cresselia)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

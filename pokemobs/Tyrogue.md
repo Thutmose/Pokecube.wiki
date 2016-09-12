@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Smeargle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smeargle.md)<- | ->[Hitmontop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmontop.md) |
+| [Smeargle](https://github.com/Thutmose/Pokecube/wiki/Smeargle)<- | ->[Hitmontop](https://github.com/Thutmose/Pokecube/wiki/Hitmontop) |
 #Tyrogue
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 236|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrogue.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyrogueS.png]]
 ##Description
-Tyrogue is a Fighting pokemob. Tyrogue Evolves into [Hitmonlee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonlee.md) at Level 20. Tyrogue Evolves into [Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md) at Level 20. Tyrogue Evolves into [Hitmontop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmontop.md) at Level 20.
+Tyrogue is a Fighting pokemob. Tyrogue Evolves into [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee) at Level 20. Tyrogue Evolves into [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan) at Level 20. Tyrogue Evolves into [Hitmontop](https://github.com/Thutmose/Pokecube/wiki/Hitmontop) at Level 20.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -29,9 +29,9 @@ Tyrogue is a Fighting pokemob. Tyrogue Evolves into [Hitmonlee](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Hitmonlee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonlee.md)| 
-| [Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md)| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)| [Hitmontop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmontop.md)| [Blaziken](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blaziken.md)| 
-| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| [Combusken](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Combusken.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| 
+| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee)| 
+| [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan)| [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue)| [Hitmontop](https://github.com/Thutmose/Pokecube/wiki/Hitmontop)| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)| 
+| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken)| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

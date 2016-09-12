@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)<- | ->[Venonat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venonat.md) |
+| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)<- | ->[Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat) |
 #Parasect
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 047|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Parasect.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ParasectS.png]]
 ##Description
-Parasect is a Bug/Grass pokemob. Parasect Evolves from [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md).
+Parasect is a Bug/Grass pokemob. Parasect Evolves from [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,10 +43,10 @@ Parasect is a Bug/Grass pokemob. Parasect Evolves from [Paras](https://raw.githu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Venonat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venonat.md)| [Spinarak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spinarak.md)| 
-| [Ariados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ariados.md)| [Gligar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gligar.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| 
-| [Skorupi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skorupi.md)| [Drapion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drapion.md)| [Gliscor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gliscor.md)| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| 
-| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| [Joltik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Joltik.md)| [Galvantula](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Galvantula.md)| 
+| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat)| [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak)| 
+| [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados)| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| 
+| [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi)| [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion)| [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor)| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)| 
+| [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss)| [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik)| [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

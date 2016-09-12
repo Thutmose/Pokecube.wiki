@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Zygarde](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zygarde.md)<- | -> |
+| [Zygarde](https://github.com/Thutmose/Pokecube/wiki/Zygarde)<- | -> |
 #Diancie
  | 
 --- | ---
@@ -37,7 +37,7 @@ Diancie is a Rock/Fairy pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diancie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diancie.md)| 
+| [Diancie](https://github.com/Thutmose/Pokecube/wiki/Diancie)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

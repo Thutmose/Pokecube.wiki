@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Unfezant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Unfezant.md)<- | ->[Zebstrika](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zebstrika.md) |
+| [Unfezant](https://github.com/Thutmose/Pokecube/wiki/Unfezant)<- | ->[Zebstrika](https://github.com/Thutmose/Pokecube/wiki/Zebstrika) |
 #Blitzle
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 522|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blitzle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlitzleS.png]]
 ##Description
-Blitzle is a Electric pokemob. Blitzle Evolves into [Zebstrika](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zebstrika.md) at Level 27.
+Blitzle is a Electric pokemob. Blitzle Evolves into [Zebstrika](https://github.com/Thutmose/Pokecube/wiki/Zebstrika) at Level 27.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Blitzle is a Electric pokemob. Blitzle Evolves into [Zebstrika](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Blitzle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blitzle.md)| [Zebstrika](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zebstrika.md)| 
+| [Blitzle](https://github.com/Thutmose/Pokecube/wiki/Blitzle)| [Zebstrika](https://github.com/Thutmose/Pokecube/wiki/Zebstrika)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

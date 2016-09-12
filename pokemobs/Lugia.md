@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md)<- | ->[Ho-Oh](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ho-Oh.md) |
+| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)<- | ->[Ho-Oh](https://github.com/Thutmose/Pokecube/wiki/Ho-Oh) |
 #Lugia
  | 
 --- | ---
@@ -43,7 +43,7 @@ Lugia is a Psychic/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lugia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lugia.md)| 
+| [Lugia](https://github.com/Thutmose/Pokecube/wiki/Lugia)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

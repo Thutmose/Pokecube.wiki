@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md)<- | ->[Ponyta](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ponyta.md) |
+| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)<- | ->[Ponyta](https://github.com/Thutmose/Pokecube/wiki/Ponyta) |
 #Golem
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 076|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png]]
 ##Description
-Golem is a Rock/Ground pokemob. Golem Evolves from [Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md).
+Golem is a Rock/Ground pokemob. Golem Evolves from [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,7 +46,7 @@ Golem is a Rock/Ground pokemob. Golem Evolves from [Graveler](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Geodude.md)| [Graveler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Graveler.md)| [Golem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golem.md)| [Shuckle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuckle.md)| 
+| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)| [Shuckle](https://github.com/Thutmose/Pokecube/wiki/Shuckle)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

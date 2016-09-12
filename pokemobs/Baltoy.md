@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)<- | ->[Claydol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Claydol.md) |
+| [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt)<- | ->[Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol) |
 #Baltoy
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 343|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Baltoy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BaltoyS.png]]
 ##Description
-Baltoy is a Ground/Psychic pokemob. Baltoy Evolves into [Claydol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Claydol.md) at Level 36.
+Baltoy is a Ground/Psychic pokemob. Baltoy Evolves into [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol) at Level 36.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Baltoy is a Ground/Psychic pokemob. Baltoy Evolves into [Claydol](https://raw.gi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Baltoy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Baltoy.md)| [Claydol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Claydol.md)| [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md)| [Banette](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Banette.md)| 
+| [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy)| [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol)| [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet)| [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Darkrai](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darkrai.md)<- | ->[Victini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Victini.md) |
+| [Darkrai](https://github.com/Thutmose/Pokecube/wiki/Darkrai)<- | ->[Victini](https://github.com/Thutmose/Pokecube/wiki/Victini) |
 #Arceus
  | 
 --- | ---
@@ -45,7 +45,7 @@ Arceus is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Arceus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arceus.md)| 
+| [Arceus](https://github.com/Thutmose/Pokecube/wiki/Arceus)| 
 ##Alternate Formes
 ##Arceus Ghost
 | |

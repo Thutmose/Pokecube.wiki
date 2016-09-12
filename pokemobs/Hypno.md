@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Drowzee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drowzee.md)<- | ->[Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md) |
+| [Drowzee](https://github.com/Thutmose/Pokecube/wiki/Drowzee)<- | ->[Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby) |
 #Hypno
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 097|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hypno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HypnoS.png]]
 ##Description
-Hypno is a Psychic pokemob. Hypno Evolves from [Drowzee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drowzee.md).
+Hypno is a Psychic pokemob. Hypno Evolves from [Drowzee](https://github.com/Thutmose/Pokecube/wiki/Drowzee).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,7 +45,7 @@ Hypno is a Psychic pokemob. Hypno Evolves from [Drowzee](https://raw.githubuserc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Drowzee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drowzee.md)| [Hypno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hypno.md)| 
+| [Drowzee](https://github.com/Thutmose/Pokecube/wiki/Drowzee)| [Hypno](https://github.com/Thutmose/Pokecube/wiki/Hypno)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

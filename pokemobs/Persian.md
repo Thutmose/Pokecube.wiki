@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)<- | ->[Psyduck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Psyduck.md) |
+| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)<- | ->[Psyduck](https://github.com/Thutmose/Pokecube/wiki/Psyduck) |
 #Persian
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 053|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Persian.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PersianS.png]]
 ##Description
-Persian is a Normal pokemob. Persian Evolves from [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md).
+Persian is a Normal pokemob. Persian Evolves from [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,8 +47,8 @@ Persian is a Normal pokemob. Persian Evolves from [Meowth](https://raw.githubuse
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
-| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
+| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
+| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

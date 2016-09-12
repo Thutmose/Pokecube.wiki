@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)<- | ->[Vulpix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vulpix.md) |
+| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)<- | ->[Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix) |
 #Clefable
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 036|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefable.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefableS.png]]
 ##Description
-Clefable is a Fairy pokemob. Clefable Evolves from [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md).
+Clefable is a Fairy pokemob. Clefable Evolves from [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,7 +37,7 @@ Clefable is a Fairy pokemob. Clefable Evolves from [Clefairy](https://raw.github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)| [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md)| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)| [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md)| 
-| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)| 
+| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
+| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

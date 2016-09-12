@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Unown](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Unown.md)<- | ->[Girafarig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Girafarig.md) |
+| [Unown](https://github.com/Thutmose/Pokecube/wiki/Unown)<- | ->[Girafarig](https://github.com/Thutmose/Pokecube/wiki/Girafarig) |
 #Wobbuffet
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 202|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wobbuffet.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WobbuffetS.png]]
 ##Description
-Wobbuffet is a Psychic pokemob. Wobbuffet Evolves from [Wynaut](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wynaut.md).
+Wobbuffet is a Psychic pokemob. Wobbuffet Evolves from [Wynaut](https://github.com/Thutmose/Pokecube/wiki/Wynaut).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -22,7 +22,7 @@ Wobbuffet is a Psychic pokemob. Wobbuffet Evolves from [Wynaut](https://raw.gith
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wobbuffet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wobbuffet.md)| [Wynaut](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wynaut.md)| 
+| [Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuffet)| [Wynaut](https://github.com/Thutmose/Pokecube/wiki/Wynaut)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

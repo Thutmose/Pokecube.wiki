@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Groudon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Groudon.md)<- | ->[Jirachi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jirachi.md) |
+| [Groudon](https://github.com/Thutmose/Pokecube/wiki/Groudon)<- | ->[Jirachi](https://github.com/Thutmose/Pokecube/wiki/Jirachi) |
 #Rayquaza
  | 
 --- | ---
@@ -44,7 +44,7 @@ Rayquaza is a Dragon/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rayquaza](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rayquaza.md)| 
+| [Rayquaza](https://github.com/Thutmose/Pokecube/wiki/Rayquaza)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

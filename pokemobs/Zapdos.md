@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Articuno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Articuno.md)<- | ->[Moltres](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Moltres.md) |
+| [Articuno](https://github.com/Thutmose/Pokecube/wiki/Articuno)<- | ->[Moltres](https://github.com/Thutmose/Pokecube/wiki/Moltres) |
 #Zapdos
  | 
 --- | ---
@@ -42,7 +42,7 @@ Zapdos is a Electric/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Electabuzz](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electabuzz.md)| [Zapdos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zapdos.md)| [Elekid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Elekid.md)| 
+| [Electabuzz](https://github.com/Thutmose/Pokecube/wiki/Electabuzz)| [Zapdos](https://github.com/Thutmose/Pokecube/wiki/Zapdos)| [Elekid](https://github.com/Thutmose/Pokecube/wiki/Elekid)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

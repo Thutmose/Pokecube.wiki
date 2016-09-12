@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Kyogre](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyogre.md)<- | ->[Rayquaza](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rayquaza.md) |
+| [Kyogre](https://github.com/Thutmose/Pokecube/wiki/Kyogre)<- | ->[Rayquaza](https://github.com/Thutmose/Pokecube/wiki/Rayquaza) |
 #Groudon
  | 
 --- | ---
@@ -42,7 +42,7 @@ Groudon is a Ground pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Groudon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Groudon.md)| 
+| [Groudon](https://github.com/Thutmose/Pokecube/wiki/Groudon)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

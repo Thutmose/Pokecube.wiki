@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Darmanitan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darmanitan.md)<- | ->[Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md) |
+| [Darmanitan](https://github.com/Thutmose/Pokecube/wiki/Darmanitan)<- | ->[Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble) |
 #Maractus
  | 
 --- | ---
@@ -42,7 +42,7 @@ Maractus is a Grass pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacnea.md)| [Cacturne](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacturne.md)| [Maractus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Maractus.md)| 
+| [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea)| [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne)| [Maractus](https://github.com/Thutmose/Pokecube/wiki/Maractus)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

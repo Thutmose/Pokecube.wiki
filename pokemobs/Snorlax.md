@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Aerodactyl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aerodactyl.md)<- | ->[Articuno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Articuno.md) |
+| [Aerodactyl](https://github.com/Thutmose/Pokecube/wiki/Aerodactyl)<- | ->[Articuno](https://github.com/Thutmose/Pokecube/wiki/Articuno) |
 #Snorlax
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 143|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorlax.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnorlaxS.png]]
 ##Description
-Snorlax is a Normal pokemob. Snorlax Evolves from [Munchlax](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Munchlax.md).
+Snorlax is a Normal pokemob. Snorlax Evolves from [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Snorlax is a Normal pokemob. Snorlax Evolves from [Munchlax](https://raw.githubu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorlax](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorlax.md)| [Munchlax](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Munchlax.md)| 
+| [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorlax)| [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

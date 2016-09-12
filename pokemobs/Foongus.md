@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Emolga](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emolga.md)<- | ->[Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md) |
+| [Emolga](https://github.com/Thutmose/Pokecube/wiki/Emolga)<- | ->[Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss) |
 #Foongus
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 590|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Foongus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FoongusS.png]]
 ##Description
-Foongus is a Grass/Poison pokemob. Foongus Evolves into [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md) at Level 39.
+Foongus is a Grass/Poison pokemob. Foongus Evolves into [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss) at Level 39.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +37,8 @@ Foongus is a Grass/Poison pokemob. Foongus Evolves into [Amoonguss](https://raw.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| 
-| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| 
+| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| 
+| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)| [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

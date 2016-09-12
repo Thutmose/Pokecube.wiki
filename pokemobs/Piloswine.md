@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)<- | ->[Corsola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corsola.md) |
+| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)<- | ->[Corsola](https://github.com/Thutmose/Pokecube/wiki/Corsola) |
 #Piloswine
  | 
 --- | ---
@@ -9,7 +9,7 @@ Number: 221|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Piloswine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PiloswineS.png]]
 ##Description
-Piloswine is a Ice/Ground pokemob. Piloswine Evolves into [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md). Piloswine Evolves from [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md).
+Piloswine is a Ice/Ground pokemob. Piloswine Evolves into [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine). Piloswine Evolves from [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,9 +44,9 @@ Piloswine is a Ice/Ground pokemob. Piloswine Evolves into [Mamoswine](https://ra
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| 
-| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| 
-| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
+| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| 
+| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| 
+| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
