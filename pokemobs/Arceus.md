@@ -110,7 +110,7 @@ Arceus is a Normal pokemob.
 ##Arceus Ground
 | |
 | --- |
-| Type: ??? |
+| Type: Ground |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Ground.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus GroundS.png]]
 ##Arceus Water
 | |
