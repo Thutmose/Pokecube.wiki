@@ -7,7 +7,7 @@
 | Type: Psychic
 Number: 201| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UnownS.png]]
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_A.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_AS.png]]
 ##Description
 Unown is a Psychic pokemob.
 ##Natural Moves List
