@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Blitzle](pokemobs/Blitzle)<- | ->[Woobat](pokemobs/Woobat) |
+| [Blitzle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blitzle.md)<- | ->[Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md) |
 #Zebstrika
  | 
 --- | ---
 | Type: Electric
 Number: 523| 
 
-[[pokemobs/img/Zebstrika.png]][[pokemobs/img/ZebstrikaS.png]]##Description
-Zebstrika is a Electric pokemob. Zebstrika Evolves from [Blitzle](pokemobs/Blitzle).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zebstrika.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZebstrikaS.png]]
+##Description
+Zebstrika is a Electric pokemob. Zebstrika Evolves from [Blitzle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blitzle.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +42,7 @@ Zebstrika is a Electric pokemob. Zebstrika Evolves from [Blitzle](pokemobs/Blitz
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Blitzle](pokemobs/Blitzle)| [Zebstrika](pokemobs/Zebstrika)| 
+| [Blitzle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blitzle.md)| [Zebstrika](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zebstrika.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

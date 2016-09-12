@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Cradily](pokemobs/Cradily)<- | ->[Armaldo](pokemobs/Armaldo) |
+| [Cradily](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cradily.md)<- | ->[Armaldo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Armaldo.md) |
 #Anorith
  | 
 --- | ---
 | Type: Rock/Bug
 Number: 347| 
 
-[[pokemobs/img/Anorith.png]][[pokemobs/img/AnorithS.png]]##Description
-Anorith is a Rock/Bug pokemob. Anorith Evolves into [Armaldo](pokemobs/Armaldo) at Level 40.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Anorith.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AnorithS.png]]
+##Description
+Anorith is a Rock/Bug pokemob. Anorith Evolves into [Armaldo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Armaldo.md) at Level 40.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,6 +42,6 @@ Anorith is a Rock/Bug pokemob. Anorith Evolves into [Armaldo](pokemobs/Armaldo) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto](pokemobs/Kabuto)| [Kabutops](pokemobs/Kabutops)| [Anorith](pokemobs/Anorith)| [Armaldo](pokemobs/Armaldo)| 
+| [Kabuto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabuto.md)| [Kabutops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kabutops.md)| [Anorith](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Anorith.md)| [Armaldo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Armaldo.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

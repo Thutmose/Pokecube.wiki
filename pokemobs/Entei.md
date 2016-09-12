@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Raikou](pokemobs/Raikou)<- | ->[Suicune](pokemobs/Suicune) |
+| [Raikou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raikou.md)<- | ->[Suicune](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Suicune.md) |
 #Entei
  | 
 --- | ---
 | Type: Fire
 Number: 244| 
 
-[[pokemobs/img/Entei.png]][[pokemobs/img/EnteiS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Entei.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EnteiS.png]]
+##Description
 Entei is a Fire pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Entei is a Fire pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Entei](pokemobs/Entei)| 
+| [Entei](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Entei.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

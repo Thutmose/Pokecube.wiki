@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Banette](pokemobs/Banette)<- | ->[Dusclops](pokemobs/Dusclops) |
+| [Banette](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Banette.md)<- | ->[Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md) |
 #Duskull
  | 
 --- | ---
 | Type: Ghost
 Number: 355| 
 
-[[pokemobs/img/Duskull.png]][[pokemobs/img/DuskullS.png]]##Description
-Duskull is a Ghost pokemob. Duskull Evolves into [Dusclops](pokemobs/Dusclops) at Level 37.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duskull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuskullS.png]]
+##Description
+Duskull is a Ghost pokemob. Duskull Evolves into [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md) at Level 37.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +38,8 @@ Duskull is a Ghost pokemob. Duskull Evolves into [Dusclops](pokemobs/Dusclops) a
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](pokemobs/Gastly)| [Haunter](pokemobs/Haunter)| [Gengar](pokemobs/Gengar)| [Duskull](pokemobs/Duskull)| 
-| [Dusclops](pokemobs/Dusclops)| [Mismagius](pokemobs/Mismagius)| [Spiritomb](pokemobs/Spiritomb)| [Dusknoir](pokemobs/Dusknoir)| 
+| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)| [Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md)| 
+| [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| [Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md)| [Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

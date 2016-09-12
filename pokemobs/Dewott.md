@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Oshawott](pokemobs/Oshawott)<- | ->[Samurott](pokemobs/Samurott) |
+| [Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md)<- | ->[Samurott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Samurott.md) |
 #Dewott
  | 
 --- | ---
 | Type: Water
 Number: 502| 
 
-[[pokemobs/img/Dewott.png]][[pokemobs/img/DewottS.png]]##Description
-Dewott is a Water pokemob. Dewott Evolves into [Samurott](pokemobs/Samurott) at Level 36. Dewott Evolves from [Oshawott](pokemobs/Oshawott).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewottS.png]]
+##Description
+Dewott is a Water pokemob. Dewott Evolves into [Samurott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Samurott.md) at Level 36. Dewott Evolves from [Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,10 +44,10 @@ Dewott is a Water pokemob. Dewott Evolves into [Samurott](pokemobs/Samurott) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava](pokemobs/Quilava)| [Typhlosion](pokemobs/Typhlosion)| [Furret](pokemobs/Furret)| [Sneasel](pokemobs/Sneasel)| 
-| [Zigzagoon](pokemobs/Zigzagoon)| [Linoone](pokemobs/Linoone)| [Buizel](pokemobs/Buizel)| [Floatzel](pokemobs/Floatzel)| 
-| [Weavile](pokemobs/Weavile)| [Oshawott](pokemobs/Oshawott)| [Dewott](pokemobs/Dewott)| [Samurott](pokemobs/Samurott)| 
-| [Patrat](pokemobs/Patrat)| [Watchog](pokemobs/Watchog)| 
+| [Quilava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilava.md)| [Typhlosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Typhlosion.md)| [Furret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Furret.md)| [Sneasel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sneasel.md)| 
+| [Zigzagoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zigzagoon.md)| [Linoone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Linoone.md)| [Buizel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Buizel.md)| [Floatzel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Floatzel.md)| 
+| [Weavile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weavile.md)| [Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md)| [Dewott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewott.md)| [Samurott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Samurott.md)| 
+| [Patrat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Patrat.md)| [Watchog](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Watchog.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

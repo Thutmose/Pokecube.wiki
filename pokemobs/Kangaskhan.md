@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Tangela](pokemobs/Tangela)<- | ->[Horsea](pokemobs/Horsea) |
+| [Tangela](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tangela.md)<- | ->[Horsea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Horsea.md) |
 #Kangaskhan
  | 
 --- | ---
 | Type: Normal
 Number: 115| 
 
-[[pokemobs/img/Kangaskhan.png]][[pokemobs/img/KangaskhanS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KangaskhanS.png]]
+##Description
 Kangaskhan is a Normal pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -44,7 +45,7 @@ Kangaskhan is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kangaskhan](pokemobs/Kangaskhan)| 
+| [Kangaskhan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kangaskhan.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,5 +56,6 @@ Kangaskhan is a Normal pokemob.
 | |
 | --- |
 | Type: Normal |
-[[pokemobs/img/Kangaskhan Mega.png]][[pokemobs/img/Kangaskhan MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

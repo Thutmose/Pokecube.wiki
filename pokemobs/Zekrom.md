@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Reshiram](pokemobs/Reshiram)<- | ->[Kyurem](pokemobs/Kyurem) |
+| [Reshiram](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reshiram.md)<- | ->[Kyurem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyurem.md) |
 #Zekrom
  | 
 --- | ---
 | Type: Dragon/Electric
 Number: 644| 
 
-[[pokemobs/img/Zekrom.png]][[pokemobs/img/ZekromS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zekrom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZekromS.png]]
+##Description
 Zekrom is a Dragon/Electric pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,6 +42,6 @@ Zekrom is a Dragon/Electric pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zekrom](pokemobs/Zekrom)| 
+| [Zekrom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zekrom.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

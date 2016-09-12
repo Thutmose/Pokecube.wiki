@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Jumpluff](pokemobs/Jumpluff)<- | ->[Sunkern](pokemobs/Sunkern) |
+| [Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md)<- | ->[Sunkern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sunkern.md) |
 #Aipom
  | 
 --- | ---
 | Type: Normal
 Number: 190| 
 
-[[pokemobs/img/Aipom.png]][[pokemobs/img/AipomS.png]]##Description
-Aipom is a Normal pokemob. Aipom Evolves into [Ambipom](pokemobs/Ambipom).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aipom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AipomS.png]]
+##Description
+Aipom is a Normal pokemob. Aipom Evolves into [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Aipom is a Normal pokemob. Aipom Evolves into [Ambipom](pokemobs/Ambipom).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Aipom](pokemobs/Aipom)| [Chimchar](pokemobs/Chimchar)| 
-| [Monferno](pokemobs/Monferno)| [Infernape](pokemobs/Infernape)| [Ambipom](pokemobs/Ambipom)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md)| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)| 
+| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)| [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md)| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

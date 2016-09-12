@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Palpitoad](pokemobs/Palpitoad)<- | ->[Venipede](pokemobs/Venipede) |
+| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)<- | ->[Venipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venipede.md) |
 #Seismitoad
  | 
 --- | ---
 | Type: Water/Ground
 Number: 537| 
 
-[[pokemobs/img/Seismitoad.png]][[pokemobs/img/SeismitoadS.png]]##Description
-Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [Palpitoad](pokemobs/Palpitoad).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seismitoad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeismitoadS.png]]
+##Description
+Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +45,8 @@ Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [Palpitoad](pokemo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](pokemobs/Poliwag)| [Poliwhirl](pokemobs/Poliwhirl)| [Poliwrath](pokemobs/Poliwrath)| [Tympole](pokemobs/Tympole)| 
-| [Palpitoad](pokemobs/Palpitoad)| [Seismitoad](pokemobs/Seismitoad)| 
+| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| 
+| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

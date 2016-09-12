@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Koffing](pokemobs/Koffing)<- | ->[Rhyhorn](pokemobs/Rhyhorn) |
+| [Koffing](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Koffing.md)<- | ->[Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md) |
 #Weezing
  | 
 --- | ---
 | Type: Poison/Rock
 Number: 110| 
 
-[[pokemobs/img/Weezing.png]][[pokemobs/img/WeezingS.png]]##Description
-Weezing is a Poison/Rock pokemob. Weezing Evolves from [Koffing](pokemobs/Koffing).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weezing.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeezingS.png]]
+##Description
+Weezing is a Poison/Rock pokemob. Weezing Evolves from [Koffing](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Koffing.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +43,7 @@ Weezing is a Poison/Rock pokemob. Weezing Evolves from [Koffing](pokemobs/Koffin
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Koffing](pokemobs/Koffing)| [Weezing](pokemobs/Weezing)| 
+| [Koffing](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Koffing.md)| [Weezing](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weezing.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

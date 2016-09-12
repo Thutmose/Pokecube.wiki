@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Gliscor](pokemobs/Gliscor)<- | ->[Porygon-Z](pokemobs/Porygon-Z) |
+| [Gliscor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gliscor.md)<- | ->[Porygon-Z](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon-Z.md) |
 #Mamoswine
  | 
 --- | ---
 | Type: Ice/Ground
 Number: 473| 
 
-[[pokemobs/img/Mamoswine.png]][[pokemobs/img/MamoswineS.png]]##Description
-Mamoswine is a Ice/Ground pokemob. Mamoswine Evolves from [Piloswine](pokemobs/Piloswine).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mamoswine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MamoswineS.png]]
+##Description
+Mamoswine is a Ice/Ground pokemob. Mamoswine Evolves from [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,9 +45,9 @@ Mamoswine is a Ice/Ground pokemob. Mamoswine Evolves from [Piloswine](pokemobs/P
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Swinub](pokemobs/Swinub)| [Piloswine](pokemobs/Piloswine)| 
-| [Spoink](pokemobs/Spoink)| [Grumpig](pokemobs/Grumpig)| [Mamoswine](pokemobs/Mamoswine)| [Tepig](pokemobs/Tepig)| 
-| [Pignite](pokemobs/Pignite)| [Emboar](pokemobs/Emboar)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| 
+| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| 
+| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

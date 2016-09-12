@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Gible](pokemobs/Gible)<- | ->[Garchomp](pokemobs/Garchomp) |
+| [Gible](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gible.md)<- | ->[Garchomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Garchomp.md) |
 #Gabite
  | 
 --- | ---
 | Type: Dragon/Ground
 Number: 444| 
 
-[[pokemobs/img/Gabite.png]][[pokemobs/img/GabiteS.png]]##Description
-Gabite is a Dragon/Ground pokemob. Gabite Evolves into [Garchomp](pokemobs/Garchomp) at Level 48. Gabite Evolves from [Gible](pokemobs/Gible).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gabite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GabiteS.png]]
+##Description
+Gabite is a Dragon/Ground pokemob. Gabite Evolves into [Garchomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Garchomp.md) at Level 48. Gabite Evolves from [Gible](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gible.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,13 +41,13 @@ Gabite is a Dragon/Ground pokemob. Gabite Evolves into [Garchomp](pokemobs/Garch
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard](pokemobs/Charizard)| [Horsea](pokemobs/Horsea)| [Seadra](pokemobs/Seadra)| [Gyarados](pokemobs/Gyarados)| 
-| [Dratini](pokemobs/Dratini)| [Dragonair](pokemobs/Dragonair)| [Dragonite](pokemobs/Dragonite)| [Kingdra](pokemobs/Kingdra)| 
-| [Flygon](pokemobs/Flygon)| [Altaria](pokemobs/Altaria)| [Milotic](pokemobs/Milotic)| [Bagon](pokemobs/Bagon)| 
-| [Shelgon](pokemobs/Shelgon)| [Salamence](pokemobs/Salamence)| [Gible](pokemobs/Gible)| [Gabite](pokemobs/Gabite)| 
-| [Garchomp](pokemobs/Garchomp)| [Axew](pokemobs/Axew)| [Fraxure](pokemobs/Fraxure)| [Haxorus](pokemobs/Haxorus)| 
-| [Deino](pokemobs/Deino)| [Zweilous](pokemobs/Zweilous)| [Hydreigon](pokemobs/Hydreigon)| [Sliggoo](pokemobs/Sliggoo)| 
-| [Goodra](pokemobs/Goodra)| 
+| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Horsea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Horsea.md)| [Seadra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seadra.md)| [Gyarados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gyarados.md)| 
+| [Dratini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dratini.md)| [Dragonair](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonair.md)| [Dragonite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonite.md)| [Kingdra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingdra.md)| 
+| [Flygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flygon.md)| [Altaria](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Altaria.md)| [Milotic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Milotic.md)| [Bagon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bagon.md)| 
+| [Shelgon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shelgon.md)| [Salamence](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Salamence.md)| [Gible](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gible.md)| [Gabite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gabite.md)| 
+| [Garchomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Garchomp.md)| [Axew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Axew.md)| [Fraxure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fraxure.md)| [Haxorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haxorus.md)| 
+| [Deino](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deino.md)| [Zweilous](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zweilous.md)| [Hydreigon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hydreigon.md)| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| 
+| [Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

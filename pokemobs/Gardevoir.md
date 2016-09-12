@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Kirlia](pokemobs/Kirlia)<- | ->[Surskit](pokemobs/Surskit) |
+| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)<- | ->[Surskit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Surskit.md) |
 #Gardevoir
  | 
 --- | ---
 | Type: Psychic/Fairy
 Number: 282| 
 
-[[pokemobs/img/Gardevoir.png]][[pokemobs/img/GardevoirS.png]]##Description
-Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](pokemobs/Kirlia).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gardevoir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GardevoirS.png]]
+##Description
+Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,10 +49,10 @@ Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](pokemobs/K
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](pokemobs/Kadabra)| [Alakazam](pokemobs/Alakazam)| [Machop](pokemobs/Machop)| [Machoke](pokemobs/Machoke)| 
-| [Machamp](pokemobs/Machamp)| [Mr. Mime](pokemobs/Mr. Mime)| [Jynx](pokemobs/Jynx)| [Smoochum](pokemobs/Smoochum)| 
-| [Ralts](pokemobs/Ralts)| [Kirlia](pokemobs/Kirlia)| [Gardevoir](pokemobs/Gardevoir)| [Gallade](pokemobs/Gallade)| 
-| [Mime Jr.](pokemobs/Mime Jr.)| 
+| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| 
+| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| 
+| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md)| 
+| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,5 +62,6 @@ Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](pokemobs/K
 | |
 | --- |
 | Type: Psychic/Fairy |
-[[pokemobs/img/Gardevoir Mega.png]][[pokemobs/img/Gardevoir MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gardevoir Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gardevoir MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

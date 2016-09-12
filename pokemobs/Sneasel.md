@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Heracross](pokemobs/Heracross)<- | ->[Teddiursa](pokemobs/Teddiursa) |
+| [Heracross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Heracross.md)<- | ->[Teddiursa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Teddiursa.md) |
 #Sneasel
  | 
 --- | ---
 | Type: Dark/Ice
 Number: 215| 
 
-[[pokemobs/img/Sneasel.png]][[pokemobs/img/SneaselS.png]]##Description
-Sneasel is a Dark/Ice pokemob. Sneasel Evolves into [Weavile](pokemobs/Weavile) when given Iron Axe.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sneasel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SneaselS.png]]
+##Description
+Sneasel is a Dark/Ice pokemob. Sneasel Evolves into [Weavile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weavile.md) when given Iron Axe.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,10 +43,10 @@ Sneasel is a Dark/Ice pokemob. Sneasel Evolves into [Weavile](pokemobs/Weavile) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava](pokemobs/Quilava)| [Typhlosion](pokemobs/Typhlosion)| [Furret](pokemobs/Furret)| [Sneasel](pokemobs/Sneasel)| 
-| [Zigzagoon](pokemobs/Zigzagoon)| [Linoone](pokemobs/Linoone)| [Buizel](pokemobs/Buizel)| [Floatzel](pokemobs/Floatzel)| 
-| [Weavile](pokemobs/Weavile)| [Oshawott](pokemobs/Oshawott)| [Dewott](pokemobs/Dewott)| [Samurott](pokemobs/Samurott)| 
-| [Patrat](pokemobs/Patrat)| [Watchog](pokemobs/Watchog)| 
+| [Quilava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilava.md)| [Typhlosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Typhlosion.md)| [Furret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Furret.md)| [Sneasel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sneasel.md)| 
+| [Zigzagoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zigzagoon.md)| [Linoone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Linoone.md)| [Buizel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Buizel.md)| [Floatzel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Floatzel.md)| 
+| [Weavile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weavile.md)| [Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md)| [Dewott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewott.md)| [Samurott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Samurott.md)| 
+| [Patrat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Patrat.md)| [Watchog](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Watchog.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Dragonite](pokemobs/Dragonite)<- | ->[Mew](pokemobs/Mew) |
+| [Dragonite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonite.md)<- | ->[Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md) |
 #Mewtwo
  | 
 --- | ---
 | Type: Psychic
 Number: 150| 
 
-[[pokemobs/img/Mewtwo.png]][[pokemobs/img/MewtwoS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewtwoS.png]]
+##Description
 Mewtwo is a Psychic pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -40,15 +41,17 @@ Mewtwo is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mewtwo](pokemobs/Mewtwo)| 
+| [Mewtwo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mewtwo.md)| 
 ##Alternate Formes
 ##Mewtwo Mega-Y
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Mewtwo Mega-Y.png]][[pokemobs/img/Mewtwo Mega-YS.png]]##Mewtwo Mega-X
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo Mega-Y.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo Mega-YS.png]]
+##Mewtwo Mega-X
 | |
 | --- |
 | Type: Psychic/Fighting |
-[[pokemobs/img/Mewtwo Mega-X.png]][[pokemobs/img/Mewtwo Mega-XS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo Mega-X.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo Mega-XS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

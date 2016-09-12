@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Duosion](pokemobs/Duosion)<- | ->[Vanillite](pokemobs/Vanillite) |
+| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)<- | ->[Vanillite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillite.md) |
 #Reuniclus
  | 
 --- | ---
 | Type: Psychic
 Number: 579| 
 
-[[pokemobs/img/Reuniclus.png]][[pokemobs/img/ReuniclusS.png]]##Description
-Reuniclus is a Psychic pokemob. Reuniclus Evolves from [Duosion](pokemobs/Duosion).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Reuniclus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ReuniclusS.png]]
+##Description
+Reuniclus is a Psychic pokemob. Reuniclus Evolves from [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,9 +38,9 @@ Reuniclus is a Psychic pokemob. Reuniclus Evolves from [Duosion](pokemobs/Duosio
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](pokemobs/Grimer)| [Muk](pokemobs/Muk)| [Gulpin](pokemobs/Gulpin)| [Swalot](pokemobs/Swalot)| 
-| [Solosis](pokemobs/Solosis)| [Duosion](pokemobs/Duosion)| [Reuniclus](pokemobs/Reuniclus)| [Goomy](pokemobs/Goomy)| 
-| [Sliggoo](pokemobs/Sliggoo)| 
+| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)| [Gulpin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gulpin.md)| [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md)| 
+| [Solosis](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solosis.md)| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)| [Reuniclus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reuniclus.md)| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)| 
+| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

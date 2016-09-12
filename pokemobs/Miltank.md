@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Magby](pokemobs/Magby)<- | ->[Blissey](pokemobs/Blissey) |
+| [Magby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magby.md)<- | ->[Blissey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blissey.md) |
 #Miltank
  | 
 --- | ---
 | Type: Normal
 Number: 241| 
 
-[[pokemobs/img/Miltank.png]][[pokemobs/img/MiltankS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Miltank.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MiltankS.png]]
+##Description
 Miltank is a Normal pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Miltank is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Miltank](pokemobs/Miltank)| 
+| [Miltank](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Miltank.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

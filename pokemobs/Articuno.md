@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Snorlax](pokemobs/Snorlax)<- | ->[Zapdos](pokemobs/Zapdos) |
+| [Snorlax](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorlax.md)<- | ->[Zapdos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zapdos.md) |
 #Articuno
  | 
 --- | ---
 | Type: Ice/Flying
 Number: 144| 
 
-[[pokemobs/img/Articuno.png]][[pokemobs/img/ArticunoS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Articuno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArticunoS.png]]
+##Description
 Articuno is a Ice/Flying pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -37,7 +38,7 @@ Articuno is a Ice/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Articuno](pokemobs/Articuno)| 
+| [Articuno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Articuno.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

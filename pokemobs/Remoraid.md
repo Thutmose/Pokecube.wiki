@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Corsola](pokemobs/Corsola)<- | ->[Octillery](pokemobs/Octillery) |
+| [Corsola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corsola.md)<- | ->[Octillery](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Octillery.md) |
 #Remoraid
  | 
 --- | ---
 | Type: Water
 Number: 223| 
 
-[[pokemobs/img/Remoraid.png]][[pokemobs/img/RemoraidS.png]]##Description
-Remoraid is a Water pokemob. Remoraid Evolves into [Octillery](pokemobs/Octillery) at Level 25.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Remoraid.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RemoraidS.png]]
+##Description
+Remoraid is a Water pokemob. Remoraid Evolves into [Octillery](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Octillery.md) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,10 +39,10 @@ Remoraid is a Water pokemob. Remoraid Evolves into [Octillery](pokemobs/Octiller
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen](pokemobs/Goldeen)| [Seaking](pokemobs/Seaking)| [Magikarp](pokemobs/Magikarp)| [Chinchou](pokemobs/Chinchou)| 
-| [Lanturn](pokemobs/Lanturn)| [Qwilfish](pokemobs/Qwilfish)| [Remoraid](pokemobs/Remoraid)| [Octillery](pokemobs/Octillery)| 
-| [Carvanha](pokemobs/Carvanha)| [Sharpedo](pokemobs/Sharpedo)| [Barboach](pokemobs/Barboach)| [Whiscash](pokemobs/Whiscash)| 
-| [Feebas](pokemobs/Feebas)| [Relicanth](pokemobs/Relicanth)| [Alomomola](pokemobs/Alomomola)| [Stunfisk](pokemobs/Stunfisk)| 
+| [Goldeen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goldeen.md)| [Seaking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seaking.md)| [Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md)| [Chinchou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chinchou.md)| 
+| [Lanturn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lanturn.md)| [Qwilfish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Qwilfish.md)| [Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md)| [Octillery](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Octillery.md)| 
+| [Carvanha](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Carvanha.md)| [Sharpedo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sharpedo.md)| [Barboach](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Barboach.md)| [Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md)| 
+| [Feebas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feebas.md)| [Relicanth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Relicanth.md)| [Alomomola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alomomola.md)| [Stunfisk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stunfisk.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

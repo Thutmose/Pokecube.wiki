@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Tynamo](pokemobs/Tynamo)<- | ->[Eelektross](pokemobs/Eelektross) |
+| [Tynamo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tynamo.md)<- | ->[Eelektross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektross.md) |
 #Eelektrik
  | 
 --- | ---
 | Type: Electric
 Number: 603| 
 
-[[pokemobs/img/Eelektrik.png]][[pokemobs/img/EelektrikS.png]]##Description
-Eelektrik is a Electric pokemob. Eelektrik Evolves into [Eelektross](pokemobs/Eelektross) when given Thunder Stone. Eelektrik Evolves from [Tynamo](pokemobs/Tynamo).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektrik.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrikS.png]]
+##Description
+Eelektrik is a Electric pokemob. Eelektrik Evolves into [Eelektross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektross.md) when given Thunder Stone. Eelektrik Evolves from [Tynamo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tynamo.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,7 +38,7 @@ Eelektrik is a Electric pokemob. Eelektrik Evolves into [Eelektross](pokemobs/Ee
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tynamo](pokemobs/Tynamo)| [Eelektrik](pokemobs/Eelektrik)| [Eelektross](pokemobs/Eelektross)| 
+| [Tynamo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tynamo.md)| [Eelektrik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektrik.md)| [Eelektross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektross.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

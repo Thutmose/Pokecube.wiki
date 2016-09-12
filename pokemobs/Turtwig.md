@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Deoxys](pokemobs/Deoxys)<- | ->[Grotle](pokemobs/Grotle) |
+| [Deoxys](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deoxys.md)<- | ->[Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md) |
 #Turtwig
  | 
 --- | ---
 | Type: Grass
 Number: 387| 
 
-[[pokemobs/img/Turtwig.png]][[pokemobs/img/TurtwigS.png]]##Description
-Turtwig is a Grass pokemob. Turtwig Evolves into [Grotle](pokemobs/Grotle) at Level 18.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Turtwig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TurtwigS.png]]
+##Description
+Turtwig is a Grass pokemob. Turtwig Evolves into [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md) at Level 18.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +38,8 @@ Turtwig is a Grass pokemob. Turtwig Evolves into [Grotle](pokemobs/Grotle) at Le
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](pokemobs/Squirtle)| [Wartortle](pokemobs/Wartortle)| [Blastoise](pokemobs/Blastoise)| [Torkoal](pokemobs/Torkoal)| 
-| [Turtwig](pokemobs/Turtwig)| [Grotle](pokemobs/Grotle)| [Torterra](pokemobs/Torterra)| 
+| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)| [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md)| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)| 
+| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)| [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md)| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Sandile](pokemobs/Sandile)<- | ->[Krookodile](pokemobs/Krookodile) |
+| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)<- | ->[Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md) |
 #Krokorok
  | 
 --- | ---
 | Type: Ground/Dark
 Number: 552| 
 
-[[pokemobs/img/Krokorok.png]][[pokemobs/img/KrokorokS.png]]##Description
-Krokorok is a Ground/Dark pokemob. Krokorok Evolves into [Krookodile](pokemobs/Krookodile) at Level 40. Krokorok Evolves from [Sandile](pokemobs/Sandile).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png]]
+##Description
+Krokorok is a Ground/Dark pokemob. Krokorok Evolves into [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md) at Level 40. Krokorok Evolves from [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +46,8 @@ Krokorok is a Ground/Dark pokemob. Krokorok Evolves into [Krookodile](pokemobs/K
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](pokemobs/Totodile)| [Croconaw](pokemobs/Croconaw)| [Feraligatr](pokemobs/Feraligatr)| [Sandile](pokemobs/Sandile)| 
-| [Krokorok](pokemobs/Krokorok)| [Krookodile](pokemobs/Krookodile)| 
+| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
+| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

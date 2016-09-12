@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Houndour](pokemobs/Houndour)<- | ->[Kingdra](pokemobs/Kingdra) |
+| [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md)<- | ->[Kingdra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingdra.md) |
 #Houndoom
  | 
 --- | ---
 | Type: Dark/Fire
 Number: 229| 
 
-[[pokemobs/img/Houndoom.png]][[pokemobs/img/HoundoomS.png]]##Description
-Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](pokemobs/Houndour).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundoomS.png]]
+##Description
+Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +46,8 @@ Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](pokemobs/Hound
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](pokemobs/Growlithe)| [Arcanine](pokemobs/Arcanine)| [Houndour](pokemobs/Houndour)| [Houndoom](pokemobs/Houndoom)| 
-| [Poochyena](pokemobs/Poochyena)| [Mightyena](pokemobs/Mightyena)| [Electrike](pokemobs/Electrike)| [Manectric](pokemobs/Manectric)| 
+| [Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md)| [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md)| [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md)| [Houndoom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndoom.md)| 
+| [Poochyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poochyena.md)| [Mightyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mightyena.md)| [Electrike](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electrike.md)| [Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -56,5 +57,6 @@ Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](pokemobs/Hound
 | |
 | --- |
 | Type: Dark/Fire |
-[[pokemobs/img/Houndoom Mega.png]][[pokemobs/img/Houndoom MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

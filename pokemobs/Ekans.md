@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Fearow](pokemobs/Fearow)<- | ->[Arbok](pokemobs/Arbok) |
+| [Fearow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fearow.md)<- | ->[Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md) |
 #Ekans
  | 
 --- | ---
 | Type: Poison
 Number: 023| 
 
-[[pokemobs/img/Ekans.png]][[pokemobs/img/EkansS.png]]##Description
-Ekans is a Poison pokemob. Ekans Evolves into [Arbok](pokemobs/Arbok) at Level 22.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ekans.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EkansS.png]]
+##Description
+Ekans is a Poison pokemob. Ekans Evolves into [Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md) at Level 22.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +40,8 @@ Ekans is a Poison pokemob. Ekans Evolves into [Arbok](pokemobs/Arbok) at Level 2
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](pokemobs/Ekans)| [Arbok](pokemobs/Arbok)| [Dunsparce](pokemobs/Dunsparce)| [Snivy](pokemobs/Snivy)| 
-| [Servine](pokemobs/Servine)| [Serperior](pokemobs/Serperior)| 
+| [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md)| [Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md)| [Dunsparce](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dunsparce.md)| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)| 
+| [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md)| [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Rapidash](pokemobs/Rapidash)<- | ->[Slowbro](pokemobs/Slowbro) |
+| [Rapidash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rapidash.md)<- | ->[Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md) |
 #Slowpoke
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 079| 
 
-[[pokemobs/img/Slowpoke.png]][[pokemobs/img/SlowpokeS.png]]##Description
-Slowpoke is a Water/Psychic pokemob. Slowpoke Evolves into [Slowbro](pokemobs/Slowbro) at Level 37. Slowpoke Evolves into [Slowking](pokemobs/Slowking) when given King's Rock.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowpoke.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowpokeS.png]]
+##Description
+Slowpoke is a Water/Psychic pokemob. Slowpoke Evolves into [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md) at Level 37. Slowpoke Evolves into [Slowking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowking.md) when given King's Rock.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,11 +43,11 @@ Slowpoke is a Water/Psychic pokemob. Slowpoke Evolves into [Slowbro](pokemobs/Sl
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](pokemobs/Charmander)| [Charmeleon](pokemobs/Charmeleon)| [Charizard](pokemobs/Charizard)| [Slowpoke](pokemobs/Slowpoke)| 
-| [Slowbro](pokemobs/Slowbro)| [Mareep](pokemobs/Mareep)| [Flaaffy](pokemobs/Flaaffy)| [Ampharos](pokemobs/Ampharos)| 
-| [Slowking](pokemobs/Slowking)| [Girafarig](pokemobs/Girafarig)| [Stantler](pokemobs/Stantler)| [Treecko](pokemobs/Treecko)| 
-| [Grovyle](pokemobs/Grovyle)| [Sceptile](pokemobs/Sceptile)| [Numel](pokemobs/Numel)| [Camerupt](pokemobs/Camerupt)| 
-| [Hippopotas](pokemobs/Hippopotas)| [Hippowdon](pokemobs/Hippowdon)| [Deerling](pokemobs/Deerling)| [Sawsbuck](pokemobs/Sawsbuck)| 
+| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)| [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md)| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Mareep](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mareep.md)| [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md)| [Ampharos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ampharos.md)| 
+| [Slowking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowking.md)| [Girafarig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Girafarig.md)| [Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md)| [Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md)| 
+| [Grovyle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grovyle.md)| [Sceptile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sceptile.md)| [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md)| [Camerupt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Camerupt.md)| 
+| [Hippopotas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippopotas.md)| [Hippowdon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippowdon.md)| [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md)| [Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

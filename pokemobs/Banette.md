@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Shuppet](pokemobs/Shuppet)<- | ->[Duskull](pokemobs/Duskull) |
+| [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md)<- | ->[Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md) |
 #Banette
  | 
 --- | ---
 | Type: Ghost
 Number: 354| 
 
-[[pokemobs/img/Banette.png]][[pokemobs/img/BanetteS.png]]##Description
-Banette is a Ghost pokemob. Banette Evolves from [Shuppet](pokemobs/Shuppet).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BanetteS.png]]
+##Description
+Banette is a Ghost pokemob. Banette Evolves from [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +42,7 @@ Banette is a Ghost pokemob. Banette Evolves from [Shuppet](pokemobs/Shuppet).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Baltoy](pokemobs/Baltoy)| [Claydol](pokemobs/Claydol)| [Shuppet](pokemobs/Shuppet)| [Banette](pokemobs/Banette)| 
+| [Baltoy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Baltoy.md)| [Claydol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Claydol.md)| [Shuppet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shuppet.md)| [Banette](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Banette.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -51,5 +52,6 @@ Banette is a Ghost pokemob. Banette Evolves from [Shuppet](pokemobs/Shuppet).
 | |
 | --- |
 | Type: Ghost |
-[[pokemobs/img/Banette Mega.png]][[pokemobs/img/Banette MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

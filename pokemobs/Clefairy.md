@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Nidoking](pokemobs/Nidoking)<- | ->[Clefable](pokemobs/Clefable) |
+| [Nidoking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoking.md)<- | ->[Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md) |
 #Clefairy
  | 
 --- | ---
 | Type: Fairy
 Number: 035| 
 
-[[pokemobs/img/Clefairy.png]][[pokemobs/img/ClefairyS.png]]##Description
-Clefairy is a Fairy pokemob. Clefairy Evolves into [Clefable](pokemobs/Clefable) when given Moon Stone. Clefairy Evolves from [Cleffa](pokemobs/Cleffa).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefairy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefairyS.png]]
+##Description
+Clefairy is a Fairy pokemob. Clefairy Evolves into [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md) when given Moon Stone. Clefairy Evolves from [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +45,8 @@ Clefairy is a Fairy pokemob. Clefairy Evolves into [Clefable](pokemobs/Clefable)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](pokemobs/Clefairy)| [Clefable](pokemobs/Clefable)| [Snubbull](pokemobs/Snubbull)| [Granbull](pokemobs/Granbull)| 
-| [Cleffa](pokemobs/Cleffa)| 
+| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)| [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md)| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)| [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md)| 
+| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Zebstrika](pokemobs/Zebstrika)<- | ->[Swoobat](pokemobs/Swoobat) |
+| [Zebstrika](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zebstrika.md)<- | ->[Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md) |
 #Woobat
  | 
 --- | ---
 | Type: Psychic/Flying
 Number: 527| 
 
-[[pokemobs/img/Woobat.png]][[pokemobs/img/WoobatS.png]]##Description
-Woobat is a Psychic/Flying pokemob. Woobat Evolves into [Swoobat](pokemobs/Swoobat) when Happy.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Woobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WoobatS.png]]
+##Description
+Woobat is a Psychic/Flying pokemob. Woobat Evolves into [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md) when Happy.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,8 +39,8 @@ Woobat is a Psychic/Flying pokemob. Woobat Evolves into [Swoobat](pokemobs/Swoob
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](pokemobs/Zubat)| [Golbat](pokemobs/Golbat)| [Crobat](pokemobs/Crobat)| [Woobat](pokemobs/Woobat)| 
-| [Swoobat](pokemobs/Swoobat)| [Noibat](pokemobs/Noibat)| [Noivern](pokemobs/Noivern)| 
+| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
+| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

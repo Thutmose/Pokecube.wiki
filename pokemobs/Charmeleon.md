@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Charmander](pokemobs/Charmander)<- | ->[Charizard](pokemobs/Charizard) |
+| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)<- | ->[Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md) |
 #Charmeleon
  | 
 --- | ---
 | Type: Fire
 Number: 005| 
 
-[[pokemobs/img/Charmeleon.png]][[pokemobs/img/CharmeleonS.png]]##Description
-Charmeleon is a Fire pokemob. Charmeleon Evolves into [Charizard](pokemobs/Charizard) at Level 36. Charmeleon Evolves from [Charmander](pokemobs/Charmander).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmeleon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmeleonS.png]]
+##Description
+Charmeleon is a Fire pokemob. Charmeleon Evolves into [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md) at Level 36. Charmeleon Evolves from [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +43,8 @@ Charmeleon is a Fire pokemob. Charmeleon Evolves into [Charizard](pokemobs/Chari
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](pokemobs/Charmander)| [Charmeleon](pokemobs/Charmeleon)| [Charizard](pokemobs/Charizard)| [Slowpoke](pokemobs/Slowpoke)| 
-| [Slowbro](pokemobs/Slowbro)| [Treecko](pokemobs/Treecko)| [Grovyle](pokemobs/Grovyle)| [Sceptile](pokemobs/Sceptile)| 
+| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)| [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md)| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md)| [Grovyle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grovyle.md)| [Sceptile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sceptile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

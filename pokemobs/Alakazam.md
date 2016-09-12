@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Kadabra](pokemobs/Kadabra)<- | ->[Machop](pokemobs/Machop) |
+| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)<- | ->[Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md) |
 #Alakazam
  | 
 --- | ---
 | Type: Psychic
 Number: 065| 
 
-[[pokemobs/img/Alakazam.png]][[pokemobs/img/AlakazamS.png]]##Description
-Alakazam is a Psychic pokemob. Alakazam Evolves from [Kadabra](pokemobs/Kadabra).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AlakazamS.png]]
+##Description
+Alakazam is a Psychic pokemob. Alakazam Evolves from [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,10 +37,10 @@ Alakazam is a Psychic pokemob. Alakazam Evolves from [Kadabra](pokemobs/Kadabra)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Abra](pokemobs/Abra)| [Kadabra](pokemobs/Kadabra)| [Alakazam](pokemobs/Alakazam)| [Machop](pokemobs/Machop)| 
-| [Machoke](pokemobs/Machoke)| [Machamp](pokemobs/Machamp)| [Mr. Mime](pokemobs/Mr. Mime)| [Jynx](pokemobs/Jynx)| 
-| [Ralts](pokemobs/Ralts)| [Kirlia](pokemobs/Kirlia)| [Gardevoir](pokemobs/Gardevoir)| [Smoochum](pokemobs/Smoochum)| 
-| [Mime Jr.](pokemobs/Mime Jr.)| 
+| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| 
+| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| 
+| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| 
+| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,5 +65,6 @@ Alakazam is a Psychic pokemob. Alakazam Evolves from [Kadabra](pokemobs/Kadabra)
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Alakazam Mega.png]][[pokemobs/img/Alakazam MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Gengar](pokemobs/Gengar)<- | ->[Drowzee](pokemobs/Drowzee) |
+| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)<- | ->[Drowzee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drowzee.md) |
 #Onix
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 095| 
 
-[[pokemobs/img/Onix.png]][[pokemobs/img/OnixS.png]]##Description
-Onix is a Rock/Ground pokemob. Onix Evolves into [Steelix](pokemobs/Steelix) when given MetalCoat.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Onix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OnixS.png]]
+##Description
+Onix is a Rock/Ground pokemob. Onix Evolves into [Steelix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Steelix.md) when given MetalCoat.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,7 +48,7 @@ Onix is a Rock/Ground pokemob. Onix Evolves into [Steelix](pokemobs/Steelix) whe
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Onix](pokemobs/Onix)| [Steelix](pokemobs/Steelix)| 
+| [Onix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Onix.md)| [Steelix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Steelix.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

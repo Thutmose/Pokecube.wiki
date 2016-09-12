@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Sentret](pokemobs/Sentret)<- | ->[Hoothoot](pokemobs/Hoothoot) |
+| [Sentret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sentret.md)<- | ->[Hoothoot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoothoot.md) |
 #Furret
  | 
 --- | ---
 | Type: Normal
 Number: 162| 
 
-[[pokemobs/img/Furret.png]][[pokemobs/img/FurretS.png]]##Description
-Furret is a Normal pokemob. Furret Evolves from [Sentret](pokemobs/Sentret).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Furret.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FurretS.png]]
+##Description
+Furret is a Normal pokemob. Furret Evolves from [Sentret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sentret.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,10 +42,10 @@ Furret is a Normal pokemob. Furret Evolves from [Sentret](pokemobs/Sentret).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava](pokemobs/Quilava)| [Typhlosion](pokemobs/Typhlosion)| [Sentret](pokemobs/Sentret)| [Furret](pokemobs/Furret)| 
-| [Sneasel](pokemobs/Sneasel)| [Zigzagoon](pokemobs/Zigzagoon)| [Linoone](pokemobs/Linoone)| [Buizel](pokemobs/Buizel)| 
-| [Floatzel](pokemobs/Floatzel)| [Weavile](pokemobs/Weavile)| [Oshawott](pokemobs/Oshawott)| [Dewott](pokemobs/Dewott)| 
-| [Samurott](pokemobs/Samurott)| [Patrat](pokemobs/Patrat)| [Watchog](pokemobs/Watchog)| 
+| [Quilava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilava.md)| [Typhlosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Typhlosion.md)| [Sentret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sentret.md)| [Furret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Furret.md)| 
+| [Sneasel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sneasel.md)| [Zigzagoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zigzagoon.md)| [Linoone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Linoone.md)| [Buizel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Buizel.md)| 
+| [Floatzel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Floatzel.md)| [Weavile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weavile.md)| [Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md)| [Dewott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewott.md)| 
+| [Samurott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Samurott.md)| [Patrat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Patrat.md)| [Watchog](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Watchog.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

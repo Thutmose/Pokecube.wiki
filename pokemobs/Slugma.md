@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ursaring](pokemobs/Ursaring)<- | ->[Magcargo](pokemobs/Magcargo) |
+| [Ursaring](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ursaring.md)<- | ->[Magcargo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magcargo.md) |
 #Slugma
  | 
 --- | ---
 | Type: Fire
 Number: 218| 
 
-[[pokemobs/img/Slugma.png]][[pokemobs/img/SlugmaS.png]]##Description
-Slugma is a Fire pokemob. Slugma Evolves into [Magcargo](pokemobs/Magcargo) at Level 38.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slugma.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlugmaS.png]]
+##Description
+Slugma is a Fire pokemob. Slugma Evolves into [Magcargo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magcargo.md) at Level 38.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +42,7 @@ Slugma is a Fire pokemob. Slugma Evolves into [Magcargo](pokemobs/Magcargo) at L
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slugma](pokemobs/Slugma)| [Magcargo](pokemobs/Magcargo)| 
+| [Slugma](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slugma.md)| [Magcargo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magcargo.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

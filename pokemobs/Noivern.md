@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Noibat](pokemobs/Noibat)<- | ->[Xerneas](pokemobs/Xerneas) |
+| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)<- | ->[Xerneas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Xerneas.md) |
 #Noivern
  | 
 --- | ---
 | Type: Flying/Dragon
 Number: 715| 
 
-[[pokemobs/img/Noivern.png]][[pokemobs/img/NoivernS.png]]##Description
-Noivern is a Flying/Dragon pokemob. Noivern Evolves from [Noibat](pokemobs/Noibat).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noivern.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoivernS.png]]
+##Description
+Noivern is a Flying/Dragon pokemob. Noivern Evolves from [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,8 +48,8 @@ Noivern is a Flying/Dragon pokemob. Noivern Evolves from [Noibat](pokemobs/Noiba
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](pokemobs/Zubat)| [Golbat](pokemobs/Golbat)| [Crobat](pokemobs/Crobat)| [Woobat](pokemobs/Woobat)| 
-| [Swoobat](pokemobs/Swoobat)| [Noibat](pokemobs/Noibat)| [Noivern](pokemobs/Noivern)| 
+| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
+| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

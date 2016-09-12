@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Meowth](pokemobs/Meowth)<- | ->[Psyduck](pokemobs/Psyduck) |
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)<- | ->[Psyduck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Psyduck.md) |
 #Persian
  | 
 --- | ---
 | Type: Normal
 Number: 053| 
 
-[[pokemobs/img/Persian.png]][[pokemobs/img/PersianS.png]]##Description
-Persian is a Normal pokemob. Persian Evolves from [Meowth](pokemobs/Meowth).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Persian.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PersianS.png]]
+##Description
+Persian is a Normal pokemob. Persian Evolves from [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +47,8 @@ Persian is a Normal pokemob. Persian Evolves from [Meowth](pokemobs/Meowth).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](pokemobs/Meowth)| [Persian](pokemobs/Persian)| [Abra](pokemobs/Abra)| [Mew](pokemobs/Mew)| 
-| [Skitty](pokemobs/Skitty)| [Delcatty](pokemobs/Delcatty)| [Absol](pokemobs/Absol)| 
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
+| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

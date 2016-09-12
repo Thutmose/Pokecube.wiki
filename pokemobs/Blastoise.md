@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Wartortle](pokemobs/Wartortle)<- | ->[Caterpie](pokemobs/Caterpie) |
+| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)<- | ->[Caterpie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Caterpie.md) |
 #Blastoise
  | 
 --- | ---
 | Type: Water
 Number: 009| 
 
-[[pokemobs/img/Blastoise.png]][[pokemobs/img/BlastoiseS.png]]##Description
-Blastoise is a Water pokemob. Blastoise Evolves from [Wartortle](pokemobs/Wartortle).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blastoise.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlastoiseS.png]]
+##Description
+Blastoise is a Water pokemob. Blastoise Evolves from [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +47,8 @@ Blastoise is a Water pokemob. Blastoise Evolves from [Wartortle](pokemobs/Wartor
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](pokemobs/Squirtle)| [Wartortle](pokemobs/Wartortle)| [Blastoise](pokemobs/Blastoise)| [Torkoal](pokemobs/Torkoal)| 
-| [Turtwig](pokemobs/Turtwig)| [Grotle](pokemobs/Grotle)| [Torterra](pokemobs/Torterra)| 
+| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)| [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md)| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)| 
+| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)| [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md)| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,5 +58,6 @@ Blastoise is a Water pokemob. Blastoise Evolves from [Wartortle](pokemobs/Wartor
 | |
 | --- |
 | Type: Water |
-[[pokemobs/img/Blastoise Mega.png]][[pokemobs/img/Blastoise MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blastoise Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blastoise MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Mewtwo](pokemobs/Mewtwo)<- | ->[Chikorita](pokemobs/Chikorita) |
+| [Mewtwo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mewtwo.md)<- | ->[Chikorita](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chikorita.md) |
 #Mew
  | 
 --- | ---
 | Type: Psychic
 Number: 151| 
 
-[[pokemobs/img/Mew.png]][[pokemobs/img/MewS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mew.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewS.png]]
+##Description
 Mew is a Psychic pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -50,8 +51,8 @@ Mew is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](pokemobs/Meowth)| [Persian](pokemobs/Persian)| [Abra](pokemobs/Abra)| [Mew](pokemobs/Mew)| 
-| [Skitty](pokemobs/Skitty)| [Delcatty](pokemobs/Delcatty)| [Absol](pokemobs/Absol)| 
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
+| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

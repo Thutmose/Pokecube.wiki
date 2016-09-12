@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Claydol](pokemobs/Claydol)<- | ->[Cradily](pokemobs/Cradily) |
+| [Claydol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Claydol.md)<- | ->[Cradily](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cradily.md) |
 #Lileep
  | 
 --- | ---
 | Type: Rock/Grass
 Number: 345| 
 
-[[pokemobs/img/Lileep.png]][[pokemobs/img/LileepS.png]]##Description
-Lileep is a Rock/Grass pokemob. Lileep Evolves into [Cradily](pokemobs/Cradily) at Level 40.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lileep.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LileepS.png]]
+##Description
+Lileep is a Rock/Grass pokemob. Lileep Evolves into [Cradily](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cradily.md) at Level 40.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,6 +36,6 @@ Lileep is a Rock/Grass pokemob. Lileep Evolves into [Cradily](pokemobs/Cradily) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lileep](pokemobs/Lileep)| [Cradily](pokemobs/Cradily)| 
+| [Lileep](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lileep.md)| [Cradily](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cradily.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Cherrim](pokemobs/Cherrim)<- | ->[Drifloon](pokemobs/Drifloon) |
+| [Cherrim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cherrim.md)<- | ->[Drifloon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifloon.md) |
 #Ambipom
  | 
 --- | ---
 | Type: Normal
 Number: 424| 
 
-[[pokemobs/img/Ambipom.png]][[pokemobs/img/AmbipomS.png]]##Description
-Ambipom is a Normal pokemob. Ambipom Evolves from [Aipom](pokemobs/Aipom).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ambipom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmbipomS.png]]
+##Description
+Ambipom is a Normal pokemob. Ambipom Evolves from [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +45,8 @@ Ambipom is a Normal pokemob. Ambipom Evolves from [Aipom](pokemobs/Aipom).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Aipom](pokemobs/Aipom)| [Chimchar](pokemobs/Chimchar)| 
-| [Monferno](pokemobs/Monferno)| [Infernape](pokemobs/Infernape)| [Ambipom](pokemobs/Ambipom)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md)| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)| 
+| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)| [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md)| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Yveltal](pokemobs/Yveltal)<- | ->[Diancie](pokemobs/Diancie) |
+| [Yveltal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yveltal.md)<- | ->[Diancie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diancie.md) |
 #Zygarde
  | 
 --- | ---
 | Type: Dragon/Ground
 Number: 718| 
 
-[[pokemobs/img/Zygarde.png]][[pokemobs/img/ZygardeS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zygarde.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZygardeS.png]]
+##Description
 Zygarde is a Dragon/Ground pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -39,6 +40,6 @@ Zygarde is a Dragon/Ground pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zygarde](pokemobs/Zygarde)| 
+| [Zygarde](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zygarde.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

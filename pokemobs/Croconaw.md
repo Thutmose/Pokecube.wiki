@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Totodile](pokemobs/Totodile)<- | ->[Feraligatr](pokemobs/Feraligatr) |
+| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)<- | ->[Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md) |
 #Croconaw
  | 
 --- | ---
 | Type: Water
 Number: 159| 
 
-[[pokemobs/img/Croconaw.png]][[pokemobs/img/CroconawS.png]]##Description
-Croconaw is a Water pokemob. Croconaw Evolves into [Feraligatr](pokemobs/Feraligatr) at Level 30. Croconaw Evolves from [Totodile](pokemobs/Totodile).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croconaw.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroconawS.png]]
+##Description
+Croconaw is a Water pokemob. Croconaw Evolves into [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md) at Level 30. Croconaw Evolves from [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +46,8 @@ Croconaw is a Water pokemob. Croconaw Evolves into [Feraligatr](pokemobs/Feralig
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](pokemobs/Totodile)| [Croconaw](pokemobs/Croconaw)| [Feraligatr](pokemobs/Feraligatr)| [Sandile](pokemobs/Sandile)| 
-| [Krokorok](pokemobs/Krokorok)| [Krookodile](pokemobs/Krookodile)| 
+| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
+| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Monferno](pokemobs/Monferno)<- | ->[Piplup](pokemobs/Piplup) |
+| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)<- | ->[Piplup](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piplup.md) |
 #Infernape
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 392| 
 
-[[pokemobs/img/Infernape.png]][[pokemobs/img/InfernapeS.png]]##Description
-Infernape is a Fire/Fighting pokemob. Infernape Evolves from [Monferno](pokemobs/Monferno).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Infernape.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InfernapeS.png]]
+##Description
+Infernape is a Fire/Fighting pokemob. Infernape Evolves from [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +47,8 @@ Infernape is a Fire/Fighting pokemob. Infernape Evolves from [Monferno](pokemobs
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Aipom](pokemobs/Aipom)| [Chimchar](pokemobs/Chimchar)| 
-| [Monferno](pokemobs/Monferno)| [Infernape](pokemobs/Infernape)| [Ambipom](pokemobs/Ambipom)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md)| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)| 
+| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)| [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md)| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

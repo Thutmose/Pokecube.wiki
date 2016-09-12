@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Greninja](pokemobs/Greninja)<- | ->[Diggersby](pokemobs/Diggersby) |
+| [Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md)<- | ->[Diggersby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diggersby.md) |
 #Bunnelby
  | 
 --- | ---
 | Type: Normal
 Number: 659| 
 
-[[pokemobs/img/Bunnelby.png]][[pokemobs/img/BunnelbyS.png]]##Description
-Bunnelby is a Normal pokemob. Bunnelby Evolves into [Diggersby](pokemobs/Diggersby) at Level 20.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bunnelby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BunnelbyS.png]]
+##Description
+Bunnelby is a Normal pokemob. Bunnelby Evolves into [Diggersby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diggersby.md) at Level 20.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +41,8 @@ Bunnelby is a Normal pokemob. Bunnelby Evolves into [Diggersby](pokemobs/Diggers
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pikachu](pokemobs/Pikachu)| [Raichu](pokemobs/Raichu)| [Pichu](pokemobs/Pichu)| [Bunnelby](pokemobs/Bunnelby)| 
-| [Diggersby](pokemobs/Diggersby)| 
+| [Pikachu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pikachu.md)| [Raichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raichu.md)| [Pichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pichu.md)| [Bunnelby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bunnelby.md)| 
+| [Diggersby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diggersby.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Pelipper](pokemobs/Pelipper)<- | ->[Kirlia](pokemobs/Kirlia) |
+| [Pelipper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pelipper.md)<- | ->[Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md) |
 #Ralts
  | 
 --- | ---
 | Type: Psychic/Fairy
 Number: 280| 
 
-[[pokemobs/img/Ralts.png]][[pokemobs/img/RaltsS.png]]##Description
-Ralts is a Psychic/Fairy pokemob. Ralts Evolves into [Kirlia](pokemobs/Kirlia) at Level 20.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ralts.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaltsS.png]]
+##Description
+Ralts is a Psychic/Fairy pokemob. Ralts Evolves into [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md) at Level 20.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,10 +41,10 @@ Ralts is a Psychic/Fairy pokemob. Ralts Evolves into [Kirlia](pokemobs/Kirlia) a
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](pokemobs/Kadabra)| [Alakazam](pokemobs/Alakazam)| [Machop](pokemobs/Machop)| [Machoke](pokemobs/Machoke)| 
-| [Machamp](pokemobs/Machamp)| [Mr. Mime](pokemobs/Mr. Mime)| [Jynx](pokemobs/Jynx)| [Smoochum](pokemobs/Smoochum)| 
-| [Ralts](pokemobs/Ralts)| [Kirlia](pokemobs/Kirlia)| [Gardevoir](pokemobs/Gardevoir)| [Gallade](pokemobs/Gallade)| 
-| [Mime Jr.](pokemobs/Mime Jr.)| 
+| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| 
+| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| 
+| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md)| 
+| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

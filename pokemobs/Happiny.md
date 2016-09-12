@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Mime Jr.](pokemobs/Mime Jr.)<- | ->[Spiritomb](pokemobs/Spiritomb) |
+| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)<- | ->[Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md) |
 #Happiny
  | 
 --- | ---
 | Type: Normal
 Number: 440| 
 
-[[pokemobs/img/Happiny.png]][[pokemobs/img/HappinyS.png]]##Description
-Happiny is a Normal pokemob. Happiny Evolves into [Chansey](pokemobs/Chansey) when given Oval Stone.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Happiny.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HappinyS.png]]
+##Description
+Happiny is a Normal pokemob. Happiny Evolves into [Chansey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chansey.md) when given Oval Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -29,6 +30,6 @@ Happiny is a Normal pokemob. Happiny Evolves into [Chansey](pokemobs/Chansey) wh
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chansey](pokemobs/Chansey)| [Blissey](pokemobs/Blissey)| [Happiny](pokemobs/Happiny)| 
+| [Chansey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chansey.md)| [Blissey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blissey.md)| [Happiny](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Happiny.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

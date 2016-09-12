@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Growlithe](pokemobs/Growlithe)<- | ->[Poliwag](pokemobs/Poliwag) |
+| [Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md)<- | ->[Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md) |
 #Arcanine
  | 
 --- | ---
 | Type: Fire
 Number: 059| 
 
-[[pokemobs/img/Arcanine.png]][[pokemobs/img/ArcanineS.png]]##Description
-Arcanine is a Fire pokemob. Arcanine Evolves from [Growlithe](pokemobs/Growlithe).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arcanine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArcanineS.png]]
+##Description
+Arcanine is a Fire pokemob. Arcanine Evolves from [Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,8 +35,8 @@ Arcanine is a Fire pokemob. Arcanine Evolves from [Growlithe](pokemobs/Growlithe
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](pokemobs/Growlithe)| [Arcanine](pokemobs/Arcanine)| [Houndour](pokemobs/Houndour)| [Houndoom](pokemobs/Houndoom)| 
-| [Poochyena](pokemobs/Poochyena)| [Mightyena](pokemobs/Mightyena)| [Electrike](pokemobs/Electrike)| [Manectric](pokemobs/Manectric)| 
+| [Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md)| [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md)| [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md)| [Houndoom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndoom.md)| 
+| [Poochyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poochyena.md)| [Mightyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mightyena.md)| [Electrike](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electrike.md)| [Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

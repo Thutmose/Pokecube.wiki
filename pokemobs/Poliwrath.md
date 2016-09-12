@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Poliwhirl](pokemobs/Poliwhirl)<- | ->[Abra](pokemobs/Abra) |
+| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)<- | ->[Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md) |
 #Poliwrath
  | 
 --- | ---
 | Type: Water/Fighting
 Number: 062| 
 
-[[pokemobs/img/Poliwrath.png]][[pokemobs/img/PoliwrathS.png]]##Description
-Poliwrath is a Water/Fighting pokemob. Poliwrath Evolves from [Poliwhirl](pokemobs/Poliwhirl).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwrath.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwrathS.png]]
+##Description
+Poliwrath is a Water/Fighting pokemob. Poliwrath Evolves from [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,8 +37,8 @@ Poliwrath is a Water/Fighting pokemob. Poliwrath Evolves from [Poliwhirl](pokemo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](pokemobs/Poliwag)| [Poliwhirl](pokemobs/Poliwhirl)| [Poliwrath](pokemobs/Poliwrath)| [Politoed](pokemobs/Politoed)| 
-| [Tympole](pokemobs/Tympole)| [Palpitoad](pokemobs/Palpitoad)| [Seismitoad](pokemobs/Seismitoad)| 
+| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
+| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

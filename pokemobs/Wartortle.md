@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Squirtle](pokemobs/Squirtle)<- | ->[Blastoise](pokemobs/Blastoise) |
+| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)<- | ->[Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md) |
 #Wartortle
  | 
 --- | ---
 | Type: Water
 Number: 008| 
 
-[[pokemobs/img/Wartortle.png]][[pokemobs/img/WartortleS.png]]##Description
-Wartortle is a Water pokemob. Wartortle Evolves into [Blastoise](pokemobs/Blastoise) at Level 36. Wartortle Evolves from [Squirtle](pokemobs/Squirtle).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wartortle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WartortleS.png]]
+##Description
+Wartortle is a Water pokemob. Wartortle Evolves into [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md) at Level 36. Wartortle Evolves from [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +43,8 @@ Wartortle is a Water pokemob. Wartortle Evolves into [Blastoise](pokemobs/Blasto
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](pokemobs/Squirtle)| [Wartortle](pokemobs/Wartortle)| [Blastoise](pokemobs/Blastoise)| [Torkoal](pokemobs/Torkoal)| 
-| [Turtwig](pokemobs/Turtwig)| [Grotle](pokemobs/Grotle)| [Torterra](pokemobs/Torterra)| 
+| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)| [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md)| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)| 
+| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)| [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md)| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

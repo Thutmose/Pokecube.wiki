@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Tympole](pokemobs/Tympole)<- | ->[Seismitoad](pokemobs/Seismitoad) |
+| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)<- | ->[Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md) |
 #Palpitoad
  | 
 --- | ---
 | Type: Water/Ground
 Number: 536| 
 
-[[pokemobs/img/Palpitoad.png]][[pokemobs/img/PalpitoadS.png]]##Description
-Palpitoad is a Water/Ground pokemob. Palpitoad Evolves into [Seismitoad](pokemobs/Seismitoad) at Level 36. Palpitoad Evolves from [Tympole](pokemobs/Tympole).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palpitoad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalpitoadS.png]]
+##Description
+Palpitoad is a Water/Ground pokemob. Palpitoad Evolves into [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md) at Level 36. Palpitoad Evolves from [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,8 +39,8 @@ Palpitoad is a Water/Ground pokemob. Palpitoad Evolves into [Seismitoad](pokemob
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](pokemobs/Poliwag)| [Poliwhirl](pokemobs/Poliwhirl)| [Poliwrath](pokemobs/Poliwrath)| [Tympole](pokemobs/Tympole)| 
-| [Palpitoad](pokemobs/Palpitoad)| [Seismitoad](pokemobs/Seismitoad)| 
+| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| 
+| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

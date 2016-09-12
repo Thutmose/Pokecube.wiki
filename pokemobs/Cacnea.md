@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Flygon](pokemobs/Flygon)<- | ->[Cacturne](pokemobs/Cacturne) |
+| [Flygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flygon.md)<- | ->[Cacturne](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacturne.md) |
 #Cacnea
  | 
 --- | ---
 | Type: Grass
 Number: 331| 
 
-[[pokemobs/img/Cacnea.png]][[pokemobs/img/CacneaS.png]]##Description
-Cacnea is a Grass pokemob. Cacnea Evolves into [Cacturne](pokemobs/Cacturne) at Level 32.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacnea.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacneaS.png]]
+##Description
+Cacnea is a Grass pokemob. Cacnea Evolves into [Cacturne](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacturne.md) at Level 32.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +43,7 @@ Cacnea is a Grass pokemob. Cacnea Evolves into [Cacturne](pokemobs/Cacturne) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea](pokemobs/Cacnea)| [Cacturne](pokemobs/Cacturne)| [Maractus](pokemobs/Maractus)| 
+| [Cacnea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacnea.md)| [Cacturne](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacturne.md)| [Maractus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Maractus.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

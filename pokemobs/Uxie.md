@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Rotom](pokemobs/Rotom)<- | ->[Mesprit](pokemobs/Mesprit) |
+| [Rotom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rotom.md)<- | ->[Mesprit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mesprit.md) |
 #Uxie
  | 
 --- | ---
 | Type: Psychic
 Number: 480| 
 
-[[pokemobs/img/Uxie.png]][[pokemobs/img/UxieS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Uxie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UxieS.png]]
+##Description
 Uxie is a Psychic pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -35,7 +36,7 @@ Uxie is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Uxie](pokemobs/Uxie)| 
+| [Uxie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Uxie.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

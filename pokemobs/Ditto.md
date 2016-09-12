@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Lapras](pokemobs/Lapras)<- | ->[Eevee](pokemobs/Eevee) |
+| [Lapras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lapras.md)<- | ->[Eevee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eevee.md) |
 #Ditto
  | 
 --- | ---
 | Type: Normal
 Number: 132| 
 
-[[pokemobs/img/Ditto.png]][[pokemobs/img/DittoS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ditto.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DittoS.png]]
+##Description
 Ditto is a Normal pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -16,7 +17,7 @@ Ditto is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ditto](pokemobs/Ditto)| 
+| [Ditto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ditto.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

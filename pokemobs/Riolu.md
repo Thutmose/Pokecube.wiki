@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Munchlax](pokemobs/Munchlax)<- | ->[Lucario](pokemobs/Lucario) |
+| [Munchlax](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Munchlax.md)<- | ->[Lucario](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lucario.md) |
 #Riolu
  | 
 --- | ---
 | Type: Fighting
 Number: 447| 
 
-[[pokemobs/img/Riolu.png]][[pokemobs/img/RioluS.png]]##Description
-Riolu is a Fighting pokemob. Riolu Evolves into [Lucario](pokemobs/Lucario) when Happy.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Riolu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RioluS.png]]
+##Description
+Riolu is a Fighting pokemob. Riolu Evolves into [Lucario](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lucario.md) when Happy.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,7 +36,7 @@ Riolu is a Fighting pokemob. Riolu Evolves into [Lucario](pokemobs/Lucario) when
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Riolu](pokemobs/Riolu)| [Lucario](pokemobs/Lucario)| 
+| [Riolu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Riolu.md)| [Lucario](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lucario.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

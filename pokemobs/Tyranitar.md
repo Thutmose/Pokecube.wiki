@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Pupitar](pokemobs/Pupitar)<- | ->[Lugia](pokemobs/Lugia) |
+| [Pupitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pupitar.md)<- | ->[Lugia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lugia.md) |
 #Tyranitar
  | 
 --- | ---
 | Type: Rock/Dark
 Number: 248| 
 
-[[pokemobs/img/Tyranitar.png]][[pokemobs/img/TyranitarS.png]]##Description
-Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](pokemobs/Pupitar).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png]]
+##Description
+Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pupitar.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,7 +53,7 @@ Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](pokemobs/Pupi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Donphan](pokemobs/Donphan)| [Larvitar](pokemobs/Larvitar)| [Pupitar](pokemobs/Pupitar)| [Tyranitar](pokemobs/Tyranitar)| 
+| [Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md)| [Larvitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvitar.md)| [Pupitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pupitar.md)| [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,5 +64,6 @@ Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](pokemobs/Pupi
 | |
 | --- |
 | Type: Rock/Dark |
-[[pokemobs/img/Tyranitar Mega.png]][[pokemobs/img/Tyranitar MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

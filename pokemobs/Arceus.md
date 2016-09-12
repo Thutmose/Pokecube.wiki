@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Darkrai](pokemobs/Darkrai)<- | ->[Victini](pokemobs/Victini) |
+| [Darkrai](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darkrai.md)<- | ->[Victini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Victini.md) |
 #Arceus
  | 
 --- | ---
 | Type: Normal
 Number: 493| 
 
-[[pokemobs/img/Arceus.png]][[pokemobs/img/ArceusS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArceusS.png]]
+##Description
 Arceus is a Normal pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -44,75 +45,92 @@ Arceus is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Arceus](pokemobs/Arceus)| 
+| [Arceus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arceus.md)| 
 ##Alternate Formes
 ##Arceus Ghost
 | |
 | --- |
 | Type: Ghost |
-[[pokemobs/img/Arceus Ghost.png]][[pokemobs/img/Arceus GhostS.png]]##Arceus Fire
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Ghost.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus GhostS.png]]
+##Arceus Fire
 | |
 | --- |
 | Type: Fire |
-[[pokemobs/img/Arceus Fire.png]][[pokemobs/img/Arceus FireS.png]]##Arceus Grass
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Fire.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FireS.png]]
+##Arceus Grass
 | |
 | --- |
 | Type: Grass |
-[[pokemobs/img/Arceus Grass.png]][[pokemobs/img/Arceus GrassS.png]]##Arceus Dark
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Grass.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus GrassS.png]]
+##Arceus Dark
 | |
 | --- |
 | Type: Dark |
-[[pokemobs/img/Arceus Dark.png]][[pokemobs/img/Arceus DarkS.png]]##Arceus Ice
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Dark.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus DarkS.png]]
+##Arceus Ice
 | |
 | --- |
 | Type: Ice |
-[[pokemobs/img/Arceus Ice.png]][[pokemobs/img/Arceus IceS.png]]##Arceus Poison
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Ice.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus IceS.png]]
+##Arceus Poison
 | |
 | --- |
 | Type: Poison |
-[[pokemobs/img/Arceus Poison.png]][[pokemobs/img/Arceus PoisonS.png]]##Arceus Psychic
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Poison.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus PoisonS.png]]
+##Arceus Psychic
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Arceus Psychic.png]][[pokemobs/img/Arceus PsychicS.png]]##Arceus Fairy
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Psychic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus PsychicS.png]]
+##Arceus Fairy
 | |
 | --- |
 | Type: Fairy |
-[[pokemobs/img/Arceus Fairy.png]][[pokemobs/img/Arceus FairyS.png]]##Arceus Steel
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Fairy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FairyS.png]]
+##Arceus Steel
 | |
 | --- |
 | Type: Steel |
-[[pokemobs/img/Arceus Steel.png]][[pokemobs/img/Arceus SteelS.png]]##Arceus Fighting
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Steel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus SteelS.png]]
+##Arceus Fighting
 | |
 | --- |
 | Type: Fighting |
-[[pokemobs/img/Arceus Fighting.png]][[pokemobs/img/Arceus FightingS.png]]##Arceus Electric
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Fighting.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FightingS.png]]
+##Arceus Electric
 | |
 | --- |
 | Type: Electric |
-[[pokemobs/img/Arceus Electric.png]][[pokemobs/img/Arceus ElectricS.png]]##Arceus Dragon
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Electric.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus ElectricS.png]]
+##Arceus Dragon
 | |
 | --- |
 | Type: Dragon |
-[[pokemobs/img/Arceus Dragon.png]][[pokemobs/img/Arceus DragonS.png]]##Arceus Ground
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Dragon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus DragonS.png]]
+##Arceus Ground
 | |
 | --- |
 | Type: ??? |
-[[pokemobs/img/Arceus Ground.png]][[pokemobs/img/Arceus GroundS.png]]##Arceus Water
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Ground.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus GroundS.png]]
+##Arceus Water
 | |
 | --- |
 | Type: Water |
-[[pokemobs/img/Arceus Water.png]][[pokemobs/img/Arceus WaterS.png]]##Arceus Flying
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Water.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus WaterS.png]]
+##Arceus Flying
 | |
 | --- |
 | Type: Flying |
-[[pokemobs/img/Arceus Flying.png]][[pokemobs/img/Arceus FlyingS.png]]##Arceus Rock
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Flying.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FlyingS.png]]
+##Arceus Rock
 | |
 | --- |
 | Type: Rock |
-[[pokemobs/img/Arceus Rock.png]][[pokemobs/img/Arceus RockS.png]]##Arceus Bug
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Rock.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus RockS.png]]
+##Arceus Bug
 | |
 | --- |
 | Type: Bug |
-[[pokemobs/img/Arceus Bug.png]][[pokemobs/img/Arceus BugS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Bug.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus BugS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

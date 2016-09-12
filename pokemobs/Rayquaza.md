@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Groudon](pokemobs/Groudon)<- | ->[Jirachi](pokemobs/Jirachi) |
+| [Groudon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Groudon.md)<- | ->[Jirachi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jirachi.md) |
 #Rayquaza
  | 
 --- | ---
 | Type: Dragon/Flying
 Number: 384| 
 
-[[pokemobs/img/Rayquaza.png]][[pokemobs/img/RayquazaS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rayquaza.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RayquazaS.png]]
+##Description
 Rayquaza is a Dragon/Flying pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -43,7 +44,7 @@ Rayquaza is a Dragon/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rayquaza](pokemobs/Rayquaza)| 
+| [Rayquaza](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rayquaza.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,5 +54,6 @@ Rayquaza is a Dragon/Flying pokemob.
 | |
 | --- |
 | Type: Dragon/Flying |
-[[pokemobs/img/Rayquaza Mega.png]][[pokemobs/img/Rayquaza MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rayquaza Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rayquaza MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

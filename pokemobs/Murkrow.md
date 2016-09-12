@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Umbreon](pokemobs/Umbreon)<- | ->[Slowking](pokemobs/Slowking) |
+| [Umbreon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Umbreon.md)<- | ->[Slowking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowking.md) |
 #Murkrow
  | 
 --- | ---
 | Type: Dark/Flying
 Number: 198| 
 
-[[pokemobs/img/Murkrow.png]][[pokemobs/img/MurkrowS.png]]##Description
-Murkrow is a Dark/Flying pokemob. Murkrow Evolves into [Honchkrow](pokemobs/Honchkrow) when given Dusk Stone.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Murkrow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MurkrowS.png]]
+##Description
+Murkrow is a Dark/Flying pokemob. Murkrow Evolves into [Honchkrow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Honchkrow.md) when given Dusk Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,7 +37,7 @@ Murkrow is a Dark/Flying pokemob. Murkrow Evolves into [Honchkrow](pokemobs/Honc
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Murkrow](pokemobs/Murkrow)| [Sableye](pokemobs/Sableye)| [Honchkrow](pokemobs/Honchkrow)| 
+| [Murkrow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Murkrow.md)| [Sableye](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sableye.md)| [Honchkrow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Honchkrow.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

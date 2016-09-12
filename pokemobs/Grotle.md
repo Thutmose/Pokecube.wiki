@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Turtwig](pokemobs/Turtwig)<- | ->[Torterra](pokemobs/Torterra) |
+| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)<- | ->[Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md) |
 #Grotle
  | 
 --- | ---
 | Type: Grass
 Number: 388| 
 
-[[pokemobs/img/Grotle.png]][[pokemobs/img/GrotleS.png]]##Description
-Grotle is a Grass pokemob. Grotle Evolves into [Torterra](pokemobs/Torterra) at Level 32. Grotle Evolves from [Turtwig](pokemobs/Turtwig).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grotle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrotleS.png]]
+##Description
+Grotle is a Grass pokemob. Grotle Evolves into [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md) at Level 32. Grotle Evolves from [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,8 +39,8 @@ Grotle is a Grass pokemob. Grotle Evolves into [Torterra](pokemobs/Torterra) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](pokemobs/Squirtle)| [Wartortle](pokemobs/Wartortle)| [Blastoise](pokemobs/Blastoise)| [Torkoal](pokemobs/Torkoal)| 
-| [Turtwig](pokemobs/Turtwig)| [Grotle](pokemobs/Grotle)| [Torterra](pokemobs/Torterra)| 
+| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)| [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md)| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)| 
+| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)| [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md)| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

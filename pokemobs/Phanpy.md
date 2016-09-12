@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Kingdra](pokemobs/Kingdra)<- | ->[Donphan](pokemobs/Donphan) |
+| [Kingdra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingdra.md)<- | ->[Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md) |
 #Phanpy
  | 
 --- | ---
 | Type: Ground
 Number: 231| 
 
-[[pokemobs/img/Phanpy.png]][[pokemobs/img/PhanpyS.png]]##Description
-Phanpy is a Ground pokemob. Phanpy Evolves into [Donphan](pokemobs/Donphan) at Level 25.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phanpy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhanpyS.png]]
+##Description
+Phanpy is a Ground pokemob. Phanpy Evolves into [Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,7 +36,7 @@ Phanpy is a Ground pokemob. Phanpy Evolves into [Donphan](pokemobs/Donphan) at L
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Phanpy](pokemobs/Phanpy)| [Donphan](pokemobs/Donphan)| 
+| [Phanpy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phanpy.md)| [Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

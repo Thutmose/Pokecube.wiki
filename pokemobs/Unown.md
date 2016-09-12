@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Misdreavus](pokemobs/Misdreavus)<- | ->[Wobbuffet](pokemobs/Wobbuffet) |
+| [Misdreavus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Misdreavus.md)<- | ->[Wobbuffet](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wobbuffet.md) |
 #Unown
  | 
 --- | ---
 | Type: Psychic
 Number: 201| 
 
-[[pokemobs/img/Unown.png]][[pokemobs/img/UnownS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UnownS.png]]
+##Description
 Unown is a Psychic pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -16,7 +17,7 @@ Unown is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Unown](pokemobs/Unown)| 
+| [Unown](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Unown.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -26,113 +27,141 @@ Unown is a Psychic pokemob.
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_T.png]][[pokemobs/img/Unown_TS.png]]##Unown_U
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_T.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_TS.png]]
+##Unown_U
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_U.png]][[pokemobs/img/Unown_US.png]]##Unown_R
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_U.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_US.png]]
+##Unown_R
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_R.png]][[pokemobs/img/Unown_RS.png]]##Unown_S
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_R.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_RS.png]]
+##Unown_S
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_S.png]][[pokemobs/img/Unown_SS.png]]##Unown_X
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_S.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_SS.png]]
+##Unown_X
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_X.png]][[pokemobs/img/Unown_XS.png]]##Unown_Y
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_X.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_XS.png]]
+##Unown_Y
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_Y.png]][[pokemobs/img/Unown_YS.png]]##Unown_V
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Y.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_YS.png]]
+##Unown_V
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_V.png]][[pokemobs/img/Unown_VS.png]]##Unown_W
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_V.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_VS.png]]
+##Unown_W
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_W.png]][[pokemobs/img/Unown_WS.png]]##Unown_Z
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_W.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_WS.png]]
+##Unown_Z
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_Z.png]][[pokemobs/img/Unown_ZS.png]]##Unown_Qu
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Z.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ZS.png]]
+##Unown_Qu
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_Qu.png]][[pokemobs/img/Unown_QuS.png]]##Unown_Ex
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Qu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_QuS.png]]
+##Unown_Ex
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_Ex.png]][[pokemobs/img/Unown_ExS.png]]##Unown_A
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Ex.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ExS.png]]
+##Unown_A
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_A.png]][[pokemobs/img/Unown_AS.png]]##Unown_D
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_A.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_AS.png]]
+##Unown_D
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_D.png]][[pokemobs/img/Unown_DS.png]]##Unown_E
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_D.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_DS.png]]
+##Unown_E
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_E.png]][[pokemobs/img/Unown_ES.png]]##Unown_B
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_E.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ES.png]]
+##Unown_B
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_B.png]][[pokemobs/img/Unown_BS.png]]##Unown_C
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_B.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_BS.png]]
+##Unown_C
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_C.png]][[pokemobs/img/Unown_CS.png]]##Unown_H
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_C.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_CS.png]]
+##Unown_H
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_H.png]][[pokemobs/img/Unown_HS.png]]##Unown_I
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_H.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_HS.png]]
+##Unown_I
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_I.png]][[pokemobs/img/Unown_IS.png]]##Unown_F
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_I.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_IS.png]]
+##Unown_F
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_F.png]][[pokemobs/img/Unown_FS.png]]##Unown_G
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_F.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_FS.png]]
+##Unown_G
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_G.png]][[pokemobs/img/Unown_GS.png]]##Unown_L
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_G.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_GS.png]]
+##Unown_L
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_L.png]][[pokemobs/img/Unown_LS.png]]##Unown_M
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_L.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_LS.png]]
+##Unown_M
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_M.png]][[pokemobs/img/Unown_MS.png]]##Unown_J
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_M.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_MS.png]]
+##Unown_J
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_J.png]][[pokemobs/img/Unown_JS.png]]##Unown_K
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_J.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_JS.png]]
+##Unown_K
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_K.png]][[pokemobs/img/Unown_KS.png]]##Unown_P
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_K.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_KS.png]]
+##Unown_P
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_P.png]][[pokemobs/img/Unown_PS.png]]##Unown_Q
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_P.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_PS.png]]
+##Unown_Q
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_Q.png]][[pokemobs/img/Unown_QS.png]]##Unown_N
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Q.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_QS.png]]
+##Unown_N
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_N.png]][[pokemobs/img/Unown_NS.png]]##Unown_O
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_N.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_NS.png]]
+##Unown_O
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Unown_O.png]][[pokemobs/img/Unown_OS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_O.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_OS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Phanpy](pokemobs/Phanpy)<- | ->[Porygon2](pokemobs/Porygon2) |
+| [Phanpy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phanpy.md)<- | ->[Porygon2](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon2.md) |
 #Donphan
  | 
 --- | ---
 | Type: Ground
 Number: 232| 
 
-[[pokemobs/img/Donphan.png]][[pokemobs/img/DonphanS.png]]##Description
-Donphan is a Ground pokemob. Donphan Evolves from [Phanpy](pokemobs/Phanpy).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Donphan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DonphanS.png]]
+##Description
+Donphan is a Ground pokemob. Donphan Evolves from [Phanpy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phanpy.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +44,7 @@ Donphan is a Ground pokemob. Donphan Evolves from [Phanpy](pokemobs/Phanpy).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Phanpy](pokemobs/Phanpy)| [Donphan](pokemobs/Donphan)| [Tyranitar](pokemobs/Tyranitar)| 
+| [Phanpy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phanpy.md)| [Donphan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Donphan.md)| [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

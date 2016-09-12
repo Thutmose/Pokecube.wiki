@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Voltorb](pokemobs/Voltorb)<- | ->[Exeggcute](pokemobs/Exeggcute) |
+| [Voltorb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Voltorb.md)<- | ->[Exeggcute](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Exeggcute.md) |
 #Electrode
  | 
 --- | ---
 | Type: Electric
 Number: 101| 
 
-[[pokemobs/img/Electrode.png]][[pokemobs/img/ElectrodeS.png]]##Description
-Electrode is a Electric pokemob. Electrode Evolves from [Voltorb](pokemobs/Voltorb).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrode.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrodeS.png]]
+##Description
+Electrode is a Electric pokemob. Electrode Evolves from [Voltorb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Voltorb.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,7 +40,7 @@ Electrode is a Electric pokemob. Electrode Evolves from [Voltorb](pokemobs/Volto
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Voltorb](pokemobs/Voltorb)| [Electrode](pokemobs/Electrode)| 
+| [Voltorb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Voltorb.md)| [Electrode](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electrode.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

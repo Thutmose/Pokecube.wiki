@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Gastly](pokemobs/Gastly)<- | ->[Gengar](pokemobs/Gengar) |
+| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)<- | ->[Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md) |
 #Haunter
  | 
 --- | ---
 | Type: Ghost/Poison
 Number: 093| 
 
-[[pokemobs/img/Haunter.png]][[pokemobs/img/HaunterS.png]]##Description
-Haunter is a Ghost/Poison pokemob. Haunter Evolves into [Gengar](pokemobs/Gengar) when traded. Haunter Evolves from [Gastly](pokemobs/Gastly).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Haunter.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HaunterS.png]]
+##Description
+Haunter is a Ghost/Poison pokemob. Haunter Evolves into [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md) when traded. Haunter Evolves from [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +40,8 @@ Haunter is a Ghost/Poison pokemob. Haunter Evolves into [Gengar](pokemobs/Gengar
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](pokemobs/Gastly)| [Haunter](pokemobs/Haunter)| [Gengar](pokemobs/Gengar)| [Duskull](pokemobs/Duskull)| 
-| [Dusclops](pokemobs/Dusclops)| [Mismagius](pokemobs/Mismagius)| [Spiritomb](pokemobs/Spiritomb)| [Dusknoir](pokemobs/Dusknoir)| 
+| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)| [Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md)| 
+| [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| [Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md)| [Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Trevenant](pokemobs/Trevenant)<- | ->[Avalugg](pokemobs/Avalugg) |
+| [Trevenant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Trevenant.md)<- | ->[Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md) |
 #Bergmite
  | 
 --- | ---
 | Type: Ice
 Number: 712| 
 
-[[pokemobs/img/Bergmite.png]][[pokemobs/img/BergmiteS.png]]##Description
-Bergmite is a Ice pokemob. Bergmite Evolves into [Avalugg](pokemobs/Avalugg) at Level 37.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bergmite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BergmiteS.png]]
+##Description
+Bergmite is a Ice pokemob. Bergmite Evolves into [Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md) at Level 37.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +41,8 @@ Bergmite is a Ice pokemob. Bergmite Evolves into [Avalugg](pokemobs/Avalugg) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](pokemobs/Snorunt)| [Glalie](pokemobs/Glalie)| [Froslass](pokemobs/Froslass)| [Vanillite](pokemobs/Vanillite)| 
-| [Vanillish](pokemobs/Vanillish)| [Vanilluxe](pokemobs/Vanilluxe)| [Bergmite](pokemobs/Bergmite)| [Avalugg](pokemobs/Avalugg)| 
+| [Snorunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorunt.md)| [Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md)| [Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md)| [Vanillite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillite.md)| 
+| [Vanillish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillish.md)| [Vanilluxe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanilluxe.md)| [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md)| [Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

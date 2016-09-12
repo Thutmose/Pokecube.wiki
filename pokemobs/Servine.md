@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Snivy](pokemobs/Snivy)<- | ->[Serperior](pokemobs/Serperior) |
+| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)<- | ->[Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md) |
 #Servine
  | 
 --- | ---
 | Type: Grass
 Number: 496| 
 
-[[pokemobs/img/Servine.png]][[pokemobs/img/ServineS.png]]##Description
-Servine is a Grass pokemob. Servine Evolves into [Serperior](pokemobs/Serperior) at Level 36. Servine Evolves from [Snivy](pokemobs/Snivy).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png]]
+##Description
+Servine is a Grass pokemob. Servine Evolves into [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md) at Level 36. Servine Evolves from [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Servine is a Grass pokemob. Servine Evolves into [Serperior](pokemobs/Serperior)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](pokemobs/Ekans)| [Arbok](pokemobs/Arbok)| [Dunsparce](pokemobs/Dunsparce)| [Snivy](pokemobs/Snivy)| 
-| [Servine](pokemobs/Servine)| [Serperior](pokemobs/Serperior)| 
+| [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md)| [Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md)| [Dunsparce](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dunsparce.md)| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)| 
+| [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md)| [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

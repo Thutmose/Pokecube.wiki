@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ariados](pokemobs/Ariados)<- | ->[Chinchou](pokemobs/Chinchou) |
+| [Ariados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ariados.md)<- | ->[Chinchou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chinchou.md) |
 #Crobat
  | 
 --- | ---
 | Type: Poison/Flying
 Number: 169| 
 
-[[pokemobs/img/Crobat.png]][[pokemobs/img/CrobatS.png]]##Description
-Crobat is a Poison/Flying pokemob. Crobat Evolves from [Golbat](pokemobs/Golbat).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrobatS.png]]
+##Description
+Crobat is a Poison/Flying pokemob. Crobat Evolves from [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +46,8 @@ Crobat is a Poison/Flying pokemob. Crobat Evolves from [Golbat](pokemobs/Golbat)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](pokemobs/Zubat)| [Golbat](pokemobs/Golbat)| [Crobat](pokemobs/Crobat)| [Woobat](pokemobs/Woobat)| 
-| [Swoobat](pokemobs/Swoobat)| [Noibat](pokemobs/Noibat)| [Noivern](pokemobs/Noivern)| 
+| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
+| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

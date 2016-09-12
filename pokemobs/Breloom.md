@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Shroomish](pokemobs/Shroomish)<- | ->[Nincada](pokemobs/Nincada) |
+| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)<- | ->[Nincada](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nincada.md) |
 #Breloom
  | 
 --- | ---
 | Type: Grass/Fighting
 Number: 286| 
 
-[[pokemobs/img/Breloom.png]][[pokemobs/img/BreloomS.png]]##Description
-Breloom is a Grass/Fighting pokemob. Breloom Evolves from [Shroomish](pokemobs/Shroomish).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Breloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BreloomS.png]]
+##Description
+Breloom is a Grass/Fighting pokemob. Breloom Evolves from [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,10 +44,10 @@ Breloom is a Grass/Fighting pokemob. Breloom Evolves from [Shroomish](pokemobs/S
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](pokemobs/Paras)| [Parasect](pokemobs/Parasect)| [Machop](pokemobs/Machop)| [Machoke](pokemobs/Machoke)| 
-| [Machamp](pokemobs/Machamp)| [Hitmonlee](pokemobs/Hitmonlee)| [Hitmonchan](pokemobs/Hitmonchan)| [Tyrogue](pokemobs/Tyrogue)| 
-| [Blaziken](pokemobs/Blaziken)| [Shroomish](pokemobs/Shroomish)| [Breloom](pokemobs/Breloom)| [Foongus](pokemobs/Foongus)| 
-| [Amoonguss](pokemobs/Amoonguss)| 
+| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| 
+| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Hitmonlee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonlee.md)| [Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md)| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)| 
+| [Blaziken](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blaziken.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| 
+| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

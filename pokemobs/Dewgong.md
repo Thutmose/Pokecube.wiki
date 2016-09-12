@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Seel](pokemobs/Seel)<- | ->[Grimer](pokemobs/Grimer) |
+| [Seel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seel.md)<- | ->[Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md) |
 #Dewgong
  | 
 --- | ---
 | Type: Water/Ice
 Number: 087| 
 
-[[pokemobs/img/Dewgong.png]][[pokemobs/img/DewgongS.png]]##Description
-Dewgong is a Water/Ice pokemob. Dewgong Evolves from [Seel](pokemobs/Seel).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewgong.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewgongS.png]]
+##Description
+Dewgong is a Water/Ice pokemob. Dewgong Evolves from [Seel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seel.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +43,8 @@ Dewgong is a Water/Ice pokemob. Dewgong Evolves from [Seel](pokemobs/Seel).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](pokemobs/Seel)| [Dewgong](pokemobs/Dewgong)| [Spheal](pokemobs/Spheal)| [Sealeo](pokemobs/Sealeo)| 
-| [Walrein](pokemobs/Walrein)| 
+| [Seel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seel.md)| [Dewgong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewgong.md)| [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md)| [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md)| 
+| [Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

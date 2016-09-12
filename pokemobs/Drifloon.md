@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ambipom](pokemobs/Ambipom)<- | ->[Drifblim](pokemobs/Drifblim) |
+| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)<- | ->[Drifblim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifblim.md) |
 #Drifloon
  | 
 --- | ---
 | Type: Ghost/Flying
 Number: 425| 
 
-[[pokemobs/img/Drifloon.png]][[pokemobs/img/DrifloonS.png]]##Description
-Drifloon is a Ghost/Flying pokemob. Drifloon Evolves into [Drifblim](pokemobs/Drifblim) at Level 28.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifloon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifloonS.png]]
+##Description
+Drifloon is a Ghost/Flying pokemob. Drifloon Evolves into [Drifblim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifblim.md) at Level 28.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +38,8 @@ Drifloon is a Ghost/Flying pokemob. Drifloon Evolves into [Drifblim](pokemobs/Dr
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](pokemobs/Jigglypuff)| [Wigglytuff](pokemobs/Wigglytuff)| [Igglybuff](pokemobs/Igglybuff)| [Drifloon](pokemobs/Drifloon)| 
-| [Drifblim](pokemobs/Drifblim)| 
+| [Jigglypuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jigglypuff.md)| [Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md)| [Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md)| [Drifloon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifloon.md)| 
+| [Drifblim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifblim.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

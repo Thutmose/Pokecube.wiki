@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Klang](pokemobs/Klang)<- | ->[Tynamo](pokemobs/Tynamo) |
+| [Klang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klang.md)<- | ->[Tynamo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tynamo.md) |
 #Klinklang
  | 
 --- | ---
 | Type: Steel
 Number: 601| 
 
-[[pokemobs/img/Klinklang.png]][[pokemobs/img/KlinklangS.png]]##Description
-Klinklang is a Steel pokemob. Klinklang Evolves from [Klang](pokemobs/Klang).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klinklang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlinklangS.png]]
+##Description
+Klinklang is a Steel pokemob. Klinklang Evolves from [Klang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klang.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +42,7 @@ Klinklang is a Steel pokemob. Klinklang Evolves from [Klang](pokemobs/Klang).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klink](pokemobs/Klink)| [Klang](pokemobs/Klang)| [Klinklang](pokemobs/Klinklang)| 
+| [Klink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klink.md)| [Klang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klang.md)| [Klinklang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klinklang.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

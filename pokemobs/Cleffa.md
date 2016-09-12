@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Pichu](pokemobs/Pichu)<- | ->[Igglybuff](pokemobs/Igglybuff) |
+| [Pichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pichu.md)<- | ->[Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md) |
 #Cleffa
  | 
 --- | ---
 | Type: Fairy
 Number: 173| 
 
-[[pokemobs/img/Cleffa.png]][[pokemobs/img/CleffaS.png]]##Description
-Cleffa is a Fairy pokemob. Cleffa Evolves into [Clefairy](pokemobs/Clefairy) when Happy.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cleffa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CleffaS.png]]
+##Description
+Cleffa is a Fairy pokemob. Cleffa Evolves into [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md) when Happy.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,7 +34,7 @@ Cleffa is a Fairy pokemob. Cleffa Evolves into [Clefairy](pokemobs/Clefairy) whe
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](pokemobs/Clefairy)| [Clefable](pokemobs/Clefable)| [Staryu](pokemobs/Staryu)| [Cleffa](pokemobs/Cleffa)| 
-| [Snubbull](pokemobs/Snubbull)| [Granbull](pokemobs/Granbull)| 
+| [Clefairy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefairy.md)| [Clefable](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Clefable.md)| [Staryu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Staryu.md)| [Cleffa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cleffa.md)| 
+| [Snubbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snubbull.md)| [Granbull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Granbull.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

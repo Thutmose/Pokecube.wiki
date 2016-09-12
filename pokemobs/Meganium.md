@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Bayleef](pokemobs/Bayleef)<- | ->[Cyndaquil](pokemobs/Cyndaquil) |
+| [Bayleef](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bayleef.md)<- | ->[Cyndaquil](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cyndaquil.md) |
 #Meganium
  | 
 --- | ---
 | Type: Grass
 Number: 154| 
 
-[[pokemobs/img/Meganium.png]][[pokemobs/img/MeganiumS.png]]##Description
-Meganium is a Grass pokemob. Meganium Evolves from [Bayleef](pokemobs/Bayleef).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meganium.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeganiumS.png]]
+##Description
+Meganium is a Grass pokemob. Meganium Evolves from [Bayleef](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bayleef.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,7 +40,7 @@ Meganium is a Grass pokemob. Meganium Evolves from [Bayleef](pokemobs/Bayleef).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chikorita](pokemobs/Chikorita)| [Bayleef](pokemobs/Bayleef)| [Meganium](pokemobs/Meganium)| 
+| [Chikorita](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chikorita.md)| [Bayleef](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bayleef.md)| [Meganium](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meganium.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

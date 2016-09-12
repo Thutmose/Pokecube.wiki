@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Scatterbug](pokemobs/Scatterbug)<- | ->[Vivillon](pokemobs/Vivillon) |
+| [Scatterbug](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scatterbug.md)<- | ->[Vivillon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon.md) |
 #Spewpa
  | 
 --- | ---
 | Type: Bug
 Number: 665| 
 
-[[pokemobs/img/Spewpa.png]][[pokemobs/img/SpewpaS.png]]##Description
-Spewpa is a Bug pokemob. Spewpa Evolves into [Vivillon Elegant](pokemobs/Vivillon Elegant) at Level 12. Spewpa Evolves into [Vivillon Ocean](pokemobs/Vivillon Ocean) at Level 12. Spewpa Evolves into [Vivillon Sandstorm](pokemobs/Vivillon Sandstorm) at Level 12. Spewpa Evolves into [Vivillon Hell](pokemobs/Vivillon Hell) at Level 12. Spewpa Evolves into [Vivillon End](pokemobs/Vivillon End) at Level 12. Spewpa Evolves into [Vivillon Polar](pokemobs/Vivillon Polar) at Level 12. Spewpa Evolves into [Vivillon IcySnow](pokemobs/Vivillon IcySnow) at Level 12. Spewpa Evolves into [Vivillon Monsoon](pokemobs/Vivillon Monsoon) at Level 12. Spewpa Evolves into [Vivillon Sun](pokemobs/Vivillon Sun) at Level 12. Spewpa Evolves into [Vivillon Modern](pokemobs/Vivillon Modern) at Level 12. Spewpa Evolves into [Vivillon Highplains](pokemobs/Vivillon Highplains) at Level 12. Spewpa Evolves into [Vivillon](pokemobs/Vivillon) at Level 12. Spewpa Evolves from [Scatterbug](pokemobs/Scatterbug).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spewpa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpewpaS.png]]
+##Description
+Spewpa is a Bug pokemob. Spewpa Evolves into [Vivillon Elegant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Elegant.md) at Level 12. Spewpa Evolves into [Vivillon Ocean](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Ocean.md) at Level 12. Spewpa Evolves into [Vivillon Sandstorm](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Sandstorm.md) at Level 12. Spewpa Evolves into [Vivillon Hell](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Hell.md) at Level 12. Spewpa Evolves into [Vivillon End](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon End.md) at Level 12. Spewpa Evolves into [Vivillon Polar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Polar.md) at Level 12. Spewpa Evolves into [Vivillon IcySnow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon IcySnow.md) at Level 12. Spewpa Evolves into [Vivillon Monsoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Monsoon.md) at Level 12. Spewpa Evolves into [Vivillon Sun](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Sun.md) at Level 12. Spewpa Evolves into [Vivillon Modern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Modern.md) at Level 12. Spewpa Evolves into [Vivillon Highplains](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Highplains.md) at Level 12. Spewpa Evolves into [Vivillon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon.md) at Level 12. Spewpa Evolves from [Scatterbug](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scatterbug.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -20,20 +21,20 @@ Spewpa is a Bug pokemob. Spewpa Evolves into [Vivillon Elegant](pokemobs/Vivillo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie](pokemobs/Caterpie)| [Metapod](pokemobs/Metapod)| [Butterfree](pokemobs/Butterfree)| [Weedle](pokemobs/Weedle)| 
-| [Kakuna](pokemobs/Kakuna)| [Beedrill](pokemobs/Beedrill)| [Venomoth](pokemobs/Venomoth)| [Scyther](pokemobs/Scyther)| 
-| [Pinsir](pokemobs/Pinsir)| [Ledyba](pokemobs/Ledyba)| [Ledian](pokemobs/Ledian)| [Yanma](pokemobs/Yanma)| 
-| [Pineco](pokemobs/Pineco)| [Forretress](pokemobs/Forretress)| [Scizor](pokemobs/Scizor)| [Heracross](pokemobs/Heracross)| 
-| [Wurmple](pokemobs/Wurmple)| [Silcoon](pokemobs/Silcoon)| [Beautifly](pokemobs/Beautifly)| [Cascoon](pokemobs/Cascoon)| 
-| [Dustox](pokemobs/Dustox)| [Surskit](pokemobs/Surskit)| [Masquerain](pokemobs/Masquerain)| [Nincada](pokemobs/Nincada)| 
-| [Ninjask](pokemobs/Ninjask)| [Shedinja](pokemobs/Shedinja)| [Trapinch](pokemobs/Trapinch)| [Vibrava](pokemobs/Vibrava)| 
-| [Burmy](pokemobs/Burmy)| [Wormadam](pokemobs/Wormadam)| [Mothim](pokemobs/Mothim)| [Combee](pokemobs/Combee)| 
-| [Vespiquen](pokemobs/Vespiquen)| [Yanmega](pokemobs/Yanmega)| [Dwebble](pokemobs/Dwebble)| [Crustle](pokemobs/Crustle)| 
-| [Durant](pokemobs/Durant)| [Larvesta](pokemobs/Larvesta)| [Volcarona](pokemobs/Volcarona)| [Genesect](pokemobs/Genesect)| 
-| [Scatterbug](pokemobs/Scatterbug)| [Spewpa](pokemobs/Spewpa)| [Vivillon Sun](pokemobs/Vivillon Sun)| [Vivillon Modern](pokemobs/Vivillon Modern)| 
-| [Vivillon Highplains](pokemobs/Vivillon Highplains)| [Vivillon Polar](pokemobs/Vivillon Polar)| [Vivillon IcySnow](pokemobs/Vivillon IcySnow)| [Vivillon Monsoon](pokemobs/Vivillon Monsoon)| 
-| [Vivillon End](pokemobs/Vivillon End)| [Vivillon Elegant](pokemobs/Vivillon Elegant)| [Vivillon Ocean](pokemobs/Vivillon Ocean)| [Vivillon](pokemobs/Vivillon)| 
-| [Vivillon Sandstorm](pokemobs/Vivillon Sandstorm)| [Vivillon Hell](pokemobs/Vivillon Hell)| 
+| [Caterpie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Caterpie.md)| [Metapod](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metapod.md)| [Butterfree](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Butterfree.md)| [Weedle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weedle.md)| 
+| [Kakuna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kakuna.md)| [Beedrill](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beedrill.md)| [Venomoth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venomoth.md)| [Scyther](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scyther.md)| 
+| [Pinsir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pinsir.md)| [Ledyba](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ledyba.md)| [Ledian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ledian.md)| [Yanma](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yanma.md)| 
+| [Pineco](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pineco.md)| [Forretress](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Forretress.md)| [Scizor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scizor.md)| [Heracross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Heracross.md)| 
+| [Wurmple](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wurmple.md)| [Silcoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Silcoon.md)| [Beautifly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beautifly.md)| [Cascoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cascoon.md)| 
+| [Dustox](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dustox.md)| [Surskit](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Surskit.md)| [Masquerain](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Masquerain.md)| [Nincada](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nincada.md)| 
+| [Ninjask](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ninjask.md)| [Shedinja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shedinja.md)| [Trapinch](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Trapinch.md)| [Vibrava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vibrava.md)| 
+| [Burmy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Burmy.md)| [Wormadam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wormadam.md)| [Mothim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mothim.md)| [Combee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Combee.md)| 
+| [Vespiquen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vespiquen.md)| [Yanmega](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yanmega.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
+| [Durant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Durant.md)| [Larvesta](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvesta.md)| [Volcarona](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Volcarona.md)| [Genesect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Genesect.md)| 
+| [Scatterbug](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scatterbug.md)| [Spewpa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spewpa.md)| [Vivillon Sun](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Sun.md)| [Vivillon Modern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Modern.md)| 
+| [Vivillon Highplains](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Highplains.md)| [Vivillon Polar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Polar.md)| [Vivillon IcySnow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon IcySnow.md)| [Vivillon Monsoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Monsoon.md)| 
+| [Vivillon End](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon End.md)| [Vivillon Elegant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Elegant.md)| [Vivillon Ocean](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Ocean.md)| [Vivillon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon.md)| 
+| [Vivillon Sandstorm](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Sandstorm.md)| [Vivillon Hell](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vivillon Hell.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

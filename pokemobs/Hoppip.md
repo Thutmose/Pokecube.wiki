@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Politoed](pokemobs/Politoed)<- | ->[Skiploom](pokemobs/Skiploom) |
+| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)<- | ->[Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md) |
 #Hoppip
  | 
 --- | ---
 | Type: Grass/Flying
 Number: 187| 
 
-[[pokemobs/img/Hoppip.png]][[pokemobs/img/HoppipS.png]]##Description
-Hoppip is a Grass/Flying pokemob. Hoppip Evolves into [Skiploom](pokemobs/Skiploom) at Level 18.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hoppip.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoppipS.png]]
+##Description
+Hoppip is a Grass/Flying pokemob. Hoppip Evolves into [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md) at Level 18.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Hoppip is a Grass/Flying pokemob. Hoppip Evolves into [Skiploom](pokemobs/Skiplo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip](pokemobs/Hoppip)| [Skiploom](pokemobs/Skiploom)| [Jumpluff](pokemobs/Jumpluff)| [Cottonee](pokemobs/Cottonee)| 
-| [Whimsicott](pokemobs/Whimsicott)| 
+| [Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md)| [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md)| [Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md)| [Cottonee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cottonee.md)| 
+| [Whimsicott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whimsicott.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

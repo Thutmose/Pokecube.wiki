@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Swoobat](pokemobs/Swoobat)<- | ->[Palpitoad](pokemobs/Palpitoad) |
+| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)<- | ->[Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md) |
 #Tympole
  | 
 --- | ---
 | Type: Water
 Number: 535| 
 
-[[pokemobs/img/Tympole.png]][[pokemobs/img/TympoleS.png]]##Description
-Tympole is a Water pokemob. Tympole Evolves into [Palpitoad](pokemobs/Palpitoad) at Level 25.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tympole.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TympoleS.png]]
+##Description
+Tympole is a Water pokemob. Tympole Evolves into [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,8 +37,8 @@ Tympole is a Water pokemob. Tympole Evolves into [Palpitoad](pokemobs/Palpitoad)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](pokemobs/Poliwag)| [Poliwhirl](pokemobs/Poliwhirl)| [Poliwrath](pokemobs/Poliwrath)| [Tympole](pokemobs/Tympole)| 
-| [Palpitoad](pokemobs/Palpitoad)| [Seismitoad](pokemobs/Seismitoad)| 
+| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| 
+| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Dewgong](pokemobs/Dewgong)<- | ->[Muk](pokemobs/Muk) |
+| [Dewgong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewgong.md)<- | ->[Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md) |
 #Grimer
  | 
 --- | ---
 | Type: Poison
 Number: 088| 
 
-[[pokemobs/img/Grimer.png]][[pokemobs/img/GrimerS.png]]##Description
-Grimer is a Poison pokemob. Grimer Evolves into [Muk](pokemobs/Muk) at Level 38.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grimer.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrimerS.png]]
+##Description
+Grimer is a Poison pokemob. Grimer Evolves into [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md) at Level 38.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,9 +42,9 @@ Grimer is a Poison pokemob. Grimer Evolves into [Muk](pokemobs/Muk) at Level 38.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](pokemobs/Grimer)| [Muk](pokemobs/Muk)| [Gulpin](pokemobs/Gulpin)| [Swalot](pokemobs/Swalot)| 
-| [Solosis](pokemobs/Solosis)| [Duosion](pokemobs/Duosion)| [Reuniclus](pokemobs/Reuniclus)| [Goomy](pokemobs/Goomy)| 
-| [Sliggoo](pokemobs/Sliggoo)| 
+| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)| [Gulpin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gulpin.md)| [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md)| 
+| [Solosis](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solosis.md)| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)| [Reuniclus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reuniclus.md)| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)| 
+| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

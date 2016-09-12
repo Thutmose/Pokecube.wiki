@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Entei](pokemobs/Entei)<- | ->[Larvitar](pokemobs/Larvitar) |
+| [Entei](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Entei.md)<- | ->[Larvitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Larvitar.md) |
 #Suicune
  | 
 --- | ---
 | Type: Water
 Number: 245| 
 
-[[pokemobs/img/Suicune.png]][[pokemobs/img/SuicuneS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Suicune.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SuicuneS.png]]
+##Description
 Suicune is a Water pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -39,7 +40,7 @@ Suicune is a Water pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Suicune](pokemobs/Suicune)| 
+| [Suicune](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Suicune.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

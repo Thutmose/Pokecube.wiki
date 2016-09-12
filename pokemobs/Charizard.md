@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Charmeleon](pokemobs/Charmeleon)<- | ->[Squirtle](pokemobs/Squirtle) |
+| [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md)<- | ->[Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md) |
 #Charizard
  | 
 --- | ---
 | Type: Fire/Flying
 Number: 006| 
 
-[[pokemobs/img/Charizard.png]][[pokemobs/img/CharizardS.png]]##Description
-Charizard is a Fire/Flying pokemob. Charizard Evolves from [Charmeleon](pokemobs/Charmeleon).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharizardS.png]]
+##Description
+Charizard is a Fire/Flying pokemob. Charizard Evolves from [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,14 +55,14 @@ Charizard is a Fire/Flying pokemob. Charizard Evolves from [Charmeleon](pokemobs
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](pokemobs/Charmander)| [Charmeleon](pokemobs/Charmeleon)| [Charizard](pokemobs/Charizard)| [Slowpoke](pokemobs/Slowpoke)| 
-| [Slowbro](pokemobs/Slowbro)| [Horsea](pokemobs/Horsea)| [Seadra](pokemobs/Seadra)| [Gyarados](pokemobs/Gyarados)| 
-| [Dratini](pokemobs/Dratini)| [Dragonair](pokemobs/Dragonair)| [Dragonite](pokemobs/Dragonite)| [Kingdra](pokemobs/Kingdra)| 
-| [Treecko](pokemobs/Treecko)| [Grovyle](pokemobs/Grovyle)| [Sceptile](pokemobs/Sceptile)| [Flygon](pokemobs/Flygon)| 
-| [Altaria](pokemobs/Altaria)| [Milotic](pokemobs/Milotic)| [Bagon](pokemobs/Bagon)| [Shelgon](pokemobs/Shelgon)| 
-| [Salamence](pokemobs/Salamence)| [Gible](pokemobs/Gible)| [Gabite](pokemobs/Gabite)| [Garchomp](pokemobs/Garchomp)| 
-| [Axew](pokemobs/Axew)| [Fraxure](pokemobs/Fraxure)| [Haxorus](pokemobs/Haxorus)| [Deino](pokemobs/Deino)| 
-| [Zweilous](pokemobs/Zweilous)| [Hydreigon](pokemobs/Hydreigon)| [Sliggoo](pokemobs/Sliggoo)| [Goodra](pokemobs/Goodra)| 
+| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)| [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md)| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Horsea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Horsea.md)| [Seadra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seadra.md)| [Gyarados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gyarados.md)| 
+| [Dratini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dratini.md)| [Dragonair](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonair.md)| [Dragonite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonite.md)| [Kingdra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingdra.md)| 
+| [Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md)| [Grovyle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grovyle.md)| [Sceptile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sceptile.md)| [Flygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flygon.md)| 
+| [Altaria](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Altaria.md)| [Milotic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Milotic.md)| [Bagon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bagon.md)| [Shelgon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shelgon.md)| 
+| [Salamence](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Salamence.md)| [Gible](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gible.md)| [Gabite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gabite.md)| [Garchomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Garchomp.md)| 
+| [Axew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Axew.md)| [Fraxure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fraxure.md)| [Haxorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haxorus.md)| [Deino](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deino.md)| 
+| [Zweilous](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zweilous.md)| [Hydreigon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hydreigon.md)| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| [Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -76,9 +77,11 @@ Charizard is a Fire/Flying pokemob. Charizard Evolves from [Charmeleon](pokemobs
 | |
 | --- |
 | Type: Fire/Dragon |
-[[pokemobs/img/Charizard Mega-X.png]][[pokemobs/img/Charizard Mega-XS.png]]##Charizard Mega-Y
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard Mega-X.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard Mega-XS.png]]
+##Charizard Mega-Y
 | |
 | --- |
 | Type: Fire/Flying |
-[[pokemobs/img/Charizard Mega-Y.png]][[pokemobs/img/Charizard Mega-YS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard Mega-Y.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard Mega-YS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

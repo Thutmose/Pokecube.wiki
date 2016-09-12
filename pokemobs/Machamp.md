@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Machoke](pokemobs/Machoke)<- | ->[Bellsprout](pokemobs/Bellsprout) |
+| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)<- | ->[Bellsprout](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bellsprout.md) |
 #Machamp
  | 
 --- | ---
 | Type: Fighting
 Number: 068| 
 
-[[pokemobs/img/Machamp.png]][[pokemobs/img/MachampS.png]]##Description
-Machamp is a Fighting pokemob. Machamp Evolves from [Machoke](pokemobs/Machoke).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machamp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachampS.png]]
+##Description
+Machamp is a Fighting pokemob. Machamp Evolves from [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,11 +49,11 @@ Machamp is a Fighting pokemob. Machamp Evolves from [Machoke](pokemobs/Machoke).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](pokemobs/Kadabra)| [Alakazam](pokemobs/Alakazam)| [Machop](pokemobs/Machop)| [Machoke](pokemobs/Machoke)| 
-| [Machamp](pokemobs/Machamp)| [Hitmonlee](pokemobs/Hitmonlee)| [Hitmonchan](pokemobs/Hitmonchan)| [Mr. Mime](pokemobs/Mr. Mime)| 
-| [Jynx](pokemobs/Jynx)| [Blaziken](pokemobs/Blaziken)| [Ralts](pokemobs/Ralts)| [Kirlia](pokemobs/Kirlia)| 
-| [Gardevoir](pokemobs/Gardevoir)| [Breloom](pokemobs/Breloom)| [Tyrogue](pokemobs/Tyrogue)| [Smoochum](pokemobs/Smoochum)| 
-| [Mime Jr.](pokemobs/Mime Jr.)| 
+| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| 
+| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Hitmonlee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonlee.md)| [Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| 
+| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| [Blaziken](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blaziken.md)| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| 
+| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| 
+| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

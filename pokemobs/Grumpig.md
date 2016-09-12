@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Spoink](pokemobs/Spoink)<- | ->[Trapinch](pokemobs/Trapinch) |
+| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)<- | ->[Trapinch](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Trapinch.md) |
 #Grumpig
  | 
 --- | ---
 | Type: Psychic
 Number: 326| 
 
-[[pokemobs/img/Grumpig.png]][[pokemobs/img/GrumpigS.png]]##Description
-Grumpig is a Psychic pokemob. Grumpig Evolves from [Spoink](pokemobs/Spoink).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grumpig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrumpigS.png]]
+##Description
+Grumpig is a Psychic pokemob. Grumpig Evolves from [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,9 +42,9 @@ Grumpig is a Psychic pokemob. Grumpig Evolves from [Spoink](pokemobs/Spoink).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Swinub](pokemobs/Swinub)| [Piloswine](pokemobs/Piloswine)| 
-| [Spoink](pokemobs/Spoink)| [Grumpig](pokemobs/Grumpig)| [Mamoswine](pokemobs/Mamoswine)| [Tepig](pokemobs/Tepig)| 
-| [Pignite](pokemobs/Pignite)| [Emboar](pokemobs/Emboar)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| 
+| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| 
+| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

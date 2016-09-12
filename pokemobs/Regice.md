@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Regirock](pokemobs/Regirock)<- | ->[Registeel](pokemobs/Registeel) |
+| [Regirock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regirock.md)<- | ->[Registeel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Registeel.md) |
 #Regice
  | 
 --- | ---
 | Type: Ice
 Number: 378| 
 
-[[pokemobs/img/Regice.png]][[pokemobs/img/RegiceS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regice.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegiceS.png]]
+##Description
 Regice is a Ice pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Regice is a Ice pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regice](pokemobs/Regice)| 
+| [Regice](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regice.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

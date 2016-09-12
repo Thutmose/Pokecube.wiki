@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Noivern](pokemobs/Noivern)<- | ->[Yveltal](pokemobs/Yveltal) |
+| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)<- | ->[Yveltal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yveltal.md) |
 #Xerneas
  | 
 --- | ---
 | Type: Fairy
 Number: 716| 
 
-[[pokemobs/img/Xerneas.png]][[pokemobs/img/XerneasS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Xerneas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/XerneasS.png]]
+##Description
 Xerneas is a Fairy pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -37,7 +38,7 @@ Xerneas is a Fairy pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Xerneas](pokemobs/Xerneas)| 
+| [Xerneas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Xerneas.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

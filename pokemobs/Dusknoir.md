@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Gallade](pokemobs/Gallade)<- | ->[Froslass](pokemobs/Froslass) |
+| [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md)<- | ->[Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md) |
 #Dusknoir
  | 
 --- | ---
 | Type: Ghost
 Number: 477| 
 
-[[pokemobs/img/Dusknoir.png]][[pokemobs/img/DusknoirS.png]]##Description
-Dusknoir is a Ghost pokemob. Dusknoir Evolves from [Dusclops](pokemobs/Dusclops).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusknoir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusknoirS.png]]
+##Description
+Dusknoir is a Ghost pokemob. Dusknoir Evolves from [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,8 +48,8 @@ Dusknoir is a Ghost pokemob. Dusknoir Evolves from [Dusclops](pokemobs/Dusclops)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](pokemobs/Gastly)| [Haunter](pokemobs/Haunter)| [Gengar](pokemobs/Gengar)| [Duskull](pokemobs/Duskull)| 
-| [Dusclops](pokemobs/Dusclops)| [Mismagius](pokemobs/Mismagius)| [Spiritomb](pokemobs/Spiritomb)| [Dusknoir](pokemobs/Dusknoir)| 
+| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)| [Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md)| 
+| [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| [Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md)| [Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

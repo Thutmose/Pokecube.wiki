@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Sneasel](pokemobs/Sneasel)<- | ->[Ursaring](pokemobs/Ursaring) |
+| [Sneasel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sneasel.md)<- | ->[Ursaring](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ursaring.md) |
 #Teddiursa
  | 
 --- | ---
 | Type: Normal
 Number: 216| 
 
-[[pokemobs/img/Teddiursa.png]][[pokemobs/img/TeddiursaS.png]]##Description
-Teddiursa is a Normal pokemob. Teddiursa Evolves into [Ursaring](pokemobs/Ursaring) at Level 30.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Teddiursa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TeddiursaS.png]]
+##Description
+Teddiursa is a Normal pokemob. Teddiursa Evolves into [Ursaring](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ursaring.md) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +44,7 @@ Teddiursa is a Normal pokemob. Teddiursa Evolves into [Ursaring](pokemobs/Ursari
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa](pokemobs/Teddiursa)| [Ursaring](pokemobs/Ursaring)| [Cubchoo](pokemobs/Cubchoo)| [Beartic](pokemobs/Beartic)| 
+| [Teddiursa](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Teddiursa.md)| [Ursaring](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ursaring.md)| [Cubchoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cubchoo.md)| [Beartic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Beartic.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

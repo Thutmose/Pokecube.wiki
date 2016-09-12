@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Snorunt](pokemobs/Snorunt)<- | ->[Spheal](pokemobs/Spheal) |
+| [Snorunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorunt.md)<- | ->[Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md) |
 #Glalie
  | 
 --- | ---
 | Type: Ice
 Number: 362| 
 
-[[pokemobs/img/Glalie.png]][[pokemobs/img/GlalieS.png]]##Description
-Glalie is a Ice pokemob. Glalie Evolves from [Snorunt](pokemobs/Snorunt).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GlalieS.png]]
+##Description
+Glalie is a Ice pokemob. Glalie Evolves from [Snorunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorunt.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Glalie is a Ice pokemob. Glalie Evolves from [Snorunt](pokemobs/Snorunt).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](pokemobs/Snorunt)| [Glalie](pokemobs/Glalie)| [Froslass](pokemobs/Froslass)| [Vanillite](pokemobs/Vanillite)| 
-| [Vanillish](pokemobs/Vanillish)| [Vanilluxe](pokemobs/Vanilluxe)| [Bergmite](pokemobs/Bergmite)| [Avalugg](pokemobs/Avalugg)| 
+| [Snorunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorunt.md)| [Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md)| [Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md)| [Vanillite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillite.md)| 
+| [Vanillish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillish.md)| [Vanilluxe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanilluxe.md)| [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md)| [Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,5 +55,6 @@ Glalie is a Ice pokemob. Glalie Evolves from [Snorunt](pokemobs/Snorunt).
 | |
 | --- |
 | Type: Ice |
-[[pokemobs/img/Glalie Mega.png]][[pokemobs/img/Glalie MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

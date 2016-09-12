@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Dugtrio](pokemobs/Dugtrio)<- | ->[Persian](pokemobs/Persian) |
+| [Dugtrio](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dugtrio.md)<- | ->[Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md) |
 #Meowth
  | 
 --- | ---
 | Type: Normal
 Number: 052| 
 
-[[pokemobs/img/Meowth.png]][[pokemobs/img/MeowthS.png]]##Description
-Meowth is a Normal pokemob. Meowth Evolves into [Persian](pokemobs/Persian) at Level 28.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meowth.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeowthS.png]]
+##Description
+Meowth is a Normal pokemob. Meowth Evolves into [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md) at Level 28.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Meowth is a Normal pokemob. Meowth Evolves into [Persian](pokemobs/Persian) at L
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](pokemobs/Meowth)| [Persian](pokemobs/Persian)| [Abra](pokemobs/Abra)| [Mew](pokemobs/Mew)| 
-| [Skitty](pokemobs/Skitty)| [Delcatty](pokemobs/Delcatty)| [Absol](pokemobs/Absol)| 
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
+| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

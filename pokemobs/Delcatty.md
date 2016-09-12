@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Skitty](pokemobs/Skitty)<- | ->[Sableye](pokemobs/Sableye) |
+| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)<- | ->[Sableye](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sableye.md) |
 #Delcatty
  | 
 --- | ---
 | Type: Normal
 Number: 301| 
 
-[[pokemobs/img/Delcatty.png]][[pokemobs/img/DelcattyS.png]]##Description
-Delcatty is a Normal pokemob. Delcatty Evolves from [Skitty](pokemobs/Skitty).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delcatty.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelcattyS.png]]
+##Description
+Delcatty is a Normal pokemob. Delcatty Evolves from [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,8 +34,8 @@ Delcatty is a Normal pokemob. Delcatty Evolves from [Skitty](pokemobs/Skitty).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](pokemobs/Meowth)| [Persian](pokemobs/Persian)| [Abra](pokemobs/Abra)| [Mew](pokemobs/Mew)| 
-| [Skitty](pokemobs/Skitty)| [Delcatty](pokemobs/Delcatty)| [Absol](pokemobs/Absol)| 
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
+| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

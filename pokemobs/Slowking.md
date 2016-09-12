@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Murkrow](pokemobs/Murkrow)<- | ->[Misdreavus](pokemobs/Misdreavus) |
+| [Murkrow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Murkrow.md)<- | ->[Misdreavus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Misdreavus.md) |
 #Slowking
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 199| 
 
-[[pokemobs/img/Slowking.png]][[pokemobs/img/SlowkingS.png]]##Description
-Slowking is a Water/Psychic pokemob. Slowking Evolves from [Slowpoke](pokemobs/Slowpoke).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowking.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowkingS.png]]
+##Description
+Slowking is a Water/Psychic pokemob. Slowking Evolves from [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,7 +47,7 @@ Slowking is a Water/Psychic pokemob. Slowking Evolves from [Slowpoke](pokemobs/S
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](pokemobs/Slowpoke)| [Slowbro](pokemobs/Slowbro)| [Slowking](pokemobs/Slowking)| 
+| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Slowking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowking.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

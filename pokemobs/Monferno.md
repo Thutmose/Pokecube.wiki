@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Chimchar](pokemobs/Chimchar)<- | ->[Infernape](pokemobs/Infernape) |
+| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)<- | ->[Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md) |
 #Monferno
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 391| 
 
-[[pokemobs/img/Monferno.png]][[pokemobs/img/MonfernoS.png]]##Description
-Monferno is a Fire/Fighting pokemob. Monferno Evolves into [Infernape](pokemobs/Infernape) at Level 36. Monferno Evolves from [Chimchar](pokemobs/Chimchar).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Monferno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MonfernoS.png]]
+##Description
+Monferno is a Fire/Fighting pokemob. Monferno Evolves into [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md) at Level 36. Monferno Evolves from [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +44,8 @@ Monferno is a Fire/Fighting pokemob. Monferno Evolves into [Infernape](pokemobs/
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Aipom](pokemobs/Aipom)| [Chimchar](pokemobs/Chimchar)| 
-| [Monferno](pokemobs/Monferno)| [Infernape](pokemobs/Infernape)| [Ambipom](pokemobs/Ambipom)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md)| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)| 
+| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)| [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md)| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

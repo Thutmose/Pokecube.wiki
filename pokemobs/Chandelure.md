@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Lampent](pokemobs/Lampent)<- | ->[Axew](pokemobs/Axew) |
+| [Lampent](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lampent.md)<- | ->[Axew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Axew.md) |
 #Chandelure
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 609| 
 
-[[pokemobs/img/Chandelure.png]][[pokemobs/img/ChandelureS.png]]##Description
-Chandelure is a Ghost/Fire pokemob. Chandelure Evolves from [Lampent](pokemobs/Lampent).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chandelure.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChandelureS.png]]
+##Description
+Chandelure is a Ghost/Fire pokemob. Chandelure Evolves from [Lampent](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lampent.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -31,7 +32,7 @@ Chandelure is a Ghost/Fire pokemob. Chandelure Evolves from [Lampent](pokemobs/L
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick](pokemobs/Litwick)| [Lampent](pokemobs/Lampent)| [Chandelure](pokemobs/Chandelure)| 
+| [Litwick](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Litwick.md)| [Lampent](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lampent.md)| [Chandelure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chandelure.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

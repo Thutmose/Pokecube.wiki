@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Lickilicky](pokemobs/Lickilicky)<- | ->[Yanmega](pokemobs/Yanmega) |
+| [Lickilicky](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lickilicky.md)<- | ->[Yanmega](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yanmega.md) |
 #Togekiss
  | 
 --- | ---
 | Type: Fairy/Flying
 Number: 468| 
 
-[[pokemobs/img/Togekiss.png]][[pokemobs/img/TogekissS.png]]##Description
-Togekiss is a Fairy/Flying pokemob. Togekiss Evolves from [Togetic](pokemobs/Togetic).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togekiss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogekissS.png]]
+##Description
+Togekiss is a Fairy/Flying pokemob. Togekiss Evolves from [Togetic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togetic.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,7 +34,7 @@ Togekiss is a Fairy/Flying pokemob. Togekiss Evolves from [Togetic](pokemobs/Tog
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Togepi](pokemobs/Togepi)| [Togetic](pokemobs/Togetic)| [Togekiss](pokemobs/Togekiss)| 
+| [Togepi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togepi.md)| [Togetic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togetic.md)| [Togekiss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togekiss.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

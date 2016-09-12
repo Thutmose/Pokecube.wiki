@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Magnezone](pokemobs/Magnezone)<- | ->[Togekiss](pokemobs/Togekiss) |
+| [Magnezone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnezone.md)<- | ->[Togekiss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Togekiss.md) |
 #Lickilicky
  | 
 --- | ---
 | Type: Normal
 Number: 463| 
 
-[[pokemobs/img/Lickilicky.png]][[pokemobs/img/LickilickyS.png]]##Description
-Lickilicky is a Normal pokemob. Lickilicky Evolves from [Lickitung](pokemobs/Lickitung).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickilicky.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickilickyS.png]]
+##Description
+Lickilicky is a Normal pokemob. Lickilicky Evolves from [Lickitung](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lickitung.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,7 +46,7 @@ Lickilicky is a Normal pokemob. Lickilicky Evolves from [Lickitung](pokemobs/Lic
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lickitung](pokemobs/Lickitung)| [Lickilicky](pokemobs/Lickilicky)| 
+| [Lickitung](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lickitung.md)| [Lickilicky](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lickilicky.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

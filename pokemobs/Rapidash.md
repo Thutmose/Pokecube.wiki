@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ponyta](pokemobs/Ponyta)<- | ->[Slowpoke](pokemobs/Slowpoke) |
+| [Ponyta](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ponyta.md)<- | ->[Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md) |
 #Rapidash
  | 
 --- | ---
 | Type: Fire
 Number: 078| 
 
-[[pokemobs/img/Rapidash.png]][[pokemobs/img/RapidashS.png]]##Description
-Rapidash is a Fire pokemob. Rapidash Evolves from [Ponyta](pokemobs/Ponyta).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rapidash.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RapidashS.png]]
+##Description
+Rapidash is a Fire pokemob. Rapidash Evolves from [Ponyta](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ponyta.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,7 +46,7 @@ Rapidash is a Fire pokemob. Rapidash Evolves from [Ponyta](pokemobs/Ponyta).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ponyta](pokemobs/Ponyta)| [Rapidash](pokemobs/Rapidash)| 
+| [Ponyta](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ponyta.md)| [Rapidash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rapidash.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

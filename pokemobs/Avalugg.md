@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Bergmite](pokemobs/Bergmite)<- | ->[Noibat](pokemobs/Noibat) |
+| [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md)<- | ->[Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md) |
 #Avalugg
  | 
 --- | ---
 | Type: Ice
 Number: 713| 
 
-[[pokemobs/img/Avalugg.png]][[pokemobs/img/AvaluggS.png]]##Description
-Avalugg is a Ice pokemob. Avalugg Evolves from [Bergmite](pokemobs/Bergmite).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png]]
+##Description
+Avalugg is a Ice pokemob. Avalugg Evolves from [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +47,8 @@ Avalugg is a Ice pokemob. Avalugg Evolves from [Bergmite](pokemobs/Bergmite).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](pokemobs/Snorunt)| [Glalie](pokemobs/Glalie)| [Froslass](pokemobs/Froslass)| [Vanillite](pokemobs/Vanillite)| 
-| [Vanillish](pokemobs/Vanillish)| [Vanilluxe](pokemobs/Vanilluxe)| [Bergmite](pokemobs/Bergmite)| [Avalugg](pokemobs/Avalugg)| 
+| [Snorunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snorunt.md)| [Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md)| [Froslass](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froslass.md)| [Vanillite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillite.md)| 
+| [Vanillish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanillish.md)| [Vanilluxe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanilluxe.md)| [Bergmite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bergmite.md)| [Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

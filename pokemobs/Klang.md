@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Klink](pokemobs/Klink)<- | ->[Klinklang](pokemobs/Klinklang) |
+| [Klink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klink.md)<- | ->[Klinklang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klinklang.md) |
 #Klang
  | 
 --- | ---
 | Type: Steel
 Number: 600| 
 
-[[pokemobs/img/Klang.png]][[pokemobs/img/KlangS.png]]##Description
-Klang is a Steel pokemob. Klang Evolves into [Klinklang](pokemobs/Klinklang) at Level 49. Klang Evolves from [Klink](pokemobs/Klink).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlangS.png]]
+##Description
+Klang is a Steel pokemob. Klang Evolves into [Klinklang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klinklang.md) at Level 49. Klang Evolves from [Klink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klink.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,7 +41,7 @@ Klang is a Steel pokemob. Klang Evolves into [Klinklang](pokemobs/Klinklang) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klink](pokemobs/Klink)| [Klang](pokemobs/Klang)| [Klinklang](pokemobs/Klinklang)| 
+| [Klink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klink.md)| [Klang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klang.md)| [Klinklang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klinklang.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

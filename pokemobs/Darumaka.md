@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Krookodile](pokemobs/Krookodile)<- | ->[Darmanitan](pokemobs/Darmanitan) |
+| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)<- | ->[Darmanitan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darmanitan.md) |
 #Darumaka
  | 
 --- | ---
 | Type: Fire
 Number: 554| 
 
-[[pokemobs/img/Darumaka.png]][[pokemobs/img/DarumakaS.png]]##Description
-Darumaka is a Fire pokemob. Darumaka Evolves into [Darmanitan](pokemobs/Darmanitan) at Level 35.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darumaka.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarumakaS.png]]
+##Description
+Darumaka is a Fire pokemob. Darumaka Evolves into [Darmanitan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darmanitan.md) at Level 35.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +43,7 @@ Darumaka is a Fire pokemob. Darumaka Evolves into [Darmanitan](pokemobs/Darmanit
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darumaka](pokemobs/Darumaka)| [Darmanitan](pokemobs/Darmanitan)| 
+| [Darumaka](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darumaka.md)| [Darmanitan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darmanitan.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

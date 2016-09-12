@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Aggron](pokemobs/Aggron)<- | ->[Manectric](pokemobs/Manectric) |
+| [Aggron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aggron.md)<- | ->[Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md) |
 #Electrike
  | 
 --- | ---
 | Type: Electric
 Number: 309| 
 
-[[pokemobs/img/Electrike.png]][[pokemobs/img/ElectrikeS.png]]##Description
-Electrike is a Electric pokemob. Electrike Evolves into [Manectric](pokemobs/Manectric) at Level 26.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrike.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrikeS.png]]
+##Description
+Electrike is a Electric pokemob. Electrike Evolves into [Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md) at Level 26.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +40,8 @@ Electrike is a Electric pokemob. Electrike Evolves into [Manectric](pokemobs/Man
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](pokemobs/Growlithe)| [Arcanine](pokemobs/Arcanine)| [Houndour](pokemobs/Houndour)| [Houndoom](pokemobs/Houndoom)| 
-| [Poochyena](pokemobs/Poochyena)| [Mightyena](pokemobs/Mightyena)| [Electrike](pokemobs/Electrike)| [Manectric](pokemobs/Manectric)| 
+| [Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md)| [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md)| [Houndour](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndour.md)| [Houndoom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Houndoom.md)| 
+| [Poochyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poochyena.md)| [Mightyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mightyena.md)| [Electrike](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electrike.md)| [Manectric](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manectric.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

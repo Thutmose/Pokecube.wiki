@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Slowpoke](pokemobs/Slowpoke)<- | ->[Magnemite](pokemobs/Magnemite) |
+| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)<- | ->[Magnemite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magnemite.md) |
 #Slowbro
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 080| 
 
-[[pokemobs/img/Slowbro.png]][[pokemobs/img/SlowbroS.png]]##Description
-Slowbro is a Water/Psychic pokemob. Slowbro Evolves from [Slowpoke](pokemobs/Slowpoke).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowbroS.png]]
+##Description
+Slowbro is a Water/Psychic pokemob. Slowbro Evolves from [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,13 +48,13 @@ Slowbro is a Water/Psychic pokemob. Slowbro Evolves from [Slowpoke](pokemobs/Slo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](pokemobs/Charmander)| [Charmeleon](pokemobs/Charmeleon)| [Charizard](pokemobs/Charizard)| [Slowpoke](pokemobs/Slowpoke)| 
-| [Slowbro](pokemobs/Slowbro)| [Krabby](pokemobs/Krabby)| [Kingler](pokemobs/Kingler)| [Mareep](pokemobs/Mareep)| 
-| [Flaaffy](pokemobs/Flaaffy)| [Ampharos](pokemobs/Ampharos)| [Slowking](pokemobs/Slowking)| [Girafarig](pokemobs/Girafarig)| 
-| [Stantler](pokemobs/Stantler)| [Treecko](pokemobs/Treecko)| [Grovyle](pokemobs/Grovyle)| [Sceptile](pokemobs/Sceptile)| 
-| [Numel](pokemobs/Numel)| [Camerupt](pokemobs/Camerupt)| [Corphish](pokemobs/Corphish)| [Crawdaunt](pokemobs/Crawdaunt)| 
-| [Hippopotas](pokemobs/Hippopotas)| [Hippowdon](pokemobs/Hippowdon)| [Dwebble](pokemobs/Dwebble)| [Crustle](pokemobs/Crustle)| 
-| [Deerling](pokemobs/Deerling)| [Sawsbuck](pokemobs/Sawsbuck)| 
+| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)| [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md)| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Mareep](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mareep.md)| 
+| [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md)| [Ampharos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ampharos.md)| [Slowking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowking.md)| [Girafarig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Girafarig.md)| 
+| [Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md)| [Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md)| [Grovyle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grovyle.md)| [Sceptile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sceptile.md)| 
+| [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md)| [Camerupt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Camerupt.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| 
+| [Hippopotas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippopotas.md)| [Hippowdon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippowdon.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
+| [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md)| [Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -78,5 +79,6 @@ Slowbro is a Water/Psychic pokemob. Slowbro Evolves from [Slowpoke](pokemobs/Slo
 | |
 | --- |
 | Type: Water/Psychic |
-[[pokemobs/img/Slowbro Mega.png]][[pokemobs/img/Slowbro MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

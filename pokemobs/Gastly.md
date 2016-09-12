@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Cloyster](pokemobs/Cloyster)<- | ->[Haunter](pokemobs/Haunter) |
+| [Cloyster](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cloyster.md)<- | ->[Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md) |
 #Gastly
  | 
 --- | ---
 | Type: Ghost/Poison
 Number: 092| 
 
-[[pokemobs/img/Gastly.png]][[pokemobs/img/GastlyS.png]]##Description
-Gastly is a Ghost/Poison pokemob. Gastly Evolves into [Haunter](pokemobs/Haunter) at Level 25.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gastly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GastlyS.png]]
+##Description
+Gastly is a Ghost/Poison pokemob. Gastly Evolves into [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +38,8 @@ Gastly is a Ghost/Poison pokemob. Gastly Evolves into [Haunter](pokemobs/Haunter
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](pokemobs/Gastly)| [Haunter](pokemobs/Haunter)| [Gengar](pokemobs/Gengar)| [Duskull](pokemobs/Duskull)| 
-| [Dusclops](pokemobs/Dusclops)| [Mismagius](pokemobs/Mismagius)| [Spiritomb](pokemobs/Spiritomb)| [Dusknoir](pokemobs/Dusknoir)| 
+| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)| [Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md)| 
+| [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| [Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md)| [Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

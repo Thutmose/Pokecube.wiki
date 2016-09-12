@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Arcanine](pokemobs/Arcanine)<- | ->[Poliwhirl](pokemobs/Poliwhirl) |
+| [Arcanine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arcanine.md)<- | ->[Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md) |
 #Poliwag
  | 
 --- | ---
 | Type: Water
 Number: 060| 
 
-[[pokemobs/img/Poliwag.png]][[pokemobs/img/PoliwagS.png]]##Description
-Poliwag is a Water pokemob. Poliwag Evolves into [Poliwhirl](pokemobs/Poliwhirl) at Level 25.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwag.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwagS.png]]
+##Description
+Poliwag is a Water pokemob. Poliwag Evolves into [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md) at Level 25.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +38,8 @@ Poliwag is a Water pokemob. Poliwag Evolves into [Poliwhirl](pokemobs/Poliwhirl)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](pokemobs/Poliwag)| [Poliwhirl](pokemobs/Poliwhirl)| [Poliwrath](pokemobs/Poliwrath)| [Politoed](pokemobs/Politoed)| 
-| [Tympole](pokemobs/Tympole)| [Palpitoad](pokemobs/Palpitoad)| [Seismitoad](pokemobs/Seismitoad)| 
+| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
+| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

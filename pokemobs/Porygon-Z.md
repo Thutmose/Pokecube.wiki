@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Mamoswine](pokemobs/Mamoswine)<- | ->[Gallade](pokemobs/Gallade) |
+| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)<- | ->[Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md) |
 #Porygon-Z
  | 
 --- | ---
 | Type: Normal
 Number: 474| 
 
-[[pokemobs/img/Porygon-Z.png]][[pokemobs/img/Porygon-ZS.png]]##Description
-Porygon-Z is a Normal pokemob. Porygon-Z Evolves from [Porygon2](pokemobs/Porygon2).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon-Z.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon-ZS.png]]
+##Description
+Porygon-Z is a Normal pokemob. Porygon-Z Evolves from [Porygon2](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon2.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,7 +37,7 @@ Porygon-Z is a Normal pokemob. Porygon-Z Evolves from [Porygon2](pokemobs/Porygo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Porygon](pokemobs/Porygon)| [Porygon2](pokemobs/Porygon2)| [Porygon-Z](pokemobs/Porygon-Z)| 
+| [Porygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon.md)| [Porygon2](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon2.md)| [Porygon-Z](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon-Z.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

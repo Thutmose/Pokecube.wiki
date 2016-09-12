@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Quilava](pokemobs/Quilava)<- | ->[Totodile](pokemobs/Totodile) |
+| [Quilava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilava.md)<- | ->[Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md) |
 #Typhlosion
  | 
 --- | ---
 | Type: Fire
 Number: 157| 
 
-[[pokemobs/img/Typhlosion.png]][[pokemobs/img/TyphlosionS.png]]##Description
-Typhlosion is a Fire pokemob. Typhlosion Evolves from [Quilava](pokemobs/Quilava).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Typhlosion.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyphlosionS.png]]
+##Description
+Typhlosion is a Fire pokemob. Typhlosion Evolves from [Quilava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilava.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,10 +48,10 @@ Typhlosion is a Fire pokemob. Typhlosion Evolves from [Quilava](pokemobs/Quilava
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cyndaquil](pokemobs/Cyndaquil)| [Quilava](pokemobs/Quilava)| [Typhlosion](pokemobs/Typhlosion)| [Furret](pokemobs/Furret)| 
-| [Sneasel](pokemobs/Sneasel)| [Zigzagoon](pokemobs/Zigzagoon)| [Linoone](pokemobs/Linoone)| [Buizel](pokemobs/Buizel)| 
-| [Floatzel](pokemobs/Floatzel)| [Weavile](pokemobs/Weavile)| [Oshawott](pokemobs/Oshawott)| [Dewott](pokemobs/Dewott)| 
-| [Samurott](pokemobs/Samurott)| [Patrat](pokemobs/Patrat)| [Watchog](pokemobs/Watchog)| 
+| [Cyndaquil](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cyndaquil.md)| [Quilava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilava.md)| [Typhlosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Typhlosion.md)| [Furret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Furret.md)| 
+| [Sneasel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sneasel.md)| [Zigzagoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zigzagoon.md)| [Linoone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Linoone.md)| [Buizel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Buizel.md)| 
+| [Floatzel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Floatzel.md)| [Weavile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weavile.md)| [Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md)| [Dewott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewott.md)| 
+| [Samurott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Samurott.md)| [Patrat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Patrat.md)| [Watchog](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Watchog.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

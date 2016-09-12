@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Grimer](pokemobs/Grimer)<- | ->[Shellder](pokemobs/Shellder) |
+| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)<- | ->[Shellder](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shellder.md) |
 #Muk
  | 
 --- | ---
 | Type: Poison
 Number: 089| 
 
-[[pokemobs/img/Muk.png]][[pokemobs/img/MukS.png]]##Description
-Muk is a Poison pokemob. Muk Evolves from [Grimer](pokemobs/Grimer).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Muk.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MukS.png]]
+##Description
+Muk is a Poison pokemob. Muk Evolves from [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,9 +47,9 @@ Muk is a Poison pokemob. Muk Evolves from [Grimer](pokemobs/Grimer).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](pokemobs/Grimer)| [Muk](pokemobs/Muk)| [Gulpin](pokemobs/Gulpin)| [Swalot](pokemobs/Swalot)| 
-| [Solosis](pokemobs/Solosis)| [Duosion](pokemobs/Duosion)| [Reuniclus](pokemobs/Reuniclus)| [Goomy](pokemobs/Goomy)| 
-| [Sliggoo](pokemobs/Sliggoo)| 
+| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)| [Gulpin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gulpin.md)| [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md)| 
+| [Solosis](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solosis.md)| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)| [Reuniclus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reuniclus.md)| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)| 
+| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

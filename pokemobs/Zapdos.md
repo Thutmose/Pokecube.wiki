@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Articuno](pokemobs/Articuno)<- | ->[Moltres](pokemobs/Moltres) |
+| [Articuno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Articuno.md)<- | ->[Moltres](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Moltres.md) |
 #Zapdos
  | 
 --- | ---
 | Type: Electric/Flying
 Number: 145| 
 
-[[pokemobs/img/Zapdos.png]][[pokemobs/img/ZapdosS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zapdos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZapdosS.png]]
+##Description
 Zapdos is a Electric/Flying pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Zapdos is a Electric/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Electabuzz](pokemobs/Electabuzz)| [Zapdos](pokemobs/Zapdos)| [Elekid](pokemobs/Elekid)| 
+| [Electabuzz](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Electabuzz.md)| [Zapdos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zapdos.md)| [Elekid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Elekid.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

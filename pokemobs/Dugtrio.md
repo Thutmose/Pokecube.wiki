@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Diglett](pokemobs/Diglett)<- | ->[Meowth](pokemobs/Meowth) |
+| [Diglett](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diglett.md)<- | ->[Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md) |
 #Dugtrio
  | 
 --- | ---
 | Type: Ground
 Number: 051| 
 
-[[pokemobs/img/Dugtrio.png]][[pokemobs/img/DugtrioS.png]]##Description
-Dugtrio is a Ground pokemob. Dugtrio Evolves from [Diglett](pokemobs/Diglett).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png]]
+##Description
+Dugtrio is a Ground pokemob. Dugtrio Evolves from [Diglett](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diglett.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,7 +46,7 @@ Dugtrio is a Ground pokemob. Dugtrio Evolves from [Diglett](pokemobs/Diglett).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diglett](pokemobs/Diglett)| [Dugtrio](pokemobs/Dugtrio)| 
+| [Diglett](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diglett.md)| [Dugtrio](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dugtrio.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

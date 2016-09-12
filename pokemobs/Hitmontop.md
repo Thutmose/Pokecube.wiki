@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Tyrogue](pokemobs/Tyrogue)<- | ->[Smoochum](pokemobs/Smoochum) |
+| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)<- | ->[Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md) |
 #Hitmontop
  | 
 --- | ---
 | Type: Fighting
 Number: 237| 
 
-[[pokemobs/img/Hitmontop.png]][[pokemobs/img/HitmontopS.png]]##Description
-Hitmontop is a Fighting pokemob. Hitmontop Evolves from [Tyrogue](pokemobs/Tyrogue).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmontop.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmontopS.png]]
+##Description
+Hitmontop is a Fighting pokemob. Hitmontop Evolves from [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,7 +40,7 @@ Hitmontop is a Fighting pokemob. Hitmontop Evolves from [Tyrogue](pokemobs/Tyrog
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hitmonlee](pokemobs/Hitmonlee)| [Hitmonchan](pokemobs/Hitmonchan)| [Tyrogue](pokemobs/Tyrogue)| [Hitmontop](pokemobs/Hitmontop)| 
+| [Hitmonlee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonlee.md)| [Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md)| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)| [Hitmontop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmontop.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

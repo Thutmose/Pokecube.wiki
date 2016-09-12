@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Solrock](pokemobs/Solrock)<- | ->[Whiscash](pokemobs/Whiscash) |
+| [Solrock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solrock.md)<- | ->[Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md) |
 #Barboach
  | 
 --- | ---
 | Type: Water/Ground
 Number: 339| 
 
-[[pokemobs/img/Barboach.png]][[pokemobs/img/BarboachS.png]]##Description
-Barboach is a Water/Ground pokemob. Barboach Evolves into [Whiscash](pokemobs/Whiscash) at Level 30.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Barboach.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BarboachS.png]]
+##Description
+Barboach is a Water/Ground pokemob. Barboach Evolves into [Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,10 +42,10 @@ Barboach is a Water/Ground pokemob. Barboach Evolves into [Whiscash](pokemobs/Wh
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen](pokemobs/Goldeen)| [Seaking](pokemobs/Seaking)| [Magikarp](pokemobs/Magikarp)| [Chinchou](pokemobs/Chinchou)| 
-| [Lanturn](pokemobs/Lanturn)| [Qwilfish](pokemobs/Qwilfish)| [Remoraid](pokemobs/Remoraid)| [Carvanha](pokemobs/Carvanha)| 
-| [Sharpedo](pokemobs/Sharpedo)| [Barboach](pokemobs/Barboach)| [Whiscash](pokemobs/Whiscash)| [Feebas](pokemobs/Feebas)| 
-| [Relicanth](pokemobs/Relicanth)| [Alomomola](pokemobs/Alomomola)| [Stunfisk](pokemobs/Stunfisk)| 
+| [Goldeen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goldeen.md)| [Seaking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seaking.md)| [Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md)| [Chinchou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chinchou.md)| 
+| [Lanturn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lanturn.md)| [Qwilfish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Qwilfish.md)| [Remoraid](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Remoraid.md)| [Carvanha](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Carvanha.md)| 
+| [Sharpedo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sharpedo.md)| [Barboach](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Barboach.md)| [Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md)| [Feebas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feebas.md)| 
+| [Relicanth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Relicanth.md)| [Alomomola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alomomola.md)| [Stunfisk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stunfisk.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

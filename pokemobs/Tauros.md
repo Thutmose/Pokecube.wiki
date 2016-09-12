@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Pinsir](pokemobs/Pinsir)<- | ->[Magikarp](pokemobs/Magikarp) |
+| [Pinsir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pinsir.md)<- | ->[Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md) |
 #Tauros
  | 
 --- | ---
 | Type: Normal
 Number: 128| 
 
-[[pokemobs/img/Tauros.png]][[pokemobs/img/TaurosS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tauros.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TaurosS.png]]
+##Description
 Tauros is a Normal pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -40,7 +41,7 @@ Tauros is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tauros](pokemobs/Tauros)| 
+| [Tauros](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tauros.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

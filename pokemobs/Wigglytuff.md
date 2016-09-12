@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Jigglypuff](pokemobs/Jigglypuff)<- | ->[Zubat](pokemobs/Zubat) |
+| [Jigglypuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jigglypuff.md)<- | ->[Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md) |
 #Wigglytuff
  | 
 --- | ---
 | Type: Normal/Fairy
 Number: 040| 
 
-[[pokemobs/img/Wigglytuff.png]][[pokemobs/img/WigglytuffS.png]]##Description
-Wigglytuff is a Normal/Fairy pokemob. Wigglytuff Evolves from [Jigglypuff](pokemobs/Jigglypuff).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wigglytuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WigglytuffS.png]]
+##Description
+Wigglytuff is a Normal/Fairy pokemob. Wigglytuff Evolves from [Jigglypuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jigglypuff.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,7 +37,7 @@ Wigglytuff is a Normal/Fairy pokemob. Wigglytuff Evolves from [Jigglypuff](pokem
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](pokemobs/Jigglypuff)| [Wigglytuff](pokemobs/Wigglytuff)| [Igglybuff](pokemobs/Igglybuff)| [Drifloon](pokemobs/Drifloon)| 
-| [Drifblim](pokemobs/Drifblim)| 
+| [Jigglypuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jigglypuff.md)| [Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md)| [Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md)| [Drifloon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifloon.md)| 
+| [Drifblim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifblim.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

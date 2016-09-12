@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Mankey](pokemobs/Mankey)<- | ->[Growlithe](pokemobs/Growlithe) |
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)<- | ->[Growlithe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Growlithe.md) |
 #Primeape
  | 
 --- | ---
 | Type: Fighting
 Number: 057| 
 
-[[pokemobs/img/Primeape.png]][[pokemobs/img/PrimeapeS.png]]##Description
-Primeape is a Fighting pokemob. Primeape Evolves from [Mankey](pokemobs/Mankey).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Primeape.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PrimeapeS.png]]
+##Description
+Primeape is a Fighting pokemob. Primeape Evolves from [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,10 +45,10 @@ Primeape is a Fighting pokemob. Primeape Evolves from [Mankey](pokemobs/Mankey).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Aipom](pokemobs/Aipom)| [Swinub](pokemobs/Swinub)| 
-| [Piloswine](pokemobs/Piloswine)| [Spoink](pokemobs/Spoink)| [Grumpig](pokemobs/Grumpig)| [Chimchar](pokemobs/Chimchar)| 
-| [Monferno](pokemobs/Monferno)| [Infernape](pokemobs/Infernape)| [Ambipom](pokemobs/Ambipom)| [Mamoswine](pokemobs/Mamoswine)| 
-| [Tepig](pokemobs/Tepig)| [Pignite](pokemobs/Pignite)| [Emboar](pokemobs/Emboar)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Aipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aipom.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| 
+| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Chimchar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimchar.md)| 
+| [Monferno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Monferno.md)| [Infernape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Infernape.md)| [Ambipom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ambipom.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| 
+| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

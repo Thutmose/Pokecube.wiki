@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Darmanitan](pokemobs/Darmanitan)<- | ->[Dwebble](pokemobs/Dwebble) |
+| [Darmanitan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darmanitan.md)<- | ->[Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md) |
 #Maractus
  | 
 --- | ---
 | Type: Grass
 Number: 556| 
 
-[[pokemobs/img/Maractus.png]][[pokemobs/img/MaractusS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Maractus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MaractusS.png]]
+##Description
 Maractus is a Grass pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Maractus is a Grass pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea](pokemobs/Cacnea)| [Cacturne](pokemobs/Cacturne)| [Maractus](pokemobs/Maractus)| 
+| [Cacnea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacnea.md)| [Cacturne](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacturne.md)| [Maractus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Maractus.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

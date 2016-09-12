@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Delcatty](pokemobs/Delcatty)<- | ->[Mawile](pokemobs/Mawile) |
+| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)<- | ->[Mawile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mawile.md) |
 #Sableye
  | 
 --- | ---
 | Type: Dark/Ghost
 Number: 302| 
 
-[[pokemobs/img/Sableye.png]][[pokemobs/img/SableyeS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SableyeS.png]]
+##Description
 Sableye is a Dark/Ghost pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -44,7 +45,7 @@ Sableye is a Dark/Ghost pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Murkrow](pokemobs/Murkrow)| [Sableye](pokemobs/Sableye)| 
+| [Murkrow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Murkrow.md)| [Sableye](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sableye.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,5 +56,6 @@ Sableye is a Dark/Ghost pokemob.
 | |
 | --- |
 | Type: Dark/Ghost |
-[[pokemobs/img/Sableye Mega.png]][[pokemobs/img/Sableye MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

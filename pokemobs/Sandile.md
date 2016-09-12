@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Lilligant](pokemobs/Lilligant)<- | ->[Krokorok](pokemobs/Krokorok) |
+| [Lilligant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lilligant.md)<- | ->[Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md) |
 #Sandile
  | 
 --- | ---
 | Type: Ground/Dark
 Number: 551| 
 
-[[pokemobs/img/Sandile.png]][[pokemobs/img/SandileS.png]]##Description
-Sandile is a Ground/Dark pokemob. Sandile Evolves into [Krokorok](pokemobs/Krokorok) at Level 29.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandileS.png]]
+##Description
+Sandile is a Ground/Dark pokemob. Sandile Evolves into [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md) at Level 29.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Sandile is a Ground/Dark pokemob. Sandile Evolves into [Krokorok](pokemobs/Kroko
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](pokemobs/Totodile)| [Croconaw](pokemobs/Croconaw)| [Feraligatr](pokemobs/Feraligatr)| [Sandile](pokemobs/Sandile)| 
-| [Krokorok](pokemobs/Krokorok)| [Krookodile](pokemobs/Krookodile)| 
+| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
+| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

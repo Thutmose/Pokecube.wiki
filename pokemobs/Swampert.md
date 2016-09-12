@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Marshtomp](pokemobs/Marshtomp)<- | ->[Poochyena](pokemobs/Poochyena) |
+| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)<- | ->[Poochyena](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poochyena.md) |
 #Swampert
  | 
 --- | ---
 | Type: Water/Ground
 Number: 260| 
 
-[[pokemobs/img/Swampert.png]][[pokemobs/img/SwampertS.png]]##Description
-Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](pokemobs/Marshtomp).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwampertS.png]]
+##Description
+Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,8 +46,8 @@ Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](pokemobs/M
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](pokemobs/Wooper)| [Quagsire](pokemobs/Quagsire)| [Mudkip](pokemobs/Mudkip)| [Marshtomp](pokemobs/Marshtomp)| 
-| [Swampert](pokemobs/Swampert)| 
+| [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md)| [Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md)| [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md)| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)| 
+| [Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -56,5 +57,6 @@ Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](pokemobs/M
 | |
 | --- |
 | Type: Water/Ground |
-[[pokemobs/img/Swampert Mega.png]][[pokemobs/img/Swampert MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

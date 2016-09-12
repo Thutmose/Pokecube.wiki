@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Zubat](pokemobs/Zubat)<- | ->[Oddish](pokemobs/Oddish) |
+| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)<- | ->[Oddish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oddish.md) |
 #Golbat
  | 
 --- | ---
 | Type: Poison/Flying
 Number: 042| 
 
-[[pokemobs/img/Golbat.png]][[pokemobs/img/GolbatS.png]]##Description
-Golbat is a Poison/Flying pokemob. Golbat Evolves into [Crobat](pokemobs/Crobat) when Happy. Golbat Evolves from [Zubat](pokemobs/Zubat).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golbat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolbatS.png]]
+##Description
+Golbat is a Poison/Flying pokemob. Golbat Evolves into [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md) when Happy. Golbat Evolves from [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +45,8 @@ Golbat is a Poison/Flying pokemob. Golbat Evolves into [Crobat](pokemobs/Crobat)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](pokemobs/Zubat)| [Golbat](pokemobs/Golbat)| [Crobat](pokemobs/Crobat)| [Woobat](pokemobs/Woobat)| 
-| [Swoobat](pokemobs/Swoobat)| [Noibat](pokemobs/Noibat)| [Noivern](pokemobs/Noivern)| 
+| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
+| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Regice](pokemobs/Regice)<- | ->[Latias](pokemobs/Latias) |
+| [Regice](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regice.md)<- | ->[Latias](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Latias.md) |
 #Registeel
  | 
 --- | ---
 | Type: Steel
 Number: 379| 
 
-[[pokemobs/img/Registeel.png]][[pokemobs/img/RegisteelS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Registeel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegisteelS.png]]
+##Description
 Registeel is a Steel pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -44,7 +45,7 @@ Registeel is a Steel pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Registeel](pokemobs/Registeel)| 
+| [Registeel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Registeel.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

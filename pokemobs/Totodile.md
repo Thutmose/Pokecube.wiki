@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Typhlosion](pokemobs/Typhlosion)<- | ->[Croconaw](pokemobs/Croconaw) |
+| [Typhlosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Typhlosion.md)<- | ->[Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md) |
 #Totodile
  | 
 --- | ---
 | Type: Water
 Number: 158| 
 
-[[pokemobs/img/Totodile.png]][[pokemobs/img/TotodileS.png]]##Description
-Totodile is a Water pokemob. Totodile Evolves into [Croconaw](pokemobs/Croconaw) at Level 18.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Totodile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TotodileS.png]]
+##Description
+Totodile is a Water pokemob. Totodile Evolves into [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md) at Level 18.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +44,8 @@ Totodile is a Water pokemob. Totodile Evolves into [Croconaw](pokemobs/Croconaw)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](pokemobs/Totodile)| [Croconaw](pokemobs/Croconaw)| [Feraligatr](pokemobs/Feraligatr)| [Sandile](pokemobs/Sandile)| 
-| [Krokorok](pokemobs/Krokorok)| [Krookodile](pokemobs/Krookodile)| 
+| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
+| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Magikarp](pokemobs/Magikarp)<- | ->[Lapras](pokemobs/Lapras) |
+| [Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md)<- | ->[Lapras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lapras.md) |
 #Gyarados
  | 
 --- | ---
 | Type: Water/Flying
 Number: 130| 
 
-[[pokemobs/img/Gyarados.png]][[pokemobs/img/GyaradosS.png]]##Description
-Gyarados is a Water/Flying pokemob. Gyarados Evolves from [Magikarp](pokemobs/Magikarp).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GyaradosS.png]]
+##Description
+Gyarados is a Water/Flying pokemob. Gyarados Evolves from [Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,13 +40,13 @@ Gyarados is a Water/Flying pokemob. Gyarados Evolves from [Magikarp](pokemobs/Ma
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard](pokemobs/Charizard)| [Horsea](pokemobs/Horsea)| [Seadra](pokemobs/Seadra)| [Magikarp](pokemobs/Magikarp)| 
-| [Gyarados](pokemobs/Gyarados)| [Dratini](pokemobs/Dratini)| [Dragonair](pokemobs/Dragonair)| [Dragonite](pokemobs/Dragonite)| 
-| [Kingdra](pokemobs/Kingdra)| [Flygon](pokemobs/Flygon)| [Altaria](pokemobs/Altaria)| [Milotic](pokemobs/Milotic)| 
-| [Bagon](pokemobs/Bagon)| [Shelgon](pokemobs/Shelgon)| [Salamence](pokemobs/Salamence)| [Gible](pokemobs/Gible)| 
-| [Gabite](pokemobs/Gabite)| [Garchomp](pokemobs/Garchomp)| [Axew](pokemobs/Axew)| [Fraxure](pokemobs/Fraxure)| 
-| [Haxorus](pokemobs/Haxorus)| [Deino](pokemobs/Deino)| [Zweilous](pokemobs/Zweilous)| [Hydreigon](pokemobs/Hydreigon)| 
-| [Sliggoo](pokemobs/Sliggoo)| [Goodra](pokemobs/Goodra)| 
+| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Horsea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Horsea.md)| [Seadra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seadra.md)| [Magikarp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Magikarp.md)| 
+| [Gyarados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gyarados.md)| [Dratini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dratini.md)| [Dragonair](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonair.md)| [Dragonite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dragonite.md)| 
+| [Kingdra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingdra.md)| [Flygon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flygon.md)| [Altaria](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Altaria.md)| [Milotic](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Milotic.md)| 
+| [Bagon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bagon.md)| [Shelgon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shelgon.md)| [Salamence](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Salamence.md)| [Gible](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gible.md)| 
+| [Gabite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gabite.md)| [Garchomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Garchomp.md)| [Axew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Axew.md)| [Fraxure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fraxure.md)| 
+| [Haxorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haxorus.md)| [Deino](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deino.md)| [Zweilous](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zweilous.md)| [Hydreigon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hydreigon.md)| 
+| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| [Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,5 +71,6 @@ Gyarados is a Water/Flying pokemob. Gyarados Evolves from [Magikarp](pokemobs/Ma
 | |
 | --- |
 | Type: Water/Dark |
-[[pokemobs/img/Gyarados Mega.png]][[pokemobs/img/Gyarados MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Pignite](pokemobs/Pignite)<- | ->[Oshawott](pokemobs/Oshawott) |
+| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)<- | ->[Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md) |
 #Emboar
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 500| 
 
-[[pokemobs/img/Emboar.png]][[pokemobs/img/EmboarS.png]]##Description
-Emboar is a Fire/Fighting pokemob. Emboar Evolves from [Pignite](pokemobs/Pignite).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emboar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmboarS.png]]
+##Description
+Emboar is a Fire/Fighting pokemob. Emboar Evolves from [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,9 +48,9 @@ Emboar is a Fire/Fighting pokemob. Emboar Evolves from [Pignite](pokemobs/Pignit
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Swinub](pokemobs/Swinub)| [Piloswine](pokemobs/Piloswine)| 
-| [Spoink](pokemobs/Spoink)| [Grumpig](pokemobs/Grumpig)| [Mamoswine](pokemobs/Mamoswine)| [Tepig](pokemobs/Tepig)| 
-| [Pignite](pokemobs/Pignite)| [Emboar](pokemobs/Emboar)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| 
+| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| 
+| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

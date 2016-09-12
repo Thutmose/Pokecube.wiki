@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Eelektross](pokemobs/Eelektross)<- | ->[Lampent](pokemobs/Lampent) |
+| [Eelektross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eelektross.md)<- | ->[Lampent](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lampent.md) |
 #Litwick
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 607| 
 
-[[pokemobs/img/Litwick.png]][[pokemobs/img/LitwickS.png]]##Description
-Litwick is a Ghost/Fire pokemob. Litwick Evolves into [Lampent](pokemobs/Lampent) at Level 41.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Litwick.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LitwickS.png]]
+##Description
+Litwick is a Ghost/Fire pokemob. Litwick Evolves into [Lampent](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lampent.md) at Level 41.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +42,7 @@ Litwick is a Ghost/Fire pokemob. Litwick Evolves into [Lampent](pokemobs/Lampent
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick](pokemobs/Litwick)| [Lampent](pokemobs/Lampent)| [Chandelure](pokemobs/Chandelure)| 
+| [Litwick](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Litwick.md)| [Lampent](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lampent.md)| [Chandelure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chandelure.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

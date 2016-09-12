@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ninetales](pokemobs/Ninetales)<- | ->[Wigglytuff](pokemobs/Wigglytuff) |
+| [Ninetales](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ninetales.md)<- | ->[Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md) |
 #Jigglypuff
  | 
 --- | ---
 | Type: Normal/Fairy
 Number: 039| 
 
-[[pokemobs/img/Jigglypuff.png]][[pokemobs/img/JigglypuffS.png]]##Description
-Jigglypuff is a Normal/Fairy pokemob. Jigglypuff Evolves into [Wigglytuff](pokemobs/Wigglytuff) when given Moon Stone. Jigglypuff Evolves from [Igglybuff](pokemobs/Igglybuff).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jigglypuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JigglypuffS.png]]
+##Description
+Jigglypuff is a Normal/Fairy pokemob. Jigglypuff Evolves into [Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md) when given Moon Stone. Jigglypuff Evolves from [Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +44,8 @@ Jigglypuff is a Normal/Fairy pokemob. Jigglypuff Evolves into [Wigglytuff](pokem
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](pokemobs/Jigglypuff)| [Wigglytuff](pokemobs/Wigglytuff)| [Igglybuff](pokemobs/Igglybuff)| [Drifloon](pokemobs/Drifloon)| 
-| [Drifblim](pokemobs/Drifblim)| 
+| [Jigglypuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jigglypuff.md)| [Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md)| [Igglybuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Igglybuff.md)| [Drifloon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifloon.md)| 
+| [Drifblim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drifblim.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

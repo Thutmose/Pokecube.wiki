@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Tyranitar](pokemobs/Tyranitar)<- | ->[Ho-Oh](pokemobs/Ho-Oh) |
+| [Tyranitar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyranitar.md)<- | ->[Ho-Oh](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ho-Oh.md) |
 #Lugia
  | 
 --- | ---
 | Type: Psychic/Flying
 Number: 249| 
 
-[[pokemobs/img/Lugia.png]][[pokemobs/img/LugiaS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lugia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LugiaS.png]]
+##Description
 Lugia is a Psychic/Flying pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -42,7 +43,7 @@ Lugia is a Psychic/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lugia](pokemobs/Lugia)| 
+| [Lugia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lugia.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

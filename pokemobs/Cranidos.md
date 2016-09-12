@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Roserade](pokemobs/Roserade)<- | ->[Rampardos](pokemobs/Rampardos) |
+| [Roserade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Roserade.md)<- | ->[Rampardos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rampardos.md) |
 #Cranidos
  | 
 --- | ---
 | Type: Rock
 Number: 408| 
 
-[[pokemobs/img/Cranidos.png]][[pokemobs/img/CranidosS.png]]##Description
-Cranidos is a Rock pokemob. Cranidos Evolves into [Rampardos](pokemobs/Rampardos) at Level 30.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cranidos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CranidosS.png]]
+##Description
+Cranidos is a Rock pokemob. Cranidos Evolves into [Rampardos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rampardos.md) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +43,8 @@ Cranidos is a Rock pokemob. Cranidos Evolves into [Rampardos](pokemobs/Rampardos
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius](pokemobs/Tropius)| [Cranidos](pokemobs/Cranidos)| [Rampardos](pokemobs/Rampardos)| [Shieldon](pokemobs/Shieldon)| 
-| [Bastiodon](pokemobs/Bastiodon)| [Tyrunt](pokemobs/Tyrunt)| [Tyrantrum](pokemobs/Tyrantrum)| [Amaura](pokemobs/Amaura)| 
-| [Aurorus](pokemobs/Aurorus)| 
+| [Tropius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tropius.md)| [Cranidos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cranidos.md)| [Rampardos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rampardos.md)| [Shieldon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shieldon.md)| 
+| [Bastiodon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bastiodon.md)| [Tyrunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrunt.md)| [Tyrantrum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrantrum.md)| [Amaura](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amaura.md)| 
+| [Aurorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aurorus.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

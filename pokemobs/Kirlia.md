@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ralts](pokemobs/Ralts)<- | ->[Gardevoir](pokemobs/Gardevoir) |
+| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)<- | ->[Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md) |
 #Kirlia
  | 
 --- | ---
 | Type: Psychic/Fairy
 Number: 281| 
 
-[[pokemobs/img/Kirlia.png]][[pokemobs/img/KirliaS.png]]##Description
-Kirlia is a Psychic/Fairy pokemob. Kirlia Evolves into [Gardevoir](pokemobs/Gardevoir) at Level 30. Kirlia Evolves into [Gallade](pokemobs/Gallade) when male and given Dawn Stone. Kirlia Evolves from [Ralts](pokemobs/Ralts).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kirlia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KirliaS.png]]
+##Description
+Kirlia is a Psychic/Fairy pokemob. Kirlia Evolves into [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md) at Level 30. Kirlia Evolves into [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md) when male and given Dawn Stone. Kirlia Evolves from [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,10 +44,10 @@ Kirlia is a Psychic/Fairy pokemob. Kirlia Evolves into [Gardevoir](pokemobs/Gard
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](pokemobs/Kadabra)| [Alakazam](pokemobs/Alakazam)| [Machop](pokemobs/Machop)| [Machoke](pokemobs/Machoke)| 
-| [Machamp](pokemobs/Machamp)| [Mr. Mime](pokemobs/Mr. Mime)| [Jynx](pokemobs/Jynx)| [Smoochum](pokemobs/Smoochum)| 
-| [Ralts](pokemobs/Ralts)| [Kirlia](pokemobs/Kirlia)| [Gardevoir](pokemobs/Gardevoir)| [Gallade](pokemobs/Gallade)| 
-| [Mime Jr.](pokemobs/Mime Jr.)| 
+| [Kadabra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kadabra.md)| [Alakazam](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alakazam.md)| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| 
+| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Mr. Mime](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mr. Mime.md)| [Jynx](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jynx.md)| [Smoochum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smoochum.md)| 
+| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md)| 
+| [Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

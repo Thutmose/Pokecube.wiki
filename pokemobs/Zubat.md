@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Wigglytuff](pokemobs/Wigglytuff)<- | ->[Golbat](pokemobs/Golbat) |
+| [Wigglytuff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wigglytuff.md)<- | ->[Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md) |
 #Zubat
  | 
 --- | ---
 | Type: Poison/Flying
 Number: 041| 
 
-[[pokemobs/img/Zubat.png]][[pokemobs/img/ZubatS.png]]##Description
-Zubat is a Poison/Flying pokemob. Zubat Evolves into [Golbat](pokemobs/Golbat) at Level 22.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zubat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZubatS.png]]
+##Description
+Zubat is a Poison/Flying pokemob. Zubat Evolves into [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md) at Level 22.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +40,8 @@ Zubat is a Poison/Flying pokemob. Zubat Evolves into [Golbat](pokemobs/Golbat) a
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](pokemobs/Zubat)| [Golbat](pokemobs/Golbat)| [Crobat](pokemobs/Crobat)| [Woobat](pokemobs/Woobat)| 
-| [Swoobat](pokemobs/Swoobat)| [Noibat](pokemobs/Noibat)| [Noivern](pokemobs/Noivern)| 
+| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
+| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

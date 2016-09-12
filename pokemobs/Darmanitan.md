@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Darumaka](pokemobs/Darumaka)<- | ->[Maractus](pokemobs/Maractus) |
+| [Darumaka](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darumaka.md)<- | ->[Maractus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Maractus.md) |
 #Darmanitan
  | 
 --- | ---
 | Type: Fire/Psychic
 Number: 555| 
 
-[[pokemobs/img/Darmanitan.png]][[pokemobs/img/DarmanitanS.png]]##Description
-Darmanitan is a Fire/Psychic pokemob. Darmanitan Evolves from [Darumaka](pokemobs/Darumaka).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarmanitanS.png]]
+##Description
+Darmanitan is a Fire/Psychic pokemob. Darmanitan Evolves from [Darumaka](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darumaka.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,7 +50,7 @@ Darmanitan is a Fire/Psychic pokemob. Darmanitan Evolves from [Darumaka](pokemob
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darumaka](pokemobs/Darumaka)| [Darmanitan](pokemobs/Darmanitan)| 
+| [Darumaka](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darumaka.md)| [Darmanitan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darmanitan.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,5 +61,6 @@ Darmanitan is a Fire/Psychic pokemob. Darmanitan Evolves from [Darumaka](pokemob
 | |
 | --- |
 | Type: Fire/Psychic |
-[[pokemobs/img/Darmanitan Zen.png]][[pokemobs/img/Darmanitan ZenS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan Zen.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan ZenS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

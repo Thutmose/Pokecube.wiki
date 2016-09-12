@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Spheal](pokemobs/Spheal)<- | ->[Walrein](pokemobs/Walrein) |
+| [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md)<- | ->[Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md) |
 #Sealeo
  | 
 --- | ---
 | Type: Ice/Water
 Number: 364| 
 
-[[pokemobs/img/Sealeo.png]][[pokemobs/img/SealeoS.png]]##Description
-Sealeo is a Ice/Water pokemob. Sealeo Evolves into [Walrein](pokemobs/Walrein) at Level 44. Sealeo Evolves from [Spheal](pokemobs/Spheal).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png]]
+##Description
+Sealeo is a Ice/Water pokemob. Sealeo Evolves into [Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md) at Level 44. Sealeo Evolves from [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +41,8 @@ Sealeo is a Ice/Water pokemob. Sealeo Evolves into [Walrein](pokemobs/Walrein) a
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](pokemobs/Seel)| [Dewgong](pokemobs/Dewgong)| [Spheal](pokemobs/Spheal)| [Sealeo](pokemobs/Sealeo)| 
-| [Walrein](pokemobs/Walrein)| 
+| [Seel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seel.md)| [Dewgong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewgong.md)| [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md)| [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md)| 
+| [Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

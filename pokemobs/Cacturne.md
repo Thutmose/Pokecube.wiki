@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Cacnea](pokemobs/Cacnea)<- | ->[Swablu](pokemobs/Swablu) |
+| [Cacnea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacnea.md)<- | ->[Swablu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swablu.md) |
 #Cacturne
  | 
 --- | ---
 | Type: Grass/Dark
 Number: 332| 
 
-[[pokemobs/img/Cacturne.png]][[pokemobs/img/CacturneS.png]]##Description
-Cacturne is a Grass/Dark pokemob. Cacturne Evolves from [Cacnea](pokemobs/Cacnea).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacturne.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacturneS.png]]
+##Description
+Cacturne is a Grass/Dark pokemob. Cacturne Evolves from [Cacnea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacnea.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,7 +47,7 @@ Cacturne is a Grass/Dark pokemob. Cacturne Evolves from [Cacnea](pokemobs/Cacnea
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea](pokemobs/Cacnea)| [Cacturne](pokemobs/Cacturne)| [Maractus](pokemobs/Maractus)| 
+| [Cacnea](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacnea.md)| [Cacturne](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cacturne.md)| [Maractus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Maractus.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

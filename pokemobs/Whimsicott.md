@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Cottonee](pokemobs/Cottonee)<- | ->[Petilil](pokemobs/Petilil) |
+| [Cottonee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cottonee.md)<- | ->[Petilil](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Petilil.md) |
 #Whimsicott
  | 
 --- | ---
 | Type: Grass/Fairy
 Number: 547| 
 
-[[pokemobs/img/Whimsicott.png]][[pokemobs/img/WhimsicottS.png]]##Description
-Whimsicott is a Grass/Fairy pokemob. Whimsicott Evolves from [Cottonee](pokemobs/Cottonee).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whimsicott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhimsicottS.png]]
+##Description
+Whimsicott is a Grass/Fairy pokemob. Whimsicott Evolves from [Cottonee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cottonee.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,8 +34,8 @@ Whimsicott is a Grass/Fairy pokemob. Whimsicott Evolves from [Cottonee](pokemobs
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip](pokemobs/Hoppip)| [Skiploom](pokemobs/Skiploom)| [Jumpluff](pokemobs/Jumpluff)| [Cottonee](pokemobs/Cottonee)| 
-| [Whimsicott](pokemobs/Whimsicott)| 
+| [Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md)| [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md)| [Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md)| [Cottonee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cottonee.md)| 
+| [Whimsicott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whimsicott.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

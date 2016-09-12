@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Yanma](pokemobs/Yanma)<- | ->[Quagsire](pokemobs/Quagsire) |
+| [Yanma](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yanma.md)<- | ->[Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md) |
 #Wooper
  | 
 --- | ---
 | Type: Water/Ground
 Number: 194| 
 
-[[pokemobs/img/Wooper.png]][[pokemobs/img/WooperS.png]]##Description
-Wooper is a Water/Ground pokemob. Wooper Evolves into [Quagsire](pokemobs/Quagsire) at Level 20.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wooper.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WooperS.png]]
+##Description
+Wooper is a Water/Ground pokemob. Wooper Evolves into [Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md) at Level 20.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,8 +39,8 @@ Wooper is a Water/Ground pokemob. Wooper Evolves into [Quagsire](pokemobs/Quagsi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](pokemobs/Wooper)| [Quagsire](pokemobs/Quagsire)| [Mudkip](pokemobs/Mudkip)| [Marshtomp](pokemobs/Marshtomp)| 
-| [Swampert](pokemobs/Swampert)| 
+| [Wooper](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wooper.md)| [Quagsire](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quagsire.md)| [Mudkip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mudkip.md)| [Marshtomp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marshtomp.md)| 
+| [Swampert](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swampert.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Toxicroak](pokemobs/Toxicroak)<- | ->[Snover](pokemobs/Snover) |
+| [Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md)<- | ->[Snover](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snover.md) |
 #Mantyke
  | 
 --- | ---
 | Type: Water/Flying
 Number: 458| 
 
-[[pokemobs/img/Mantyke.png]][[pokemobs/img/MantykeS.png]]##Description
-Mantyke is a Water/Flying pokemob. Mantyke Evolves into [Mantine](pokemobs/Mantine).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mantyke.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MantykeS.png]]
+##Description
+Mantyke is a Water/Flying pokemob. Mantyke Evolves into [Mantine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mantine.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,6 +40,6 @@ Mantyke is a Water/Flying pokemob. Mantyke Evolves into [Mantine](pokemobs/Manti
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mantine](pokemobs/Mantine)| [Mantyke](pokemobs/Mantyke)| 
+| [Mantine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mantine.md)| [Mantyke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mantyke.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Croconaw](pokemobs/Croconaw)<- | ->[Sentret](pokemobs/Sentret) |
+| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)<- | ->[Sentret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sentret.md) |
 #Feraligatr
  | 
 --- | ---
 | Type: Water
 Number: 160| 
 
-[[pokemobs/img/Feraligatr.png]][[pokemobs/img/FeraligatrS.png]]##Description
-Feraligatr is a Water pokemob. Feraligatr Evolves from [Croconaw](pokemobs/Croconaw).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Feraligatr.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FeraligatrS.png]]
+##Description
+Feraligatr is a Water pokemob. Feraligatr Evolves from [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,8 +50,8 @@ Feraligatr is a Water pokemob. Feraligatr Evolves from [Croconaw](pokemobs/Croco
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](pokemobs/Totodile)| [Croconaw](pokemobs/Croconaw)| [Feraligatr](pokemobs/Feraligatr)| [Sandile](pokemobs/Sandile)| 
-| [Krokorok](pokemobs/Krokorok)| [Krookodile](pokemobs/Krookodile)| 
+| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
+| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

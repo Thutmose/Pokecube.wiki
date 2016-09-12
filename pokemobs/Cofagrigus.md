@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Yamask](pokemobs/Yamask)<- | ->[Zorua](pokemobs/Zorua) |
+| [Yamask](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yamask.md)<- | ->[Zorua](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zorua.md) |
 #Cofagrigus
  | 
 --- | ---
 | Type: Ghost
 Number: 563| 
 
-[[pokemobs/img/Cofagrigus.png]][[pokemobs/img/CofagrigusS.png]]##Description
-Cofagrigus is a Ghost pokemob. Cofagrigus Evolves from [Yamask](pokemobs/Yamask).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cofagrigus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CofagrigusS.png]]
+##Description
+Cofagrigus is a Ghost pokemob. Cofagrigus Evolves from [Yamask](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yamask.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,7 +36,7 @@ Cofagrigus is a Ghost pokemob. Cofagrigus Evolves from [Yamask](pokemobs/Yamask)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Yamask](pokemobs/Yamask)| [Cofagrigus](pokemobs/Cofagrigus)| 
+| [Yamask](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Yamask.md)| [Cofagrigus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cofagrigus.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

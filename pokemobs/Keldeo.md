@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Kyurem](pokemobs/Kyurem)<- | ->[Meloetta Aria](pokemobs/Meloetta Aria) |
+| [Kyurem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyurem.md)<- | ->[Meloetta Aria](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meloetta Aria.md) |
 #Keldeo
  | 
 --- | ---
 | Type: Water/Fighting
 Number: 647| 
 
-[[pokemobs/img/Keldeo.png]][[pokemobs/img/KeldeoS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Keldeo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KeldeoS.png]]
+##Description
 Keldeo is a Water/Fighting pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -37,11 +38,12 @@ Keldeo is a Water/Fighting pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Keldeo](pokemobs/Keldeo)| 
+| [Keldeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Keldeo.md)| 
 ##Alternate Formes
 ##Keldeo Resolute
 | |
 | --- |
 | Type: Water/Fighting |
-[[pokemobs/img/Keldeo Resolute.png]][[pokemobs/img/Keldeo ResoluteS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Keldeo Resolute.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Keldeo ResoluteS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

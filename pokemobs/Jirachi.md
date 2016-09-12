@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Rayquaza](pokemobs/Rayquaza)<- | ->[Deoxys](pokemobs/Deoxys) |
+| [Rayquaza](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rayquaza.md)<- | ->[Deoxys](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deoxys.md) |
 #Jirachi
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 385| 
 
-[[pokemobs/img/Jirachi.png]][[pokemobs/img/JirachiS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jirachi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JirachiS.png]]
+##Description
 Jirachi is a Steel/Psychic pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -38,7 +39,7 @@ Jirachi is a Steel/Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jirachi](pokemobs/Jirachi)| 
+| [Jirachi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jirachi.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

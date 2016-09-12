@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ekans](pokemobs/Ekans)<- | ->[Pikachu](pokemobs/Pikachu) |
+| [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md)<- | ->[Pikachu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pikachu.md) |
 #Arbok
  | 
 --- | ---
 | Type: Poison
 Number: 024| 
 
-[[pokemobs/img/Arbok.png]][[pokemobs/img/ArbokS.png]]##Description
-Arbok is a Poison pokemob. Arbok Evolves from [Ekans](pokemobs/Ekans).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arbok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArbokS.png]]
+##Description
+Arbok is a Poison pokemob. Arbok Evolves from [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,8 +47,8 @@ Arbok is a Poison pokemob. Arbok Evolves from [Ekans](pokemobs/Ekans).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](pokemobs/Ekans)| [Arbok](pokemobs/Arbok)| [Dunsparce](pokemobs/Dunsparce)| [Snivy](pokemobs/Snivy)| 
-| [Servine](pokemobs/Servine)| [Serperior](pokemobs/Serperior)| 
+| [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md)| [Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md)| [Dunsparce](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dunsparce.md)| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)| 
+| [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md)| [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

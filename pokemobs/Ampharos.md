@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Flaaffy](pokemobs/Flaaffy)<- | ->[Bellossom](pokemobs/Bellossom) |
+| [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md)<- | ->[Bellossom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bellossom.md) |
 #Ampharos
  | 
 --- | ---
 | Type: Electric
 Number: 181| 
 
-[[pokemobs/img/Ampharos.png]][[pokemobs/img/AmpharosS.png]]##Description
-Ampharos is a Electric pokemob. Ampharos Evolves from [Flaaffy](pokemobs/Flaaffy).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmpharosS.png]]
+##Description
+Ampharos is a Electric pokemob. Ampharos Evolves from [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,10 +48,10 @@ Ampharos is a Electric pokemob. Ampharos Evolves from [Flaaffy](pokemobs/Flaaffy
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](pokemobs/Slowpoke)| [Slowbro](pokemobs/Slowbro)| [Mareep](pokemobs/Mareep)| [Flaaffy](pokemobs/Flaaffy)| 
-| [Ampharos](pokemobs/Ampharos)| [Girafarig](pokemobs/Girafarig)| [Stantler](pokemobs/Stantler)| [Numel](pokemobs/Numel)| 
-| [Camerupt](pokemobs/Camerupt)| [Hippopotas](pokemobs/Hippopotas)| [Hippowdon](pokemobs/Hippowdon)| [Deerling](pokemobs/Deerling)| 
-| [Sawsbuck](pokemobs/Sawsbuck)| 
+| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Mareep](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mareep.md)| [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md)| 
+| [Ampharos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ampharos.md)| [Girafarig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Girafarig.md)| [Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md)| [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md)| 
+| [Camerupt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Camerupt.md)| [Hippopotas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippopotas.md)| [Hippowdon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippowdon.md)| [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md)| 
+| [Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,5 +62,6 @@ Ampharos is a Electric pokemob. Ampharos Evolves from [Flaaffy](pokemobs/Flaaffy
 | |
 | --- |
 | Type: Electric/Dragon |
-[[pokemobs/img/Ampharos Mega.png]][[pokemobs/img/Ampharos MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

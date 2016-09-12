@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Whiscash](pokemobs/Whiscash)<- | ->[Crawdaunt](pokemobs/Crawdaunt) |
+| [Whiscash](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whiscash.md)<- | ->[Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md) |
 #Corphish
  | 
 --- | ---
 | Type: Water
 Number: 341| 
 
-[[pokemobs/img/Corphish.png]][[pokemobs/img/CorphishS.png]]##Description
-Corphish is a Water pokemob. Corphish Evolves into [Crawdaunt](pokemobs/Crawdaunt) at Level 30.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Corphish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CorphishS.png]]
+##Description
+Corphish is a Water pokemob. Corphish Evolves into [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Corphish is a Water pokemob. Corphish Evolves into [Crawdaunt](pokemobs/Crawdaun
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](pokemobs/Slowbro)| [Krabby](pokemobs/Krabby)| [Kingler](pokemobs/Kingler)| [Corphish](pokemobs/Corphish)| 
-| [Crawdaunt](pokemobs/Crawdaunt)| [Dwebble](pokemobs/Dwebble)| [Crustle](pokemobs/Crustle)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| 
+| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

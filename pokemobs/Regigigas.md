@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Palkia](pokemobs/Palkia)<- | ->[Giratina](pokemobs/Giratina) |
+| [Palkia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palkia.md)<- | ->[Giratina](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Giratina.md) |
 #Regigigas
  | 
 --- | ---
 | Type: Normal
 Number: 486| 
 
-[[pokemobs/img/Regigigas.png]][[pokemobs/img/RegigigasS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regigigas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegigigasS.png]]
+##Description
 Regigigas is a Normal pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -36,6 +37,6 @@ Regigigas is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regigigas](pokemobs/Regigigas)| 
+| [Regigigas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regigigas.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

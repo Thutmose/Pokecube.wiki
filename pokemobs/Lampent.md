@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Litwick](pokemobs/Litwick)<- | ->[Chandelure](pokemobs/Chandelure) |
+| [Litwick](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Litwick.md)<- | ->[Chandelure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chandelure.md) |
 #Lampent
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 608| 
 
-[[pokemobs/img/Lampent.png]][[pokemobs/img/LampentS.png]]##Description
-Lampent is a Ghost/Fire pokemob. Lampent Evolves into [Chandelure](pokemobs/Chandelure) when given Dusk Stone. Lampent Evolves from [Litwick](pokemobs/Litwick).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lampent.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LampentS.png]]
+##Description
+Lampent is a Ghost/Fire pokemob. Lampent Evolves into [Chandelure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chandelure.md) when given Dusk Stone. Lampent Evolves from [Litwick](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Litwick.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +44,7 @@ Lampent is a Ghost/Fire pokemob. Lampent Evolves into [Chandelure](pokemobs/Chan
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick](pokemobs/Litwick)| [Lampent](pokemobs/Lampent)| [Chandelure](pokemobs/Chandelure)| 
+| [Litwick](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Litwick.md)| [Lampent](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lampent.md)| [Chandelure](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chandelure.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Arceus](pokemobs/Arceus)<- | ->[Snivy](pokemobs/Snivy) |
+| [Arceus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arceus.md)<- | ->[Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md) |
 #Victini
  | 
 --- | ---
 | Type: Psychic/Fire
 Number: 494| 
 
-[[pokemobs/img/Victini.png]][[pokemobs/img/VictiniS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Victini.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VictiniS.png]]
+##Description
 Victini is a Psychic/Fire pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,6 +42,6 @@ Victini is a Psychic/Fire pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Victini](pokemobs/Victini)| 
+| [Victini](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Victini.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

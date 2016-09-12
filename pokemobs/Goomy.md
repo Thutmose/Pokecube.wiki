@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Carbink](pokemobs/Carbink)<- | ->[Sliggoo](pokemobs/Sliggoo) |
+| [Carbink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Carbink.md)<- | ->[Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md) |
 #Goomy
  | 
 --- | ---
 | Type: Dragon
 Number: 704| 
 
-[[pokemobs/img/Goomy.png]][[pokemobs/img/GoomyS.png]]##Description
-Goomy is a Dragon pokemob. Goomy Evolves into [Sliggoo](pokemobs/Sliggoo) at Level 40.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Goomy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GoomyS.png]]
+##Description
+Goomy is a Dragon pokemob. Goomy Evolves into [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md) at Level 40.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,9 +34,9 @@ Goomy is a Dragon pokemob. Goomy Evolves into [Sliggoo](pokemobs/Sliggoo) at Lev
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](pokemobs/Grimer)| [Muk](pokemobs/Muk)| [Gulpin](pokemobs/Gulpin)| [Swalot](pokemobs/Swalot)| 
-| [Solosis](pokemobs/Solosis)| [Duosion](pokemobs/Duosion)| [Reuniclus](pokemobs/Reuniclus)| [Goomy](pokemobs/Goomy)| 
-| [Sliggoo](pokemobs/Sliggoo)| [Goodra](pokemobs/Goodra)| 
+| [Grimer](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grimer.md)| [Muk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Muk.md)| [Gulpin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gulpin.md)| [Swalot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swalot.md)| 
+| [Solosis](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Solosis.md)| [Duosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duosion.md)| [Reuniclus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Reuniclus.md)| [Goomy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goomy.md)| 
+| [Sliggoo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sliggoo.md)| [Goodra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Goodra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

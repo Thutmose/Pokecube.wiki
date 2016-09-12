@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Sealeo](pokemobs/Sealeo)<- | ->[Relicanth](pokemobs/Relicanth) |
+| [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md)<- | ->[Relicanth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Relicanth.md) |
 #Walrein
  | 
 --- | ---
 | Type: Ice/Water
 Number: 365| 
 
-[[pokemobs/img/Walrein.png]][[pokemobs/img/WalreinS.png]]##Description
-Walrein is a Ice/Water pokemob. Walrein Evolves from [Sealeo](pokemobs/Sealeo).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Walrein.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WalreinS.png]]
+##Description
+Walrein is a Ice/Water pokemob. Walrein Evolves from [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +43,8 @@ Walrein is a Ice/Water pokemob. Walrein Evolves from [Sealeo](pokemobs/Sealeo).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](pokemobs/Seel)| [Dewgong](pokemobs/Dewgong)| [Spheal](pokemobs/Spheal)| [Sealeo](pokemobs/Sealeo)| 
-| [Walrein](pokemobs/Walrein)| 
+| [Seel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seel.md)| [Dewgong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewgong.md)| [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md)| [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md)| 
+| [Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

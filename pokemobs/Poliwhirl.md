@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Poliwag](pokemobs/Poliwag)<- | ->[Poliwrath](pokemobs/Poliwrath) |
+| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)<- | ->[Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md) |
 #Poliwhirl
  | 
 --- | ---
 | Type: Water
 Number: 061| 
 
-[[pokemobs/img/Poliwhirl.png]][[pokemobs/img/PoliwhirlS.png]]##Description
-Poliwhirl is a Water pokemob. Poliwhirl Evolves into [Poliwrath](pokemobs/Poliwrath) when given Water Stone. Poliwhirl Evolves into [Politoed](pokemobs/Politoed) when given King's Rock. Poliwhirl Evolves from [Poliwag](pokemobs/Poliwag).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwhirl.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwhirlS.png]]
+##Description
+Poliwhirl is a Water pokemob. Poliwhirl Evolves into [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md) when given Water Stone. Poliwhirl Evolves into [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md) when given King's Rock. Poliwhirl Evolves from [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Poliwhirl is a Water pokemob. Poliwhirl Evolves into [Poliwrath](pokemobs/Poliwr
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](pokemobs/Poliwag)| [Poliwhirl](pokemobs/Poliwhirl)| [Poliwrath](pokemobs/Poliwrath)| [Politoed](pokemobs/Politoed)| 
-| [Tympole](pokemobs/Tympole)| [Palpitoad](pokemobs/Palpitoad)| [Seismitoad](pokemobs/Seismitoad)| 
+| [Poliwag](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwag.md)| [Poliwhirl](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwhirl.md)| [Poliwrath](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Poliwrath.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
+| [Tympole](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tympole.md)| [Palpitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palpitoad.md)| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

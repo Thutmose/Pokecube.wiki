@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Camerupt](pokemobs/Camerupt)<- | ->[Spoink](pokemobs/Spoink) |
+| [Camerupt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Camerupt.md)<- | ->[Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md) |
 #Torkoal
  | 
 --- | ---
 | Type: Fire
 Number: 324| 
 
-[[pokemobs/img/Torkoal.png]][[pokemobs/img/TorkoalS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torkoal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorkoalS.png]]
+##Description
 Torkoal is a Fire pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -43,8 +44,8 @@ Torkoal is a Fire pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](pokemobs/Squirtle)| [Wartortle](pokemobs/Wartortle)| [Blastoise](pokemobs/Blastoise)| [Torkoal](pokemobs/Torkoal)| 
-| [Turtwig](pokemobs/Turtwig)| [Grotle](pokemobs/Grotle)| [Torterra](pokemobs/Torterra)| 
+| [Squirtle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Squirtle.md)| [Wartortle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wartortle.md)| [Blastoise](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blastoise.md)| [Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md)| 
+| [Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md)| [Grotle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grotle.md)| [Torterra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torterra.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

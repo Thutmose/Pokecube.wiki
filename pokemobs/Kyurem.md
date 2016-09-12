@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Zekrom](pokemobs/Zekrom)<- | ->[Keldeo](pokemobs/Keldeo) |
+| [Zekrom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zekrom.md)<- | ->[Keldeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Keldeo.md) |
 #Kyurem
  | 
 --- | ---
 | Type: Dragon/Ice
 Number: 646| 
 
-[[pokemobs/img/Kyurem.png]][[pokemobs/img/KyuremS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyuremS.png]]
+##Description
 Kyurem is a Dragon/Ice pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -40,15 +41,17 @@ Kyurem is a Dragon/Ice pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kyurem](pokemobs/Kyurem)| 
+| [Kyurem](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyurem.md)| 
 ##Alternate Formes
 ##Kyurem White
 | |
 | --- |
 | Type: Dragon/Ice |
-[[pokemobs/img/Kyurem White.png]][[pokemobs/img/Kyurem WhiteS.png]]##Kyurem Black
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem White.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem WhiteS.png]]
+##Kyurem Black
 | |
 | --- |
 | Type: Dragon/Ice |
-[[pokemobs/img/Kyurem Black.png]][[pokemobs/img/Kyurem BlackS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem Black.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem BlackS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Cofagrigus](pokemobs/Cofagrigus)<- | ->[Zoroark](pokemobs/Zoroark) |
+| [Cofagrigus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cofagrigus.md)<- | ->[Zoroark](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zoroark.md) |
 #Zorua
  | 
 --- | ---
 | Type: Dark
 Number: 570| 
 
-[[pokemobs/img/Zorua.png]][[pokemobs/img/ZoruaS.png]]##Description
-Zorua is a Dark pokemob. Zorua Evolves into [Zoroark](pokemobs/Zoroark) at Level 30.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zorua.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZoruaS.png]]
+##Description
+Zorua is a Dark pokemob. Zorua Evolves into [Zoroark](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zoroark.md) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,10 +39,10 @@ Zorua is a Dark pokemob. Zorua Evolves into [Zoroark](pokemobs/Zoroark) at Level
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Vulpix](pokemobs/Vulpix)| [Ninetales](pokemobs/Ninetales)| [Eevee](pokemobs/Eevee)| [Vaporeon](pokemobs/Vaporeon)| 
-| [Jolteon](pokemobs/Jolteon)| [Flareon](pokemobs/Flareon)| [Espeon](pokemobs/Espeon)| [Umbreon](pokemobs/Umbreon)| 
-| [Leafeon](pokemobs/Leafeon)| [Glaceon](pokemobs/Glaceon)| [Zorua](pokemobs/Zorua)| [Zoroark](pokemobs/Zoroark)| 
-| [Fennekin](pokemobs/Fennekin)| [Braixen](pokemobs/Braixen)| [Delphox](pokemobs/Delphox)| [Sylveon](pokemobs/Sylveon)| 
+| [Vulpix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vulpix.md)| [Ninetales](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ninetales.md)| [Eevee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Eevee.md)| [Vaporeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vaporeon.md)| 
+| [Jolteon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jolteon.md)| [Flareon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flareon.md)| [Espeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Espeon.md)| [Umbreon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Umbreon.md)| 
+| [Leafeon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Leafeon.md)| [Glaceon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glaceon.md)| [Zorua](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zorua.md)| [Zoroark](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zoroark.md)| 
+| [Fennekin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fennekin.md)| [Braixen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Braixen.md)| [Delphox](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delphox.md)| [Sylveon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sylveon.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Foongus](pokemobs/Foongus)<- | ->[Alomomola](pokemobs/Alomomola) |
+| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)<- | ->[Alomomola](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Alomomola.md) |
 #Amoonguss
  | 
 --- | ---
 | Type: Grass/Poison
 Number: 591| 
 
-[[pokemobs/img/Amoonguss.png]][[pokemobs/img/AmoongussS.png]]##Description
-Amoonguss is a Grass/Poison pokemob. Amoonguss Evolves from [Foongus](pokemobs/Foongus).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amoonguss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmoongussS.png]]
+##Description
+Amoonguss is a Grass/Poison pokemob. Amoonguss Evolves from [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +41,8 @@ Amoonguss is a Grass/Poison pokemob. Amoonguss Evolves from [Foongus](pokemobs/F
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](pokemobs/Paras)| [Parasect](pokemobs/Parasect)| [Shroomish](pokemobs/Shroomish)| [Breloom](pokemobs/Breloom)| 
-| [Foongus](pokemobs/Foongus)| [Amoonguss](pokemobs/Amoonguss)| 
+| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| 
+| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Pangoro](pokemobs/Pangoro)<- | ->[Malamar](pokemobs/Malamar) |
+| [Pangoro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pangoro.md)<- | ->[Malamar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Malamar.md) |
 #Inkay
  | 
 --- | ---
 | Type: Dark/Psychic
 Number: 686| 
 
-[[pokemobs/img/Inkay.png]][[pokemobs/img/InkayS.png]]##Description
-Inkay is a Dark/Psychic pokemob. Inkay Evolves into [Malamar](pokemobs/Malamar) at Level 30.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Inkay.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InkayS.png]]
+##Description
+Inkay is a Dark/Psychic pokemob. Inkay Evolves into [Malamar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Malamar.md) at Level 30.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,7 +40,7 @@ Inkay is a Dark/Psychic pokemob. Inkay Evolves into [Malamar](pokemobs/Malamar) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Octillery](pokemobs/Octillery)| [Inkay](pokemobs/Inkay)| [Malamar](pokemobs/Malamar)| 
+| [Octillery](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Octillery.md)| [Inkay](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Inkay.md)| [Malamar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Malamar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

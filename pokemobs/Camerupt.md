@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Numel](pokemobs/Numel)<- | ->[Torkoal](pokemobs/Torkoal) |
+| [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md)<- | ->[Torkoal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Torkoal.md) |
 #Camerupt
  | 
 --- | ---
 | Type: Fire/Ground
 Number: 323| 
 
-[[pokemobs/img/Camerupt.png]][[pokemobs/img/CameruptS.png]]##Description
-Camerupt is a Fire/Ground pokemob. Camerupt Evolves from [Numel](pokemobs/Numel).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Camerupt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CameruptS.png]]
+##Description
+Camerupt is a Fire/Ground pokemob. Camerupt Evolves from [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,10 +48,10 @@ Camerupt is a Fire/Ground pokemob. Camerupt Evolves from [Numel](pokemobs/Numel)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](pokemobs/Slowpoke)| [Slowbro](pokemobs/Slowbro)| [Mareep](pokemobs/Mareep)| [Flaaffy](pokemobs/Flaaffy)| 
-| [Ampharos](pokemobs/Ampharos)| [Girafarig](pokemobs/Girafarig)| [Stantler](pokemobs/Stantler)| [Numel](pokemobs/Numel)| 
-| [Camerupt](pokemobs/Camerupt)| [Hippopotas](pokemobs/Hippopotas)| [Hippowdon](pokemobs/Hippowdon)| [Deerling](pokemobs/Deerling)| 
-| [Sawsbuck](pokemobs/Sawsbuck)| 
+| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Mareep](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mareep.md)| [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md)| 
+| [Ampharos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ampharos.md)| [Girafarig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Girafarig.md)| [Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md)| [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md)| 
+| [Camerupt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Camerupt.md)| [Hippopotas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippopotas.md)| [Hippowdon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippowdon.md)| [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md)| 
+| [Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,5 +62,6 @@ Camerupt is a Fire/Ground pokemob. Camerupt Evolves from [Numel](pokemobs/Numel)
 | |
 | --- |
 | Type: Fire/Ground |
-[[pokemobs/img/Camerupt Mega.png]][[pokemobs/img/Camerupt MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Camerupt Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Camerupt MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

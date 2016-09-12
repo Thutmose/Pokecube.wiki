@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Hippowdon](pokemobs/Hippowdon)<- | ->[Drapion](pokemobs/Drapion) |
+| [Hippowdon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippowdon.md)<- | ->[Drapion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drapion.md) |
 #Skorupi
  | 
 --- | ---
 | Type: Poison/Bug
 Number: 451| 
 
-[[pokemobs/img/Skorupi.png]][[pokemobs/img/SkorupiS.png]]##Description
-Skorupi is a Poison/Bug pokemob. Skorupi Evolves into [Drapion](pokemobs/Drapion) at Level 40.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skorupi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkorupiS.png]]
+##Description
+Skorupi is a Poison/Bug pokemob. Skorupi Evolves into [Drapion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drapion.md) at Level 40.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,9 +47,9 @@ Skorupi is a Poison/Bug pokemob. Skorupi Evolves into [Drapion](pokemobs/Drapion
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](pokemobs/Paras)| [Parasect](pokemobs/Parasect)| [Venonat](pokemobs/Venonat)| [Spinarak](pokemobs/Spinarak)| 
-| [Ariados](pokemobs/Ariados)| [Gligar](pokemobs/Gligar)| [Skorupi](pokemobs/Skorupi)| [Drapion](pokemobs/Drapion)| 
-| [Gliscor](pokemobs/Gliscor)| [Joltik](pokemobs/Joltik)| [Galvantula](pokemobs/Galvantula)| 
+| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Venonat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venonat.md)| [Spinarak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spinarak.md)| 
+| [Ariados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ariados.md)| [Gligar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gligar.md)| [Skorupi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skorupi.md)| [Drapion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Drapion.md)| 
+| [Gliscor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gliscor.md)| [Joltik](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Joltik.md)| [Galvantula](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Galvantula.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Inkay](pokemobs/Inkay)<- | ->[Tyrunt](pokemobs/Tyrunt) |
+| [Inkay](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Inkay.md)<- | ->[Tyrunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrunt.md) |
 #Malamar
  | 
 --- | ---
 | Type: Dark/Psychic
 Number: 687| 
 
-[[pokemobs/img/Malamar.png]][[pokemobs/img/MalamarS.png]]##Description
-Malamar is a Dark/Psychic pokemob. Malamar Evolves from [Inkay](pokemobs/Inkay).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Malamar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MalamarS.png]]
+##Description
+Malamar is a Dark/Psychic pokemob. Malamar Evolves from [Inkay](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Inkay.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,7 +41,7 @@ Malamar is a Dark/Psychic pokemob. Malamar Evolves from [Inkay](pokemobs/Inkay).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Octillery](pokemobs/Octillery)| [Inkay](pokemobs/Inkay)| [Malamar](pokemobs/Malamar)| 
+| [Octillery](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Octillery.md)| [Inkay](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Inkay.md)| [Malamar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Malamar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

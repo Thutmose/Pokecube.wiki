@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Chimecho](pokemobs/Chimecho)<- | ->[Wynaut](pokemobs/Wynaut) |
+| [Chimecho](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chimecho.md)<- | ->[Wynaut](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Wynaut.md) |
 #Absol
  | 
 --- | ---
 | Type: Dark
 Number: 359| 
 
-[[pokemobs/img/Absol.png]][[pokemobs/img/AbsolS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbsolS.png]]
+##Description
 Absol is a Dark pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -51,8 +52,8 @@ Absol is a Dark pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](pokemobs/Meowth)| [Persian](pokemobs/Persian)| [Abra](pokemobs/Abra)| [Mew](pokemobs/Mew)| 
-| [Skitty](pokemobs/Skitty)| [Delcatty](pokemobs/Delcatty)| [Absol](pokemobs/Absol)| 
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
+| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -65,5 +66,6 @@ Absol is a Dark pokemob.
 | |
 | --- |
 | Type: Dark |
-[[pokemobs/img/Absol Mega.png]][[pokemobs/img/Absol MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

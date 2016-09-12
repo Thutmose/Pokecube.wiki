@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Malamar](pokemobs/Malamar)<- | ->[Tyrantrum](pokemobs/Tyrantrum) |
+| [Malamar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Malamar.md)<- | ->[Tyrantrum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrantrum.md) |
 #Tyrunt
  | 
 --- | ---
 | Type: Rock/Dragon
 Number: 696| 
 
-[[pokemobs/img/Tyrunt.png]][[pokemobs/img/TyruntS.png]]##Description
-Tyrunt is a Rock/Dragon pokemob. Tyrunt Evolves into [Tyrantrum](pokemobs/Tyrantrum) at Level 39.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyruntS.png]]
+##Description
+Tyrunt is a Rock/Dragon pokemob. Tyrunt Evolves into [Tyrantrum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrantrum.md) at Level 39.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Tyrunt is a Rock/Dragon pokemob. Tyrunt Evolves into [Tyrantrum](pokemobs/Tyrant
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius](pokemobs/Tropius)| [Cranidos](pokemobs/Cranidos)| [Rampardos](pokemobs/Rampardos)| [Shieldon](pokemobs/Shieldon)| 
-| [Bastiodon](pokemobs/Bastiodon)| [Tyrunt](pokemobs/Tyrunt)| [Tyrantrum](pokemobs/Tyrantrum)| [Amaura](pokemobs/Amaura)| 
-| [Aurorus](pokemobs/Aurorus)| 
+| [Tropius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tropius.md)| [Cranidos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cranidos.md)| [Rampardos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rampardos.md)| [Shieldon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shieldon.md)| 
+| [Bastiodon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bastiodon.md)| [Tyrunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrunt.md)| [Tyrantrum](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrantrum.md)| [Amaura](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amaura.md)| 
+| [Aurorus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aurorus.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

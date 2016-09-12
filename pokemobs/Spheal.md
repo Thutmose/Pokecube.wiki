@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Glalie](pokemobs/Glalie)<- | ->[Sealeo](pokemobs/Sealeo) |
+| [Glalie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Glalie.md)<- | ->[Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md) |
 #Spheal
  | 
 --- | ---
 | Type: Ice/Water
 Number: 363| 
 
-[[pokemobs/img/Spheal.png]][[pokemobs/img/SphealS.png]]##Description
-Spheal is a Ice/Water pokemob. Spheal Evolves into [Sealeo](pokemobs/Sealeo) at Level 32.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spheal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SphealS.png]]
+##Description
+Spheal is a Ice/Water pokemob. Spheal Evolves into [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md) at Level 32.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +40,8 @@ Spheal is a Ice/Water pokemob. Spheal Evolves into [Sealeo](pokemobs/Sealeo) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](pokemobs/Seel)| [Dewgong](pokemobs/Dewgong)| [Spheal](pokemobs/Spheal)| [Sealeo](pokemobs/Sealeo)| 
-| [Walrein](pokemobs/Walrein)| 
+| [Seel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seel.md)| [Dewgong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewgong.md)| [Spheal](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spheal.md)| [Sealeo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sealeo.md)| 
+| [Walrein](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Walrein.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ivysaur](pokemobs/Ivysaur) |
+| <- | ->[Ivysaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ivysaur.md) |
 #Bulbasaur
  | 
 --- | ---
 | Type: Grass/Poison
 Number: 001| 
 
-[[pokemobs/img/Bulbasaur.png]][[pokemobs/img/BulbasaurS.png]]##Description
-Bulbasaur is a Grass/Poison pokemob. Bulbasaur Evolves into [Ivysaur](pokemobs/Ivysaur) at Level 16.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bulbasaur.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BulbasaurS.png]]
+##Description
+Bulbasaur is a Grass/Poison pokemob. Bulbasaur Evolves into [Ivysaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ivysaur.md) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,18 +40,18 @@ Bulbasaur is a Grass/Poison pokemob. Bulbasaur Evolves into [Ivysaur](pokemobs/I
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](pokemobs/Bulbasaur)| [Ivysaur](pokemobs/Ivysaur)| [Venusaur](pokemobs/Venusaur)| [Vileplume](pokemobs/Vileplume)| 
-| [Bellsprout](pokemobs/Bellsprout)| [Weepinbell](pokemobs/Weepinbell)| [Victreebel](pokemobs/Victreebel)| [Exeggcute](pokemobs/Exeggcute)| 
-| [Exeggutor](pokemobs/Exeggutor)| [Tangela](pokemobs/Tangela)| [Bellossom](pokemobs/Bellossom)| [Politoed](pokemobs/Politoed)| 
-| [Sunkern](pokemobs/Sunkern)| [Sunflora](pokemobs/Sunflora)| [Pineco](pokemobs/Pineco)| [Forretress](pokemobs/Forretress)| 
-| [Treecko](pokemobs/Treecko)| [Grovyle](pokemobs/Grovyle)| [Sceptile](pokemobs/Sceptile)| [Lotad](pokemobs/Lotad)| 
-| [Lombre](pokemobs/Lombre)| [Ludicolo](pokemobs/Ludicolo)| [Seedot](pokemobs/Seedot)| [Nuzleaf](pokemobs/Nuzleaf)| 
-| [Shiftry](pokemobs/Shiftry)| [Roselia](pokemobs/Roselia)| [Tropius](pokemobs/Tropius)| [Budew](pokemobs/Budew)| 
-| [Roserade](pokemobs/Roserade)| [Cherubi](pokemobs/Cherubi)| [Cherrim](pokemobs/Cherrim)| [Croagunk](pokemobs/Croagunk)| 
-| [Toxicroak](pokemobs/Toxicroak)| [Snover](pokemobs/Snover)| [Abomasnow](pokemobs/Abomasnow)| [Petilil](pokemobs/Petilil)| 
-| [Lilligant](pokemobs/Lilligant)| [Ferroseed](pokemobs/Ferroseed)| [Ferrothorn](pokemobs/Ferrothorn)| [Chespin](pokemobs/Chespin)| 
-| [Quilladin](pokemobs/Quilladin)| [Chesnaught](pokemobs/Chesnaught)| [Froakie](pokemobs/Froakie)| [Frogadier](pokemobs/Frogadier)| 
-| [Greninja](pokemobs/Greninja)| [Phantump](pokemobs/Phantump)| [Trevenant](pokemobs/Trevenant)| 
+| [Bulbasaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bulbasaur.md)| [Ivysaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ivysaur.md)| [Venusaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venusaur.md)| [Vileplume](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vileplume.md)| 
+| [Bellsprout](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bellsprout.md)| [Weepinbell](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weepinbell.md)| [Victreebel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Victreebel.md)| [Exeggcute](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Exeggcute.md)| 
+| [Exeggutor](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Exeggutor.md)| [Tangela](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tangela.md)| [Bellossom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bellossom.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
+| [Sunkern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sunkern.md)| [Sunflora](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sunflora.md)| [Pineco](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pineco.md)| [Forretress](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Forretress.md)| 
+| [Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md)| [Grovyle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grovyle.md)| [Sceptile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sceptile.md)| [Lotad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lotad.md)| 
+| [Lombre](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lombre.md)| [Ludicolo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ludicolo.md)| [Seedot](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seedot.md)| [Nuzleaf](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nuzleaf.md)| 
+| [Shiftry](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shiftry.md)| [Roselia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Roselia.md)| [Tropius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tropius.md)| [Budew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Budew.md)| 
+| [Roserade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Roserade.md)| [Cherubi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cherubi.md)| [Cherrim](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cherrim.md)| [Croagunk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croagunk.md)| 
+| [Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md)| [Snover](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snover.md)| [Abomasnow](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abomasnow.md)| [Petilil](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Petilil.md)| 
+| [Lilligant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lilligant.md)| [Ferroseed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ferroseed.md)| [Ferrothorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ferrothorn.md)| [Chespin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chespin.md)| 
+| [Quilladin](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilladin.md)| [Chesnaught](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chesnaught.md)| [Froakie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froakie.md)| [Frogadier](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Frogadier.md)| 
+| [Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md)| [Phantump](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phantump.md)| [Trevenant](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Trevenant.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

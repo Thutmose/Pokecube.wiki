@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Blissey](pokemobs/Blissey)<- | ->[Entei](pokemobs/Entei) |
+| [Blissey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blissey.md)<- | ->[Entei](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Entei.md) |
 #Raikou
  | 
 --- | ---
 | Type: Electric
 Number: 243| 
 
-[[pokemobs/img/Raikou.png]][[pokemobs/img/RaikouS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Raikou.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaikouS.png]]
+##Description
 Raikou is a Electric pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -40,7 +41,7 @@ Raikou is a Electric pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Raikou](pokemobs/Raikou)| 
+| [Raikou](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raikou.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Cresselia](pokemobs/Cresselia)<- | ->[Manaphy](pokemobs/Manaphy) |
+| [Cresselia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cresselia.md)<- | ->[Manaphy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manaphy.md) |
 #Phione
  | 
 --- | ---
 | Type: Water
 Number: 489| 
 
-[[pokemobs/img/Phione.png]][[pokemobs/img/PhioneS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phione.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhioneS.png]]
+##Description
 Phione is a Water pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -33,6 +34,6 @@ Phione is a Water pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Phione](pokemobs/Phione)| 
+| [Phione](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phione.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

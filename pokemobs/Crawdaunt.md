@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Corphish](pokemobs/Corphish)<- | ->[Baltoy](pokemobs/Baltoy) |
+| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)<- | ->[Baltoy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Baltoy.md) |
 #Crawdaunt
  | 
 --- | ---
 | Type: Water/Dark
 Number: 342| 
 
-[[pokemobs/img/Crawdaunt.png]][[pokemobs/img/CrawdauntS.png]]##Description
-Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [Corphish](pokemobs/Corphish).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png]]
+##Description
+Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,8 +48,8 @@ Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [Corphish](pokemobs/Co
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](pokemobs/Slowbro)| [Krabby](pokemobs/Krabby)| [Kingler](pokemobs/Kingler)| [Corphish](pokemobs/Corphish)| 
-| [Crawdaunt](pokemobs/Crawdaunt)| [Dwebble](pokemobs/Dwebble)| [Crustle](pokemobs/Crustle)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| 
+| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

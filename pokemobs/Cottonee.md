@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Scolipede](pokemobs/Scolipede)<- | ->[Whimsicott](pokemobs/Whimsicott) |
+| [Scolipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scolipede.md)<- | ->[Whimsicott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whimsicott.md) |
 #Cottonee
  | 
 --- | ---
 | Type: Grass/Fairy
 Number: 546| 
 
-[[pokemobs/img/Cottonee.png]][[pokemobs/img/CottoneeS.png]]##Description
-Cottonee is a Grass/Fairy pokemob. Cottonee Evolves into [Whimsicott](pokemobs/Whimsicott) when given Sun Stone.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cottonee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CottoneeS.png]]
+##Description
+Cottonee is a Grass/Fairy pokemob. Cottonee Evolves into [Whimsicott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whimsicott.md) when given Sun Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,8 +39,8 @@ Cottonee is a Grass/Fairy pokemob. Cottonee Evolves into [Whimsicott](pokemobs/W
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip](pokemobs/Hoppip)| [Skiploom](pokemobs/Skiploom)| [Jumpluff](pokemobs/Jumpluff)| [Cottonee](pokemobs/Cottonee)| 
-| [Whimsicott](pokemobs/Whimsicott)| 
+| [Hoppip](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hoppip.md)| [Skiploom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skiploom.md)| [Jumpluff](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jumpluff.md)| [Cottonee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cottonee.md)| 
+| [Whimsicott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whimsicott.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

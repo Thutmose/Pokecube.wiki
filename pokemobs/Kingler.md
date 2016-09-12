@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Krabby](pokemobs/Krabby)<- | ->[Voltorb](pokemobs/Voltorb) |
+| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)<- | ->[Voltorb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Voltorb.md) |
 #Kingler
  | 
 --- | ---
 | Type: Water
 Number: 099| 
 
-[[pokemobs/img/Kingler.png]][[pokemobs/img/KinglerS.png]]##Description
-Kingler is a Water pokemob. Kingler Evolves from [Krabby](pokemobs/Krabby).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kingler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KinglerS.png]]
+##Description
+Kingler is a Water pokemob. Kingler Evolves from [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +44,8 @@ Kingler is a Water pokemob. Kingler Evolves from [Krabby](pokemobs/Krabby).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](pokemobs/Slowbro)| [Krabby](pokemobs/Krabby)| [Kingler](pokemobs/Kingler)| [Corphish](pokemobs/Corphish)| 
-| [Crawdaunt](pokemobs/Crawdaunt)| [Dwebble](pokemobs/Dwebble)| [Crustle](pokemobs/Crustle)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| 
+| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

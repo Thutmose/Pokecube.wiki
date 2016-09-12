@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Azurill](pokemobs/Azurill)<- | ->[Delcatty](pokemobs/Delcatty) |
+| [Azurill](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Azurill.md)<- | ->[Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md) |
 #Skitty
  | 
 --- | ---
 | Type: Normal
 Number: 300| 
 
-[[pokemobs/img/Skitty.png]][[pokemobs/img/SkittyS.png]]##Description
-Skitty is a Normal pokemob. Skitty Evolves into [Delcatty](pokemobs/Delcatty) when given Moon Stone.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skitty.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkittyS.png]]
+##Description
+Skitty is a Normal pokemob. Skitty Evolves into [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md) when given Moon Stone.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +44,8 @@ Skitty is a Normal pokemob. Skitty Evolves into [Delcatty](pokemobs/Delcatty) wh
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](pokemobs/Meowth)| [Persian](pokemobs/Persian)| [Abra](pokemobs/Abra)| [Mew](pokemobs/Mew)| 
-| [Skitty](pokemobs/Skitty)| [Delcatty](pokemobs/Delcatty)| [Absol](pokemobs/Absol)| 
+| [Meowth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Meowth.md)| [Persian](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Persian.md)| [Abra](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Abra.md)| [Mew](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mew.md)| 
+| [Skitty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Skitty.md)| [Delcatty](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Delcatty.md)| [Absol](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Absol.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

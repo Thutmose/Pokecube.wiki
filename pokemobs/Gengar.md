@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Haunter](pokemobs/Haunter)<- | ->[Onix](pokemobs/Onix) |
+| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)<- | ->[Onix](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Onix.md) |
 #Gengar
  | 
 --- | ---
 | Type: Ghost/Poison
 Number: 094| 
 
-[[pokemobs/img/Gengar.png]][[pokemobs/img/GengarS.png]]##Description
-Gengar is a Ghost/Poison pokemob. Gengar Evolves from [Haunter](pokemobs/Haunter).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GengarS.png]]
+##Description
+Gengar is a Ghost/Poison pokemob. Gengar Evolves from [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Gengar is a Ghost/Poison pokemob. Gengar Evolves from [Haunter](pokemobs/Haunter
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](pokemobs/Gastly)| [Haunter](pokemobs/Haunter)| [Gengar](pokemobs/Gengar)| [Duskull](pokemobs/Duskull)| 
-| [Dusclops](pokemobs/Dusclops)| [Mismagius](pokemobs/Mismagius)| [Spiritomb](pokemobs/Spiritomb)| [Dusknoir](pokemobs/Dusknoir)| 
+| [Gastly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gastly.md)| [Haunter](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Haunter.md)| [Gengar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gengar.md)| [Duskull](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Duskull.md)| 
+| [Dusclops](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusclops.md)| [Mismagius](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mismagius.md)| [Spiritomb](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spiritomb.md)| [Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -52,5 +53,6 @@ Gengar is a Ghost/Poison pokemob. Gengar Evolves from [Haunter](pokemobs/Haunter
 | |
 | --- |
 | Type: Ghost/Poison |
-[[pokemobs/img/Gengar Mega.png]][[pokemobs/img/Gengar MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

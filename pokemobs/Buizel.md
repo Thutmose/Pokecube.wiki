@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Pachirisu](pokemobs/Pachirisu)<- | ->[Floatzel](pokemobs/Floatzel) |
+| [Pachirisu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pachirisu.md)<- | ->[Floatzel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Floatzel.md) |
 #Buizel
  | 
 --- | ---
 | Type: Water
 Number: 418| 
 
-[[pokemobs/img/Buizel.png]][[pokemobs/img/BuizelS.png]]##Description
-Buizel is a Water pokemob. Buizel Evolves into [Floatzel](pokemobs/Floatzel) at Level 26.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Buizel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BuizelS.png]]
+##Description
+Buizel is a Water pokemob. Buizel Evolves into [Floatzel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Floatzel.md) at Level 26.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,10 +42,10 @@ Buizel is a Water pokemob. Buizel Evolves into [Floatzel](pokemobs/Floatzel) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava](pokemobs/Quilava)| [Typhlosion](pokemobs/Typhlosion)| [Furret](pokemobs/Furret)| [Sneasel](pokemobs/Sneasel)| 
-| [Zigzagoon](pokemobs/Zigzagoon)| [Linoone](pokemobs/Linoone)| [Buizel](pokemobs/Buizel)| [Floatzel](pokemobs/Floatzel)| 
-| [Weavile](pokemobs/Weavile)| [Oshawott](pokemobs/Oshawott)| [Dewott](pokemobs/Dewott)| [Samurott](pokemobs/Samurott)| 
-| [Patrat](pokemobs/Patrat)| [Watchog](pokemobs/Watchog)| 
+| [Quilava](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Quilava.md)| [Typhlosion](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Typhlosion.md)| [Furret](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Furret.md)| [Sneasel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sneasel.md)| 
+| [Zigzagoon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zigzagoon.md)| [Linoone](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Linoone.md)| [Buizel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Buizel.md)| [Floatzel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Floatzel.md)| 
+| [Weavile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Weavile.md)| [Oshawott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oshawott.md)| [Dewott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dewott.md)| [Samurott](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Samurott.md)| 
+| [Patrat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Patrat.md)| [Watchog](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Watchog.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

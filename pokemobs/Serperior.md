@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Servine](pokemobs/Servine)<- | ->[Tepig](pokemobs/Tepig) |
+| [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md)<- | ->[Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md) |
 #Serperior
  | 
 --- | ---
 | Type: Grass
 Number: 497| 
 
-[[pokemobs/img/Serperior.png]][[pokemobs/img/SerperiorS.png]]##Description
-Serperior is a Grass pokemob. Serperior Evolves from [Servine](pokemobs/Servine).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Serperior.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SerperiorS.png]]
+##Description
+Serperior is a Grass pokemob. Serperior Evolves from [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +44,8 @@ Serperior is a Grass pokemob. Serperior Evolves from [Servine](pokemobs/Servine)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](pokemobs/Ekans)| [Arbok](pokemobs/Arbok)| [Dunsparce](pokemobs/Dunsparce)| [Snivy](pokemobs/Snivy)| 
-| [Servine](pokemobs/Servine)| [Serperior](pokemobs/Serperior)| 
+| [Ekans](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ekans.md)| [Arbok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arbok.md)| [Dunsparce](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dunsparce.md)| [Snivy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Snivy.md)| 
+| [Servine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Servine.md)| [Serperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Serperior.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

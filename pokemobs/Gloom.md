@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Oddish](pokemobs/Oddish)<- | ->[Vileplume](pokemobs/Vileplume) |
+| [Oddish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oddish.md)<- | ->[Vileplume](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vileplume.md) |
 #Gloom
  | 
 --- | ---
 | Type: Grass/Poison
 Number: 044| 
 
-[[pokemobs/img/Gloom.png]][[pokemobs/img/GloomS.png]]##Description
-Gloom is a Grass/Poison pokemob. Gloom Evolves into [Vileplume](pokemobs/Vileplume) when given Leaf Stone. Gloom Evolves into [Bellossom](pokemobs/Bellossom) when given Sun Stone. Gloom Evolves from [Oddish](pokemobs/Oddish).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GloomS.png]]
+##Description
+Gloom is a Grass/Poison pokemob. Gloom Evolves into [Vileplume](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vileplume.md) when given Leaf Stone. Gloom Evolves into [Bellossom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bellossom.md) when given Sun Stone. Gloom Evolves from [Oddish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oddish.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +39,7 @@ Gloom is a Grass/Poison pokemob. Gloom Evolves into [Vileplume](pokemobs/Vileplu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Oddish](pokemobs/Oddish)| [Gloom](pokemobs/Gloom)| [Vileplume](pokemobs/Vileplume)| [Bellossom](pokemobs/Bellossom)| 
+| [Oddish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Oddish.md)| [Gloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gloom.md)| [Vileplume](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vileplume.md)| [Bellossom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bellossom.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

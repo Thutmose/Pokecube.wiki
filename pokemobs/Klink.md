@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Ferrothorn](pokemobs/Ferrothorn)<- | ->[Klang](pokemobs/Klang) |
+| [Ferrothorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ferrothorn.md)<- | ->[Klang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klang.md) |
 #Klink
  | 
 --- | ---
 | Type: Steel
 Number: 599| 
 
-[[pokemobs/img/Klink.png]][[pokemobs/img/KlinkS.png]]##Description
-Klink is a Steel pokemob. Klink Evolves into [Klang](pokemobs/Klang) at Level 38.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klink.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlinkS.png]]
+##Description
+Klink is a Steel pokemob. Klink Evolves into [Klang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klang.md) at Level 38.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,7 +38,7 @@ Klink is a Steel pokemob. Klink Evolves into [Klang](pokemobs/Klang) at Level 38
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klink](pokemobs/Klink)| [Klang](pokemobs/Klang)| [Klinklang](pokemobs/Klinklang)| 
+| [Klink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klink.md)| [Klang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klang.md)| [Klinklang](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Klinklang.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

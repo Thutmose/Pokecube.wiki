@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Venusaur](pokemobs/Venusaur)<- | ->[Charmeleon](pokemobs/Charmeleon) |
+| [Venusaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venusaur.md)<- | ->[Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md) |
 #Charmander
  | 
 --- | ---
 | Type: Fire
 Number: 004| 
 
-[[pokemobs/img/Charmander.png]][[pokemobs/img/CharmanderS.png]]##Description
-Charmander is a Fire pokemob. Charmander Evolves into [Charmeleon](pokemobs/Charmeleon) at Level 16.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmander.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmanderS.png]]
+##Description
+Charmander is a Fire pokemob. Charmander Evolves into [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md) at Level 16.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Charmander is a Fire pokemob. Charmander Evolves into [Charmeleon](pokemobs/Char
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](pokemobs/Charmander)| [Charmeleon](pokemobs/Charmeleon)| [Charizard](pokemobs/Charizard)| [Slowpoke](pokemobs/Slowpoke)| 
-| [Slowbro](pokemobs/Slowbro)| [Treecko](pokemobs/Treecko)| [Grovyle](pokemobs/Grovyle)| [Sceptile](pokemobs/Sceptile)| 
+| [Charmander](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmander.md)| [Charmeleon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charmeleon.md)| [Charizard](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Charizard.md)| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md)| [Grovyle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grovyle.md)| [Sceptile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sceptile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

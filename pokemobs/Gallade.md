@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Porygon-Z](pokemobs/Porygon-Z)<- | ->[Dusknoir](pokemobs/Dusknoir) |
+| [Porygon-Z](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Porygon-Z.md)<- | ->[Dusknoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dusknoir.md) |
 #Gallade
  | 
 --- | ---
 | Type: Psychic/Fighting
 Number: 475| 
 
-[[pokemobs/img/Gallade.png]][[pokemobs/img/GalladeS.png]]##Description
-Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](pokemobs/Kirlia).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png]]
+##Description
+Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,7 +52,7 @@ Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](pokemobs/Ki
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ralts](pokemobs/Ralts)| [Kirlia](pokemobs/Kirlia)| [Gardevoir](pokemobs/Gardevoir)| [Gallade](pokemobs/Gallade)| 
+| [Ralts](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ralts.md)| [Kirlia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kirlia.md)| [Gardevoir](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gardevoir.md)| [Gallade](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gallade.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,5 +62,6 @@ Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](pokemobs/Ki
 | |
 | --- |
 | Type: Psychic/Fighting |
-[[pokemobs/img/Gallade Mega.png]][[pokemobs/img/Gallade MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

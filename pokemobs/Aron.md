@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Mawile](pokemobs/Mawile)<- | ->[Lairon](pokemobs/Lairon) |
+| [Mawile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mawile.md)<- | ->[Lairon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lairon.md) |
 #Aron
  | 
 --- | ---
 | Type: Steel/Rock
 Number: 304| 
 
-[[pokemobs/img/Aron.png]][[pokemobs/img/AronS.png]]##Description
-Aron is a Steel/Rock pokemob. Aron Evolves into [Lairon](pokemobs/Lairon) at Level 32.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AronS.png]]
+##Description
+Aron is a Steel/Rock pokemob. Aron Evolves into [Lairon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lairon.md) at Level 32.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +43,7 @@ Aron is a Steel/Rock pokemob. Aron Evolves into [Lairon](pokemobs/Lairon) at Lev
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Aron](pokemobs/Aron)| [Lairon](pokemobs/Lairon)| [Aggron](pokemobs/Aggron)| 
+| [Aron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aron.md)| [Lairon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lairon.md)| [Aggron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aggron.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

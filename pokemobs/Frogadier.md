@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Froakie](pokemobs/Froakie)<- | ->[Greninja](pokemobs/Greninja) |
+| [Froakie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froakie.md)<- | ->[Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md) |
 #Frogadier
  | 
 --- | ---
 | Type: Water
 Number: 657| 
 
-[[pokemobs/img/Frogadier.png]][[pokemobs/img/FrogadierS.png]]##Description
-Frogadier is a Water pokemob. Frogadier Evolves into [Greninja](pokemobs/Greninja) at Level 36. Frogadier Evolves from [Froakie](pokemobs/Froakie).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Frogadier.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FrogadierS.png]]
+##Description
+Frogadier is a Water pokemob. Frogadier Evolves into [Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md) at Level 36. Frogadier Evolves from [Froakie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froakie.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,9 +40,9 @@ Frogadier is a Water pokemob. Frogadier Evolves into [Greninja](pokemobs/Greninj
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](pokemobs/Bulbasaur)| [Ivysaur](pokemobs/Ivysaur)| [Venusaur](pokemobs/Venusaur)| [Politoed](pokemobs/Politoed)| 
-| [Croagunk](pokemobs/Croagunk)| [Toxicroak](pokemobs/Toxicroak)| [Froakie](pokemobs/Froakie)| [Frogadier](pokemobs/Frogadier)| 
-| [Greninja](pokemobs/Greninja)| 
+| [Bulbasaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bulbasaur.md)| [Ivysaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ivysaur.md)| [Venusaur](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venusaur.md)| [Politoed](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Politoed.md)| 
+| [Croagunk](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croagunk.md)| [Toxicroak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Toxicroak.md)| [Froakie](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Froakie.md)| [Frogadier](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Frogadier.md)| 
+| [Greninja](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Greninja.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

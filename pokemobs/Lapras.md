@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Gyarados](pokemobs/Gyarados)<- | ->[Ditto](pokemobs/Ditto) |
+| [Gyarados](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Gyarados.md)<- | ->[Ditto](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ditto.md) |
 #Lapras
  | 
 --- | ---
 | Type: Water/Ice
 Number: 131| 
 
-[[pokemobs/img/Lapras.png]][[pokemobs/img/LaprasS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lapras.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaprasS.png]]
+##Description
 Lapras is a Water/Ice pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -40,7 +41,7 @@ Lapras is a Water/Ice pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lapras](pokemobs/Lapras)| 
+| [Lapras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lapras.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

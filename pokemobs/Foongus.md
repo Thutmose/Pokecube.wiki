@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Emolga](pokemobs/Emolga)<- | ->[Amoonguss](pokemobs/Amoonguss) |
+| [Emolga](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emolga.md)<- | ->[Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md) |
 #Foongus
  | 
 --- | ---
 | Type: Grass/Poison
 Number: 590| 
 
-[[pokemobs/img/Foongus.png]][[pokemobs/img/FoongusS.png]]##Description
-Foongus is a Grass/Poison pokemob. Foongus Evolves into [Amoonguss](pokemobs/Amoonguss) at Level 39.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Foongus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FoongusS.png]]
+##Description
+Foongus is a Grass/Poison pokemob. Foongus Evolves into [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md) at Level 39.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,8 +37,8 @@ Foongus is a Grass/Poison pokemob. Foongus Evolves into [Amoonguss](pokemobs/Amo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](pokemobs/Paras)| [Parasect](pokemobs/Parasect)| [Shroomish](pokemobs/Shroomish)| [Breloom](pokemobs/Breloom)| 
-| [Foongus](pokemobs/Foongus)| [Amoonguss](pokemobs/Amoonguss)| 
+| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| 
+| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

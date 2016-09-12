@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Masquerain](pokemobs/Masquerain)<- | ->[Breloom](pokemobs/Breloom) |
+| [Masquerain](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Masquerain.md)<- | ->[Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md) |
 #Shroomish
  | 
 --- | ---
 | Type: Grass
 Number: 285| 
 
-[[pokemobs/img/Shroomish.png]][[pokemobs/img/ShroomishS.png]]##Description
-Shroomish is a Grass pokemob. Shroomish Evolves into [Breloom](pokemobs/Breloom) at Level 23.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shroomish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShroomishS.png]]
+##Description
+Shroomish is a Grass pokemob. Shroomish Evolves into [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md) at Level 23.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,8 +38,8 @@ Shroomish is a Grass pokemob. Shroomish Evolves into [Breloom](pokemobs/Breloom)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](pokemobs/Paras)| [Parasect](pokemobs/Parasect)| [Tyrogue](pokemobs/Tyrogue)| [Shroomish](pokemobs/Shroomish)| 
-| [Breloom](pokemobs/Breloom)| [Foongus](pokemobs/Foongus)| [Amoonguss](pokemobs/Amoonguss)| 
+| [Paras](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Paras.md)| [Parasect](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Parasect.md)| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)| [Shroomish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Shroomish.md)| 
+| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| [Foongus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Foongus.md)| [Amoonguss](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Amoonguss.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

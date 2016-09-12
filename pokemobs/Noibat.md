@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Avalugg](pokemobs/Avalugg)<- | ->[Noivern](pokemobs/Noivern) |
+| [Avalugg](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Avalugg.md)<- | ->[Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md) |
 #Noibat
  | 
 --- | ---
 | Type: Flying/Dragon
 Number: 714| 
 
-[[pokemobs/img/Noibat.png]][[pokemobs/img/NoibatS.png]]##Description
-Noibat is a Flying/Dragon pokemob. Noibat Evolves into [Noivern](pokemobs/Noivern) at Level 48.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noibat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoibatS.png]]
+##Description
+Noibat is a Flying/Dragon pokemob. Noibat Evolves into [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md) at Level 48.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Noibat is a Flying/Dragon pokemob. Noibat Evolves into [Noivern](pokemobs/Noiver
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](pokemobs/Zubat)| [Golbat](pokemobs/Golbat)| [Crobat](pokemobs/Crobat)| [Woobat](pokemobs/Woobat)| 
-| [Swoobat](pokemobs/Swoobat)| [Noibat](pokemobs/Noibat)| [Noivern](pokemobs/Noivern)| 
+| [Zubat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Zubat.md)| [Golbat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Golbat.md)| [Crobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crobat.md)| [Woobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Woobat.md)| 
+| [Swoobat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swoobat.md)| [Noibat](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noibat.md)| [Noivern](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Noivern.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

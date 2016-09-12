@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Bunnelby](pokemobs/Bunnelby)<- | ->[Fletchling](pokemobs/Fletchling) |
+| [Bunnelby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bunnelby.md)<- | ->[Fletchling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Fletchling.md) |
 #Diggersby
  | 
 --- | ---
 | Type: Normal/Ground
 Number: 660| 
 
-[[pokemobs/img/Diggersby.png]][[pokemobs/img/DiggersbyS.png]]##Description
-Diggersby is a Normal/Ground pokemob. Diggersby Evolves from [Bunnelby](pokemobs/Bunnelby).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diggersby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiggersbyS.png]]
+##Description
+Diggersby is a Normal/Ground pokemob. Diggersby Evolves from [Bunnelby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bunnelby.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +45,8 @@ Diggersby is a Normal/Ground pokemob. Diggersby Evolves from [Bunnelby](pokemobs
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pikachu](pokemobs/Pikachu)| [Raichu](pokemobs/Raichu)| [Pichu](pokemobs/Pichu)| [Bunnelby](pokemobs/Bunnelby)| 
-| [Diggersby](pokemobs/Diggersby)| 
+| [Pikachu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pikachu.md)| [Raichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Raichu.md)| [Pichu](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pichu.md)| [Bunnelby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bunnelby.md)| 
+| [Diggersby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diggersby.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

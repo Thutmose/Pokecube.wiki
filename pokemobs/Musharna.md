@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Munna](pokemobs/Munna)<- | ->[Pidove](pokemobs/Pidove) |
+| [Munna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Munna.md)<- | ->[Pidove](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pidove.md) |
 #Musharna
  | 
 --- | ---
 | Type: Psychic
 Number: 518| 
 
-[[pokemobs/img/Musharna.png]][[pokemobs/img/MusharnaS.png]]##Description
-Musharna is a Psychic pokemob. Musharna Evolves from [Munna](pokemobs/Munna).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Musharna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MusharnaS.png]]
+##Description
+Musharna is a Psychic pokemob. Musharna Evolves from [Munna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Munna.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -29,7 +30,7 @@ Musharna is a Psychic pokemob. Musharna Evolves from [Munna](pokemobs/Munna).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Munna](pokemobs/Munna)| [Musharna](pokemobs/Musharna)| 
+| [Munna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Munna.md)| [Musharna](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Musharna.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

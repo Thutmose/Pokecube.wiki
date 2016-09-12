@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Kyogre](pokemobs/Kyogre)<- | ->[Rayquaza](pokemobs/Rayquaza) |
+| [Kyogre](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kyogre.md)<- | ->[Rayquaza](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rayquaza.md) |
 #Groudon
  | 
 --- | ---
 | Type: Ground
 Number: 383| 
 
-[[pokemobs/img/Groudon.png]][[pokemobs/img/GroudonS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GroudonS.png]]
+##Description
 Groudon is a Ground pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Groudon is a Ground pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Groudon](pokemobs/Groudon)| 
+| [Groudon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Groudon.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -51,5 +52,6 @@ Groudon is a Ground pokemob.
 | |
 | --- |
 | Type: Ground |
-[[pokemobs/img/Groudon Primal.png]][[pokemobs/img/Groudon PrimalS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon Primal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon PrimalS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

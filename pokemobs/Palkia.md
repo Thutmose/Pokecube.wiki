@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Dialga](pokemobs/Dialga)<- | ->[Regigigas](pokemobs/Regigigas) |
+| [Dialga](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dialga.md)<- | ->[Regigigas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regigigas.md) |
 #Palkia
  | 
 --- | ---
 | Type: Water/Dragon
 Number: 484| 
 
-[[pokemobs/img/Palkia.png]][[pokemobs/img/PalkiaS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palkia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalkiaS.png]]
+##Description
 Palkia is a Water/Dragon pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -42,6 +43,6 @@ Palkia is a Water/Dragon pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Palkia](pokemobs/Palkia)| 
+| [Palkia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Palkia.md)| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

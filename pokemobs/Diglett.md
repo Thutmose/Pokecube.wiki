@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Venomoth](pokemobs/Venomoth)<- | ->[Dugtrio](pokemobs/Dugtrio) |
+| [Venomoth](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venomoth.md)<- | ->[Dugtrio](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dugtrio.md) |
 #Diglett
  | 
 --- | ---
 | Type: Ground
 Number: 050| 
 
-[[pokemobs/img/Diglett.png]][[pokemobs/img/DiglettS.png]]##Description
-Diglett is a Ground pokemob. Diglett Evolves into [Dugtrio](pokemobs/Dugtrio) at Level 26.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiglettS.png]]
+##Description
+Diglett is a Ground pokemob. Diglett Evolves into [Dugtrio](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dugtrio.md) at Level 26.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,7 +41,7 @@ Diglett is a Ground pokemob. Diglett Evolves into [Dugtrio](pokemobs/Dugtrio) at
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diglett](pokemobs/Diglett)| [Dugtrio](pokemobs/Dugtrio)| 
+| [Diglett](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Diglett.md)| [Dugtrio](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dugtrio.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

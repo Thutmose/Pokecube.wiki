@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Bronzong](pokemobs/Bronzong)<- | ->[Mime Jr.](pokemobs/Mime Jr.) |
+| [Bronzong](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bronzong.md)<- | ->[Mime Jr.](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mime Jr..md) |
 #Bonsly
  | 
 --- | ---
 | Type: Rock
 Number: 438| 
 
-[[pokemobs/img/Bonsly.png]][[pokemobs/img/BonslyS.png]]##Description
-Bonsly is a Rock pokemob. Bonsly Evolves into [Sudowoodo](pokemobs/Sudowoodo).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bonsly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BonslyS.png]]
+##Description
+Bonsly is a Rock pokemob. Bonsly Evolves into [Sudowoodo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sudowoodo.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,7 +35,7 @@ Bonsly is a Rock pokemob. Bonsly Evolves into [Sudowoodo](pokemobs/Sudowoodo).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Sudowoodo](pokemobs/Sudowoodo)| [Bonsly](pokemobs/Bonsly)| 
+| [Sudowoodo](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sudowoodo.md)| [Bonsly](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Bonsly.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

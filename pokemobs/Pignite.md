@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Tepig](pokemobs/Tepig)<- | ->[Emboar](pokemobs/Emboar) |
+| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)<- | ->[Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md) |
 #Pignite
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 499| 
 
-[[pokemobs/img/Pignite.png]][[pokemobs/img/PigniteS.png]]##Description
-Pignite is a Fire/Fighting pokemob. Pignite Evolves into [Emboar](pokemobs/Emboar) at Level 36. Pignite Evolves from [Tepig](pokemobs/Tepig).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pignite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PigniteS.png]]
+##Description
+Pignite is a Fire/Fighting pokemob. Pignite Evolves into [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md) at Level 36. Pignite Evolves from [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,9 +45,9 @@ Pignite is a Fire/Fighting pokemob. Pignite Evolves into [Emboar](pokemobs/Emboa
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](pokemobs/Mankey)| [Primeape](pokemobs/Primeape)| [Swinub](pokemobs/Swinub)| [Piloswine](pokemobs/Piloswine)| 
-| [Spoink](pokemobs/Spoink)| [Grumpig](pokemobs/Grumpig)| [Mamoswine](pokemobs/Mamoswine)| [Tepig](pokemobs/Tepig)| 
-| [Pignite](pokemobs/Pignite)| [Emboar](pokemobs/Emboar)| 
+| [Mankey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mankey.md)| [Primeape](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Primeape.md)| [Swinub](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Swinub.md)| [Piloswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Piloswine.md)| 
+| [Spoink](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Spoink.md)| [Grumpig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Grumpig.md)| [Mamoswine](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mamoswine.md)| [Tepig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tepig.md)| 
+| [Pignite](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Pignite.md)| [Emboar](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Emboar.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

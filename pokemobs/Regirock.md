@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Metagross](pokemobs/Metagross)<- | ->[Regice](pokemobs/Regice) |
+| [Metagross](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Metagross.md)<- | ->[Regice](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regice.md) |
 #Regirock
  | 
 --- | ---
 | Type: Rock
 Number: 377| 
 
-[[pokemobs/img/Regirock.png]][[pokemobs/img/RegirockS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regirock.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegirockS.png]]
+##Description
 Regirock is a Rock pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Regirock is a Rock pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regirock](pokemobs/Regirock)| 
+| [Regirock](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Regirock.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

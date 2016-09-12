@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Ho-Oh](pokemobs/Ho-Oh)<- | ->[Treecko](pokemobs/Treecko) |
+| [Ho-Oh](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ho-Oh.md)<- | ->[Treecko](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Treecko.md) |
 #Celebi
  | 
 --- | ---
 | Type: Psychic/Grass
 Number: 251| 
 
-[[pokemobs/img/Celebi.png]][[pokemobs/img/CelebiS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Celebi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CelebiS.png]]
+##Description
 Celebi is a Psychic/Grass pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -34,7 +35,7 @@ Celebi is a Psychic/Grass pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Celebi](pokemobs/Celebi)| 
+| [Celebi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Celebi.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

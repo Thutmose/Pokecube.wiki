@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Giratina](pokemobs/Giratina)<- | ->[Phione](pokemobs/Phione) |
+| [Giratina](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Giratina.md)<- | ->[Phione](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phione.md) |
 #Cresselia
  | 
 --- | ---
 | Type: Psychic
 Number: 488| 
 
-[[pokemobs/img/Cresselia.png]][[pokemobs/img/CresseliaS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cresselia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CresseliaS.png]]
+##Description
 Cresselia is a Psychic pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -34,7 +35,7 @@ Cresselia is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cresselia](pokemobs/Cresselia)| 
+| [Cresselia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Cresselia.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

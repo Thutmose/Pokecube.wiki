@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Seismitoad](pokemobs/Seismitoad)<- | ->[Whirlipede](pokemobs/Whirlipede) |
+| [Seismitoad](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Seismitoad.md)<- | ->[Whirlipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whirlipede.md) |
 #Venipede
  | 
 --- | ---
 | Type: Bug/Poison
 Number: 543| 
 
-[[pokemobs/img/Venipede.png]][[pokemobs/img/VenipedeS.png]]##Description
-Venipede is a Bug/Poison pokemob. Venipede Evolves into [Whirlipede](pokemobs/Whirlipede) at Level 22.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venipede.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenipedeS.png]]
+##Description
+Venipede is a Bug/Poison pokemob. Venipede Evolves into [Whirlipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whirlipede.md) at Level 22.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +39,7 @@ Venipede is a Bug/Poison pokemob. Venipede Evolves into [Whirlipede](pokemobs/Wh
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Venipede](pokemobs/Venipede)| [Whirlipede](pokemobs/Whirlipede)| [Scolipede](pokemobs/Scolipede)| 
+| [Venipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Venipede.md)| [Whirlipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Whirlipede.md)| [Scolipede](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Scolipede.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

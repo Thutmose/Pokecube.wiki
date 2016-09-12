@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Hypno](pokemobs/Hypno)<- | ->[Kingler](pokemobs/Kingler) |
+| [Hypno](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hypno.md)<- | ->[Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md) |
 #Krabby
  | 
 --- | ---
 | Type: Water
 Number: 098| 
 
-[[pokemobs/img/Krabby.png]][[pokemobs/img/KrabbyS.png]]##Description
-Krabby is a Water pokemob. Krabby Evolves into [Kingler](pokemobs/Kingler) at Level 29.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krabby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrabbyS.png]]
+##Description
+Krabby is a Water pokemob. Krabby Evolves into [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md) at Level 29.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +42,8 @@ Krabby is a Water pokemob. Krabby Evolves into [Kingler](pokemobs/Kingler) at Le
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](pokemobs/Slowbro)| [Krabby](pokemobs/Krabby)| [Kingler](pokemobs/Kingler)| [Corphish](pokemobs/Corphish)| 
-| [Crawdaunt](pokemobs/Crawdaunt)| [Dwebble](pokemobs/Dwebble)| [Crustle](pokemobs/Crustle)| 
+| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Krabby](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krabby.md)| [Kingler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Kingler.md)| [Corphish](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Corphish.md)| 
+| [Crawdaunt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crawdaunt.md)| [Dwebble](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Dwebble.md)| [Crustle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Crustle.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

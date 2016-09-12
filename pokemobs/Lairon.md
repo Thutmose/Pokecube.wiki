@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Aron](pokemobs/Aron)<- | ->[Aggron](pokemobs/Aggron) |
+| [Aron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aron.md)<- | ->[Aggron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aggron.md) |
 #Lairon
  | 
 --- | ---
 | Type: Steel/Rock
 Number: 305| 
 
-[[pokemobs/img/Lairon.png]][[pokemobs/img/LaironS.png]]##Description
-Lairon is a Steel/Rock pokemob. Lairon Evolves into [Aggron](pokemobs/Aggron) at Level 42. Lairon Evolves from [Aron](pokemobs/Aron).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lairon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaironS.png]]
+##Description
+Lairon is a Steel/Rock pokemob. Lairon Evolves into [Aggron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aggron.md) at Level 42. Lairon Evolves from [Aron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aron.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +45,7 @@ Lairon is a Steel/Rock pokemob. Lairon Evolves into [Aggron](pokemobs/Aggron) at
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Aron](pokemobs/Aron)| [Lairon](pokemobs/Lairon)| [Aggron](pokemobs/Aggron)| 
+| [Aron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aron.md)| [Lairon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lairon.md)| [Aggron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aggron.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

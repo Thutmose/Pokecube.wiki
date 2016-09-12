@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Phione](pokemobs/Phione)<- | ->[Darkrai](pokemobs/Darkrai) |
+| [Phione](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Phione.md)<- | ->[Darkrai](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darkrai.md) |
 #Manaphy
  | 
 --- | ---
 | Type: Water
 Number: 490| 
 
-[[pokemobs/img/Manaphy.png]][[pokemobs/img/ManaphyS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manaphy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManaphyS.png]]
+##Description
 Manaphy is a Water pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -36,7 +37,7 @@ Manaphy is a Water pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Manaphy](pokemobs/Manaphy)| 
+| [Manaphy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manaphy.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

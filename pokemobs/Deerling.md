@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Vanilluxe](pokemobs/Vanilluxe)<- | ->[Sawsbuck](pokemobs/Sawsbuck) |
+| [Vanilluxe](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Vanilluxe.md)<- | ->[Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md) |
 #Deerling
  | 
 --- | ---
 | Type: Normal/Grass
 Number: 585| 
 
-[[pokemobs/img/Deerling.png]][[pokemobs/img/DeerlingS.png]]##Description
-Deerling is a Normal/Grass pokemob. Deerling Evolves into [Sawsbuck](pokemobs/Sawsbuck) at Level 34.
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deerling.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DeerlingS.png]]
+##Description
+Deerling is a Normal/Grass pokemob. Deerling Evolves into [Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md) at Level 34.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,10 +37,10 @@ Deerling is a Normal/Grass pokemob. Deerling Evolves into [Sawsbuck](pokemobs/Sa
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](pokemobs/Slowpoke)| [Slowbro](pokemobs/Slowbro)| [Mareep](pokemobs/Mareep)| [Flaaffy](pokemobs/Flaaffy)| 
-| [Ampharos](pokemobs/Ampharos)| [Girafarig](pokemobs/Girafarig)| [Stantler](pokemobs/Stantler)| [Numel](pokemobs/Numel)| 
-| [Camerupt](pokemobs/Camerupt)| [Hippopotas](pokemobs/Hippopotas)| [Hippowdon](pokemobs/Hippowdon)| [Deerling](pokemobs/Deerling)| 
-| [Sawsbuck](pokemobs/Sawsbuck)| 
+| [Slowpoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowpoke.md)| [Slowbro](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Slowbro.md)| [Mareep](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mareep.md)| [Flaaffy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Flaaffy.md)| 
+| [Ampharos](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ampharos.md)| [Girafarig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Girafarig.md)| [Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md)| [Numel](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Numel.md)| 
+| [Camerupt](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Camerupt.md)| [Hippopotas](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippopotas.md)| [Hippowdon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hippowdon.md)| [Deerling](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deerling.md)| 
+| [Sawsbuck](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sawsbuck.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

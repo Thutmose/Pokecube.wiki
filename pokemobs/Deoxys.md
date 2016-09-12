@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Jirachi](pokemobs/Jirachi)<- | ->[Turtwig](pokemobs/Turtwig) |
+| [Jirachi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Jirachi.md)<- | ->[Turtwig](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Turtwig.md) |
 #Deoxys
  | 
 --- | ---
 | Type: Psychic
 Number: 386| 
 
-[[pokemobs/img/Deoxys.png]][[pokemobs/img/DeoxysS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DeoxysS.png]]
+##Description
 Deoxys is a Psychic pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -44,7 +45,7 @@ Deoxys is a Psychic pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Deoxys](pokemobs/Deoxys)| 
+| [Deoxys](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Deoxys.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,13 +55,16 @@ Deoxys is a Psychic pokemob.
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Deoxys Speed.png]][[pokemobs/img/Deoxys SpeedS.png]]##Deoxys Attack
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys Speed.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys SpeedS.png]]
+##Deoxys Attack
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Deoxys Attack.png]][[pokemobs/img/Deoxys AttackS.png]]##Deoxys Defense
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys Attack.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys AttackS.png]]
+##Deoxys Defense
 | |
 | --- |
 | Type: Psychic |
-[[pokemobs/img/Deoxys Defense.png]][[pokemobs/img/Deoxys DefenseS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys Defense.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys DefenseS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

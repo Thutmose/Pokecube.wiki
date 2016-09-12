@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Lugia](pokemobs/Lugia)<- | ->[Celebi](pokemobs/Celebi) |
+| [Lugia](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Lugia.md)<- | ->[Celebi](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Celebi.md) |
 #Ho-Oh
  | 
 --- | ---
 | Type: Fire/Flying
 Number: 250| 
 
-[[pokemobs/img/Ho-Oh.png]][[pokemobs/img/Ho-OhS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-Oh.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-OhS.png]]
+##Description
 Ho-Oh is a Fire/Flying pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -41,7 +42,7 @@ Ho-Oh is a Fire/Flying pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ho-Oh](pokemobs/Ho-Oh)| 
+| [Ho-Oh](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Ho-Oh.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

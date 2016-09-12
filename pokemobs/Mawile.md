@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Sableye](pokemobs/Sableye)<- | ->[Aron](pokemobs/Aron) |
+| [Sableye](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sableye.md)<- | ->[Aron](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Aron.md) |
 #Mawile
  | 
 --- | ---
 | Type: Steel/Fairy
 Number: 303| 
 
-[[pokemobs/img/Mawile.png]][[pokemobs/img/MawileS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MawileS.png]]
+##Description
 Mawile is a Steel/Fairy pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -45,7 +46,7 @@ Mawile is a Steel/Fairy pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mawile](pokemobs/Mawile)| 
+| [Mawile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Mawile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -56,5 +57,6 @@ Mawile is a Steel/Fairy pokemob.
 | |
 | --- |
 | Type: Steel/Fairy |
-[[pokemobs/img/Mawile Mega.png]][[pokemobs/img/Mawile MegaS.png]][List of Pokemobs](pokemobList)-------[Home](Home)
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile MegaS.png]]
+[List of Pokemobs](pokemobList)-------[Home](Home)
 

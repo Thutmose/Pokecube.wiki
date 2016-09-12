@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Manaphy](pokemobs/Manaphy)<- | ->[Arceus](pokemobs/Arceus) |
+| [Manaphy](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Manaphy.md)<- | ->[Arceus](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Arceus.md) |
 #Darkrai
  | 
 --- | ---
 | Type: Dark
 Number: 491| 
 
-[[pokemobs/img/Darkrai.png]][[pokemobs/img/DarkraiS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darkrai.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarkraiS.png]]
+##Description
 Darkrai is a Dark pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -37,7 +38,7 @@ Darkrai is a Dark pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darkrai](pokemobs/Darkrai)| 
+| [Darkrai](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darkrai.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

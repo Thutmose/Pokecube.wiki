@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Marowak](pokemobs/Marowak)<- | ->[Hitmonchan](pokemobs/Hitmonchan) |
+| [Marowak](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Marowak.md)<- | ->[Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md) |
 #Hitmonlee
  | 
 --- | ---
 | Type: Fighting
 Number: 106| 
 
-[[pokemobs/img/Hitmonlee.png]][[pokemobs/img/HitmonleeS.png]]##Description
-Hitmonlee is a Fighting pokemob. Hitmonlee Evolves from [Tyrogue](pokemobs/Tyrogue).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonlee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonleeS.png]]
+##Description
+Hitmonlee is a Fighting pokemob. Hitmonlee Evolves from [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,9 +42,9 @@ Hitmonlee is a Fighting pokemob. Hitmonlee Evolves from [Tyrogue](pokemobs/Tyrog
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Machop](pokemobs/Machop)| [Machoke](pokemobs/Machoke)| [Machamp](pokemobs/Machamp)| [Hitmonlee](pokemobs/Hitmonlee)| 
-| [Hitmonchan](pokemobs/Hitmonchan)| [Blaziken](pokemobs/Blaziken)| [Breloom](pokemobs/Breloom)| [Tyrogue](pokemobs/Tyrogue)| 
-| [Hitmontop](pokemobs/Hitmontop)| 
+| [Machop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machop.md)| [Machoke](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machoke.md)| [Machamp](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Machamp.md)| [Hitmonlee](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonlee.md)| 
+| [Hitmonchan](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmonchan.md)| [Blaziken](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Blaziken.md)| [Breloom](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Breloom.md)| [Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md)| 
+| [Hitmontop](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Hitmontop.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

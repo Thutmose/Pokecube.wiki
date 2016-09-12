@@ -1,13 +1,14 @@
 | | | 
 | --- | --- | 
-| [Stantler](pokemobs/Stantler)<- | ->[Tyrogue](pokemobs/Tyrogue) |
+| [Stantler](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Stantler.md)<- | ->[Tyrogue](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Tyrogue.md) |
 #Smeargle
  | 
 --- | ---
 | Type: Normal
 Number: 235| 
 
-[[pokemobs/img/Smeargle.png]][[pokemobs/img/SmeargleS.png]]##Description
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smeargle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmeargleS.png]]
+##Description
 Smeargle is a Normal pokemob.
 ##Natural Moves List
 | Level | Move | 
@@ -15,7 +16,7 @@ Smeargle is a Normal pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Smeargle](pokemobs/Smeargle)| 
+| [Smeargle](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Smeargle.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

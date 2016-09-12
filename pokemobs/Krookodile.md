@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Krokorok](pokemobs/Krokorok)<- | ->[Darumaka](pokemobs/Darumaka) |
+| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)<- | ->[Darumaka](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Darumaka.md) |
 #Krookodile
  | 
 --- | ---
 | Type: Ground/Dark
 Number: 553| 
 
-[[pokemobs/img/Krookodile.png]][[pokemobs/img/KrookodileS.png]]##Description
-Krookodile is a Ground/Dark pokemob. Krookodile Evolves from [Krokorok](pokemobs/Krokorok).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krookodile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrookodileS.png]]
+##Description
+Krookodile is a Ground/Dark pokemob. Krookodile Evolves from [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,8 +49,8 @@ Krookodile is a Ground/Dark pokemob. Krookodile Evolves from [Krokorok](pokemobs
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](pokemobs/Totodile)| [Croconaw](pokemobs/Croconaw)| [Feraligatr](pokemobs/Feraligatr)| [Sandile](pokemobs/Sandile)| 
-| [Krokorok](pokemobs/Krokorok)| [Krookodile](pokemobs/Krookodile)| 
+| [Totodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Totodile.md)| [Croconaw](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Croconaw.md)| [Feraligatr](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Feraligatr.md)| [Sandile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Sandile.md)| 
+| [Krokorok](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krokorok.md)| [Krookodile](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Krookodile.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

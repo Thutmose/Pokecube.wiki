@@ -1,14 +1,15 @@
 | | | 
 | --- | --- | 
-| [Rhyhorn](pokemobs/Rhyhorn)<- | ->[Chansey](pokemobs/Chansey) |
+| [Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md)<- | ->[Chansey](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Chansey.md) |
 #Rhydon
  | 
 --- | ---
 | Type: Ground/Rock
 Number: 112| 
 
-[[pokemobs/img/Rhydon.png]][[pokemobs/img/RhydonS.png]]##Description
-Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](pokemobs/Rhyperior) when given Protector. Rhydon Evolves from [Rhyhorn](pokemobs/Rhyhorn).
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhydon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhydonS.png]]
+##Description
+Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyperior.md) when given Protector. Rhydon Evolves from [Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md).
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,8 +52,8 @@ Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](pokemobs/Rhyper
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Nidoqueen](pokemobs/Nidoqueen)| [Nidoking](pokemobs/Nidoking)| [Rhyhorn](pokemobs/Rhyhorn)| [Rhydon](pokemobs/Rhydon)| 
-| [Rhyperior](pokemobs/Rhyperior)| 
+| [Nidoqueen](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoqueen.md)| [Nidoking](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Nidoking.md)| [Rhyhorn](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyhorn.md)| [Rhydon](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhydon.md)| 
+| [Rhyperior](https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/Rhyperior.md)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
