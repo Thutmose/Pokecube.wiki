@@ -2,6 +2,8 @@ Welcome to the Pokecube wiki!
 
 [List of Pokémobs currently in Pokecube (as of last update to this page)](https://github.com/Thutmose/Pokecube/wiki/pokemobList)
 
+[Lista de Pokemobs Actualmente no Pokecube](https://github.com/Thutmose/Pokecube/wiki/pt_BR-pokemobList)
+
 More to be added here eventually.
 
 [Development Setup](https://github.com/Thutmose/Pokecube/wiki/Development-Environment-Setup-(Eclipse---Windows))
