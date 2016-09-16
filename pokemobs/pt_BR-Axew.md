@@ -1,0 +1,58 @@
+| | | 
+| --- | --- | 
+| [Chandelure](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Chandelure)<- | ->[Fraxure](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Fraxure) |
+#Axew
+ | 
+--- | ---
+| Tipo: Dragão
+Numero: 610| 
+
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Axew.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AxewS.png]]
+##Descri??o
+Axew ? um Dragão Pokemob. 
+Axew evolui para [Fraxure](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Fraxure) no N?vel 38. 
+##Lista de movimentos naturais
+| N?vel | Movimento | 
+| --- | --- | 
+| -| Arranhão (Scratch)| 
+| 4| Olhar Malicioso (Leer)| 
+| 7| Assegurar (Assurance)| 
+| 10| Fúria de Dragão (Dragon Rage)| 
+| 13| Corte Duplo (Dual Chop)| 
+| 16| Cara Assustadora (Scary Face)| 
+| 20| Talhada (Slash)| 
+| 24| Golpe Falso (False Swipe)| 
+| 28| Garra de Dragão (Dragon Claw)| 
+| 32| Dança de Dragão (Dragon Dance)| 
+| 41| Pulsação de Dragão (Dragon Pulse)| 
+| 46| Dança das Espadas (Swords Dance)| 
+| 50| Guilhotina (Guillotine)| 
+| 56| Ultraje (Outrage)| 
+| 61| Gigaimpacto (Giga Impact)| 
+##TM ou Lista de Movimentos ovo
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Garras Afiadas (Hone Claws)| Rugido (Roar)| Tóxico (Toxic)| Poder Oculto (Hidden Power)| 
+| Dia Ensolarado (Sunny Day)| Dança da Chuva (Rain Dance)| Cavar (Dig)| Time Duplo (Double Team)| 
+| Túmulo de Rocha (Rock Tomb)| Ás Aéreo (Aerial Ace)| Fachada (Facade)| Descansar (Rest)| 
+| Atração (Attract)| Roda (Round)| Incinerar (Incinerate)| Retribuir (Payback)| 
+| Corte-X (X-Scissor)| Golpe Venenoso (Poison Jab)| Pretensão (Swagger)| Substituto (Substitute)| 
+| Esmagamento de Rocha (Rock Smash)| Poder Secreto (Secret Power)| Confiar (Confide)| Corte (Cut)| 
+| Força (Strength)| Contra-Ataque (Counter)| Energia Focalizada (Focus Energy)| Endurecer (Harden)| 
+| Cauda de Ferro (Iron Tail)| Talhada Noturna (Night Slash)| Vento Navalha (Razor Wind)| 
+##Compat?vel para Reprodu??o
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [Charizard](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Charizard)| [Horsea](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Horsea)| [Seadra](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Seadra)| [Gyarados](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Gyarados)| 
+| [Dratini](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Dratini)| [Dragonair](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Dragonair)| [Dragonite](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Dragonite)| [Kingdra](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Kingdra)| 
+| [Flygon](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Flygon)| [Altaria](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Altaria)| [Milotic](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Milotic)| [Bagon](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Bagon)| 
+| [Shelgon](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Shelgon)| [Salamence](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Salamence)| [Gible](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Gible)| [Gabite](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Gabite)| 
+| [Garchomp](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Garchomp)| [Axew](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Axew)| [Fraxure](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Fraxure)| [Haxorus](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Haxorus)| 
+| [Deino](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Deino)| [Zweilous](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Zweilous)| [Hydreigon](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Hydreigon)| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Sliggoo)| 
+| [Goodra](https://github.com/Thutmose/Pokecube/wiki/pt_BR-Goodra)| 
+##Encontrado em biomas
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Extreme Hills| Cave| 
+[Lista de Pokemobs](pt_BR-pokemobList)-------[Home](pt_BR-Home)
+
