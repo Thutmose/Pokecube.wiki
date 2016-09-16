@@ -1,0 +1,67 @@
+| | | 
+| --- | --- | 
+| [ポッタイシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Prinplup)<- | ->[ムックル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Starly) |
+#エンペルト 
+ | 
+--- | ---
+| タイプ: みず/はがね
+Number: 395| 
+
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Empoleon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmpoleonS.png]]
+##説明
+エンペルト  は みず/はがね タイプのPokemobです。 
+エンペルト  は [ポッタイシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Prinplup) から進化します。
+
+##レベルアップで覚える技
+| レベル | 技名 | 
+| --- | --- | 
+| -| たいあたり| 
+| -| なきごえ| 
+| -| あわ| 
+| 4| なきごえ| 
+| 8| あわ| 
+| 11| つるぎのまい| 
+| 15| つつく| 
+| 16| メタルクロー| 
+| 19| バブルこうせん| 
+| 24| いばる| 
+| 28| みだれづき| 
+| 33| しおみず| 
+| 36| アクアジェット| 
+| 39| うずしお| 
+| 52| ドリルくちばし| 
+| 59| ハイドロポンプ| 
+##TM技 / タマゴから孵った時に覚えている技
+|  |  |  |  |
+| --- | --- | --- | --- |
+| つめとぎ| ほえる| どくどく| あられ| 
+| めざめるパワー| れいとうビーム| ふぶき| はかいこうせん| 
+| あまごい| じしん| あなをほる| かわらわり| 
+| かげぶんしん| がんせきふうじ| つばめがえし| からげんき| 
+| ねむる| メロメロ| りんしょう| エコーボイス| 
+| はがねのつばさ| ねっとう| シャドークロー| ギガインパクト| 
+| じならし| いわなだれ| くさむすび| みがわり| 
+| ラスターカノン| いわくだき| ひみつのちから| Confide| 
+| いあいぎり| なみのり| かいりき| たきのぼり| 
+| ダイビング| こうそくいどう| がまん| ダブルアタック| 
+| こごえるかぜ| どろあそび| どろかけ| いびき| 
+| ちょうおんぱ| あくび| 
+##一緒にいると卵を産むポケモン
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [ポッポ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pidgey)| [ピジョン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pidgeotto)| [ピジョット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pidgeot)| [オニスズメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spearow)| 
+| [オニドリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fearow)| [コダック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Psyduck)| [ゴルダック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golduck)| [Farfetch'd](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Farfetch'd)| 
+| [ドードー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Doduo)| [ドードリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dodrio)| [プテラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aerodactyl)| [ホーホー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoothoot)| 
+| [ヨルノズク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noctowl)| [ネイティ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Natu)| [ネイティオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Xatu)| [デリバード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delibird)| 
+| [エアームド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skarmory)| [アチャモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torchic)| [ワカシャモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Combusken)| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blaziken)| 
+| [スバメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Taillow)| [オオスバメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swellow)| [キャモメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wingull)| [ペリッパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pelipper)| 
+| [チルット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swablu)| [ポッチャマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Piplup)| [ポッタイシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Prinplup)| [エンペルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Empoleon)| 
+| [ムックル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Starly)| [ムクバード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Staravia)| [ムクホーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Staraptor)| [ドンカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Honchkrow)| 
+| [マメパト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pidove)| [ハトーボー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tranquill)| [ケンホロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Unfezant)| [シンボラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sigilyph)| 
+| [Fletchling](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fletchling)| [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fletchinder)| [Talonflame](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Talonflame)| 
+##生息するバイオーム
+|  |  |  |  |
+| --- | --- | --- | --- |
+| MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
+[Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
+

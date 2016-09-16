@@ -1,0 +1,49 @@
+| | | 
+| --- | --- | 
+| [ビーダル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bibarel)<- | ->[ロズレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Roserade) |
+#スボミー 
+ | 
+--- | ---
+| タイプ: くさ/どく
+Number: 406| 
+
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Budew.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BudewS.png]]
+##説明
+スボミー  は くさ/どく タイプのPokemobです。 
+スボミー  evolves into [ロゼリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Roselia) when leveled up when Happy. 
+##レベルアップで覚える技
+| レベル | 技名 | 
+| --- | --- | 
+| -| すいとる| 
+| 4| せいちょう| 
+| 7| みずあそび| 
+| 10| しびれごな| 
+| 13| メガドレイン| 
+##TM技 / タマゴから孵った時に覚えている技
+|  |  |  |  |
+| --- | --- | --- | --- |
+| どくどく| ベノムショック| めざめるパワー| にほんばれ| 
+| あまごい| ソーラービーム| シャドーボール| かげぶんしん| 
+| ヘドロばくだん| からげんき| ねむる| メロメロ| 
+| りんしょう| エナジーボール| フラッシュ| つるぎのまい| 
+| くさむすび| いばる| みがわり| ひみつのちから| 
+| Dazzling Gleam| Confide| いあいぎり| わたほうし| 
+| じんつうりき| ギガドレイン| くさぶえ| リーフストーム| 
+| ミサイルばり| はっぱカッター| タネばくだん| ねむりごな| 
+| まきびし| 
+##一緒にいると卵を産むポケモン
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [フシギダネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bulbasaur)| [フシギソウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ivysaur)| [フシギバナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venusaur)| [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vileplume)| 
+| [マダツボミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bellsprout)| [ウツドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weepinbell)| [ウツボット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Victreebel)| [タマタマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Exeggcute)| 
+| [ナッシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Exeggutor)| [モンジャラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tangela)| [キレイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bellossom)| [ヒマナッツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sunkern)| 
+| [キマワリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sunflora)| [クヌギダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pineco)| [フォレトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Forretress)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Treecko)| 
+| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sceptile)| [ハスボー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lotad)| [ハスブレロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lombre)| 
+| [ルンパッパ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ludicolo)| [タネボー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seedot)| [コノハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nuzleaf)| [ダーテング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shiftry)| 
+| [ロゼリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Roselia)| [トロピウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tropius)| [スボミー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Budew)| [ロズレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Roserade)| 
+| [チェリンボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cherubi)| [チェリム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cherrim)| [ユキカブリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snover)| [ユキノオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Abomasnow)| 
+| [Petilil](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Petilil)| [ドレディア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lilligant)| [テッシード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ferroseed)| [ナットレイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ferrothorn)| 
+| [Chespin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chespin)| [Quilladin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quilladin)| [Chesnaught](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chesnaught)| [Phantump](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phantump)| 
+| [Trevenant](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Trevenant)| 
+[Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
+

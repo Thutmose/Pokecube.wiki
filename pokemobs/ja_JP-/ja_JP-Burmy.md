@@ -1,0 +1,44 @@
+| | | 
+| --- | --- | 
+| [トリテプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bastiodon)<- | ->[ミノマダム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wormadam) |
+#ミノムッチ 
+ | 
+--- | ---
+| タイプ: むし
+Number: 412| 
+
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Burmy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BurmyS.png]]
+##説明
+ミノムッチ  は むし タイプのPokemobです。 
+ミノムッチ  はレベル 20　で [ミノマダム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wormadam) に進化します。 ミノムッチ  はレベル 20　で [ガーメイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mothim) に進化します。 
+##レベルアップで覚える技
+| レベル | 技名 | 
+| --- | --- | 
+| 10| たいあたり| 
+| 15| むしくい| 
+| 20| めざめるパワー| 
+##一緒にいると卵を産むポケモン
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [キャタピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Caterpie)| [トランセル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metapod)| [バタフリー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Butterfree)| [ビードル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weedle)| 
+| [コクーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kakuna)| [スピアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beedrill)| [モルフォン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venomoth)| [ストライク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scyther)| 
+| [カイロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pinsir)| [レディバ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ledyba)| [レディアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ledian)| [ヤンヤンマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yanma)| 
+| [クヌギダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pineco)| [フォレトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Forretress)| [ハッサム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scizor)| [ヘラクロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Heracross)| 
+| [ケムッソ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wurmple)| [カラサリス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Silcoon)| [アゲハント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beautifly)| [マユルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cascoon)| 
+| [ドクケイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dustox)| [アメタマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Surskit)| [アメモース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Masquerain)| [ツチニン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nincada)| 
+| [テッカニン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ninjask)| [ヌケニン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shedinja)| [ナックラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Trapinch)| [ビブラーバ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vibrava)| 
+| [ミノムッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Burmy)| [ミノマダム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wormadam)| [ガーメイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mothim)| [ミツハニー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Combee)| 
+| [ビークイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vespiquen)| [メガヤンマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yanmega)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crustle)| 
+| [アイアント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Durant)| [メラルバ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Larvesta)| [ウルガモス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Volcarona)| [ゲノセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Genesect)| 
+| [Scatterbug](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scatterbug)| [Spewpa](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spewpa)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vivillon)| 
+##生息するバイオーム
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
+| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
+| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
+| Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
+| JungleEdge| Cave| 
+[Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
+

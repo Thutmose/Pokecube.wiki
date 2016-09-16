@@ -1,0 +1,58 @@
+| | | 
+| --- | --- | 
+| [マリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marill)<- | ->[ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sudowoodo) |
+#マリルリ 
+ | 
+--- | ---
+| タイプ: みず/Fairy
+Number: 184| 
+
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Azumarill.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AzumarillS.png]]
+##説明
+マリルリ  は みず/Fairy タイプのPokemobです。 
+マリルリ  は [マリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marill) から進化します。
+
+##レベルアップで覚える技
+| レベル | 技名 | 
+| --- | --- | 
+| -| たいあたり| 
+| -| みずでっぽう| 
+| -| しっぽをふる| 
+| -| みずあそび| 
+| 2| しっぽをふる| 
+| 5| みずあそび| 
+| 7| あわ| 
+| 10| まるくなる| 
+| 10| ころがる| 
+| 13| バブルこうせん| 
+| 21| アクアテール| 
+| 25| Play Rough| 
+| 35| あまごい| 
+| 42| すてみタックル| 
+| 46| ばかぢから| 
+| 55| ハイドロポンプ| 
+##TM技 / タマゴから孵った時に覚えている技
+|  |  |  |  |
+| --- | --- | --- | --- |
+| どくどく| あられ| めざめるパワー| れいとうビーム| 
+| ふぶき| はかいこうせん| あなをほる| かわらわり| 
+| かげぶんしん| からげんき| ねむる| メロメロ| 
+| りんしょう| きあいだま| ねっとう| ギガインパクト| 
+| じならし| くさむすび| いばる| みがわり| 
+| いわくだき| ひみつのちから| Power-Up Punch| Confide| 
+| なみのり| かいりき| たきのぼり| ダイビング| 
+| ドわすれ| アクアジェット| はらだいこ| のしかかり| 
+| みらいよち| だくりゅう| ほろびのうた| プレゼント| 
+| ちょうおんぱ| 
+##一緒にいると卵を産むポケモン
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [コラッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rattata)| [ラッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raticate)| [ピカチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pikachu)| [ライチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raichu)| 
+| [サンド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandshrew)| [サンドパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandslash)| [ニドラン♀ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-NidoranF)| [ニドリーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidorina)| 
+| [ニドクイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidoqueen)| [ニドラン♂ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-NidoranM)| [ニドリーノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidorino)| [ニドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidoking)| 
+| [ヒノアラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cyndaquil)| [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sentret)| [ピチュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pichu)| [マリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marill)| 
+| [マリルリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azumarill)| [ゴニョニョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whismur)| [ドゴーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Loudred)| [バクオング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Exploud)| 
+| [ルリリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azurill)| [プラスル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Plusle)| [マイナン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Minun)| [ビッパ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bidoof)| 
+| [ビーダル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bibarel)| [パチリス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pachirisu)| [エモンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Emolga)| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dedenne)| 
+[Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
+
