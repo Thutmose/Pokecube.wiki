@@ -4,7 +4,7 @@ Welcome to the Pokecube wiki!
 
 [Lista de Pokemobs Actualmente no Pokecube](https://github.com/Thutmose/Pokecube/wiki/pt_BR-pokemobList)
 
-[現在PokecubeにいるPokemobのリスト](https://github.com/Thutmose/Pokecube/wiki/jp_JP-pokemobList)
+[現在PokecubeにいるPokemobのリスト](https://github.com/Thutmose/Pokecube/wiki/ja_JP-pokemobList)
 
 
 More to be added here eventually.
