@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefairy)<- | ->[ロコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vulpix) |
+| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefairy)<- | ->[ロコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vulpix) |
 #ピクシー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 036|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefable.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefableS.png]]
 ##説明
 ピクシー  は Fairy タイプのPokemobです。 
-ピクシー  は [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefairy) から進化します。
+ピクシー  は [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefairy) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -39,7 +39,7 @@ Number: 036|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefable)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snubbull)| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Granbull)| 
-| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cleffa)| 
+| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefable)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snubbull)| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Granbull)| 
+| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cleffa)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

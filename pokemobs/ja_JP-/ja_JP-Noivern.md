@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat)<- | ->[Xerneas](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Xerneas) |
+| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat)<- | ->[Xerneas](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Xerneas) |
 #Noivern
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 715|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noivern.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoivernS.png]]
 ##説明
 Noivern は ひこう/ドラゴン タイプのPokemobです。 
-Noivern は [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat) から進化します。
+Noivern は [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,8 +50,8 @@ Noivern は [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noiba
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Woobat)| 
-| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern)| 
+| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Woobat)| 
+| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

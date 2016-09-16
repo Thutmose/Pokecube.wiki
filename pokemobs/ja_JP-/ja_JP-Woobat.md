@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zebstrika)<- | ->[ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat) |
+| [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zebstrika)<- | ->[ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat) |
 #コロモリ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 527|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Woobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WoobatS.png]]
 ##説明
 コロモリ  は エスパー/ひこう タイプのPokemobです。 
-コロモリ  evolves into [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat) when leveled up when Happy. 
+コロモリ  evolves into [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat) when leveled up when Happy. 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Number: 527|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Woobat)| 
-| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern)| 
+| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Woobat)| 
+| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

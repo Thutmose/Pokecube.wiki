@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chikorita)<- | ->[メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meganium) |
+| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chikorita)<- | ->[メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meganium) |
 #ベイリーフ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 153|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bayleef.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BayleefS.png]]
 ##説明
 ベイリーフ  は くさ タイプのPokemobです。 
-ベイリーフ  はレベル 32　で [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meganium) に進化します。 ベイリーフ  は [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chikorita) から進化します。
+ベイリーフ  はレベル 32　で [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meganium) に進化します。 ベイリーフ  は [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chikorita) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -38,7 +38,7 @@ Number: 153|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chikorita)| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bayleef)| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meganium)| 
+| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chikorita)| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bayleef)| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meganium)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

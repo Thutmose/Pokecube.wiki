@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Koffing)<- | ->[サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyhorn) |
+| [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Koffing)<- | ->[サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyhorn) |
 #マタドガス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 110|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weezing.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeezingS.png]]
 ##説明
 マタドガス  は どく/いわ タイプのPokemobです。 
-マタドガス  は [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Koffing) から進化します。
+マタドガス  は [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Koffing) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,7 +45,7 @@ Number: 110|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Koffing)| [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weezing)| 
+| [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Koffing)| [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weezing)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

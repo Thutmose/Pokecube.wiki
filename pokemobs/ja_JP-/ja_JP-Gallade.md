@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon-Z)<- | ->[ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir) |
+| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon-Z)<- | ->[ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir) |
 #エルレイド 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 475|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png]]
 ##説明
 エルレイド  は エスパー/かくとう タイプのPokemobです。 
-エルレイド  は [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kirlia) から進化します。
+エルレイド  は [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kirlia) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -54,7 +54,7 @@ Number: 475|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gardevoir)| [エルレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gallade)| 
+| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gardevoir)| [エルレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gallade)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

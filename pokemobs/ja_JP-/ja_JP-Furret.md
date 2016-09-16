@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sentret)<- | ->[ホーホー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoothoot) |
+| [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sentret)<- | ->[ホーホー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoothoot) |
 #オオタチ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 162|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Furret.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FurretS.png]]
 ##説明
 オオタチ  は ノーマル タイプのPokemobです。 
-オオタチ  は [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sentret) から進化します。
+オオタチ  は [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sentret) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,10 +44,10 @@ Number: 162|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Typhlosion)| [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sentret)| [オオタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Furret)| 
-| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sneasel)| [ジグザグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zigzagoon)| [マッスグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Linoone)| [ブイゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Buizel)| 
-| [フローゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Floatzel)| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weavile)| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oshawott)| [フタチマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewott)| 
-| [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Samurott)| [ミネズミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Patrat)| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Watchog)| 
+| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Typhlosion)| [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sentret)| [オオタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Furret)| 
+| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sneasel)| [ジグザグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zigzagoon)| [マッスグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Linoone)| [ブイゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Buizel)| 
+| [フローゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Floatzel)| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weavile)| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oshawott)| [フタチマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewott)| 
+| [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Samurott)| [ミネズミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Patrat)| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Watchog)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

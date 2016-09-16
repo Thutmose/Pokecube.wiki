@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ジラーチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jirachi)<- | ->[ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Turtwig) |
+| [ジラーチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jirachi)<- | ->[ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Turtwig) |
 #デオキシス 
  | 
 --- | ---
@@ -46,7 +46,7 @@ Number: 386|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [デオキシス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Deoxys)| 
+| [デオキシス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Deoxys)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

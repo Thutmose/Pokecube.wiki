@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ボーマンダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Salamence)<- | ->[メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metang) |
+| [ボーマンダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Salamence)<- | ->[メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metang) |
 #ダンバル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 374|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beldum.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeldumS.png]]
 ##説明
 ダンバル  は はがね/エスパー タイプのPokemobです。 
-ダンバル  はレベル 20　で [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metang) に進化します。 
+ダンバル  はレベル 20　で [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metang) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -22,7 +22,7 @@ Number: 374|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beldum)| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metang)| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metagross)| 
+| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beldum)| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metang)| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metagross)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

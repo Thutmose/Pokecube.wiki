@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat)<- | ->[ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oddish) |
+| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat)<- | ->[ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oddish) |
 #ゴルバット 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 042|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golbat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolbatS.png]]
 ##説明
 ゴルバット  は どく/ひこう タイプのPokemobです。 
-ゴルバット  evolves into [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat) when leveled up when Happy. ゴルバット  は [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat) から進化します。
+ゴルバット  evolves into [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat) when leveled up when Happy. ゴルバット  は [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,8 +47,8 @@ Number: 042|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Woobat)| 
-| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern)| 
+| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Woobat)| 
+| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

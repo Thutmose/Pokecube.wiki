@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weavile)<- | ->[ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickilicky) |
+| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weavile)<- | ->[ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickilicky) |
 #ジバコイル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 462|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magnezone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnezoneS.png]]
 ##説明
 ジバコイル  は でんき/はがね タイプのPokemobです。 
-ジバコイル  は [レアコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magneton) から進化します。
+ジバコイル  は [レアコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magneton) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,7 +47,7 @@ Number: 462|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnemite)| [レアコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magneton)| [ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnezone)| 
+| [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnemite)| [レアコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magneton)| [ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnezone)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

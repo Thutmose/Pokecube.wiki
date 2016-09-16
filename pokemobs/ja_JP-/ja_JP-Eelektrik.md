@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tynamo)<- | ->[シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektross) |
+| [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tynamo)<- | ->[シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektross) |
 #シビビール 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 603|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektrik.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrikS.png]]
 ##説明
 シビビール  は でんき タイプのPokemobです。 
-シビビール  は かみなりのいし を与えることで [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektross) に進化します。 シビビール  は [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tynamo) から進化します。
+シビビール  は かみなりのいし を与えることで [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektross) に進化します。 シビビール  は [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tynamo) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -40,7 +40,7 @@ Number: 603|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tynamo)| [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektrik)| [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektross)| 
+| [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tynamo)| [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektrik)| [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektross)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

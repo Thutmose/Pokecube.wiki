@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munna)<- | ->[マメパト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pidove) |
+| [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munna)<- | ->[マメパト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pidove) |
 #ムシャーナ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 518|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Musharna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MusharnaS.png]]
 ##説明
 ムシャーナ  は エスパー タイプのPokemobです。 
-ムシャーナ  は [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munna) から進化します。
+ムシャーナ  は [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munna) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -32,7 +32,7 @@ Number: 518|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munna)| [ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Musharna)| 
+| [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munna)| [ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Musharna)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir)<- | ->[ロトム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rotom) |
+| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir)<- | ->[ロトム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rotom) |
 #ユキメノコ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 478|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Froslass.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FroslassS.png]]
 ##説明
 ユキメノコ  は こおり/ゴースト タイプのPokemobです。 
-ユキメノコ  は [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorunt) から進化します。
+ユキメノコ  は [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorunt) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,8 +45,8 @@ Number: 478|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillite)| 
-| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg)| 
+| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillite)| 
+| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

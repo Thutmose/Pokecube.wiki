@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bayleef)<- | ->[ヒノアラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cyndaquil) |
+| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bayleef)<- | ->[ヒノアラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cyndaquil) |
 #メガニウム 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 154|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meganium.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeganiumS.png]]
 ##説明
 メガニウム  は くさ タイプのPokemobです。 
-メガニウム  は [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bayleef) から進化します。
+メガニウム  は [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bayleef) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -42,7 +42,7 @@ Number: 154|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chikorita)| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bayleef)| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meganium)| 
+| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chikorita)| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bayleef)| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meganium)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

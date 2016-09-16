@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubone)<- | ->[サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonlee) |
+| [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubone)<- | ->[サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonlee) |
 #ガラガラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 105|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarowakS.png]]
 ##説明
 ガラガラ  は じめん タイプのPokemobです。 
-ガラガラ  は [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubone) から進化します。
+ガラガラ  は [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubone) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,7 +48,7 @@ Number: 105|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubone)| [ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marowak)| 
+| [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubone)| [ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marowak)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

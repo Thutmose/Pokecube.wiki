@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Geodude)<- | ->[ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golem) |
+| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Geodude)<- | ->[ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golem) |
 #ゴローン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 075|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GravelerS.png]]
 ##説明
 ゴローン  は いわ/じめん タイプのPokemobです。 
-ゴローン  を交換した時、 [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golem) に進化します。 ゴローン  は [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Geodude) から進化します。
+ゴローン  を交換した時、 [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golem) に進化します。 ゴローン  は [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Geodude) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,7 +47,7 @@ Number: 075|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuckle)| 
+| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuckle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

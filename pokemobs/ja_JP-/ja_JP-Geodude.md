@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tentacruel)<- | ->[ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler) |
+| [ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tentacruel)<- | ->[ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler) |
 #イシツブテ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 074|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png]]
 ##説明
 イシツブテ  は いわ/じめん タイプのPokemobです。 
-イシツブテ  はレベル 25　で [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler) に進化します。 
+イシツブテ  はレベル 25　で [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 074|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuckle)| 
+| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuckle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

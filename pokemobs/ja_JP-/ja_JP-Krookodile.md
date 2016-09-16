@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok)<- | ->[ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darumaka) |
+| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok)<- | ->[ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darumaka) |
 #ワルビアル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 553|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krookodile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrookodileS.png]]
 ##説明
 ワルビアル  は じめん/あく タイプのPokemobです。 
-ワルビアル  は [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok) から進化します。
+ワルビアル  は [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -51,8 +51,8 @@ Number: 553|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandile)| 
-| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile)| 
+| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandile)| 
+| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

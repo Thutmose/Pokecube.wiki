@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vileplume)<- | ->[パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect) |
+| [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vileplume)<- | ->[パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect) |
 #パラス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 046|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Paras.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ParasS.png]]
 ##説明
 パラス  は むし/くさ タイプのPokemobです。 
-パラス  はレベル 24　で [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect) に進化します。 
+パラス  はレベル 24　で [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,10 +40,10 @@ Number: 046|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect)| [コンパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venonat)| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spinarak)| 
-| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ariados)| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gligar)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom)| 
-| [スコルピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skorupi)| [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drapion)| [グライオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gliscor)| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Foongus)| 
-| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Amoonguss)| [バチュル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Joltik)| [デンチュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Galvantula)| 
+| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect)| [コンパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venonat)| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spinarak)| 
+| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ariados)| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gligar)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom)| 
+| [スコルピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skorupi)| [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drapion)| [グライオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gliscor)| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Foongus)| 
+| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Amoonguss)| [バチュル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Joltik)| [デンチュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Galvantula)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

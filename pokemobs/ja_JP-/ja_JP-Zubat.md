@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wigglytuff)<- | ->[ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat) |
+| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wigglytuff)<- | ->[ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat) |
 #ズバット 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 041|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zubat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZubatS.png]]
 ##説明
 ズバット  は どく/ひこう タイプのPokemobです。 
-ズバット  はレベル 22　で [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat) に進化します。 
+ズバット  はレベル 22　で [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Number: 041|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Woobat)| 
-| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern)| 
+| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Woobat)| 
+| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

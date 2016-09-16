@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie)<- | ->[トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo) |
+| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie)<- | ->[トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo) |
 #タマザラシ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 363|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spheal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SphealS.png]]
 ##説明
 タマザラシ  は こおり/みず タイプのPokemobです。 
-タマザラシ  はレベル 32　で [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo) に進化します。 
+タマザラシ  はレベル 32　で [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Number: 363|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo)| 
-| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Walrein)| 
+| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo)| 
+| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Walrein)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

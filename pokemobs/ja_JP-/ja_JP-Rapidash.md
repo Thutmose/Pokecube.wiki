@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ponyta)<- | ->[ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke) |
+| [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ponyta)<- | ->[ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke) |
 #ギャロップ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 078|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rapidash.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RapidashS.png]]
 ##説明
 ギャロップ  は ほのお タイプのPokemobです。 
-ギャロップ  は [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ponyta) から進化します。
+ギャロップ  は [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ponyta) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,7 +48,7 @@ Number: 078|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ponyta)| [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rapidash)| 
+| [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ponyta)| [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rapidash)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

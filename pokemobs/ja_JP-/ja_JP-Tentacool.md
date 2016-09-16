@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ウツボット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Victreebel)<- | ->[ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tentacruel) |
+| [ウツボット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Victreebel)<- | ->[ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tentacruel) |
 #メノクラゲ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 072|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tentacool.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TentacoolS.png]]
 ##説明
 メノクラゲ  は みず/どく タイプのPokemobです。 
-メノクラゲ  はレベル 30　で [ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tentacruel) に進化します。 
+メノクラゲ  はレベル 30　で [ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tentacruel) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 072|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [メノクラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tentacool)| [ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tentacruel)| 
+| [メノクラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tentacool)| [ドククラゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tentacruel)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドクロッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Toxicroak)<- | ->[ユキカブリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snover) |
+| [ドクロッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Toxicroak)<- | ->[ユキカブリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snover) |
 #タマンタ 
  | 
 --- | ---
@@ -41,6 +41,6 @@ Number: 458|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マンタイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mantine)| [タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mantyke)| 
+| [マンタイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mantine)| [タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mantyke)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

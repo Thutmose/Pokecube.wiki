@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spheal)<- | ->[トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Walrein) |
+| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spheal)<- | ->[トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Walrein) |
 #トドグラー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 364|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png]]
 ##説明
 トドグラー  は こおり/みず タイプのPokemobです。 
-トドグラー  はレベル 44　で [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Walrein) に進化します。 トドグラー  は [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spheal) から進化します。
+トドグラー  はレベル 44　で [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Walrein) に進化します。 トドグラー  は [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spheal) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -43,8 +43,8 @@ Number: 364|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo)| 
-| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Walrein)| 
+| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo)| 
+| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Walrein)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

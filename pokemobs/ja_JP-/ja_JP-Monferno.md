@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimchar)<- | ->[ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Infernape) |
+| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimchar)<- | ->[ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Infernape) |
 #モウカザル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 391|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Monferno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MonfernoS.png]]
 ##説明
 モウカザル  は ほのお/かくとう タイプのPokemobです。 
-モウカザル  はレベル 36　で [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Infernape) に進化します。 モウカザル  は [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimchar) から進化します。
+モウカザル  はレベル 36　で [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Infernape) に進化します。 モウカザル  は [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimchar) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,8 +46,8 @@ Number: 391|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Primeape)| [エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aipom)| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimchar)| 
-| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Monferno)| [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Infernape)| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ambipom)| 
+| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Primeape)| [エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aipom)| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimchar)| 
+| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Monferno)| [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Infernape)| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ambipom)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

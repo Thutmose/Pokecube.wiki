@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [キングドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingdra)<- | ->[ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Donphan) |
+| [キングドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingdra)<- | ->[ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Donphan) |
 #ゴマゾウ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 231|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phanpy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhanpyS.png]]
 ##説明
 ゴマゾウ  は じめん タイプのPokemobです。 
-ゴマゾウ  はレベル 25　で [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Donphan) に進化します。 
+ゴマゾウ  はレベル 25　で [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Donphan) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -37,7 +37,7 @@ Number: 231|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phanpy)| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Donphan)| 
+| [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phanpy)| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Donphan)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

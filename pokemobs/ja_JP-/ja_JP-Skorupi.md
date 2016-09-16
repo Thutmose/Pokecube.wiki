@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippowdon)<- | ->[ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drapion) |
+| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippowdon)<- | ->[ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drapion) |
 #スコルピ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 451|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skorupi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkorupiS.png]]
 ##説明
 スコルピ  は どく/むし タイプのPokemobです。 
-スコルピ  はレベル 40　で [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drapion) に進化します。 
+スコルピ  はレベル 40　で [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drapion) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -48,9 +48,9 @@ Number: 451|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect)| [コンパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venonat)| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spinarak)| 
-| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ariados)| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gligar)| [スコルピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skorupi)| [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drapion)| 
-| [グライオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gliscor)| [バチュル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Joltik)| [デンチュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Galvantula)| 
+| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect)| [コンパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venonat)| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spinarak)| 
+| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ariados)| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gligar)| [スコルピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skorupi)| [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drapion)| 
+| [グライオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gliscor)| [バチュル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Joltik)| [デンチュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Galvantula)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

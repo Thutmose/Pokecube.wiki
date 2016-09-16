@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mudkip)<- | ->[ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert) |
+| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mudkip)<- | ->[ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert) |
 #ヌマクロー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 259|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marshtomp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarshtompS.png]]
 ##説明
 ヌマクロー  は みず/じめん タイプのPokemobです。 
-ヌマクロー  はレベル 36　で [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert) に進化します。 ヌマクロー  は [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mudkip) から進化します。
+ヌマクロー  はレベル 36　で [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert) に進化します。 ヌマクロー  は [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mudkip) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,8 +45,8 @@ Number: 259|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp)| 
-| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert)| 
+| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp)| 
+| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

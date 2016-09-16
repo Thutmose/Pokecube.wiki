@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee)<- | ->[Petilil](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Petilil) |
+| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee)<- | ->[Petilil](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Petilil) |
 #エルフーン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 547|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whimsicott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhimsicottS.png]]
 ##説明
 エルフーン  は くさ/Fairy タイプのPokemobです。 
-エルフーン  は [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee) から進化します。
+エルフーン  は [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -36,8 +36,8 @@ Number: 547|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee)| 
-| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whimsicott)| 
+| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee)| 
+| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whimsicott)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

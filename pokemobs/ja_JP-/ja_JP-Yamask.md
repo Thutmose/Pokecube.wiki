@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シンボラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sigilyph)<- | ->[デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cofagrigus) |
+| [シンボラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sigilyph)<- | ->[デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cofagrigus) |
 #デスマス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 562|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yamask.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YamaskS.png]]
 ##説明
 デスマス  は ゴースト タイプのPokemobです。 
-デスマス  はレベル 34　で [デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cofagrigus) に進化します。 
+デスマス  はレベル 34　で [デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cofagrigus) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -36,7 +36,7 @@ Number: 562|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yamask)| [デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cofagrigus)| 
+| [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yamask)| [デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cofagrigus)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

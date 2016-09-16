@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ムウマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Misdreavus)<- | ->[ソーナンス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wobbuffet) |
+| [ムウマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Misdreavus)<- | ->[ソーナンス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wobbuffet) |
 #アンノーン 
  | 
 --- | ---
@@ -18,7 +18,7 @@ Number: 201|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [アンノーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Unown)| 
+| [アンノーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Unown)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

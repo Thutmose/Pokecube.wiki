@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jigglypuff)<- | ->[ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat) |
+| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jigglypuff)<- | ->[ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat) |
 #プクリン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 040|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wigglytuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WigglytuffS.png]]
 ##説明
 プクリン  は ノーマル/Fairy タイプのPokemobです。 
-プクリン  は [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jigglypuff) から進化します。
+プクリン  は [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jigglypuff) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -39,7 +39,7 @@ Number: 040|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifloon)| 
-| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifblim)| 
+| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifloon)| 
+| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifblim)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

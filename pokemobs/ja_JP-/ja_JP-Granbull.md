@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snubbull)<- | ->[ハリーセン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Qwilfish) |
+| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snubbull)<- | ->[ハリーセン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Qwilfish) |
 #グランブル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 210|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Granbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GranbullS.png]]
 ##説明
 グランブル  は Fairy タイプのPokemobです。 
-グランブル  は [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snubbull) から進化します。
+グランブル  は [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snubbull) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -51,8 +51,8 @@ Number: 210|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefable)| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cleffa)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snubbull)| 
-| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Granbull)| 
+| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefable)| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cleffa)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snubbull)| 
+| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Granbull)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

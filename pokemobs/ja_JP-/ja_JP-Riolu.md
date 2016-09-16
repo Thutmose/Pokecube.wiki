@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munchlax)<- | ->[ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lucario) |
+| [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munchlax)<- | ->[ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lucario) |
 #リオル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 447|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Riolu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RioluS.png]]
 ##説明
 リオル  は かくとう タイプのPokemobです。 
-リオル  evolves into [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lucario) when leveled up when Happy. 
+リオル  evolves into [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lucario) when leveled up when Happy. 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -37,7 +37,7 @@ Number: 447|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Riolu)| [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lucario)| 
+| [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Riolu)| [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lucario)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

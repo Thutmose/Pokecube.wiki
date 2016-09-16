@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [デオキシス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Deoxys)<- | ->[ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grotle) |
+| [デオキシス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Deoxys)<- | ->[ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grotle) |
 #ナエトル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 387|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Turtwig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TurtwigS.png]]
 ##説明
 ナエトル  は くさ タイプのPokemobです。 
-ナエトル  はレベル 18　で [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grotle) に進化します。 
+ナエトル  はレベル 18　で [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grotle) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Number: 387|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Squirtle)| [カメール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wartortle)| [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blastoise)| [コータス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torkoal)| 
-| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Turtwig)| [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grotle)| [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torterra)| 
+| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Squirtle)| [カメール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wartortle)| [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blastoise)| [コータス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torkoal)| 
+| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Turtwig)| [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grotle)| [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torterra)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

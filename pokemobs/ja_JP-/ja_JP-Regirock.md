@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metagross)<- | ->[レジアイス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regice) |
+| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metagross)<- | ->[レジアイス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regice) |
 #レジロック 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 377|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [レジロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regirock)| 
+| [レジロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regirock)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

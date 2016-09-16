@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [トロピウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tropius)<- | ->[アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Absol) |
+| [トロピウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tropius)<- | ->[アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Absol) |
 #チリーン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 358|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chimecho.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChimechoS.png]]
 ##説明
 チリーン  は エスパー タイプのPokemobです。 
-チリーン  は [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chingling) から進化します。
+チリーン  は [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chingling) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,7 +45,7 @@ Number: 358|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimecho)| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chingling)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzong)| 
+| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimecho)| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chingling)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzong)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

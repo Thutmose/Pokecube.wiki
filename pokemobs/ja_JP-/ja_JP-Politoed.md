@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sudowoodo)<- | ->[ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip) |
+| [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sudowoodo)<- | ->[ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip) |
 #ニョロトノ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 186|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Politoed.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PolitoedS.png]]
 ##説明
 ニョロトノ  は みず タイプのPokemobです。 
-ニョロトノ  は [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl) から進化します。
+ニョロトノ  は [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -38,9 +38,9 @@ Number: 186|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [フシギダネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bulbasaur)| [フシギソウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ivysaur)| [フシギバナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venusaur)| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwag)| 
-| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Politoed)| [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croagunk)| 
-| [ドクロッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Frogadier)| [Greninja](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Greninja)| 
+| [フシギダネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bulbasaur)| [フシギソウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ivysaur)| [フシギバナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venusaur)| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwag)| 
+| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Politoed)| [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croagunk)| 
+| [ドクロッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Frogadier)| [Greninja](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Greninja)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

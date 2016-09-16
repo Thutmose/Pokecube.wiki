@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ビクティニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Victini)<- | ->[ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine) |
+| [ビクティニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Victini)<- | ->[ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine) |
 #ツタージャ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 495|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snivy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnivyS.png]]
 ##説明
 ツタージャ  は くさ タイプのPokemobです。 
-ツタージャ  はレベル 17　で [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine) に進化します。 
+ツタージャ  はレベル 17　で [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Number: 495|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snivy)| 
-| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Serperior)| 
+| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snivy)| 
+| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Serperior)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

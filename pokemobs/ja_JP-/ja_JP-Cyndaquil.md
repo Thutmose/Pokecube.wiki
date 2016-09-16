@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meganium)<- | ->[マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quilava) |
+| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meganium)<- | ->[マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quilava) |
 #ヒノアラシ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 155|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cyndaquil.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CyndaquilS.png]]
 ##説明
 ヒノアラシ  は ほのお タイプのPokemobです。 
-ヒノアラシ  はレベル 14　で [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quilava) に進化します。 
+ヒノアラシ  はレベル 14　で [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quilava) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,14 +42,14 @@ Number: 155|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [コラッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rattata)| [ラッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raticate)| [ピカチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pikachu)| [ライチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raichu)| 
-| [サンド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandshrew)| [サンドパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandslash)| [ニドラン♀ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-NidoranF)| [ニドリーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidorina)| 
-| [ニドクイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidoqueen)| [ニドラン♂ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-NidoranM)| [ニドリーノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidorino)| [ニドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidoking)| 
-| [ヒノアラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cyndaquil)| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Typhlosion)| [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sentret)| 
-| [ピチュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pichu)| [マリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marill)| [マリルリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azumarill)| [ゴニョニョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whismur)| 
-| [ドゴーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Loudred)| [バクオング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Exploud)| [ルリリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azurill)| [プラスル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Plusle)| 
-| [マイナン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Minun)| [ビッパ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bidoof)| [ビーダル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bibarel)| [パチリス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pachirisu)| 
-| [エモンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Emolga)| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dedenne)| 
+| [コラッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rattata)| [ラッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Raticate)| [ピカチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pikachu)| [ライチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Raichu)| 
+| [サンド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandshrew)| [サンドパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandslash)| [ニドラン♀ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-NidoranF)| [ニドリーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nidorina)| 
+| [ニドクイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nidoqueen)| [ニドラン♂ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-NidoranM)| [ニドリーノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nidorino)| [ニドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nidoking)| 
+| [ヒノアラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cyndaquil)| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Typhlosion)| [オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sentret)| 
+| [ピチュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pichu)| [マリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marill)| [マリルリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Azumarill)| [ゴニョニョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whismur)| 
+| [ドゴーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Loudred)| [バクオング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Exploud)| [ルリリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Azurill)| [プラスル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Plusle)| 
+| [マイナン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Minun)| [ビッパ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bidoof)| [ビーダル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bibarel)| [パチリス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pachirisu)| 
+| [エモンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Emolga)| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dedenne)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aron)<- | ->[ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aggron) |
+| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aron)<- | ->[ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aggron) |
 #コドラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 305|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lairon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaironS.png]]
 ##説明
 コドラ  は はがね/いわ タイプのPokemobです。 
-コドラ  はレベル 42　で [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aggron) に進化します。 コドラ  は [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aron) から進化します。
+コドラ  はレベル 42　で [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aggron) に進化します。 コドラ  は [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aron) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,7 +47,7 @@ Number: 305|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aron)| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lairon)| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aggron)| 
+| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aron)| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lairon)| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aggron)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

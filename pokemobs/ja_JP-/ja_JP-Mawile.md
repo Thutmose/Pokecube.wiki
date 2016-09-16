@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヤミラミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sableye)<- | ->[ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aron) |
+| [ヤミラミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sableye)<- | ->[ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aron) |
 #クチート 
  | 
 --- | ---
@@ -47,7 +47,7 @@ Number: 303|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [クチート ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mawile)| 
+| [クチート ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mawile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

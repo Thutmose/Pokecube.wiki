@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler)<- | ->[ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ponyta) |
+| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler)<- | ->[ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ponyta) |
 #ゴローニャ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 076|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png]]
 ##説明
 ゴローニャ  は いわ/じめん タイプのPokemobです。 
-ゴローニャ  は [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler) から進化します。
+ゴローニャ  は [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,7 +48,7 @@ Number: 076|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuckle)| 
+| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuckle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

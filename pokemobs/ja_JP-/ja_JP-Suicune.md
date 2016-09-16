@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エンテイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Entei)<- | ->[ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Larvitar) |
+| [エンテイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Entei)<- | ->[ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Larvitar) |
 #スイクン 
  | 
 --- | ---
@@ -41,7 +41,7 @@ Number: 245|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [スイクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Suicune)| 
+| [スイクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Suicune)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

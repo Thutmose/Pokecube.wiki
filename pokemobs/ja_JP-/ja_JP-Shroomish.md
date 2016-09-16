@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [アメモース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Masquerain)<- | ->[キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom) |
+| [アメモース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Masquerain)<- | ->[キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom) |
 #キノココ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 285|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shroomish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShroomishS.png]]
 ##説明
 キノココ  は くさ タイプのPokemobです。 
-キノココ  はレベル 23　で [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom) に進化します。 
+キノココ  はレベル 23　で [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Number: 285|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shroomish)| 
-| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom)| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Foongus)| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Amoonguss)| 
+| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shroomish)| 
+| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom)| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Foongus)| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Amoonguss)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [パルキア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palkia)<- | ->[ギラティナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Giratina) |
+| [パルキア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palkia)<- | ->[ギラティナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Giratina) |
 #レジギガス 
  | 
 --- | ---
@@ -38,6 +38,6 @@ Number: 486|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [レジギガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regigigas)| 
+| [レジギガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regigigas)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

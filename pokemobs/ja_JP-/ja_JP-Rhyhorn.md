@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weezing)<- | ->[サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhydon) |
+| [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weezing)<- | ->[サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhydon) |
 #サイホーン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 111|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png]]
 ##説明
 サイホーン  は じめん/いわ タイプのPokemobです。 
-サイホーン  はレベル 42　で [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhydon) に進化します。 
+サイホーン  はレベル 42　で [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhydon) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -47,7 +47,7 @@ Number: 111|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyhorn)| [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhydon)| [ドサイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyperior)| 
+| [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyhorn)| [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhydon)| [ドサイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyperior)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phanpy)<- | ->[ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon2) |
+| [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phanpy)<- | ->[ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon2) |
 #ドンファン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 232|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Donphan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DonphanS.png]]
 ##説明
 ドンファン  は じめん タイプのPokemobです。 
-ドンファン  は [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phanpy) から進化します。
+ドンファン  は [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phanpy) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,7 +46,7 @@ Number: 232|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phanpy)| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Donphan)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyranitar)| 
+| [ゴマゾウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phanpy)| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Donphan)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyranitar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ハッサム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scizor)<- | ->[ヘラクロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Heracross) |
+| [ハッサム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scizor)<- | ->[ヘラクロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Heracross) |
 #ツボツボ 
  | 
 --- | ---
@@ -46,7 +46,7 @@ Number: 213|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuckle)| 
+| [イシツブテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Geodude)| [ゴローン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Graveler)| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golem)| [ツボツボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuckle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

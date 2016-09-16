@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seismitoad)<- | ->[ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whirlipede) |
+| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seismitoad)<- | ->[ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whirlipede) |
 #フシデ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 543|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venipede.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenipedeS.png]]
 ##説明
 フシデ  は むし/どく タイプのPokemobです。 
-フシデ  はレベル 22　で [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whirlipede) に進化します。 
+フシデ  はレベル 22　で [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whirlipede) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,7 +40,7 @@ Number: 543|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venipede)| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whirlipede)| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scolipede)| 
+| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venipede)| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whirlipede)| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scolipede)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

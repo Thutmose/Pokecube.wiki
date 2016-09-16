@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [キュウコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ninetales)<- | ->[プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wigglytuff) |
+| [キュウコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ninetales)<- | ->[プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wigglytuff) |
 #プリン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 039|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jigglypuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JigglypuffS.png]]
 ##説明
 プリン  は ノーマル/Fairy タイプのPokemobです。 
-プリン  は つきのいし を与えることで [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wigglytuff) に進化します。 プリン  は [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Igglybuff) から進化します。
+プリン  は つきのいし を与えることで [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wigglytuff) に進化します。 プリン  は [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Igglybuff) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,8 +46,8 @@ Number: 039|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifloon)| 
-| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifblim)| 
+| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifloon)| 
+| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifblim)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

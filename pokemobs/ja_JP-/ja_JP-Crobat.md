@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ariados)<- | ->[チョンチー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chinchou) |
+| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ariados)<- | ->[チョンチー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chinchou) |
 #クロバット 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 169|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrobatS.png]]
 ##説明
 クロバット  は どく/ひこう タイプのPokemobです。 
-クロバット  は [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat) から進化します。
+クロバット  は [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,8 +48,8 @@ Number: 169|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Woobat)| 
-| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern)| 
+| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Woobat)| 
+| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

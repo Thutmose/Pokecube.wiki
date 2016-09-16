@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oshawott)<- | ->[ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Samurott) |
+| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oshawott)<- | ->[ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Samurott) |
 #フタチマル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 502|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewottS.png]]
 ##説明
 フタチマル  は みず タイプのPokemobです。 
-フタチマル  はレベル 36　で [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Samurott) に進化します。 フタチマル  は [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oshawott) から進化します。
+フタチマル  はレベル 36　で [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Samurott) に進化します。 フタチマル  は [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oshawott) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,10 +46,10 @@ Number: 502|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Typhlosion)| [オオタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Furret)| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sneasel)| 
-| [ジグザグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zigzagoon)| [マッスグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Linoone)| [ブイゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Buizel)| [フローゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Floatzel)| 
-| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weavile)| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oshawott)| [フタチマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewott)| [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Samurott)| 
-| [ミネズミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Patrat)| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Watchog)| 
+| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Typhlosion)| [オオタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Furret)| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sneasel)| 
+| [ジグザグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zigzagoon)| [マッスグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Linoone)| [ブイゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Buizel)| [フローゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Floatzel)| 
+| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weavile)| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oshawott)| [フタチマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewott)| [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Samurott)| 
+| [ミネズミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Patrat)| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Watchog)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

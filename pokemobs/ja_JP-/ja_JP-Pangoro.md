@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pancham)<- | ->[Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Inkay) |
+| [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pancham)<- | ->[Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Inkay) |
 #Pangoro
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 675|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png]]
 ##説明
 Pangoro は かくとう/あく タイプのPokemobです。 
-Pangoro は [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pancham) から進化します。
+Pangoro は [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pancham) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,7 +49,7 @@ Pangoro は [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Panc
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pancham)| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pangoro)| 
+| [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pancham)| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pangoro)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

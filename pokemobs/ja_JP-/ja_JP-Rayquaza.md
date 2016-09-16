@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [グラードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Groudon)<- | ->[ジラーチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jirachi) |
+| [グラードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Groudon)<- | ->[ジラーチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jirachi) |
 #レックウザ 
  | 
 --- | ---
@@ -45,7 +45,7 @@ Number: 384|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [レックウザ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rayquaza)| 
+| [レックウザ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rayquaza)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

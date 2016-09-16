@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacnea)<- | ->[チルット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swablu) |
+| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacnea)<- | ->[チルット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swablu) |
 #ノクタス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 332|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacturne.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacturneS.png]]
 ##説明
 ノクタス  は くさ/あく タイプのPokemobです。 
-ノクタス  は [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacnea) から進化します。
+ノクタス  は [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacnea) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,7 +49,7 @@ Number: 332|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacnea)| [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacturne)| [マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Maractus)| 
+| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacnea)| [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacturne)| [マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Maractus)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

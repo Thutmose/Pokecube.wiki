@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [フィオネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phione)<- | ->[ダークライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darkrai) |
+| [フィオネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phione)<- | ->[ダークライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darkrai) |
 #マナフィ 
  | 
 --- | ---
@@ -38,7 +38,7 @@ Number: 490|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マナフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manaphy)| 
+| [マナフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manaphy)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

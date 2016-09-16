@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マリルリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azumarill)<- | ->[ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Politoed) |
+| [マリルリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Azumarill)<- | ->[ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Politoed) |
 #ウソッキー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 185|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sudowoodo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SudowoodoS.png]]
 ##説明
 ウソッキー  は いわ タイプのPokemobです。 
-ウソッキー  は [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bonsly) から進化します。
+ウソッキー  は [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bonsly) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,7 +44,7 @@ Number: 185|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sudowoodo)| [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bonsly)| 
+| [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sudowoodo)| [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bonsly)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

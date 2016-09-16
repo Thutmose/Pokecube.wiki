@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Omanyte)<- | ->[カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabuto) |
+| [オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Omanyte)<- | ->[カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabuto) |
 #オムスター 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 139|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Omastar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OmastarS.png]]
 ##説明
 オムスター  は いわ/みず タイプのPokemobです。 
-オムスター  は [オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Omanyte) から進化します。
+オムスター  は [オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Omanyte) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,6 +48,6 @@ Number: 139|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Omanyte)| [オムスター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Omastar)| 
+| [オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Omanyte)| [オムスター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Omastar)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

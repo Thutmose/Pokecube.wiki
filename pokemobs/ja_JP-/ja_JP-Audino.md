@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat)<- | ->[オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tympole) |
+| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat)<- | ->[オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tympole) |
 #タブンネ 
  | 
 --- | ---
@@ -44,7 +44,7 @@ Number: 531|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [タブンネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Audino)| 
+| [タブンネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Audino)| 
 ##Alternate Formes
 ##Mega Audino
 | |

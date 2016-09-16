@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra)<- | ->[ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machop) |
+| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra)<- | ->[ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machop) |
 #フーディン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 065|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AlakazamS.png]]
 ##説明
 フーディン  は エスパー タイプのPokemobです。 
-フーディン  は [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra) から進化します。
+フーディン  は [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -39,10 +39,10 @@ Number: 065|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Abra)| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machop)| 
-| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke)| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machamp)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mr. Mime)| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jynx)| 
-| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gardevoir)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Smoochum)| 
-| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mime Jr.)| 
+| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Abra)| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machop)| 
+| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke)| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machamp)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mr. Mime)| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jynx)| 
+| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gardevoir)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Smoochum)| 
+| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mime Jr.)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

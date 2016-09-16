@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meowth)<- | ->[コダック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Psyduck) |
+| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meowth)<- | ->[コダック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Psyduck) |
 #ペルシアン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 053|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Persian.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PersianS.png]]
 ##説明
 ペルシアン  は ノーマル タイプのPokemobです。 
-ペルシアン  は [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meowth) から進化します。
+ペルシアン  は [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meowth) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,8 +49,8 @@ Number: 053|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Abra)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mew)| 
-| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delcatty)| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Absol)| 
+| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Abra)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mew)| 
+| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delcatty)| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Absol)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

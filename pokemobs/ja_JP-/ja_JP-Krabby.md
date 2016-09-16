@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hypno)<- | ->[キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler) |
+| [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hypno)<- | ->[キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler) |
 #クラブ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 098|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krabby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrabbyS.png]]
 ##説明
 クラブ  は みず タイプのPokemobです。 
-クラブ  はレベル 29　で [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler) に進化します。 
+クラブ  はレベル 29　で [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Number: 098|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corphish)| 
-| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crustle)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corphish)| 
+| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crustle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

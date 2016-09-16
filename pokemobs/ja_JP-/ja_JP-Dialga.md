@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [アグノム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azelf)<- | ->[パルキア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palkia) |
+| [アグノム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Azelf)<- | ->[パルキア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palkia) |
 #ディアルガ 
  | 
 --- | ---
@@ -43,6 +43,6 @@ Number: 483|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ディアルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dialga)| 
+| [ディアルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dialga)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [レシラム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reshiram)<- | ->[キュレム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyurem) |
+| [レシラム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reshiram)<- | ->[キュレム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyurem) |
 #ゼクロム 
  | 
 --- | ---
@@ -43,6 +43,6 @@ Number: 644|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゼクロム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zekrom)| 
+| [ゼクロム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zekrom)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

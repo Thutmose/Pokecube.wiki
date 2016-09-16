@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yamask)<- | ->[ゾロア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zorua) |
+| [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yamask)<- | ->[ゾロア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zorua) |
 #デスカーン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 563|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cofagrigus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CofagrigusS.png]]
 ##説明
 デスカーン  は ゴースト タイプのPokemobです。 
-デスカーン  は [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yamask) から進化します。
+デスカーン  は [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yamask) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -38,7 +38,7 @@ Number: 563|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yamask)| [デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cofagrigus)| 
+| [デスマス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yamask)| [デスカーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cofagrigus)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

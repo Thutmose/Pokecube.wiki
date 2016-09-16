@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palpitoad)<- | ->[フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venipede) |
+| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palpitoad)<- | ->[フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venipede) |
 #ガマゲロゲ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 537|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seismitoad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeismitoadS.png]]
 ##説明
 ガマゲロゲ  は みず/じめん タイプのPokemobです。 
-ガマゲロゲ  は [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palpitoad) から進化します。
+ガマゲロゲ  は [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palpitoad) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,8 +47,8 @@ Number: 537|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath)| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tympole)| 
-| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seismitoad)| 
+| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath)| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tympole)| 
+| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seismitoad)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

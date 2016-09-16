@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cloyster)<- | ->[ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter) |
+| [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cloyster)<- | ->[ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter) |
 #ゴース 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 092|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gastly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GastlyS.png]]
 ##説明
 ゴース  は ゴースト/どく タイプのPokemobです。 
-ゴース  はレベル 25　で [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter) に進化します。 
+ゴース  はレベル 25　で [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Number: 092|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull)| 
-| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir)| 
+| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull)| 
+| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

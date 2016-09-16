@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ウルガモス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Volcarona)<- | ->[ゼクロム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zekrom) |
+| [ウルガモス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Volcarona)<- | ->[ゼクロム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zekrom) |
 #レシラム 
  | 
 --- | ---
@@ -43,6 +43,6 @@ Number: 643|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [レシラム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reshiram)| 
+| [レシラム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reshiram)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

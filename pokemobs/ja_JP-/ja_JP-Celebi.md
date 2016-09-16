@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ホウオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ho-Oh)<- | ->[キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Treecko) |
+| [ホウオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ho-Oh)<- | ->[キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Treecko) |
 #セレビィ 
  | 
 --- | ---
@@ -36,7 +36,7 @@ Number: 251|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [セレビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Celebi)| 
+| [セレビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Celebi)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

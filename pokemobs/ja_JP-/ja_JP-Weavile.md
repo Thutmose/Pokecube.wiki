@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ユキノオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Abomasnow)<- | ->[ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnezone) |
+| [ユキノオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Abomasnow)<- | ->[ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnezone) |
 #マニューラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 461|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weavile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeavileS.png]]
 ##説明
 マニューラ  は あく/こおり タイプのPokemobです。 
-マニューラ  は [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sneasel) から進化します。
+マニューラ  は [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sneasel) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,10 +49,10 @@ Number: 461|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Typhlosion)| [オオタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Furret)| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sneasel)| 
-| [ジグザグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zigzagoon)| [マッスグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Linoone)| [ブイゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Buizel)| [フローゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Floatzel)| 
-| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weavile)| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oshawott)| [フタチマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewott)| [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Samurott)| 
-| [ミネズミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Patrat)| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Watchog)| 
+| [マグマラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quilava)| [バクフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Typhlosion)| [オオタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Furret)| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sneasel)| 
+| [ジグザグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zigzagoon)| [マッスグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Linoone)| [ブイゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Buizel)| [フローゼル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Floatzel)| 
+| [マニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weavile)| [ミジュマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oshawott)| [フタチマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewott)| [ダイケンキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Samurott)| 
+| [ミネズミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Patrat)| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Watchog)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

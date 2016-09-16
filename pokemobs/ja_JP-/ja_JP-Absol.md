@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimecho)<- | ->[ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wynaut) |
+| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimecho)<- | ->[ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wynaut) |
 #アブソル 
  | 
 --- | ---
@@ -53,8 +53,8 @@ Number: 359|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Abra)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mew)| 
-| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delcatty)| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Absol)| 
+| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Abra)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mew)| 
+| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delcatty)| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Absol)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

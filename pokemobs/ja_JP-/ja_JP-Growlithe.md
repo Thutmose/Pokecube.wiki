@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Primeape)<- | ->[ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arcanine) |
+| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Primeape)<- | ->[ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arcanine) |
 #ガーディ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 058|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Growlithe.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrowlitheS.png]]
 ##説明
 ガーディ  は ほのお タイプのPokemobです。 
-ガーディ  は ほのおのいし を与えることで [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arcanine) に進化します。 
+ガーディ  は ほのおのいし を与えることで [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arcanine) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,8 +44,8 @@ Number: 058|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndoom)| 
-| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manectric)| 
+| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndoom)| 
+| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manectric)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

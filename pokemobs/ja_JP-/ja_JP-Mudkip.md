@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blaziken)<- | ->[ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp) |
+| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blaziken)<- | ->[ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp) |
 #ミズゴロウ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 258|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mudkip.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MudkipS.png]]
 ##説明
 ミズゴロウ  は みず タイプのPokemobです。 
-ミズゴロウ  はレベル 16　で [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp) に進化します。 
+ミズゴロウ  はレベル 16　で [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Number: 258|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp)| 
-| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert)| 
+| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp)| 
+| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

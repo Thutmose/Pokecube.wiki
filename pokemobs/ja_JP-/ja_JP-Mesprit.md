@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ユクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Uxie)<- | ->[アグノム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azelf) |
+| [ユクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Uxie)<- | ->[アグノム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Azelf) |
 #エムリット 
  | 
 --- | ---
@@ -34,7 +34,7 @@ Number: 481|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [エムリット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mesprit)| 
+| [エムリット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mesprit)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

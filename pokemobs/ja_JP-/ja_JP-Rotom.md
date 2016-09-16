@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass)<- | ->[ユクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Uxie) |
+| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass)<- | ->[ユクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Uxie) |
 #ロトム 
  | 
 --- | ---
@@ -40,7 +40,7 @@ Number: 479|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ロトム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rotom)| 
+| [ロトム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rotom)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

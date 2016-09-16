@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath)<- | ->[ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra) |
+| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath)<- | ->[ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra) |
 #ケーシィ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 063|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png]]
 ##説明
 ケーシィ  は エスパー タイプのPokemobです。 
-ケーシィ  はレベル 16　で [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra) に進化します。 
+ケーシィ  はレベル 16　で [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -29,9 +29,9 @@ Number: 063|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Abra)| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra)| 
-| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Alakazam)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mew)| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delcatty)| 
-| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Absol)| 
+| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Abra)| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra)| 
+| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Alakazam)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mew)| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delcatty)| 
+| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Absol)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

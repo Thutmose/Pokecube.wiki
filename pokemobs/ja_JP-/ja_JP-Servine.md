@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snivy)<- | ->[ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Serperior) |
+| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snivy)<- | ->[ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Serperior) |
 #ジャノビー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 496|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png]]
 ##説明
 ジャノビー  は くさ タイプのPokemobです。 
-ジャノビー  はレベル 36　で [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Serperior) に進化します。 ジャノビー  は [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snivy) から進化します。
+ジャノビー  はレベル 36　で [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Serperior) に進化します。 ジャノビー  は [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snivy) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,8 +44,8 @@ Number: 496|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snivy)| 
-| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Serperior)| 
+| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snivy)| 
+| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Serperior)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

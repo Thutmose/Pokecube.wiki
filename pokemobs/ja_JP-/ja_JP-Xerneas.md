@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern)<- | ->[Yveltal](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yveltal) |
+| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern)<- | ->[Yveltal](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yveltal) |
 #Xerneas
  | 
 --- | ---
@@ -39,7 +39,7 @@ Xerneas は Fairy タイプのPokemobです。
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Xerneas)| 
+| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Xerneas)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wooper)<- | ->[エーフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Espeon) |
+| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wooper)<- | ->[エーフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Espeon) |
 #ヌオー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 195|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quagsire.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuagsireS.png]]
 ##説明
 ヌオー  は みず/じめん タイプのPokemobです。 
-ヌオー  は [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wooper) から進化します。
+ヌオー  は [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wooper) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,8 +44,8 @@ Number: 195|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp)| 
-| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert)| 
+| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp)| 
+| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

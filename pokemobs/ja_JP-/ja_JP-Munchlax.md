@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ガブリアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Garchomp)<- | ->[リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Riolu) |
+| [ガブリアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Garchomp)<- | ->[リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Riolu) |
 #ゴンベ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 446|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munchlax.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunchlaxS.png]]
 ##説明
 ゴンベ  は ノーマル タイプのPokemobです。 
-ゴンベ  evolves into [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorlax) when leveled up when Happy. 
+ゴンベ  evolves into [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorlax) when leveled up when Happy. 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,6 +44,6 @@ Number: 446|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorlax)| [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munchlax)| 
+| [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorlax)| [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munchlax)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

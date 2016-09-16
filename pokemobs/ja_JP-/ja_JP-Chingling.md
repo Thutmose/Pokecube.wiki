@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドンカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Honchkrow)<- | ->[ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzor) |
+| [ドンカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Honchkrow)<- | ->[ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzor) |
 #リーシャン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 433|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chingling.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChinglingS.png]]
 ##説明
 リーシャン  は エスパー タイプのPokemobです。 
-リーシャン  evolves into [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimecho) when leveled up when Happy. 
+リーシャン  evolves into [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimecho) when leveled up when Happy. 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -35,6 +35,6 @@ Number: 433|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimecho)| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chingling)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzong)| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzor)| 
+| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimecho)| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chingling)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzong)| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzor)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

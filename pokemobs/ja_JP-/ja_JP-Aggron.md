@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lairon)<- | ->[ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrike) |
+| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lairon)<- | ->[ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrike) |
 #ボスゴドラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 306|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AggronS.png]]
 ##説明
 ボスゴドラ  は はがね/いわ タイプのPokemobです。 
-ボスゴドラ  は [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lairon) から進化します。
+ボスゴドラ  は [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lairon) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -52,7 +52,7 @@ Number: 306|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aron)| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lairon)| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aggron)| 
+| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aron)| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lairon)| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aggron)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

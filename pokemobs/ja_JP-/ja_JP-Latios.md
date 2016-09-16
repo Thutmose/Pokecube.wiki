@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latias)<- | ->[カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyogre) |
+| [ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latias)<- | ->[カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyogre) |
 #ラティオス 
  | 
 --- | ---
@@ -44,7 +44,7 @@ Number: 381|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latias)| [ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latios)| 
+| [ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latias)| [ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latios)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

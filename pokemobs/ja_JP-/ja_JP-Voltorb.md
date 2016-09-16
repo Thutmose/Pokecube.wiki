@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler)<- | ->[マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrode) |
+| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler)<- | ->[マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrode) |
 #ビリリダマ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 100|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Voltorb.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VoltorbS.png]]
 ##説明
 ビリリダマ  は でんき タイプのPokemobです。 
-ビリリダマ  はレベル 30　で [マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrode) に進化します。 
+ビリリダマ  はレベル 30　で [マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrode) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Number: 100|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Voltorb)| [マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrode)| 
+| [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Voltorb)| [マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrode)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

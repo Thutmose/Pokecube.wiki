@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chingling)<- | ->[ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzong) |
+| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chingling)<- | ->[ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzong) |
 #ドーミラー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 436|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bronzor.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BronzorS.png]]
 ##説明
 ドーミラー  は はがね/エスパー タイプのPokemobです。 
-ドーミラー  はレベル 33　で [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzong) に進化します。 
+ドーミラー  はレベル 33　で [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzong) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Number: 436|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chingling)| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzor)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzong)| 
+| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chingling)| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzor)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzong)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

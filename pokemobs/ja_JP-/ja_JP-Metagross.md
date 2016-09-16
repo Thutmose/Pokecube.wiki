@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metang)<- | ->[レジロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regirock) |
+| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metang)<- | ->[レジロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regirock) |
 #メタグロス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 376|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetagrossS.png]]
 ##説明
 メタグロス  は はがね/エスパー タイプのPokemobです。 
-メタグロス  は [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metang) から進化します。
+メタグロス  は [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metang) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,7 +45,7 @@ Number: 376|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beldum)| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metang)| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metagross)| 
+| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beldum)| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metang)| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metagross)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

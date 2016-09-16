@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [デリバード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delibird)<- | ->[エアームド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skarmory) |
+| [デリバード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delibird)<- | ->[エアームド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skarmory) |
 #マンタイン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 226|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mantine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MantineS.png]]
 ##説明
 マンタイン  は みず/ひこう タイプのPokemobです。 
-マンタイン  は [タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mantyke) から進化します。
+マンタイン  は [タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mantyke) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,7 +48,7 @@ Number: 226|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マンタイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mantine)| [タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mantyke)| 
+| [マンタイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mantine)| [タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mantyke)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

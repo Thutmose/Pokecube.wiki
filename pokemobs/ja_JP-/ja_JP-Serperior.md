@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine)<- | ->[ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tepig) |
+| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine)<- | ->[ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tepig) |
 #ジャローダ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 497|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Serperior.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SerperiorS.png]]
 ##説明
 ジャローダ  は くさ タイプのPokemobです。 
-ジャローダ  は [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine) から進化します。
+ジャローダ  は [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,8 +46,8 @@ Number: 497|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snivy)| 
-| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Serperior)| 
+| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snivy)| 
+| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Serperior)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp)<- | ->[ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poochyena) |
+| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp)<- | ->[ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poochyena) |
 #ラグラージ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 260|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwampertS.png]]
 ##説明
 ラグラージ  は みず/じめん タイプのPokemobです。 
-ラグラージ  は [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp) から進化します。
+ラグラージ  は [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,8 +48,8 @@ Number: 260|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp)| 
-| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert)| 
+| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp)| 
+| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

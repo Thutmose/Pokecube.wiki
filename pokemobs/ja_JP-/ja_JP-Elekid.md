@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Smoochum)<- | ->[ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magby) |
+| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Smoochum)<- | ->[ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magby) |
 #エレキッド 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 239|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Elekid.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElekidS.png]]
 ##説明
 エレキッド  は でんき タイプのPokemobです。 
-エレキッド  はレベル 30　で [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electabuzz) に進化します。 
+エレキッド  はレベル 30　で [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electabuzz) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,6 +41,6 @@ Number: 239|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electabuzz)| [サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zapdos)| [エレキッド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Elekid)| [エレキブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electivire)| 
+| [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electabuzz)| [サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zapdos)| [エレキッド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Elekid)| [エレキブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electivire)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

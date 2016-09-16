@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solosis)<- | ->[ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reuniclus) |
+| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solosis)<- | ->[ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reuniclus) |
 #ダブラン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 578|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duosion.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuosionS.png]]
 ##説明
 ダブラン  は エスパー タイプのPokemobです。 
-ダブラン  はレベル 41　で [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reuniclus) に進化します。 ダブラン  は [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solosis) から進化します。
+ダブラン  はレベル 41　で [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reuniclus) に進化します。 ダブラン  は [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solosis) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -37,9 +37,9 @@ Number: 578|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swalot)| 
-| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goomy)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sliggoo)| 
+| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swalot)| 
+| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goomy)| 
+| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sliggoo)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

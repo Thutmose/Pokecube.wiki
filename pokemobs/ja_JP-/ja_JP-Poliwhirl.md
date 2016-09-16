@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwag)<- | ->[ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath) |
+| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwag)<- | ->[ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath) |
 #ニョロゾ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 061|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwhirl.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwhirlS.png]]
 ##説明
 ニョロゾ  は みず タイプのPokemobです。 
-ニョロゾ  は みずのいし を与えることで [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath) に進化します。 ニョロゾ  は King's Rock を与えることで [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Politoed) に進化します。 ニョロゾ  は [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwag) から進化します。
+ニョロゾ  は みずのいし を与えることで [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath) に進化します。 ニョロゾ  は King's Rock を与えることで [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Politoed) に進化します。 ニョロゾ  は [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwag) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,8 +44,8 @@ Number: 061|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Politoed)| 
-| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tympole)| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seismitoad)| 
+| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Politoed)| 
+| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tympole)| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seismitoad)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

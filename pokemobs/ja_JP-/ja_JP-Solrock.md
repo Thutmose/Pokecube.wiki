@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ルナトーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lunatone)<- | ->[ドジョッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Barboach) |
+| [ルナトーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lunatone)<- | ->[ドジョッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Barboach) |
 #ソルロック 
  | 
 --- | ---
@@ -41,7 +41,7 @@ Number: 338|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ルナトーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lunatone)| [ソルロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solrock)| 
+| [ルナトーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lunatone)| [ソルロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solrock)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

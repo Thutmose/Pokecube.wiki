@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shroomish)<- | ->[ツチニン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nincada) |
+| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shroomish)<- | ->[ツチニン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nincada) |
 #キノガッサ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 286|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Breloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BreloomS.png]]
 ##説明
 キノガッサ  は くさ/かくとう タイプのPokemobです。 
-キノガッサ  は [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shroomish) から進化します。
+キノガッサ  は [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shroomish) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,10 +46,10 @@ Number: 286|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke)| 
-| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machamp)| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonlee)| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonchan)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue)| 
-| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blaziken)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom)| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Foongus)| 
-| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Amoonguss)| 
+| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke)| 
+| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machamp)| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonlee)| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonchan)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue)| 
+| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blaziken)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom)| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Foongus)| 
+| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Amoonguss)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

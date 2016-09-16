@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ギラティナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Giratina)<- | ->[フィオネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phione) |
+| [ギラティナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Giratina)<- | ->[フィオネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phione) |
 #クレセリア 
  | 
 --- | ---
@@ -36,7 +36,7 @@ Number: 488|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [クレセリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cresselia)| 
+| [クレセリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cresselia)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

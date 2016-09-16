@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat)<- | ->[クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gloom) |
+| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat)<- | ->[クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gloom) |
 #ナゾノクサ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 043|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oddish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OddishS.png]]
 ##説明
 ナゾノクサ  は くさ/どく タイプのPokemobです。 
-ナゾノクサ  はレベル 21　で [クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gloom) に進化します。 
+ナゾノクサ  はレベル 21　で [クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gloom) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Number: 043|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oddish)| [クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gloom)| [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vileplume)| [キレイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bellossom)| 
+| [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oddish)| [クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gloom)| [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vileplume)| [キレイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bellossom)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

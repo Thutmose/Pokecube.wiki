@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cradily)<- | ->[アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Armaldo) |
+| [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cradily)<- | ->[アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Armaldo) |
 #アノプス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 347|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Anorith.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AnorithS.png]]
 ##説明
 アノプス  は いわ/むし タイプのPokemobです。 
-アノプス  はレベル 40　で [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Armaldo) に進化します。 
+アノプス  はレベル 40　で [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Armaldo) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,6 +43,6 @@ Number: 347|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Armaldo)| 
+| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Armaldo)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

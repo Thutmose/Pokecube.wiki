@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailmer)<- | ->[ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Numel) |
+| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailmer)<- | ->[ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Numel) |
 #ホエルオー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 321|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailord.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailordS.png]]
 ##説明
 ホエルオー  は みず タイプのPokemobです。 
-ホエルオー  は [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailmer) から進化します。
+ホエルオー  は [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailmer) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,7 +46,7 @@ Number: 321|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailmer)| [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailord)| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyogre)| 
+| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailmer)| [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailord)| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyogre)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

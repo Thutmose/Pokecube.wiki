@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dugtrio)<- | ->[ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Persian) |
+| [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dugtrio)<- | ->[ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Persian) |
 #ニャース 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 052|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meowth.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeowthS.png]]
 ##説明
 ニャース  は ノーマル タイプのPokemobです。 
-ニャース  はレベル 28　で [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Persian) に進化します。 
+ニャース  はレベル 28　で [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Persian) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Number: 052|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Abra)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mew)| 
-| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delcatty)| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Absol)| 
+| [ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meowth)| [ペルシアン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Persian)| [ケーシィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Abra)| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mew)| 
+| [エネコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skitty)| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delcatty)| [アブソル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Absol)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

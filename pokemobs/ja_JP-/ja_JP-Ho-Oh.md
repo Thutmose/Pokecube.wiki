@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ルギア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lugia)<- | ->[セレビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Celebi) |
+| [ルギア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lugia)<- | ->[セレビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Celebi) |
 #ホウオウ 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 250|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ホウオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ho-Oh)| 
+| [ホウオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ho-Oh)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dedenne)<- | ->[Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goomy) |
+| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dedenne)<- | ->[Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goomy) |
 #Carbink
  | 
 --- | ---
@@ -37,7 +37,7 @@ Carbink は いわ/Fairy タイプのPokemobです。
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Carbink](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Carbink)| 
+| [Carbink](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Carbink)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

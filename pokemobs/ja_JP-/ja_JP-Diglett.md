@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [モルフォン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venomoth)<- | ->[ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dugtrio) |
+| [モルフォン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venomoth)<- | ->[ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dugtrio) |
 #ディグダ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 050|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiglettS.png]]
 ##説明
 ディグダ  は じめん タイプのPokemobです。 
-ディグダ  はレベル 26　で [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dugtrio) に進化します。 
+ディグダ  はレベル 26　で [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dugtrio) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Number: 050|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diglett)| [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dugtrio)| 
+| [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diglett)| [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dugtrio)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

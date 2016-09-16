@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Baltoy)<- | ->[リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lileep) |
+| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Baltoy)<- | ->[リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lileep) |
 #ネンドール 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 344|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Claydol.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClaydolS.png]]
 ##説明
 ネンドール  は じめん/エスパー タイプのPokemobです。 
-ネンドール  は [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Baltoy) から進化します。
+ネンドール  は [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Baltoy) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,7 +49,7 @@ Number: 344|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Banette)| 
+| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Banette)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

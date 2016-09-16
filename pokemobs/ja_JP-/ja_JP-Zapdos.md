@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [フリーザー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Articuno)<- | ->[ファイヤー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Moltres) |
+| [フリーザー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Articuno)<- | ->[ファイヤー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Moltres) |
 #サンダー 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 145|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electabuzz)| [サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zapdos)| [エレキッド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Elekid)| 
+| [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electabuzz)| [サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zapdos)| [エレキッド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Elekid)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

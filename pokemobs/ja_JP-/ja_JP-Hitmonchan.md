@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonlee)<- | ->[ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickitung) |
+| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonlee)<- | ->[ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickitung) |
 #エビワラー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 107|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonchan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonchanS.png]]
 ##説明
 エビワラー  は かくとう タイプのPokemobです。 
-エビワラー  は [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue) から進化します。
+エビワラー  は [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,9 +48,9 @@ Number: 107|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke)| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machamp)| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonlee)| 
-| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonchan)| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blaziken)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue)| 
-| [カポエラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmontop)| 
+| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke)| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machamp)| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonlee)| 
+| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonchan)| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blaziken)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue)| 
+| [カポエラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmontop)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

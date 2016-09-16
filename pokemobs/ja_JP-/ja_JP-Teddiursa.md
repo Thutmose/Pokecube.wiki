@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sneasel)<- | ->[リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ursaring) |
+| [ニューラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sneasel)<- | ->[リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ursaring) |
 #ヒメグマ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 216|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Teddiursa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TeddiursaS.png]]
 ##説明
 ヒメグマ  は ノーマル タイプのPokemobです。 
-ヒメグマ  はレベル 30　で [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ursaring) に進化します。 
+ヒメグマ  はレベル 30　で [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ursaring) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -45,7 +45,7 @@ Number: 216|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beartic)| 
+| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beartic)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Inkay)<- | ->[Tyrunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrunt) |
+| [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Inkay)<- | ->[Tyrunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrunt) |
 #Malamar
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 687|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Malamar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MalamarS.png]]
 ##説明
 Malamar は あく/エスパー タイプのPokemobです。 
-Malamar は [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Inkay) から進化します。
+Malamar は [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Inkay) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -43,7 +43,7 @@ Malamar は [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Inkay)
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [オクタン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Octillery)| [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Inkay)| [Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Malamar)| 
+| [オクタン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Octillery)| [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Inkay)| [Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Malamar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

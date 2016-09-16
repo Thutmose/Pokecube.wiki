@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ギャラドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gyarados)<- | ->[メタモン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ditto) |
+| [ギャラドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gyarados)<- | ->[メタモン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ditto) |
 #ラプラス 
  | 
 --- | ---
@@ -42,7 +42,7 @@ Number: 131|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ラプラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lapras)| 
+| [ラプラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lapras)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

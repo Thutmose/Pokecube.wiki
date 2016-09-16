@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Onix)<- | ->[スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hypno) |
+| [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Onix)<- | ->[スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hypno) |
 #スリープ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 096|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drowzee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrowzeeS.png]]
 ##説明
 スリープ  は エスパー タイプのPokemobです。 
-スリープ  はレベル 26　で [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hypno) に進化します。 
+スリープ  はレベル 26　で [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hypno) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Number: 096|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drowzee)| [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hypno)| 
+| [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drowzee)| [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hypno)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

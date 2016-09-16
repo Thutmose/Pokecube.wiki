@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マンムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mamoswine)<- | ->[エルレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gallade) |
+| [マンムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mamoswine)<- | ->[エルレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gallade) |
 #ポリゴンＺ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 474|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon-Z.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon-ZS.png]]
 ##説明
 ポリゴンＺ  は ノーマル タイプのPokemobです。 
-ポリゴンＺ  は [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon2) から進化します。
+ポリゴンＺ  は [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon2) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -39,7 +39,7 @@ Number: 474|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon)| [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon2)| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon-Z)| 
+| [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon)| [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon2)| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon-Z)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

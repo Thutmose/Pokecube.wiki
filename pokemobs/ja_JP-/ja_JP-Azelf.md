@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エムリット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mesprit)<- | ->[ディアルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dialga) |
+| [エムリット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mesprit)<- | ->[ディアルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dialga) |
 #アグノム 
  | 
 --- | ---
@@ -39,7 +39,7 @@ Number: 482|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [アグノム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Azelf)| 
+| [アグノム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Azelf)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

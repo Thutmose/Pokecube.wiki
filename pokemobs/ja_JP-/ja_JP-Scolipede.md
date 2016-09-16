@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whirlipede)<- | ->[モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee) |
+| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whirlipede)<- | ->[モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee) |
 #チュリネ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 545|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scolipede.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScolipedeS.png]]
 ##説明
 チュリネ  は むし/どく タイプのPokemobです。 
-チュリネ  は [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whirlipede) から進化します。
+チュリネ  は [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whirlipede) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,7 +48,7 @@ Number: 545|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venipede)| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whirlipede)| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scolipede)| 
+| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venipede)| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whirlipede)| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scolipede)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

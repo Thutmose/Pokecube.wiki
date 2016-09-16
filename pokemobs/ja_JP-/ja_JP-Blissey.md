@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ミルタンク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Miltank)<- | ->[ライコウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raikou) |
+| [ミルタンク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Miltank)<- | ->[ライコウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Raikou) |
 #ハピナス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 242|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blissey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlisseyS.png]]
 ##説明
 ハピナス  は ノーマル タイプのPokemobです。 
-ハピナス  は [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chansey) から進化します。
+ハピナス  は [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chansey) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,6 +47,6 @@ Number: 242|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chansey)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togetic)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blissey)| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Happiny)| 
+| [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chansey)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togetic)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blissey)| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Happiny)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

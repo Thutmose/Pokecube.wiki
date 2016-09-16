@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Anorith)<- | ->[ヒンバス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feebas) |
+| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Anorith)<- | ->[ヒンバス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feebas) |
 #アーマルド 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 348|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Armaldo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArmaldoS.png]]
 ##説明
 アーマルド  は いわ/むし タイプのPokemobです。 
-アーマルド  は [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Anorith) から進化します。
+アーマルド  は [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Anorith) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,6 +48,6 @@ Number: 348|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Armaldo)| 
+| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Armaldo)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

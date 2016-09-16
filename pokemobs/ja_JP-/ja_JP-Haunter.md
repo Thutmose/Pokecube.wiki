@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly)<- | ->[ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar) |
+| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly)<- | ->[ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar) |
 #ゴースト 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 093|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Haunter.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HaunterS.png]]
 ##説明
 ゴースト  は ゴースト/どく タイプのPokemobです。 
-ゴースト  を交換した時、 [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar) に進化します。 ゴースト  は [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly) から進化します。
+ゴースト  を交換した時、 [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar) に進化します。 ゴースト  は [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -42,8 +42,8 @@ Number: 093|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull)| 
-| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir)| 
+| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull)| 
+| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

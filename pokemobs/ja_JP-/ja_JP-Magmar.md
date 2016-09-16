@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electabuzz)<- | ->[カイロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pinsir) |
+| [エレブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electabuzz)<- | ->[カイロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pinsir) |
 #ブーバー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 126|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magmar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagmarS.png]]
 ##説明
 ブーバー  は ほのお タイプのPokemobです。 
-ブーバー  は Magmarizer を与えることで [ブーバーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magmortar) に進化します。 ブーバー  は [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magby) から進化します。
+ブーバー  は Magmarizer を与えることで [ブーバーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magmortar) に進化します。 ブーバー  は [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magby) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,7 +46,7 @@ Number: 126|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ブーバー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magmar)| [ブーバーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magmortar)| [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magby)| 
+| [ブーバー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magmar)| [ブーバーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magmortar)| [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magby)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

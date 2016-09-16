@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Watchog)<- | ->[ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Musharna) |
+| [ミルホッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Watchog)<- | ->[ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Musharna) |
 #ムンナ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 517|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunnaS.png]]
 ##説明
 ムンナ  は エスパー タイプのPokemobです。 
-ムンナ  は つきのいし を与えることで [ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Musharna) に進化します。 
+ムンナ  は つきのいし を与えることで [ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Musharna) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Number: 517|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munna)| [ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Musharna)| 
+| [ムンナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munna)| [ムシャーナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Musharna)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

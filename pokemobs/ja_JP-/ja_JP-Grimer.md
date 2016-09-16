@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong)<- | ->[ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Muk) |
+| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong)<- | ->[ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Muk) |
 #ベトベター 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 088|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grimer.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrimerS.png]]
 ##説明
 ベトベター  は どく タイプのPokemobです。 
-ベトベター  はレベル 38　で [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Muk) に進化します。 
+ベトベター  はレベル 38　で [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Muk) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,9 +43,9 @@ Number: 088|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swalot)| 
-| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goomy)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sliggoo)| 
+| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swalot)| 
+| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goomy)| 
+| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sliggoo)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Squirtle)<- | ->[カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blastoise) |
+| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Squirtle)<- | ->[カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blastoise) |
 #カメール 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 008|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wartortle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WartortleS.png]]
 ##説明
 カメール  は みず タイプのPokemobです。 
-カメール  はレベル 36　で [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blastoise) に進化します。 カメール  は [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Squirtle) から進化します。
+カメール  はレベル 36　で [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blastoise) に進化します。 カメール  は [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Squirtle) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,8 +45,8 @@ Number: 008|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Squirtle)| [カメール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wartortle)| [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blastoise)| [コータス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torkoal)| 
-| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Turtwig)| [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grotle)| [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torterra)| 
+| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Squirtle)| [カメール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wartortle)| [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blastoise)| [コータス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torkoal)| 
+| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Turtwig)| [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grotle)| [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torterra)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

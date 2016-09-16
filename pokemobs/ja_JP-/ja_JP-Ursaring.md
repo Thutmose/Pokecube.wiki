@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Teddiursa)<- | ->[マグマッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slugma) |
+| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Teddiursa)<- | ->[マグマッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slugma) |
 #リングマ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 217|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ursaring.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UrsaringS.png]]
 ##説明
 リングマ  は ノーマル タイプのPokemobです。 
-リングマ  は [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Teddiursa) から進化します。
+リングマ  は [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Teddiursa) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,7 +50,7 @@ Number: 217|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beartic)| 
+| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beartic)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

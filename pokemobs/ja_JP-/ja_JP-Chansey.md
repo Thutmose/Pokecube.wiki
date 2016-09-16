@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhydon)<- | ->[モンジャラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tangela) |
+| [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhydon)<- | ->[モンジャラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tangela) |
 #ラッキー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 113|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chansey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChanseyS.png]]
 ##説明
 ラッキー  は ノーマル タイプのPokemobです。 
-ラッキー  evolves into [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blissey) when leveled up when Happy. ラッキー  は [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Happiny) から進化します。
+ラッキー  evolves into [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blissey) when leveled up when Happy. ラッキー  は [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Happiny) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,7 +47,7 @@ Number: 113|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chansey)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blissey)| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Happiny)| 
+| [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chansey)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blissey)| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Happiny)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

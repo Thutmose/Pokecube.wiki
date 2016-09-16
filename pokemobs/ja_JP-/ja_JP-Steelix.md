@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gligar)<- | ->[ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snubbull) |
+| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gligar)<- | ->[ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snubbull) |
 #ハガネール 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 208|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SteelixS.png]]
 ##説明
 ハガネール  は はがね/じめん タイプのPokemobです。 
-ハガネール  は [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Onix) から進化します。
+ハガネール  は [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Onix) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -54,7 +54,7 @@ Number: 208|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Onix)| [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Steelix)| 
+| [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Onix)| [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Steelix)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

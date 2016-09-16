@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby)<- | ->[ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Voltorb) |
+| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby)<- | ->[ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Voltorb) |
 #キングラー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 099|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kingler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KinglerS.png]]
 ##説明
 キングラー  は みず タイプのPokemobです。 
-キングラー  は [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby) から進化します。
+キングラー  は [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,8 +46,8 @@ Number: 099|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corphish)| 
-| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crustle)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corphish)| 
+| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crustle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

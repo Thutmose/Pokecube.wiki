@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bonsly)<- | ->[ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Happiny) |
+| [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bonsly)<- | ->[ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Happiny) |
 #マネネ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 439|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime Jr..png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime Jr.S.png]]
 ##説明
 マネネ  は エスパー/Fairy タイプのPokemobです。 
-マネネ  は ものまね を覚えた状態でレベルアップすると [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mr. Mime) に進化します。
+マネネ  は ものまね を覚えた状態でレベルアップすると [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mr. Mime) に進化します。
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -36,8 +36,8 @@ Number: 439|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke)| 
-| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machamp)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mr. Mime)| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jynx)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Smoochum)| 
-| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gardevoir)| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mime Jr.)| 
+| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke)| 
+| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machamp)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mr. Mime)| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jynx)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Smoochum)| 
+| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gardevoir)| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mime Jr.)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

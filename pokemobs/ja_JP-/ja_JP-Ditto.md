@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ラプラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lapras)<- | ->[イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eevee) |
+| [ラプラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lapras)<- | ->[イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eevee) |
 #メタモン 
  | 
 --- | ---
@@ -18,7 +18,7 @@ Number: 132|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [メタモン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ditto)| 
+| [メタモン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ditto)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

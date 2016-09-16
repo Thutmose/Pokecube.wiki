@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)<- | ->[コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnemite) |
+| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)<- | ->[コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnemite) |
 #ヤドラン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 080|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowbroS.png]]
 ##説明
 ヤドラン  は みず/エスパー タイプのPokemobです。 
-ヤドラン  は [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke) から進化します。
+ヤドラン  は [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,13 +50,13 @@ Number: 080|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)| 
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mareep)| 
-| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flaaffy)| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ampharos)| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowking)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Girafarig)| 
-| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stantler)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Treecko)| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sceptile)| 
-| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Numel)| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Camerupt)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corphish)| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt)| 
-| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippowdon)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crustle)| 
-| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Deerling)| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sawsbuck)| 
+| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mareep)| 
+| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flaaffy)| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ampharos)| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowking)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Girafarig)| 
+| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stantler)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Treecko)| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sceptile)| 
+| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Numel)| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Camerupt)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corphish)| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt)| 
+| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippowdon)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crustle)| 
+| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Deerling)| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sawsbuck)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

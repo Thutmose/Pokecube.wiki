@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マナフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manaphy)<- | ->[アルセウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arceus) |
+| [マナフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manaphy)<- | ->[アルセウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arceus) |
 #ダークライ 
  | 
 --- | ---
@@ -39,7 +39,7 @@ Number: 491|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ダークライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darkrai)| 
+| [ダークライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darkrai)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

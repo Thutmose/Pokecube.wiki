@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オニドリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fearow)<- | ->[アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arbok) |
+| [オニドリル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Fearow)<- | ->[アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arbok) |
 #アーボ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 023|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ekans.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EkansS.png]]
 ##説明
 アーボ  は どく タイプのPokemobです。 
-アーボ  はレベル 22　で [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arbok) に進化します。 
+アーボ  はレベル 22　で [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arbok) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Number: 023|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snivy)| 
-| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Serperior)| 
+| [アーボ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ekans)| [アーボック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arbok)| [ノコッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dunsparce)| [ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snivy)| 
+| [ジャノビー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Servine)| [ジャローダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Serperior)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

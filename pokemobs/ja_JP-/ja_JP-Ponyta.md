@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golem)<- | ->[ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rapidash) |
+| [ゴローニャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golem)<- | ->[ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rapidash) |
 #ポニータ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 077|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ponyta.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PonytaS.png]]
 ##説明
 ポニータ  は ほのお タイプのPokemobです。 
-ポニータ  はレベル 40　で [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rapidash) に進化します。 
+ポニータ  はレベル 40　で [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rapidash) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Number: 077|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ponyta)| [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rapidash)| 
+| [ポニータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ponyta)| [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rapidash)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

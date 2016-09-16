@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnemite)<- | ->[Farfetch'd](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Farfetch'd) |
+| [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnemite)<- | ->[Farfetch'd](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Farfetch'd) |
 #レアコイル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 082|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magneton.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnetonS.png]]
 ##説明
 レアコイル  は でんき/はがね タイプのPokemobです。 
-レアコイル  は [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnemite) から進化します。
+レアコイル  は [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnemite) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,7 +47,7 @@ Number: 082|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnemite)| [レアコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magneton)| [ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnezone)| 
+| [コイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnemite)| [レアコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magneton)| [ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnezone)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

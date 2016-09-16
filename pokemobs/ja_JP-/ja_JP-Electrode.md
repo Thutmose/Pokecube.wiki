@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Voltorb)<- | ->[タマタマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Exeggcute) |
+| [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Voltorb)<- | ->[タマタマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Exeggcute) |
 #マルマイン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 101|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrode.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrodeS.png]]
 ##説明
 マルマイン  は でんき タイプのPokemobです。 
-マルマイン  は [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Voltorb) から進化します。
+マルマイン  は [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Voltorb) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -42,7 +42,7 @@ Number: 101|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Voltorb)| [マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrode)| 
+| [ビリリダマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Voltorb)| [マルマイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrode)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tepig)<- | ->[エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Emboar) |
+| [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tepig)<- | ->[エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Emboar) |
 #チャオブー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 499|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pignite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PigniteS.png]]
 ##説明
 チャオブー  は ほのお/かくとう タイプのPokemobです。 
-チャオブー  はレベル 36　で [エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Emboar) に進化します。 チャオブー  は [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tepig) から進化します。
+チャオブー  はレベル 36　で [エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Emboar) に進化します。 チャオブー  は [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tepig) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,9 +47,9 @@ Number: 499|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Primeape)| [ウリムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swinub)| [イノムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Piloswine)| 
-| [バネブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spoink)| [ブーピッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grumpig)| [マンムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mamoswine)| [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tepig)| 
-| [チャオブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pignite)| [エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Emboar)| 
+| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Primeape)| [ウリムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swinub)| [イノムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Piloswine)| 
+| [バネブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spoink)| [ブーピッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grumpig)| [マンムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mamoswine)| [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tepig)| 
+| [チャオブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pignite)| [エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Emboar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

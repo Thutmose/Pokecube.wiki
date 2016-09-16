@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lampent)<- | ->[キバゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Axew) |
+| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lampent)<- | ->[キバゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Axew) |
 #シャンデラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 609|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chandelure.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChandelureS.png]]
 ##説明
 シャンデラ  は ゴースト/ほのお タイプのPokemobです。 
-シャンデラ  は [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lampent) から進化します。
+シャンデラ  は [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lampent) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -34,7 +34,7 @@ Number: 609|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Litwick)| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lampent)| [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chandelure)| 
+| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Litwick)| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lampent)| [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chandelure)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubchoo)<- | ->[マッギョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stunfisk) |
+| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubchoo)<- | ->[マッギョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stunfisk) |
 #ツンベアー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 614|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beartic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BearticS.png]]
 ##説明
 ツンベアー  は こおり タイプのPokemobです。 
-ツンベアー  は [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubchoo) から進化します。
+ツンベアー  は [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubchoo) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,7 +50,7 @@ Number: 614|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beartic)| 
+| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beartic)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

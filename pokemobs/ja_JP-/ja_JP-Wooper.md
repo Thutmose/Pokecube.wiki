@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヤンヤンマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yanma)<- | ->[ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quagsire) |
+| [ヤンヤンマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yanma)<- | ->[ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quagsire) |
 #ウパー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 194|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wooper.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WooperS.png]]
 ##説明
 ウパー  は みず/じめん タイプのPokemobです。 
-ウパー  はレベル 20　で [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quagsire) に進化します。 
+ウパー  はレベル 20　で [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quagsire) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Number: 194|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marshtomp)| 
-| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert)| 
+| [ウパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wooper)| [ヌオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Quagsire)| [ミズゴロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mudkip)| [ヌマクロー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marshtomp)| 
+| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

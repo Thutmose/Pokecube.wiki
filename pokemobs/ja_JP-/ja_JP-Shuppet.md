@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ミロカロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Milotic)<- | ->[ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Banette) |
+| [ミロカロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Milotic)<- | ->[ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Banette) |
 #カゲボウズ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 353|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuppet.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuppetS.png]]
 ##説明
 カゲボウズ  は ゴースト タイプのPokemobです。 
-カゲボウズ  はレベル 37　で [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Banette) に進化します。 
+カゲボウズ  はレベル 37　で [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Banette) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Number: 353|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Banette)| 
+| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Banette)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

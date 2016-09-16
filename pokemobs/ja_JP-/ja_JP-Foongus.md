@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エモンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Emolga)<- | ->[モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Amoonguss) |
+| [エモンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Emolga)<- | ->[モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Amoonguss) |
 #タマゲタケ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 590|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Foongus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FoongusS.png]]
 ##説明
 タマゲタケ  は くさ/どく タイプのPokemobです。 
-タマゲタケ  はレベル 39　で [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Amoonguss) に進化します。 
+タマゲタケ  はレベル 39　で [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Amoonguss) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -38,8 +38,8 @@ Number: 590|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom)| 
-| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Foongus)| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Amoonguss)| 
+| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom)| 
+| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Foongus)| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Amoonguss)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エルレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gallade)<- | ->[ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass) |
+| [エルレイド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gallade)<- | ->[ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass) |
 #ヨノワール 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 477|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusknoir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusknoirS.png]]
 ##説明
 ヨノワール  は ゴースト タイプのPokemobです。 
-ヨノワール  は [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusclops) から進化します。
+ヨノワール  は [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusclops) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,8 +50,8 @@ Number: 477|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull)| 
-| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir)| 
+| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull)| 
+| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

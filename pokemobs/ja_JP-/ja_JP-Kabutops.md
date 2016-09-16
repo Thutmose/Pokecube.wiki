@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabuto)<- | ->[プテラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aerodactyl) |
+| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabuto)<- | ->[プテラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aerodactyl) |
 #カブトプス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 141|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kabutops.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KabutopsS.png]]
 ##説明
 カブトプス  は いわ/みず タイプのPokemobです。 
-カブトプス  は [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabuto) から進化します。
+カブトプス  は [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabuto) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,6 +49,6 @@ Number: 141|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Armaldo)| 
+| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Armaldo)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

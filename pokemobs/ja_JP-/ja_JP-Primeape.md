@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mankey)<- | ->[ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Growlithe) |
+| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mankey)<- | ->[ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Growlithe) |
 #オコリザル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 057|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Primeape.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PrimeapeS.png]]
 ##説明
 オコリザル  は かくとう タイプのPokemobです。 
-オコリザル  は [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mankey) から進化します。
+オコリザル  は [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mankey) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,10 +47,10 @@ Number: 057|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Primeape)| [エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aipom)| [ウリムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swinub)| 
-| [イノムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Piloswine)| [バネブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spoink)| [ブーピッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grumpig)| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimchar)| 
-| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Monferno)| [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Infernape)| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ambipom)| [マンムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mamoswine)| 
-| [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tepig)| [チャオブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pignite)| [エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Emboar)| 
+| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Primeape)| [エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aipom)| [ウリムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swinub)| 
+| [イノムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Piloswine)| [バネブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spoink)| [ブーピッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grumpig)| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimchar)| 
+| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Monferno)| [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Infernape)| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ambipom)| [マンムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mamoswine)| 
+| [ポカブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tepig)| [チャオブー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pignite)| [エンブオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Emboar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

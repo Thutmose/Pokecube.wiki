@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [サメハダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sharpedo)<- | ->[ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailord) |
+| [サメハダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sharpedo)<- | ->[ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailord) |
 #ホエルコ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 320|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailmer.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailmerS.png]]
 ##説明
 ホエルコ  は みず タイプのPokemobです。 
-ホエルコ  はレベル 40　で [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailord) に進化します。 
+ホエルコ  はレベル 40　で [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailord) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Number: 320|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailmer)| [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailord)| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyogre)| 
+| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailmer)| [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailord)| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyogre)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [スターミー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Starmie)<- | ->[ストライク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scyther) |
+| [スターミー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Starmie)<- | ->[ストライク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scyther) |
 #バリヤード 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 122|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mr. Mime.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mr. MimeS.png]]
 ##説明
 バリヤード  は エスパー/Fairy タイプのPokemobです。 
-バリヤード  は [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mime Jr.) から進化します。
+バリヤード  は [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mime Jr.) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -40,9 +40,9 @@ Number: 122|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke)| 
-| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machamp)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mr. Mime)| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jynx)| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ralts)| 
-| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gardevoir)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Smoochum)| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mime Jr.)| 
+| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke)| 
+| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machamp)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mr. Mime)| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jynx)| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ralts)| 
+| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kirlia)| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gardevoir)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Smoochum)| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mime Jr.)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

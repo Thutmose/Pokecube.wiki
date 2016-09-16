@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [クチート ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mawile)<- | ->[コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lairon) |
+| [クチート ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mawile)<- | ->[コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lairon) |
 #ココドラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 304|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AronS.png]]
 ##説明
 ココドラ  は はがね/いわ タイプのPokemobです。 
-ココドラ  はレベル 32　で [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lairon) に進化します。 
+ココドラ  はレベル 32　で [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lairon) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 304|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aron)| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lairon)| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aggron)| 
+| [ココドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aron)| [コドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lairon)| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aggron)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

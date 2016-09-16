@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [アンノーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Unown)<- | ->[キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Girafarig) |
+| [アンノーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Unown)<- | ->[キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Girafarig) |
 #ソーナンス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 202|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wobbuffet.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WobbuffetS.png]]
 ##説明
 ソーナンス  は エスパー タイプのPokemobです。 
-ソーナンス  は [ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wynaut) から進化します。
+ソーナンス  は [ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wynaut) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -24,7 +24,7 @@ Number: 202|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ソーナンス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wobbuffet)| [ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wynaut)| 
+| [ソーナンス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wobbuffet)| [ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wynaut)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

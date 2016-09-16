@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ambipom)<- | ->[フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifblim) |
+| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ambipom)<- | ->[フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifblim) |
 #フワンテ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 425|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifloon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifloonS.png]]
 ##説明
 フワンテ  は ゴースト/ひこう タイプのPokemobです。 
-フワンテ  はレベル 28　で [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifblim) に進化します。 
+フワンテ  はレベル 28　で [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifblim) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Number: 425|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifloon)| 
-| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifblim)| 
+| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifloon)| 
+| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifblim)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

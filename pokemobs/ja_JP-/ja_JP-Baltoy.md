@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt)<- | ->[ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Claydol) |
+| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt)<- | ->[ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Claydol) |
 #ヤジロン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 343|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Baltoy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BaltoyS.png]]
 ##説明
 ヤジロン  は じめん/エスパー タイプのPokemobです。 
-ヤジロン  はレベル 36　で [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Claydol) に進化します。 
+ヤジロン  はレベル 36　で [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Claydol) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 343|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Banette)| 
+| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Banette)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

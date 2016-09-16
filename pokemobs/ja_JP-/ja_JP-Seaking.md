@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [トサキント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goldeen)<- | ->[ヒトデマン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Staryu) |
+| [トサキント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goldeen)<- | ->[ヒトデマン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Staryu) |
 #アズマオウ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 119|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seaking.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeakingS.png]]
 ##説明
 アズマオウ  は みず タイプのPokemobです。 
-アズマオウ  は [トサキント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goldeen) から進化します。
+アズマオウ  は [トサキント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goldeen) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -43,10 +43,10 @@ Number: 119|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [トサキント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goldeen)| [アズマオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seaking)| [コイキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magikarp)| [チョンチー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chinchou)| 
-| [ランターン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lanturn)| [ハリーセン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Qwilfish)| [テッポウオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Remoraid)| [キバニア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Carvanha)| 
-| [サメハダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sharpedo)| [ドジョッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Barboach)| [ナマズン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whiscash)| [ヒンバス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feebas)| 
-| [ジーランス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Relicanth)| [ママンボウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Alomomola)| [マッギョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stunfisk)| 
+| [トサキント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goldeen)| [アズマオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seaking)| [コイキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magikarp)| [チョンチー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chinchou)| 
+| [ランターン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lanturn)| [ハリーセン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Qwilfish)| [テッポウオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Remoraid)| [キバニア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Carvanha)| 
+| [サメハダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sharpedo)| [ドジョッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Barboach)| [ナマズン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whiscash)| [ヒンバス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feebas)| 
+| [ジーランス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Relicanth)| [ママンボウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Alomomola)| [マッギョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stunfisk)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

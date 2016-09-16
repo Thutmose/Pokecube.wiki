@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg)<- | ->[Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern) |
+| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg)<- | ->[Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern) |
 #Noibat
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 714|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noibat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoibatS.png]]
 ##説明
 Noibat は ひこう/ドラゴン タイプのPokemobです。 
-Noibat はレベル 48　で [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern) に進化します。 
+Noibat はレベル 48　で [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Noibat はレベル 48　で [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Woobat)| 
-| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noivern)| 
+| [ズバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zubat)| [ゴルバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Golbat)| [クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat)| [コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Woobat)| 
+| [ココロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noivern)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

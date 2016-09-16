@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickitung)<- | ->[マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weezing) |
+| [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickitung)<- | ->[マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weezing) |
 #ドガース 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 109|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Koffing.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KoffingS.png]]
 ##説明
 ドガース  は どく タイプのPokemobです。 
-ドガース  はレベル 35　で [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weezing) に進化します。 
+ドガース  はレベル 35　で [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weezing) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Number: 109|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Koffing)| [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Weezing)| 
+| [ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Koffing)| [マタドガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Weezing)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

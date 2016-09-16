@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scolipede)<- | ->[エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whimsicott) |
+| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scolipede)<- | ->[エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whimsicott) |
 #モンメン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 546|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cottonee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CottoneeS.png]]
 ##説明
 モンメン  は くさ/Fairy タイプのPokemobです。 
-モンメン  は たいようのいし を与えることで [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whimsicott) に進化します。 
+モンメン  は たいようのいし を与えることで [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whimsicott) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Number: 546|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee)| 
-| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whimsicott)| 
+| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee)| 
+| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whimsicott)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

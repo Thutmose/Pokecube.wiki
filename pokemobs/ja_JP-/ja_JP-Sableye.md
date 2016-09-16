@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delcatty)<- | ->[クチート ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mawile) |
+| [エネコロロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delcatty)<- | ->[クチート ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mawile) |
 #ヤミラミ 
  | 
 --- | ---
@@ -46,7 +46,7 @@ Number: 302|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤミカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Murkrow)| [ヤミラミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sableye)| 
+| [ヤミカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Murkrow)| [ヤミラミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sableye)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

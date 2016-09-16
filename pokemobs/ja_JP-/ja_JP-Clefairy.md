@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ニドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidoking)<- | ->[ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefable) |
+| [ニドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nidoking)<- | ->[ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefable) |
 #ピッピ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 035|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefairy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefairyS.png]]
 ##説明
 ピッピ  は Fairy タイプのPokemobです。 
-ピッピ  は つきのいし を与えることで [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefable) に進化します。 ピッピ  は [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cleffa) から進化します。
+ピッピ  は つきのいし を与えることで [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefable) に進化します。 ピッピ  は [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cleffa) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,8 +47,8 @@ Number: 035|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefable)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snubbull)| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Granbull)| 
-| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cleffa)| 
+| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefable)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snubbull)| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Granbull)| 
+| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cleffa)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

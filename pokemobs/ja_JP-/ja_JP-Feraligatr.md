@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croconaw)<- | ->[オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sentret) |
+| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croconaw)<- | ->[オタチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sentret) |
 #オーダイル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 160|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Feraligatr.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FeraligatrS.png]]
 ##説明
 オーダイル  は みず タイプのPokemobです。 
-オーダイル  は [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croconaw) から進化します。
+オーダイル  は [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croconaw) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -52,8 +52,8 @@ Number: 160|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandile)| 
-| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile)| 
+| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandile)| 
+| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

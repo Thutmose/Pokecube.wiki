@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [レジギガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regigigas)<- | ->[クレセリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cresselia) |
+| [レジギガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regigigas)<- | ->[クレセリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cresselia) |
 #ギラティナ 
  | 
 --- | ---
@@ -42,7 +42,7 @@ Number: 487|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ギラティナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Giratina)| 
+| [ギラティナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Giratina)| 
 ##Alternate Formes
 ##pkmn.Giratina Origin.name
 | |

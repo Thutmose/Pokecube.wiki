@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venipede)<- | ->[チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scolipede) |
+| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venipede)<- | ->[チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scolipede) |
 #ホイーガ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 544|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whirlipede.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhirlipedeS.png]]
 ##説明
 ホイーガ  は むし/どく タイプのPokemobです。 
-ホイーガ  はレベル 30　で [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scolipede) に進化します。 ホイーガ  は [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venipede) から進化します。
+ホイーガ  はレベル 30　で [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scolipede) に進化します。 ホイーガ  は [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venipede) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,7 +44,7 @@ Number: 544|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venipede)| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whirlipede)| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Scolipede)| 
+| [フシデ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venipede)| [ホイーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whirlipede)| [チュリネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Scolipede)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

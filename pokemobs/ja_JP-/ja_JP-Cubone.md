@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ナッシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Exeggutor)<- | ->[ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marowak) |
+| [ナッシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Exeggutor)<- | ->[ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marowak) |
 #カラカラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 104|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CuboneS.png]]
 ##説明
 カラカラ  は じめん タイプのPokemobです。 
-カラカラ  はレベル 28　で [ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marowak) に進化します。 
+カラカラ  はレベル 28　で [ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marowak) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Number: 104|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubone)| [ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Marowak)| 
+| [カラカラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubone)| [ガラガラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Marowak)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

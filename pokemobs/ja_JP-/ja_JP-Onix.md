@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar)<- | ->[スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drowzee) |
+| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar)<- | ->[スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drowzee) |
 #イワーク 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 095|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Onix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OnixS.png]]
 ##説明
 イワーク  は いわ/じめん タイプのPokemobです。 
-イワーク  は MetalCoat を与えることで [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Steelix) に進化します。 
+イワーク  は MetalCoat を与えることで [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Steelix) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -49,7 +49,7 @@ Number: 095|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Onix)| [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Steelix)| 
+| [イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Onix)| [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Steelix)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

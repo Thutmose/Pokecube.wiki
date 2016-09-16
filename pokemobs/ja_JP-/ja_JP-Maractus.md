@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darmanitan)<- | ->[イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dwebble) |
+| [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darmanitan)<- | ->[イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dwebble) |
 #マラカッチ 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 556|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacnea)| [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacturne)| [マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Maractus)| 
+| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacnea)| [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacturne)| [マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Maractus)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

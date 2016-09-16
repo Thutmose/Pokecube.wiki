@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [レックウザ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rayquaza)<- | ->[デオキシス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Deoxys) |
+| [レックウザ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rayquaza)<- | ->[デオキシス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Deoxys) |
 #ジラーチ 
  | 
 --- | ---
@@ -40,7 +40,7 @@ Number: 385|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ジラーチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jirachi)| 
+| [ジラーチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jirachi)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

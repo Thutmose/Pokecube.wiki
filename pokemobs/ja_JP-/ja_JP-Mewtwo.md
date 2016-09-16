@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カイリュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dragonite)<- | ->[ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mew) |
+| [カイリュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dragonite)<- | ->[ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mew) |
 #ミュウツー 
  | 
 --- | ---
@@ -42,7 +42,7 @@ Number: 150|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ミュウツー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mewtwo)| 
+| [ミュウツー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mewtwo)| 
 ##Alternate Formes
 ##Mega Mewtwo Y
 | |

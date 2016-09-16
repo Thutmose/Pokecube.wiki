@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [イノムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Piloswine)<- | ->[テッポウオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Remoraid) |
+| [イノムー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Piloswine)<- | ->[テッポウオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Remoraid) |
 #サニーゴ 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 222|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [サニーゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corsola)| 
+| [サニーゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corsola)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

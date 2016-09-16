@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Larvitar)<- | ->[バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyranitar) |
+| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Larvitar)<- | ->[バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyranitar) |
 #サナギラス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 247|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pupitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png]]
 ##説明
 サナギラス  は いわ/じめん タイプのPokemobです。 
-サナギラス  はレベル 55　で [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyranitar) に進化します。 サナギラス  は [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Larvitar) から進化します。
+サナギラス  はレベル 55　で [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyranitar) に進化します。 サナギラス  は [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Larvitar) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,7 +46,7 @@ Number: 247|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Larvitar)| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pupitar)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyranitar)| 
+| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Larvitar)| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pupitar)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyranitar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

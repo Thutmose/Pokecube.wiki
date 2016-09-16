@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ライコウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raikou)<- | ->[スイクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Suicune) |
+| [ライコウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Raikou)<- | ->[スイクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Suicune) |
 #エンテイ 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 244|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [エンテイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Entei)| 
+| [エンテイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Entei)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

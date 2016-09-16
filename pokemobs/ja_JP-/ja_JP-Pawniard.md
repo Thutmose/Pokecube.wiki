@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マッギョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stunfisk)<- | ->[キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bisharp) |
+| [マッギョ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stunfisk)<- | ->[キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bisharp) |
 #コマタナ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 624|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pawniard.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PawniardS.png]]
 ##説明
 コマタナ  は あく/はがね タイプのPokemobです。 
-コマタナ  はレベル 52　で [キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bisharp) に進化します。 
+コマタナ  はレベル 52　で [キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bisharp) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 624|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pawniard)| [キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bisharp)| 
+| [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pawniard)| [キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bisharp)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

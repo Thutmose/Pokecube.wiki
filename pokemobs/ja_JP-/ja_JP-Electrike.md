@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aggron)<- | ->[ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manectric) |
+| [ボスゴドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aggron)<- | ->[ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manectric) |
 #ラクライ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 309|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrike.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrikeS.png]]
 ##説明
 ラクライ  は でんき タイプのPokemobです。 
-ラクライ  はレベル 26　で [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manectric) に進化します。 
+ラクライ  はレベル 26　で [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manectric) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Number: 309|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndoom)| 
-| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manectric)| 
+| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndoom)| 
+| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manectric)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

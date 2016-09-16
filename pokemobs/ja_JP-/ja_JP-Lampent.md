@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Litwick)<- | ->[シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chandelure) |
+| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Litwick)<- | ->[シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chandelure) |
 #ランプラー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 608|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lampent.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LampentS.png]]
 ##説明
 ランプラー  は ゴースト/ほのお タイプのPokemobです。 
-ランプラー  は やみのいし を与えることで [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chandelure) に進化します。 ランプラー  は [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Litwick) から進化します。
+ランプラー  は やみのいし を与えることで [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chandelure) に進化します。 ランプラー  は [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Litwick) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,7 +46,7 @@ Number: 608|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Litwick)| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lampent)| [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chandelure)| 
+| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Litwick)| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lampent)| [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chandelure)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

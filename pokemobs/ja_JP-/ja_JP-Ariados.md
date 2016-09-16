@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spinarak)<- | ->[クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crobat) |
+| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spinarak)<- | ->[クロバット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crobat) |
 #アリアドス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 168|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ariados.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AriadosS.png]]
 ##説明
 アリアドス  は むし/どく タイプのPokemobです。 
-アリアドス  は [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spinarak) から進化します。
+アリアドス  は [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spinarak) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,9 +50,9 @@ Number: 168|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect)| [コンパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venonat)| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spinarak)| 
-| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ariados)| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gligar)| [スコルピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skorupi)| [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drapion)| 
-| [グライオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gliscor)| [バチュル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Joltik)| [デンチュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Galvantula)| 
+| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect)| [コンパン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venonat)| [イトマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spinarak)| 
+| [アリアドス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ariados)| [グライガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gligar)| [スコルピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skorupi)| [ドラピオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drapion)| 
+| [グライオン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gliscor)| [バチュル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Joltik)| [デンチュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Galvantula)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

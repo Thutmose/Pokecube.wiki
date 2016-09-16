@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ナットレイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ferrothorn)<- | ->[ギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klang) |
+| [ナットレイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ferrothorn)<- | ->[ギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klang) |
 #ギアル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 599|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klink.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlinkS.png]]
 ##説明
 ギアル  は はがね タイプのPokemobです。 
-ギアル  はレベル 38　で [ギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klang) に進化します。 
+ギアル  はレベル 38　で [ギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klang) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Number: 599|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klink)| [ギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klang)| [ギギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klinklang)| 
+| [ギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klink)| [ギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klang)| [ギギギアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klinklang)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

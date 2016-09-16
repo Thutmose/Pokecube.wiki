@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Muk)<- | ->[パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cloyster) |
+| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Muk)<- | ->[パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cloyster) |
 #シェルダー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 090|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shellder.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShellderS.png]]
 ##説明
 シェルダー  は みず タイプのPokemobです。 
-シェルダー  は みずのいし を与えることで [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cloyster) に進化します。 
+シェルダー  は みずのいし を与えることで [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cloyster) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Number: 090|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shellder)| [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cloyster)| 
+| [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shellder)| [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cloyster)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

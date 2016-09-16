@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Goodra](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goodra)<- | ->[Phantump](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phantump) |
+| [Goodra](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goodra)<- | ->[Phantump](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phantump) |
 #Klefki
  | 
 --- | ---
@@ -35,7 +35,7 @@ Klefki は はがね/Fairy タイプのPokemobです。
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klefki](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klefki)| 
+| [Klefki](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klefki)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

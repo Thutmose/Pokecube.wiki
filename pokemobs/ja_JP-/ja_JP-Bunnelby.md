@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Greninja](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Greninja)<- | ->[Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diggersby) |
+| [Greninja](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Greninja)<- | ->[Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diggersby) |
 #Bunnelby
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 659|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bunnelby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BunnelbyS.png]]
 ##説明
 Bunnelby は ノーマル タイプのPokemobです。 
-Bunnelby はレベル 20　で [Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diggersby) に進化します。 
+Bunnelby はレベル 20　で [Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diggersby) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Bunnelby はレベル 20　で [Diggersby](https://github.com/Thutmose/Pokecube/wiki/j
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ピカチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pikachu)| [ライチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raichu)| [ピチュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pichu)| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bunnelby)| 
-| [Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diggersby)| 
+| [ピカチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pikachu)| [ライチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Raichu)| [ピチュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pichu)| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bunnelby)| 
+| [Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diggersby)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

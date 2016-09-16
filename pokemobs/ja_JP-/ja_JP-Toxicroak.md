@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croagunk)<- | ->[タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mantyke) |
+| [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croagunk)<- | ->[タマンタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mantyke) |
 #ドクロッグ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 454|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Toxicroak.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ToxicroakS.png]]
 ##説明
 ドクロッグ  は どく/かくとう タイプのPokemobです。 
-ドクロッグ  は [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croagunk) から進化します。
+ドクロッグ  は [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croagunk) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -51,9 +51,9 @@ Number: 454|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [フシギダネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bulbasaur)| [フシギソウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ivysaur)| [フシギバナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venusaur)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Politoed)| 
-| [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croagunk)| [ドクロッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Frogadier)| 
-| [Greninja](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Greninja)| 
+| [フシギダネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bulbasaur)| [フシギソウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ivysaur)| [フシギバナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venusaur)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Politoed)| 
+| [グレッグル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croagunk)| [ドクロッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Frogadier)| 
+| [Greninja](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Greninja)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

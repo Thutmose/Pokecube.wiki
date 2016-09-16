@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drowzee)<- | ->[クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby) |
+| [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drowzee)<- | ->[クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby) |
 #スリーパー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 097|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hypno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HypnoS.png]]
 ##説明
 スリーパー  は エスパー タイプのPokemobです。 
-スリーパー  は [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drowzee) から進化します。
+スリーパー  は [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drowzee) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,7 +47,7 @@ Number: 097|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drowzee)| [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hypno)| 
+| [スリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drowzee)| [スリーパー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hypno)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

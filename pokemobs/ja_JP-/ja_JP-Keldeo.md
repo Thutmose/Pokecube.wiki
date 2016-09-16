@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [キュレム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyurem)<- | ->[Meloetta](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meloetta Aria) |
+| [キュレム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyurem)<- | ->[Meloetta](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meloetta Aria) |
 #ケルディオ 
  | 
 --- | ---
@@ -39,7 +39,7 @@ Number: 647|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ケルディオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Keldeo)| 
+| [ケルディオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Keldeo)| 
 ##Alternate Formes
 ##pkmn.Keldeo Resolute.name
 | |

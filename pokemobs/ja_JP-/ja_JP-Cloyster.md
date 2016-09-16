@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shellder)<- | ->[ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly) |
+| [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shellder)<- | ->[ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly) |
 #パルシェン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 091|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cloyster.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CloysterS.png]]
 ##説明
 パルシェン  は みず/こおり タイプのPokemobです。 
-パルシェン  は [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shellder) から進化します。
+パルシェン  は [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shellder) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -39,7 +39,7 @@ Number: 091|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shellder)| [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cloyster)| 
+| [シェルダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shellder)| [パルシェン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cloyster)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

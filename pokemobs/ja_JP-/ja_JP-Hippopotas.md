@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lucario)<- | ->[カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippowdon) |
+| [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lucario)<- | ->[カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippowdon) |
 #ヒポポタス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 449|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hippopotas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HippopotasS.png]]
 ##説明
 ヒポポタス  は じめん タイプのPokemobです。 
-ヒポポタス  はレベル 34　で [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippowdon) に進化します。 
+ヒポポタス  はレベル 34　で [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippowdon) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -37,10 +37,10 @@ Number: 449|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mareep)| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flaaffy)| 
-| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ampharos)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Girafarig)| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stantler)| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Numel)| 
-| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Camerupt)| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippowdon)| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Deerling)| 
-| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sawsbuck)| 
+| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mareep)| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flaaffy)| 
+| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ampharos)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Girafarig)| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stantler)| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Numel)| 
+| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Camerupt)| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippowdon)| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Deerling)| 
+| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sawsbuck)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

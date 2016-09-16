@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swampert)<- | ->[グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mightyena) |
+| [ラグラージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swampert)<- | ->[グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mightyena) |
 #ポチエナ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 261|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poochyena.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoochyenaS.png]]
 ##説明
 ポチエナ  は あく タイプのPokemobです。 
-ポチエナ  はレベル 18　で [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mightyena) に進化します。 
+ポチエナ  はレベル 18　で [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mightyena) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Number: 261|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndoom)| 
-| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manectric)| 
+| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndoom)| 
+| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manectric)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

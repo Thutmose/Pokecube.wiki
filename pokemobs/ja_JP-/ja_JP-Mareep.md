@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ネイティオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Xatu)<- | ->[モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flaaffy) |
+| [ネイティオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Xatu)<- | ->[モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flaaffy) |
 #メリープ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 179|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mareep.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MareepS.png]]
 ##説明
 メリープ  は でんき タイプのPokemobです。 
-メリープ  はレベル 15　で [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flaaffy) に進化します。 
+メリープ  はレベル 15　で [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flaaffy) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -40,10 +40,10 @@ Number: 179|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mareep)| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flaaffy)| 
-| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ampharos)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Girafarig)| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stantler)| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Numel)| 
-| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Camerupt)| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippowdon)| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Deerling)| 
-| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sawsbuck)| 
+| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mareep)| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flaaffy)| 
+| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ampharos)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Girafarig)| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stantler)| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Numel)| 
+| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Camerupt)| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippowdon)| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Deerling)| 
+| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sawsbuck)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke)<- | ->[マダツボミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bellsprout) |
+| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke)<- | ->[マダツボミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bellsprout) |
 #カイリキー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 068|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machamp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachampS.png]]
 ##説明
 カイリキー  は かくとう タイプのPokemobです。 
-カイリキー  は [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke) から進化します。
+カイリキー  は [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -51,11 +51,11 @@ Number: 068|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machoke)| 
-| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Machamp)| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonlee)| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonchan)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mr. Mime)| 
-| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jynx)| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blaziken)| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kirlia)| 
-| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gardevoir)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Smoochum)| 
-| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mime Jr.)| 
+| [ユンゲラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kadabra)| [フーディン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Alakazam)| [ワンリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machop)| [ゴーリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machoke)| 
+| [カイリキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Machamp)| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonlee)| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonchan)| [バリヤード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mr. Mime)| 
+| [ルージュラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jynx)| [バシャーモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blaziken)| [ラルトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ralts)| [キルリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kirlia)| 
+| [サーナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gardevoir)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue)| [ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Smoochum)| 
+| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mime Jr.)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

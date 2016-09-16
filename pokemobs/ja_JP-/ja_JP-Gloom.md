@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oddish)<- | ->[ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vileplume) |
+| [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oddish)<- | ->[ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vileplume) |
 #クサイハナ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 044|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GloomS.png]]
 ##説明
 クサイハナ  は くさ/どく タイプのPokemobです。 
-クサイハナ  は リーフのいし を与えることで [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vileplume) に進化します。 クサイハナ  は たいようのいし を与えることで [キレイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bellossom) に進化します。 クサイハナ  は [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oddish) から進化します。
+クサイハナ  は リーフのいし を与えることで [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vileplume) に進化します。 クサイハナ  は たいようのいし を与えることで [キレイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bellossom) に進化します。 クサイハナ  は [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oddish) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -41,7 +41,7 @@ Number: 044|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Oddish)| [クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gloom)| [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vileplume)| [キレイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bellossom)| 
+| [ナゾノクサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Oddish)| [クサイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gloom)| [ラフレシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vileplume)| [キレイハナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bellossom)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

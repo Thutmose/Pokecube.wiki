@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Turtwig)<- | ->[ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torterra) |
+| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Turtwig)<- | ->[ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torterra) |
 #ハヤシガメ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 388|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grotle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrotleS.png]]
 ##説明
 ハヤシガメ  は くさ タイプのPokemobです。 
-ハヤシガメ  はレベル 32　で [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torterra) に進化します。 ハヤシガメ  は [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Turtwig) から進化します。
+ハヤシガメ  はレベル 32　で [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torterra) に進化します。 ハヤシガメ  は [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Turtwig) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -41,8 +41,8 @@ Number: 388|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Squirtle)| [カメール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wartortle)| [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blastoise)| [コータス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torkoal)| 
-| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Turtwig)| [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grotle)| [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Torterra)| 
+| [ゼニガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Squirtle)| [カメール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wartortle)| [カメックス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blastoise)| [コータス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torkoal)| 
+| [ナエトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Turtwig)| [ハヤシガメ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grotle)| [ドダイトス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Torterra)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

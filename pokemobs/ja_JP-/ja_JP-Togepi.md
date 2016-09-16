@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Igglybuff)<- | ->[トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togetic) |
+| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Igglybuff)<- | ->[トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togetic) |
 #トゲピー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 175|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togepi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogepiS.png]]
 ##説明
 トゲピー  は Fairy タイプのPokemobです。 
-トゲピー  evolves into [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togetic) when leveled up when Happy. 
+トゲピー  evolves into [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togetic) when leveled up when Happy. 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Number: 175|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togepi)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togetic)| [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togekiss)| 
+| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togepi)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togetic)| [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togekiss)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

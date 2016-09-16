@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シャワーズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vaporeon)<- | ->[ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flareon) |
+| [シャワーズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vaporeon)<- | ->[ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flareon) |
 #サンダース 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 135|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jolteon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JolteonS.png]]
 ##説明
 サンダース  は でんき タイプのPokemobです。 
-サンダース  は [イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eevee) から進化します。
+サンダース  は [イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eevee) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,10 +44,10 @@ Number: 135|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ロコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vulpix)| [キュウコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ninetales)| [イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eevee)| [シャワーズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vaporeon)| 
-| [サンダース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jolteon)| [ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flareon)| [エーフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Espeon)| [ブラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Umbreon)| 
-| [リーフィア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Leafeon)| [グレイシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glaceon)| [ゾロア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zorua)| [ゾロアーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zoroark)| 
-| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sylveon)| 
+| [ロコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vulpix)| [キュウコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ninetales)| [イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eevee)| [シャワーズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vaporeon)| 
+| [サンダース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jolteon)| [ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flareon)| [エーフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Espeon)| [ブラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Umbreon)| 
+| [リーフィア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Leafeon)| [グレイシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glaceon)| [ゾロア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zorua)| [ゾロアーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zoroark)| 
+| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sylveon)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

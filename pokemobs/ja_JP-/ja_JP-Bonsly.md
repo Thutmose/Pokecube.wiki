@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzong)<- | ->[マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mime Jr.) |
+| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzong)<- | ->[マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mime Jr.) |
 #ウソハチ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 438|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bonsly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BonslyS.png]]
 ##説明
 ウソハチ  は いわ タイプのPokemobです。 
-ウソハチ  は ものまね を覚えた状態でレベルアップすると [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sudowoodo) に進化します。
+ウソハチ  は ものまね を覚えた状態でレベルアップすると [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sudowoodo) に進化します。
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -36,7 +36,7 @@ Number: 438|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sudowoodo)| [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bonsly)| 
+| [ウソッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sudowoodo)| [ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bonsly)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

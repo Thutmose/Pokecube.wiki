@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドードリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dodrio)<- | ->[ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong) |
+| [ドードリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dodrio)<- | ->[ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong) |
 #パウワウ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 086|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeelS.png]]
 ##説明
 パウワウ  は みず タイプのPokemobです。 
-パウワウ  はレベル 34　で [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong) に進化します。 
+パウワウ  はレベル 34　で [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Number: 086|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo)| 
-| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Walrein)| 
+| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo)| 
+| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Walrein)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

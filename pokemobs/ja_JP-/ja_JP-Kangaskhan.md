@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [モンジャラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tangela)<- | ->[タッツー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Horsea) |
+| [モンジャラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tangela)<- | ->[タッツー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Horsea) |
 #ガルーラ 
  | 
 --- | ---
@@ -46,7 +46,7 @@ Number: 115|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ガルーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kangaskhan)| 
+| [ガルーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kangaskhan)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

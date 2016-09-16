@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fennekin)<- | ->[Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delphox) |
+| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Fennekin)<- | ->[Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delphox) |
 #Braixen
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 654|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Braixen.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BraixenS.png]]
 ##説明
 Braixen は ほのお タイプのPokemobです。 
-Braixen はレベル 36　で [Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delphox) に進化します。 Braixen は [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fennekin) から進化します。
+Braixen はレベル 36　で [Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delphox) に進化します。 Braixen は [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Fennekin) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -40,10 +40,10 @@ Braixen はレベル 36　で [Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_J
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ロコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vulpix)| [キュウコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ninetales)| [イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eevee)| [シャワーズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vaporeon)| 
-| [サンダース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jolteon)| [ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flareon)| [エーフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Espeon)| [ブラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Umbreon)| 
-| [リーフィア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Leafeon)| [グレイシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glaceon)| [ゾロア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zorua)| [ゾロアーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zoroark)| 
-| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sylveon)| 
+| [ロコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vulpix)| [キュウコン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ninetales)| [イーブイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eevee)| [シャワーズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vaporeon)| 
+| [サンダース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jolteon)| [ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flareon)| [エーフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Espeon)| [ブラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Umbreon)| 
+| [リーフィア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Leafeon)| [グレイシア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glaceon)| [ゾロア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zorua)| [ゾロアーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zoroark)| 
+| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sylveon)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

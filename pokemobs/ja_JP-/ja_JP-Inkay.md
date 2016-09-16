@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pangoro)<- | ->[Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Malamar) |
+| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pangoro)<- | ->[Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Malamar) |
 #Inkay
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 686|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Inkay.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InkayS.png]]
 ##説明
 Inkay は あく/エスパー タイプのPokemobです。 
-Inkay はレベル 30　で [Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Malamar) に進化します。 
+Inkay はレベル 30　で [Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Malamar) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Inkay はレベル 30　で [Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [オクタン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Octillery)| [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Inkay)| [Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Malamar)| 
+| [オクタン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Octillery)| [Inkay](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Inkay)| [Malamar](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Malamar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

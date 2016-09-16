@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wynaut)<- | ->[オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie) |
+| [ソーナノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wynaut)<- | ->[オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie) |
 #Snorunt
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 361|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnoruntS.png]]
 ##説明
 Snorunt は こおり タイプのPokemobです。 
-Snorunt はレベル 42　で [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie) に進化します。 Snorunt がメスの場合、 めざめいし を与えることで [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass) に進化します。 
+Snorunt はレベル 42　で [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie) に進化します。 Snorunt がメスの場合、 めざめいし を与えることで [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -38,8 +38,8 @@ Snorunt はレベル 42　で [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillite)| 
-| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg)| 
+| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillite)| 
+| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

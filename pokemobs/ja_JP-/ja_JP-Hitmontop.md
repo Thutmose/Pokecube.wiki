@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue)<- | ->[ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Smoochum) |
+| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue)<- | ->[ムチュール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Smoochum) |
 #カポエラー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 237|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmontop.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmontopS.png]]
 ##説明
 カポエラー  は かくとう タイプのPokemobです。 
-カポエラー  は [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue) から進化します。
+カポエラー  は [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -42,7 +42,7 @@ Number: 237|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonlee)| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonchan)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue)| [カポエラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmontop)| 
+| [サワムラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonlee)| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonchan)| [バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue)| [カポエラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmontop)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [チルタリス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Altaria)<- | ->[ソルロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solrock) |
+| [チルタリス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Altaria)<- | ->[ソルロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solrock) |
 #ルナトーン 
  | 
 --- | ---
@@ -42,7 +42,7 @@ Number: 337|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ルナトーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lunatone)| [ソルロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solrock)| 
+| [ルナトーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lunatone)| [ソルロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solrock)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

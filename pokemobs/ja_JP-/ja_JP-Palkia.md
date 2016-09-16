@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ディアルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dialga)<- | ->[レジギガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regigigas) |
+| [ディアルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dialga)<- | ->[レジギガス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regigigas) |
 #パルキア 
  | 
 --- | ---
@@ -44,6 +44,6 @@ Number: 484|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パルキア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palkia)| 
+| [パルキア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palkia)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

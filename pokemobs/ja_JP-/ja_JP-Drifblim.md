@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifloon)<- | ->[ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius) |
+| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifloon)<- | ->[ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius) |
 #フワライド 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 426|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifblim.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifblimS.png]]
 ##説明
 フワライド  は ゴースト/ひこう タイプのPokemobです。 
-フワライド  は [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifloon) から進化します。
+フワライド  は [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifloon) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,8 +45,8 @@ Number: 426|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifloon)| 
-| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Drifblim)| 
+| [プリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jigglypuff)| [プクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wigglytuff)| [ププリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Igglybuff)| [フワンテ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifloon)| 
+| [フワライド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Drifblim)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

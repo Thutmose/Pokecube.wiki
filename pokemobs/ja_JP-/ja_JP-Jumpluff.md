@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom)<- | ->[エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aipom) |
+| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom)<- | ->[エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aipom) |
 #ワタッコ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 189|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jumpluff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JumpluffS.png]]
 ##説明
 ワタッコ  は くさ/ひこう タイプのPokemobです。 
-ワタッコ  は [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom) から進化します。
+ワタッコ  は [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,8 +46,8 @@ Number: 189|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee)| 
-| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whimsicott)| 
+| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee)| 
+| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whimsicott)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

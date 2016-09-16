@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Zygarde](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zygarde)<- | -> |
+| [Zygarde](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zygarde)<- | -> |
 #Diancie
  | 
 --- | ---
@@ -38,7 +38,7 @@ Diancie は いわ/Fairy タイプのPokemobです。
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diancie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diancie)| 
+| [Diancie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diancie)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter)<- | ->[イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Onix) |
+| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter)<- | ->[イワーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Onix) |
 #ゲンガー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 094|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GengarS.png]]
 ##説明
 ゲンガー  は ゴースト/どく タイプのPokemobです。 
-ゲンガー  は [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter) から進化します。
+ゲンガー  は [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,8 +44,8 @@ Number: 094|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull)| 
-| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir)| 
+| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull)| 
+| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

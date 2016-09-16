@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [アルセウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arceus)<- | ->[ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snivy) |
+| [アルセウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arceus)<- | ->[ツタージャ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snivy) |
 #ビクティニ 
  | 
 --- | ---
@@ -43,6 +43,6 @@ Number: 494|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ビクティニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Victini)| 
+| [ビクティニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Victini)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

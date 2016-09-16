@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyogre)<- | ->[レックウザ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rayquaza) |
+| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyogre)<- | ->[レックウザ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rayquaza) |
 #グラードン 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 383|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [グラードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Groudon)| 
+| [グラードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Groudon)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

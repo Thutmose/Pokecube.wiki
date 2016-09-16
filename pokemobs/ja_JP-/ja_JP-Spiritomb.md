@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Happiny)<- | ->[フカマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gible) |
+| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Happiny)<- | ->[フカマル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gible) |
 #ミカルゲ 
  | 
 --- | ---
@@ -39,8 +39,8 @@ Number: 442|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull)| 
-| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir)| 
+| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull)| 
+| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

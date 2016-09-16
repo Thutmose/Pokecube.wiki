@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillite)<- | ->[バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanilluxe) |
+| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillite)<- | ->[バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanilluxe) |
 #バニリッチ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 583|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vanillish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VanillishS.png]]
 ##説明
 バニリッチ  は こおり タイプのPokemobです。 
-バニリッチ  はレベル 47　で [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanilluxe) に進化します。 バニリッチ  は [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillite) から進化します。
+バニリッチ  はレベル 47　で [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanilluxe) に進化します。 バニリッチ  は [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillite) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -41,8 +41,8 @@ Number: 583|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillite)| 
-| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg)| 
+| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillite)| 
+| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

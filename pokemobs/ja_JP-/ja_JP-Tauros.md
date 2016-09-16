@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カイロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pinsir)<- | ->[コイキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magikarp) |
+| [カイロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pinsir)<- | ->[コイキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magikarp) |
 #ケンタロス 
  | 
 --- | ---
@@ -42,7 +42,7 @@ Number: 128|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ケンタロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tauros)| 
+| [ケンタロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tauros)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vivillon)<- | ->[Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pangoro) |
+| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vivillon)<- | ->[Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pangoro) |
 #Pancham
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 674|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pancham.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PanchamS.png]]
 ##説明
 Pancham は かくとう タイプのPokemobです。 
-Pancham は やみのいし を与えることで [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pangoro) に進化します。 
+Pancham は やみのいし を与えることで [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pangoro) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Pancham は やみのいし を与えることで [Pangoro](https://github.com/Thutmose/Pokec
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pancham)| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pangoro)| 
+| [Pancham](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pancham)| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pangoro)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

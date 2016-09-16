@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stantler)<- | ->[バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyrogue) |
+| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stantler)<- | ->[バルキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyrogue) |
 #ドーブル 
  | 
 --- | ---
@@ -17,7 +17,7 @@ Number: 235|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ドーブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Smeargle)| 
+| [ドーブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Smeargle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

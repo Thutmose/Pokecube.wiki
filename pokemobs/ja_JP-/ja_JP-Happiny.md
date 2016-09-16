@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mime Jr.)<- | ->[ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spiritomb) |
+| [マネネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mime Jr.)<- | ->[ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spiritomb) |
 #ピンプク 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 440|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Happiny.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HappinyS.png]]
 ##説明
 ピンプク  は ノーマル タイプのPokemobです。 
-ピンプク  は  を与えることで [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chansey) に進化します。 
+ピンプク  は  を与えることで [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chansey) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -31,6 +31,6 @@ Number: 440|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chansey)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blissey)| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Happiny)| 
+| [ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chansey)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blissey)| [ピンプク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Happiny)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

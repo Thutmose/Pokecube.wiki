@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゾロアーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zoroark)<- | ->[ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duosion) |
+| [ゾロアーク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zoroark)<- | ->[ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duosion) |
 #ユニラン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 577|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Solosis.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SolosisS.png]]
 ##説明
 ユニラン  は エスパー タイプのPokemobです。 
-ユニラン  はレベル 32　で [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duosion) に進化します。 
+ユニラン  はレベル 32　で [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duosion) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -35,9 +35,9 @@ Number: 577|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swalot)| 
-| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goomy)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sliggoo)| 
+| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swalot)| 
+| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goomy)| 
+| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sliggoo)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blitzle)<- | ->[コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Woobat) |
+| [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blitzle)<- | ->[コロモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Woobat) |
 #ゼブライカ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 523|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zebstrika.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZebstrikaS.png]]
 ##説明
 ゼブライカ  は でんき タイプのPokemobです。 
-ゼブライカ  は [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blitzle) から進化します。
+ゼブライカ  は [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blitzle) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,7 +44,7 @@ Number: 523|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blitzle)| [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zebstrika)| 
+| [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blitzle)| [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zebstrika)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

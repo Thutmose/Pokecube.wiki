@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Carbink](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Carbink)<- | ->[Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sliggoo) |
+| [Carbink](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Carbink)<- | ->[Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sliggoo) |
 #Goomy
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 704|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Goomy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GoomyS.png]]
 ##説明
 Goomy は ドラゴン タイプのPokemobです。 
-Goomy はレベル 40　で [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sliggoo) に進化します。 
+Goomy はレベル 40　で [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sliggoo) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -35,9 +35,9 @@ Goomy はレベル 40　で [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Swalot)| 
-| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goomy)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sliggoo)| [Goodra](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Goodra)| 
+| [ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grimer)| [ベトベトン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Muk)| [ゴクリン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gulpin)| [マルノーム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Swalot)| 
+| [ユニラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Solosis)| [ダブラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duosion)| [ランクルス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goomy)| 
+| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sliggoo)| [Goodra](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Goodra)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

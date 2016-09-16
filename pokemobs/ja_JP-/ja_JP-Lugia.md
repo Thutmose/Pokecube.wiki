@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyranitar)<- | ->[ホウオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ho-Oh) |
+| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyranitar)<- | ->[ホウオウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ho-Oh) |
 #ルギア 
  | 
 --- | ---
@@ -44,7 +44,7 @@ Number: 249|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ルギア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lugia)| 
+| [ルギア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lugia)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektross)<- | ->[ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lampent) |
+| [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektross)<- | ->[ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lampent) |
 #ヒトモシ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 607|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Litwick.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LitwickS.png]]
 ##説明
 ヒトモシ  は ゴースト/ほのお タイプのPokemobです。 
-ヒトモシ  はレベル 41　で [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lampent) に進化します。 
+ヒトモシ  はレベル 41　で [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lampent) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Number: 607|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Litwick)| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lampent)| [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chandelure)| 
+| [ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Litwick)| [ランプラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lampent)| [シャンデラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chandelure)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

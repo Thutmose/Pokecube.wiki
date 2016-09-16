@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corphish)<- | ->[ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Baltoy) |
+| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corphish)<- | ->[ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Baltoy) |
 #シザリガー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 342|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png]]
 ##説明
 シザリガー  は みず/あく タイプのPokemobです。 
-シザリガー  は [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corphish) から進化します。
+シザリガー  は [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corphish) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,8 +50,8 @@ Number: 342|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corphish)| 
-| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crustle)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corphish)| 
+| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crustle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

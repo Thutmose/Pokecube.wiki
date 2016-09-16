@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magby)<- | ->[ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blissey) |
+| [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magby)<- | ->[ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blissey) |
 #ミルタンク 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 241|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ミルタンク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Miltank)| 
+| [ミルタンク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Miltank)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

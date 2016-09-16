@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seel)<- | ->[ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grimer) |
+| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seel)<- | ->[ベトベター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grimer) |
 #ジュゴン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 087|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewgong.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewgongS.png]]
 ##説明
 ジュゴン  は みず/こおり タイプのPokemobです。 
-ジュゴン  は [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seel) から進化します。
+ジュゴン  は [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seel) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,8 +45,8 @@ Number: 087|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo)| 
-| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Walrein)| 
+| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo)| 
+| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Walrein)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

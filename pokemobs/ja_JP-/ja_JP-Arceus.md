@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ダークライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darkrai)<- | ->[ビクティニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Victini) |
+| [ダークライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darkrai)<- | ->[ビクティニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Victini) |
 #アルセウス 
  | 
 --- | ---
@@ -46,7 +46,7 @@ Number: 493|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [アルセウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arceus)| 
+| [アルセウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arceus)| 
 ##Alternate Formes
 ##pkmn.Arceus Ghost.name
 | |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ケンホロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Unfezant)<- | ->[ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zebstrika) |
+| [ケンホロウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Unfezant)<- | ->[ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zebstrika) |
 #シママ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 522|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blitzle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlitzleS.png]]
 ##説明
 シママ  は でんき タイプのPokemobです。 
-シママ  はレベル 27　で [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zebstrika) に進化します。 
+シママ  はレベル 27　で [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zebstrika) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Number: 522|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blitzle)| [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zebstrika)| 
+| [シママ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blitzle)| [ゼブライカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zebstrika)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

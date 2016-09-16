@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowking)<- | ->[アンノーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Unown) |
+| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowking)<- | ->[アンノーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Unown) |
 #ムウマ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 200|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Misdreavus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MisdreavusS.png]]
 ##説明
 ムウマ  は ゴースト タイプのPokemobです。 
-ムウマ  は やみのいし を与えることで [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius) に進化します。 
+ムウマ  は やみのいし を与えることで [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Number: 200|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ムウマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Misdreavus)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius)| 
+| [ムウマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Misdreavus)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

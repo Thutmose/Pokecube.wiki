@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip)<- | ->[ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jumpluff) |
+| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip)<- | ->[ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jumpluff) |
 #ポポッコ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 188|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skiploom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkiploomS.png]]
 ##説明
 ポポッコ  は くさ/ひこう タイプのPokemobです。 
-ポポッコ  はレベル 27　で [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jumpluff) に進化します。 ポポッコ  は [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip) から進化します。
+ポポッコ  はレベル 27　で [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jumpluff) に進化します。 ポポッコ  は [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,8 +46,8 @@ Number: 188|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee)| 
-| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whimsicott)| 
+| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee)| 
+| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whimsicott)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

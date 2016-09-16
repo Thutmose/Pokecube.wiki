@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickilicky)<- | ->[メガヤンマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yanmega) |
+| [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickilicky)<- | ->[メガヤンマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yanmega) |
 #トゲキッス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 468|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togekiss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogekissS.png]]
 ##説明
 トゲキッス  は Fairy/ひこう タイプのPokemobです。 
-トゲキッス  は [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togetic) から進化します。
+トゲキッス  は [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togetic) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -36,7 +36,7 @@ Number: 468|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togepi)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togetic)| [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togekiss)| 
+| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togepi)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togetic)| [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togekiss)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

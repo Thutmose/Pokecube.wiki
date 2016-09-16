@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzor)<- | ->[ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bonsly) |
+| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzor)<- | ->[ウソハチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bonsly) |
 #ドータクン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 437|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bronzong.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BronzongS.png]]
 ##説明
 ドータクン  は はがね/エスパー タイプのPokemobです。 
-ドータクン  は [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzor) から進化します。
+ドータクン  は [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzor) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,7 +44,7 @@ Number: 437|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimecho)| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chingling)| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzor)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bronzong)| 
+| [チリーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimecho)| [リーシャン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chingling)| [ドーミラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzor)| [ドータクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bronzong)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

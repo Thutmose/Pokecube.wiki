@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Steelix)<- | ->[グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Granbull) |
+| [ハガネール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Steelix)<- | ->[グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Granbull) |
 #ブルー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 209|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snubbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnubbullS.png]]
 ##説明
 ブルー  は Fairy タイプのPokemobです。 
-ブルー  はレベル 23　で [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Granbull) に進化します。 
+ブルー  はレベル 23　で [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Granbull) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -47,8 +47,8 @@ Number: 209|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Clefable)| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cleffa)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snubbull)| 
-| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Granbull)| 
+| [ピッピ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefairy)| [ピクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Clefable)| [ピィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cleffa)| [ブルー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snubbull)| 
+| [グランブル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Granbull)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

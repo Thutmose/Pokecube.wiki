@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull)<- | ->[トロピウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tropius) |
+| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull)<- | ->[トロピウス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tropius) |
 #サマヨール 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 356|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusclops.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusclopsS.png]]
 ##説明
 サマヨール  は ゴースト タイプのPokemobです。 
-サマヨール  は Reaper cloth を与えることで [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir) に進化します。 サマヨール  は [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull) から進化します。
+サマヨール  は Reaper cloth を与えることで [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir) に進化します。 サマヨール  は [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,8 +49,8 @@ Number: 356|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull)| 
-| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dusknoir)| 
+| [ゴース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gastly)| [ゴースト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haunter)| [ゲンガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Gengar)| [ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull)| 
+| [サマヨール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusclops)| [ムウマージ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mismagius)| [ミカルゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spiritomb)| [ヨノワール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dusknoir)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

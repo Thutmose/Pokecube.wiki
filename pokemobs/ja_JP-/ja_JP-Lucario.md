@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Riolu)<- | ->[ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippopotas) |
+| [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Riolu)<- | ->[ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippopotas) |
 #ルカリオ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 448|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LucarioS.png]]
 ##説明
 ルカリオ  は かくとう/はがね タイプのPokemobです。 
-ルカリオ  は [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Riolu) から進化します。
+ルカリオ  は [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Riolu) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -52,7 +52,7 @@ Number: 448|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Riolu)| [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lucario)| 
+| [リオル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Riolu)| [ルカリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lucario)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

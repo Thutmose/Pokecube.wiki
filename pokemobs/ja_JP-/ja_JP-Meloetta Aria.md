@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ケルディオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Keldeo)<- | ->[ゲノセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Genesect) |
+| [ケルディオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Keldeo)<- | ->[ゲノセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Genesect) |
 #Meloetta
  | 
 --- | ---
@@ -47,7 +47,7 @@ Meloetta は ノーマル/エスパー タイプのPokemobです。
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meloetta](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meloetta Aria)| 
+| [Meloetta](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meloetta Aria)| 
 ##Alternate Formes
 ##Meloetta
 | |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ナマズン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whiscash)<- | ->[シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt) |
+| [ナマズン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whiscash)<- | ->[シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt) |
 #ヘイガニ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 341|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Corphish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CorphishS.png]]
 ##説明
 ヘイガニ  は みず タイプのPokemobです。 
-ヘイガニ  はレベル 30　で [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt) に進化します。 
+ヘイガニ  はレベル 30　で [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Number: 341|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Corphish)| 
-| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Crustle)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [クラブ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krabby)| [キングラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingler)| [ヘイガニ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Corphish)| 
+| [シザリガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crawdaunt)| [イシズマイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dwebble)| [イワパレス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Crustle)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

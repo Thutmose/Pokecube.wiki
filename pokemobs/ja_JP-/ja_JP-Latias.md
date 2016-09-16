@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [レジスチル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Registeel)<- | ->[ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latios) |
+| [レジスチル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Registeel)<- | ->[ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latios) |
 #ラティアス 
  | 
 --- | ---
@@ -44,7 +44,7 @@ Number: 380|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latias)| [ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latios)| 
+| [ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latias)| [ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latios)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

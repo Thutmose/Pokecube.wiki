@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pupitar)<- | ->[ルギア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lugia) |
+| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pupitar)<- | ->[ルギア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lugia) |
 #バンギラス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 248|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png]]
 ##説明
 バンギラス  は いわ/あく タイプのPokemobです。 
-バンギラス  は [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pupitar) から進化します。
+バンギラス  は [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pupitar) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -55,7 +55,7 @@ Number: 248|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Donphan)| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Larvitar)| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pupitar)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyranitar)| 
+| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Donphan)| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Larvitar)| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pupitar)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyranitar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

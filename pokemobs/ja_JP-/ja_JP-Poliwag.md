@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arcanine)<- | ->[ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl) |
+| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arcanine)<- | ->[ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl) |
 #ニョロモ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 060|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwag.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwagS.png]]
 ##説明
 ニョロモ  は みず タイプのPokemobです。 
-ニョロモ  はレベル 25　で [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl) に進化します。 
+ニョロモ  はレベル 25　で [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Number: 060|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Politoed)| 
-| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tympole)| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seismitoad)| 
+| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath)| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Politoed)| 
+| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tympole)| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seismitoad)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

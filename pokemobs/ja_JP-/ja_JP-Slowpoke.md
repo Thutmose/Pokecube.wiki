@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rapidash)<- | ->[ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro) |
+| [ギャロップ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rapidash)<- | ->[ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro) |
 #ヤドン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 079|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowpoke.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowpokeS.png]]
 ##説明
 ヤドン  は みず/エスパー タイプのPokemobです。 
-ヤドン  はレベル 37　で [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro) に進化します。 ヤドン  は King's Rock を与えることで [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowking) に進化します。 
+ヤドン  はレベル 37　で [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro) に進化します。 ヤドン  は King's Rock を与えることで [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowking) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,11 +44,11 @@ Number: 079|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)| 
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mareep)| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flaaffy)| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ampharos)| 
-| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowking)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Girafarig)| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stantler)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Treecko)| 
-| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sceptile)| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Numel)| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Camerupt)| 
-| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hippowdon)| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Deerling)| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sawsbuck)| 
+| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [メリープ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mareep)| [モココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flaaffy)| [デンリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ampharos)| 
+| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowking)| [キリンリキ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Girafarig)| [オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stantler)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Treecko)| 
+| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sceptile)| [ドンメル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Numel)| [バクーダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Camerupt)| 
+| [ヒポポタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippopotas)| [カバルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hippowdon)| [シキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Deerling)| [メブキジカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sawsbuck)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

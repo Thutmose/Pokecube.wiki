@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bergmite)<- | ->[Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Noibat) |
+| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bergmite)<- | ->[Noibat](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Noibat) |
 #Avalugg
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 713|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png]]
 ##説明
 Avalugg は こおり タイプのPokemobです。 
-Avalugg は [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bergmite) から進化します。
+Avalugg は [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bergmite) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,8 +49,8 @@ Avalugg は [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ber
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillite)| 
-| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg)| 
+| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillite)| 
+| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

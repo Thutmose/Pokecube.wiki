@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ロトム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rotom)<- | ->[エムリット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mesprit) |
+| [ロトム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rotom)<- | ->[エムリット ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mesprit) |
 #ユクシー 
  | 
 --- | ---
@@ -37,7 +37,7 @@ Number: 480|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ユクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Uxie)| 
+| [ユクシー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Uxie)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

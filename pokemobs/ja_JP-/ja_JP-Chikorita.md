@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mew)<- | ->[ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bayleef) |
+| [ミュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mew)<- | ->[ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bayleef) |
 #チコリータ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 152|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chikorita.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChikoritaS.png]]
 ##説明
 チコリータ  は くさ タイプのPokemobです。 
-チコリータ  はレベル 16　で [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bayleef) に進化します。 
+チコリータ  はレベル 16　で [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bayleef) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -35,7 +35,7 @@ Number: 152|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chikorita)| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bayleef)| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meganium)| 
+| [チコリータ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chikorita)| [ベイリーフ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bayleef)| [メガニウム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meganium)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

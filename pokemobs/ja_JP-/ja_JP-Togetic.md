@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togepi)<- | ->[ネイティ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Natu) |
+| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togepi)<- | ->[ネイティ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Natu) |
 #トゲチック 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 176|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togetic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogeticS.png]]
 ##説明
 トゲチック  は Fairy/ひこう タイプのPokemobです。 
-トゲチック  は ひかりのいし を与えることで [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togekiss) に進化します。 トゲチック  は [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togepi) から進化します。
+トゲチック  は ひかりのいし を与えることで [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togekiss) に進化します。 トゲチック  は [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togepi) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,7 +45,7 @@ Number: 176|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togepi)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togetic)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blissey)| [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togekiss)| 
+| [トゲピー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togepi)| [トゲチック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togetic)| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blissey)| [トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togekiss)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

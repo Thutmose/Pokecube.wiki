@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [レジアイス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regice)<- | ->[ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latias) |
+| [レジアイス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regice)<- | ->[ラティアス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latias) |
 #レジスチル 
  | 
 --- | ---
@@ -46,7 +46,7 @@ Number: 379|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [レジスチル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Registeel)| 
+| [レジスチル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Registeel)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

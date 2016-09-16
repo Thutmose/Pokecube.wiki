@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Foongus)<- | ->[ママンボウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Alomomola) |
+| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Foongus)<- | ->[ママンボウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Alomomola) |
 #モロバレル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 591|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amoonguss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmoongussS.png]]
 ##説明
 モロバレル  は くさ/どく タイプのPokemobです。 
-モロバレル  は [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Foongus) から進化します。
+モロバレル  は [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Foongus) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -43,8 +43,8 @@ Number: 591|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Parasect)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Breloom)| 
-| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Foongus)| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Amoonguss)| 
+| [パラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Paras)| [パラセクト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Parasect)| [キノココ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shroomish)| [キノガッサ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Breloom)| 
+| [タマゲタケ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Foongus)| [モロバレル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Amoonguss)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

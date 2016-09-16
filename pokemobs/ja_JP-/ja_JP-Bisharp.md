@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pawniard)<- | ->[アイアント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Durant) |
+| [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pawniard)<- | ->[アイアント ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Durant) |
 #キリキザン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 625|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bisharp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BisharpS.png]]
 ##説明
 キリキザン  は あく/はがね タイプのPokemobです。 
-キリキザン  は [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pawniard) から進化します。
+キリキザン  は [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pawniard) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -50,7 +50,7 @@ Number: 625|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pawniard)| [キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bisharp)| 
+| [コマタナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pawniard)| [キリキザン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bisharp)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

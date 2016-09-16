@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドレディア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lilligant)<- | ->[ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok) |
+| [ドレディア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lilligant)<- | ->[ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok) |
 #メグロコ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 551|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandileS.png]]
 ##説明
 メグロコ  は じめん/あく タイプのPokemobです。 
-メグロコ  はレベル 29　で [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok) に進化します。 
+メグロコ  はレベル 29　で [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Number: 551|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandile)| 
-| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile)| 
+| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandile)| 
+| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

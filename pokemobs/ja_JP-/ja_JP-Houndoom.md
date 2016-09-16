@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndour)<- | ->[キングドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kingdra) |
+| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndour)<- | ->[キングドラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kingdra) |
 #ヘルガー 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 229|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundoomS.png]]
 ##説明
 ヘルガー  は あく/ほのお タイプのPokemobです。 
-ヘルガー  は [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndour) から進化します。
+ヘルガー  は [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndour) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,8 +48,8 @@ Number: 229|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Houndoom)| 
-| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manectric)| 
+| [ガーディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Growlithe)| [ウインディ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Arcanine)| [デルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndour)| [ヘルガー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Houndoom)| 
+| [ポチエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poochyena)| [グラエナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mightyena)| [ラクライ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Electrike)| [ライボルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manectric)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

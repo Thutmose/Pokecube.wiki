@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyhorn)<- | ->[ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chansey) |
+| [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyhorn)<- | ->[ラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chansey) |
 #サイドン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 112|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhydon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhydonS.png]]
 ##説明
 サイドン  は じめん/いわ タイプのPokemobです。 
-サイドン  は Protector を与えることで [ドサイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyperior) に進化します。 サイドン  は [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyhorn) から進化します。
+サイドン  は Protector を与えることで [ドサイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyperior) に進化します。 サイドン  は [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyhorn) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -54,8 +54,8 @@ Number: 112|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニドクイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidoqueen)| [ニドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Nidoking)| [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyhorn)| [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhydon)| 
-| [ドサイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Rhyperior)| 
+| [ニドクイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nidoqueen)| [ニドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Nidoking)| [サイホーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyhorn)| [サイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhydon)| 
+| [ドサイドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Rhyperior)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

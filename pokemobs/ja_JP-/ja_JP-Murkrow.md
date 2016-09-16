@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ブラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Umbreon)<- | ->[ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowking) |
+| [ブラッキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Umbreon)<- | ->[ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowking) |
 #ヤミカラス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 198|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Murkrow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MurkrowS.png]]
 ##説明
 ヤミカラス  は あく/ひこう タイプのPokemobです。 
-ヤミカラス  は やみのいし を与えることで [ドンカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Honchkrow) に進化します。 
+ヤミカラス  は やみのいし を与えることで [ドンカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Honchkrow) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Number: 198|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤミカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Murkrow)| [ヤミラミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sableye)| [ドンカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Honchkrow)| 
+| [ヤミカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Murkrow)| [ヤミラミ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sableye)| [ドンカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Honchkrow)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmander)<- | ->[リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charizard) |
+| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmander)<- | ->[リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charizard) |
 #リザード 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 005|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmeleon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmeleonS.png]]
 ##説明
 リザード  は ほのお タイプのPokemobです。 
-リザード  はレベル 36　で [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charizard) に進化します。 リザード  は [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmander) から進化します。
+リザード  はレベル 36　で [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charizard) に進化します。 リザード  は [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmander) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,8 +45,8 @@ Number: 005|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)| 
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Treecko)| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sceptile)| 
+| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Treecko)| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sceptile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Monferno)<- | ->[ポッチャマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Piplup) |
+| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Monferno)<- | ->[ポッチャマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Piplup) |
 #ゴウカザル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 392|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Infernape.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InfernapeS.png]]
 ##説明
 ゴウカザル  は ほのお/かくとう タイプのPokemobです。 
-ゴウカザル  は [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Monferno) から進化します。
+ゴウカザル  は [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Monferno) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,8 +49,8 @@ Number: 392|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Primeape)| [エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aipom)| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Chimchar)| 
-| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Monferno)| [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Infernape)| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ambipom)| 
+| [マンキー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Mankey)| [オコリザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Primeape)| [エイパム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aipom)| [ヒコザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Chimchar)| 
+| [モウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Monferno)| [ゴウカザル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Infernape)| [エテボース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ambipom)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

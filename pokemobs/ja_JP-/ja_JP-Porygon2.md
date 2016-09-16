@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Donphan)<- | ->[オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Stantler) |
+| [ドンファン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Donphan)<- | ->[オドシシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Stantler) |
 #ポリゴン２ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 233|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2S.png]]
 ##説明
 ポリゴン２  は ノーマル タイプのPokemobです。 
-ポリゴン２  は Dubious disc を与えることで [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon-Z) に進化します。 ポリゴン２  は [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon) から進化します。
+ポリゴン２  は Dubious disc を与えることで [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon-Z) に進化します。 ポリゴン２  は [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -39,7 +39,7 @@ Number: 233|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon)| [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon2)| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon-Z)| 
+| [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon)| [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon2)| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon-Z)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

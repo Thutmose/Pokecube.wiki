@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektrik)<- | ->[ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Litwick) |
+| [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektrik)<- | ->[ヒトモシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Litwick) |
 #シビルドン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 604|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektross.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrossS.png]]
 ##説明
 シビルドン  は でんき タイプのPokemobです。 
-シビルドン  は [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektrik) から進化します。
+シビルドン  は [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektrik) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -39,7 +39,7 @@ Number: 604|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tynamo)| [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektrik)| [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Eelektross)| 
+| [シビシラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tynamo)| [シビビール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektrik)| [シビルドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Eelektross)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

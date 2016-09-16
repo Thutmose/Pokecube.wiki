@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuppet)<- | ->[ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Duskull) |
+| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuppet)<- | ->[ヨマワル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Duskull) |
 #ジュペッタ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 354|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BanetteS.png]]
 ##説明
 ジュペッタ  は ゴースト タイプのPokemobです。 
-ジュペッタ  は [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuppet) から進化します。
+ジュペッタ  は [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuppet) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,7 +44,7 @@ Number: 354|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Banette)| 
+| [ヤジロン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Baltoy)| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Claydol)| [カゲボウズ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Shuppet)| [ジュペッタ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Banette)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

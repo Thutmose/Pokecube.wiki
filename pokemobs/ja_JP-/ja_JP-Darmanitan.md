@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darumaka)<- | ->[マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Maractus) |
+| [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darumaka)<- | ->[マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Maractus) |
 #ヒヒダルマ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 555|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarmanitanS.png]]
 ##説明
 ヒヒダルマ  は ほのお/エスパー タイプのPokemobです。 
-ヒヒダルマ  は [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darumaka) から進化します。
+ヒヒダルマ  は [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darumaka) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -52,7 +52,7 @@ Number: 555|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darumaka)| [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darmanitan)| 
+| [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darumaka)| [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darmanitan)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

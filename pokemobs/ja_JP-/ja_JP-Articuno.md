@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorlax)<- | ->[サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zapdos) |
+| [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorlax)<- | ->[サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zapdos) |
 #フリーザー 
  | 
 --- | ---
@@ -39,7 +39,7 @@ Number: 144|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [フリーザー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Articuno)| 
+| [フリーザー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Articuno)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

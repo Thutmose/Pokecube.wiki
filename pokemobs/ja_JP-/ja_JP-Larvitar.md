@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [スイクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Suicune)<- | ->[サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pupitar) |
+| [スイクン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Suicune)<- | ->[サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pupitar) |
 #ヨーギラス 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 246|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Larvitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LarvitarS.png]]
 ##説明
 ヨーギラス  は いわ/じめん タイプのPokemobです。 
-ヨーギラス  はレベル 30　で [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pupitar) に進化します。 
+ヨーギラス  はレベル 30　で [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pupitar) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Number: 246|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Larvitar)| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pupitar)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tyranitar)| 
+| [ヨーギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Larvitar)| [サナギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pupitar)| [バンギラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tyranitar)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

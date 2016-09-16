@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hitmonchan)<- | ->[ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Koffing) |
+| [エビワラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hitmonchan)<- | ->[ドガース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Koffing) |
 #ベロリンガ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 108|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickitung.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickitungS.png]]
 ##説明
 ベロリンガ  は ノーマル タイプのPokemobです。 
-ベロリンガ  は ころがる を覚えた状態でレベルアップすると [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickilicky) に進化します。
+ベロリンガ  は ころがる を覚えた状態でレベルアップすると [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickilicky) に進化します。
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 108|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickitung)| [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickilicky)| 
+| [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickitung)| [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickilicky)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

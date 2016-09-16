@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zapdos)<- | ->[ミニリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dratini) |
+| [サンダー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zapdos)<- | ->[ミニリュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dratini) |
 #ファイヤー 
  | 
 --- | ---
@@ -44,7 +44,7 @@ Number: 146|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ファイヤー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Moltres)| 
+| [ファイヤー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Moltres)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

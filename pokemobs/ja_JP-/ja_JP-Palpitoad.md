@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tympole)<- | ->[ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seismitoad) |
+| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tympole)<- | ->[ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seismitoad) |
 #ガマガル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 536|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palpitoad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalpitoadS.png]]
 ##説明
 ガマガル  は みず/じめん タイプのPokemobです。 
-ガマガル  はレベル 36　で [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seismitoad) に進化します。 ガマガル  は [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tympole) から進化します。
+ガマガル  はレベル 36　で [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seismitoad) に進化します。 ガマガル  は [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tympole) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -41,8 +41,8 @@ Number: 536|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Poliwrath)| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tympole)| 
-| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seismitoad)| 
+| [ニョロモ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwag)| [ニョロゾ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwhirl)| [ニョロボン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Poliwrath)| [オタマロ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tympole)| 
+| [ガマガル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Palpitoad)| [ガマゲロゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seismitoad)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

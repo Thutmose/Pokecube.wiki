@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Blissey)<- | ->[エンテイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Entei) |
+| [ハピナス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Blissey)<- | ->[エンテイ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Entei) |
 #ライコウ 
  | 
 --- | ---
@@ -42,7 +42,7 @@ Number: 243|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ライコウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raikou)| 
+| [ライコウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Raikou)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

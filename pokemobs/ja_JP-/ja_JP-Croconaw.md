@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Totodile)<- | ->[オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feraligatr) |
+| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Totodile)<- | ->[オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feraligatr) |
 #アリゲイツ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 159|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croconaw.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroconawS.png]]
 ##説明
 アリゲイツ  は みず タイプのPokemobです。 
-アリゲイツ  はレベル 30　で [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feraligatr) に進化します。 アリゲイツ  は [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Totodile) から進化します。
+アリゲイツ  はレベル 30　で [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feraligatr) に進化します。 アリゲイツ  は [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Totodile) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,8 +48,8 @@ Number: 159|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandile)| 
-| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile)| 
+| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandile)| 
+| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

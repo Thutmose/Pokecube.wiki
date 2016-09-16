@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Claydol)<- | ->[ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cradily) |
+| [ネンドール ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Claydol)<- | ->[ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cradily) |
 #リリーラ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 345|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lileep.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LileepS.png]]
 ##説明
 リリーラ  は いわ/くさ タイプのPokemobです。 
-リリーラ  はレベル 40　で [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cradily) に進化します。 
+リリーラ  はレベル 40　で [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cradily) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -37,6 +37,6 @@ Number: 345|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lileep)| [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cradily)| 
+| [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lileep)| [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cradily)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

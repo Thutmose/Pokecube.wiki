@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magnezone)<- | ->[トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Togekiss) |
+| [ジバコイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magnezone)<- | ->[トゲキッス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Togekiss) |
 #ベロベルト 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 463|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickilicky.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickilickyS.png]]
 ##説明
 ベロベルト  は ノーマル タイプのPokemobです。 
-ベロベルト  は [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickitung) から進化します。
+ベロベルト  は [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickitung) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,7 +48,7 @@ Number: 463|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickitung)| [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lickilicky)| 
+| [ベロリンガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickitung)| [ベロベルト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lickilicky)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

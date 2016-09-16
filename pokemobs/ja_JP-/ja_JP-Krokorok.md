@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandile)<- | ->[ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile) |
+| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandile)<- | ->[ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile) |
 #ワルビル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 552|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png]]
 ##説明
 ワルビル  は じめん/あく タイプのPokemobです。 
-ワルビル  はレベル 40　で [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile) に進化します。 ワルビル  は [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandile) から進化します。
+ワルビル  はレベル 40　で [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile) に進化します。 ワルビル  は [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandile) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,8 +48,8 @@ Number: 552|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sandile)| 
-| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile)| 
+| [ワニノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Totodile)| [アリゲイツ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Croconaw)| [オーダイル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Feraligatr)| [メグロコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sandile)| 
+| [ワルビル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krokorok)| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

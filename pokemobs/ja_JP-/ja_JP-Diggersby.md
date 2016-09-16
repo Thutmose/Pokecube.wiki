@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bunnelby)<- | ->[Fletchling](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Fletchling) |
+| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bunnelby)<- | ->[Fletchling](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Fletchling) |
 #Diggersby
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 660|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diggersby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiggersbyS.png]]
 ##説明
 Diggersby は ノーマル/じめん タイプのPokemobです。 
-Diggersby は [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bunnelby) から進化します。
+Diggersby は [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bunnelby) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -47,8 +47,8 @@ Diggersby は [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-B
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ピカチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pikachu)| [ライチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Raichu)| [ピチュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Pichu)| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bunnelby)| 
-| [Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diggersby)| 
+| [ピカチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pikachu)| [ライチュウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Raichu)| [ピチュー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Pichu)| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bunnelby)| 
+| [Diggersby](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diggersby)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

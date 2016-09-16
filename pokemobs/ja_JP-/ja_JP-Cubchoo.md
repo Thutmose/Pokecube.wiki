@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オノノクス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Haxorus)<- | ->[ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beartic) |
+| [オノノクス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Haxorus)<- | ->[ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beartic) |
 #クマシュン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 613|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubchoo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CubchooS.png]]
 ##説明
 クマシュン  は こおり タイプのPokemobです。 
-クマシュン  はレベル 37　で [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beartic) に進化します。 
+クマシュン  はレベル 37　で [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beartic) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Number: 613|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beartic)| 
+| [ヒメグマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Teddiursa)| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ursaring)| [クマシュン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cubchoo)| [ツンベアー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beartic)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

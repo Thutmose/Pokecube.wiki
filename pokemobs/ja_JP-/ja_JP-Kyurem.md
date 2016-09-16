@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ゼクロム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zekrom)<- | ->[ケルディオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Keldeo) |
+| [ゼクロム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zekrom)<- | ->[ケルディオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Keldeo) |
 #キュレム 
  | 
 --- | ---
@@ -42,7 +42,7 @@ Number: 646|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [キュレム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyurem)| 
+| [キュレム ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyurem)| 
 ##Alternate Formes
 ##pkmn.Kyurem White.name
 | |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Trevenant](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Trevenant)<- | ->[Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg) |
+| [Trevenant](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Trevenant)<- | ->[Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg) |
 #Bergmite
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 712|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bergmite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BergmiteS.png]]
 ##説明
 Bergmite は こおり タイプのPokemobです。 
-Bergmite はレベル 37　で [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg) に進化します。 
+Bergmite はレベル 37　で [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,8 +42,8 @@ Bergmite はレベル 37　で [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillite)| 
-| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Avalugg)| 
+| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorunt)| [オニゴーリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Glalie)| [ユキメノコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Froslass)| [バニプッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillite)| 
+| [バニリッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanillish)| [バイバニラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Avalugg)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [クレセリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cresselia)<- | ->[マナフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Manaphy) |
+| [クレセリア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cresselia)<- | ->[マナフィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Manaphy) |
 #フィオネ 
  | 
 --- | ---
@@ -35,6 +35,6 @@ Number: 489|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [フィオネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Phione)| 
+| [フィオネ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Phione)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

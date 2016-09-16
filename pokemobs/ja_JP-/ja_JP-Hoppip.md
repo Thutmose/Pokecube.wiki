@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Politoed)<- | ->[ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom) |
+| [ニョロトノ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Politoed)<- | ->[ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom) |
 #ハネッコ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 187|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hoppip.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoppipS.png]]
 ##説明
 ハネッコ  は くさ/ひこう タイプのPokemobです。 
-ハネッコ  はレベル 18　で [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom) に進化します。 
+ハネッコ  はレベル 18　で [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Number: 187|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cottonee)| 
-| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Whimsicott)| 
+| [ハネッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Hoppip)| [ポポッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Skiploom)| [ワタッコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Jumpluff)| [モンメン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cottonee)| 
+| [エルフーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Whimsicott)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

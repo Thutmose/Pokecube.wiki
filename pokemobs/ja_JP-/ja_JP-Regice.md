@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [レジロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regirock)<- | ->[レジスチル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Registeel) |
+| [レジロック ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regirock)<- | ->[レジスチル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Registeel) |
 #レジアイス 
  | 
 --- | ---
@@ -43,7 +43,7 @@ Number: 378|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [レジアイス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Regice)| 
+| [レジアイス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Regice)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

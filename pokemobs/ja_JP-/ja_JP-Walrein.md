@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo)<- | ->[ジーランス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Relicanth) |
+| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo)<- | ->[ジーランス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Relicanth) |
 #トドゼルガ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 365|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Walrein.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WalreinS.png]]
 ##説明
 トドゼルガ  は こおり/みず タイプのPokemobです。 
-トドゼルガ  は [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo) から進化します。
+トドゼルガ  は [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -45,8 +45,8 @@ Number: 365|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sealeo)| 
-| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Walrein)| 
+| [パウワウ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Seel)| [ジュゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dewgong)| [タマザラシ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Spheal)| [トドグラー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sealeo)| 
+| [トドゼルガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Walrein)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

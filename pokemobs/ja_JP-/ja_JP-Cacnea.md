@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [フライゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flygon)<- | ->[ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacturne) |
+| [フライゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flygon)<- | ->[ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacturne) |
 #サボネア 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 331|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacnea.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacneaS.png]]
 ##説明
 サボネア  は くさ タイプのPokemobです。 
-サボネア  はレベル 32　で [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacturne) に進化します。 
+サボネア  はレベル 32　で [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacturne) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 331|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacnea)| [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cacturne)| [マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Maractus)| 
+| [サボネア ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacnea)| [ノクタス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cacturne)| [マラカッチ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Maractus)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

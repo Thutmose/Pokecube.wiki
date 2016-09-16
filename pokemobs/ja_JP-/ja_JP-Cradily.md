@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lileep)<- | ->[アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Anorith) |
+| [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lileep)<- | ->[アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Anorith) |
 #ユレイドル 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 346|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cradily.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CradilyS.png]]
 ##説明
 ユレイドル  は いわ/くさ タイプのPokemobです。 
-ユレイドル  は [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lileep) から進化します。
+ユレイドル  は [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lileep) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -41,6 +41,6 @@ Number: 346|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Lileep)| [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Cradily)| 
+| [リリーラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Lileep)| [ユレイドル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Cradily)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

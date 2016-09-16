@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [フシギバナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Venusaur)<- | ->[リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmeleon) |
+| [フシギバナ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Venusaur)<- | ->[リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmeleon) |
 #ヒトカゲ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 004|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmander.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmanderS.png]]
 ##説明
 ヒトカゲ  は ほのお タイプのPokemobです。 
-ヒトカゲ  はレベル 16　で [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmeleon) に進化します。 
+ヒトカゲ  はレベル 16　で [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmeleon) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Number: 004|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)| 
-| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Treecko)| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Sceptile)| 
+| [ヒトカゲ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmander)| [リザード ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charmeleon)| [リザードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Charizard)| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)| 
+| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [キモリ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Treecko)| [ジュプトル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Grovyle)| [ジュカイン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Sceptile)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

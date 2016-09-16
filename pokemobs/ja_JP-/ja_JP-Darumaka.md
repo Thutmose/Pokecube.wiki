@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Krookodile)<- | ->[ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darmanitan) |
+| [ワルビアル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Krookodile)<- | ->[ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darmanitan) |
 #ダルマッカ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 554|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darumaka.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarumakaS.png]]
 ##説明
 ダルマッカ  は ほのお タイプのPokemobです。 
-ダルマッカ  はレベル 35　で [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darmanitan) に進化します。 
+ダルマッカ  はレベル 35　で [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darmanitan) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Number: 554|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darumaka)| [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Darmanitan)| 
+| [ダルマッカ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darumaka)| [ヒヒダルマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Darmanitan)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

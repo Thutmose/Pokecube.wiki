@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [エレキッド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Elekid)<- | ->[ミルタンク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Miltank) |
+| [エレキッド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Elekid)<- | ->[ミルタンク ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Miltank) |
 #ブビィ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 240|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagbyS.png]]
 ##説明
 ブビィ  は ほのお タイプのPokemobです。 
-ブビィ  はレベル 30　で [ブーバー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magmar) に進化します。 
+ブビィ  はレベル 30　で [ブーバー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magmar) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -42,6 +42,6 @@ Number: 240|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ブーバー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magmar)| [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magby)| [ブーバーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magmortar)| 
+| [ブーバー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magmar)| [ブビィ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magby)| [ブーバーン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magmortar)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

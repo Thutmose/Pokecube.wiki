@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Yveltal](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yveltal)<- | ->[Diancie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diancie) |
+| [Yveltal](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yveltal)<- | ->[Diancie](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diancie) |
 #Zygarde
  | 
 --- | ---
@@ -41,6 +41,6 @@ Zygarde は ドラゴン/じめん タイプのPokemobです。
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zygarde](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zygarde)| 
+| [Zygarde](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zygarde)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klang)<- | ->[ƒVƒrƒVƒ‰ƒX ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Tynamo) |
+| [ƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klang)<- | ->[ƒVƒrƒVƒ‰ƒX ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Tynamo) |
 #ƒMƒMƒMƒAƒ‹ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 601|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klinklang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlinklangS.png]]
 ##à–¾
 ƒMƒMƒMƒAƒ‹  ‚Í ‚Í‚ª‚Ë ƒ^ƒCƒv‚ÌPokemob‚Å‚·B 
-ƒMƒMƒMƒAƒ‹  ‚Í [ƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klang) ‚©‚çi‰»‚µ‚Ü‚·B
+ƒMƒMƒMƒAƒ‹  ‚Í [ƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klang) ‚©‚çi‰»‚µ‚Ü‚·B
 
 ##ƒŒƒxƒ‹ƒAƒbƒv‚ÅŠo‚¦‚é‹Z
 | ƒŒƒxƒ‹ | ‹Z–¼ | 
@@ -44,7 +44,7 @@ Number: 601|
 ##ˆê‚É‚¢‚é‚Æ—‘‚ğY‚Şƒ|ƒPƒ‚ƒ“
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klink)| [ƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klang)| [ƒMƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Klinklang)| 
+| [ƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klink)| [ƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klang)| [ƒMƒMƒMƒAƒ‹ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Klinklang)| 
 ##¶‘§‚·‚éƒoƒCƒI[ƒ€
 |  |  |  |  |
 | --- | --- | --- | --- |

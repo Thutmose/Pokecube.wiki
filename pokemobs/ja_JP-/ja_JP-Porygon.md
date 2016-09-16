@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Flareon)<- | ->[オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Omanyte) |
+| [ブースター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Flareon)<- | ->[オムナイト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Omanyte) |
 #ポリゴン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 137|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PorygonS.png]]
 ##説明
 ポリゴン  は ノーマル タイプのPokemobです。 
-ポリゴン  は Up grade を与えることで [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon2) に進化します。 
+ポリゴン  は Up grade を与えることで [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon2) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -36,7 +36,7 @@ Number: 137|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon)| [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon2)| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Porygon-Z)| 
+| [ポリゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon)| [ポリゴン２ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon2)| [ポリゴンＺ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Porygon-Z)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

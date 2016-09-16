@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Ursaring)<- | ->[マグカルゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magcargo) |
+| [リングマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Ursaring)<- | ->[マグカルゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magcargo) |
 #マグマッグ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 218|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slugma.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlugmaS.png]]
 ##説明
 マグマッグ  は ほのお タイプのPokemobです。 
-マグマッグ  はレベル 38　で [マグカルゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magcargo) に進化します。 
+マグマッグ  はレベル 38　で [マグカルゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magcargo) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Number: 218|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [マグマッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slugma)| [マグカルゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Magcargo)| 
+| [マグマッグ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slugma)| [マグカルゴ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Magcargo)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

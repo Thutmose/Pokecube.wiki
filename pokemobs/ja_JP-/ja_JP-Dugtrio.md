@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diglett)<- | ->[ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Meowth) |
+| [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diglett)<- | ->[ニャース ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Meowth) |
 #ダグトリオ 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 051|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png]]
 ##説明
 ダグトリオ  は じめん タイプのPokemobです。 
-ダグトリオ  は [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diglett) から進化します。
+ダグトリオ  は [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diglett) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -48,7 +48,7 @@ Number: 051|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Diglett)| [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Dugtrio)| 
+| [ディグダ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Diglett)| [ダグトリオ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Dugtrio)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [プテラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Aerodactyl)<- | ->[フリーザー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Articuno) |
+| [プテラ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Aerodactyl)<- | ->[フリーザー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Articuno) |
 #カビゴン 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 143|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorlax.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnorlaxS.png]]
 ##説明
 カビゴン  は ノーマル タイプのPokemobです。 
-カビゴン  は [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munchlax) から進化します。
+カビゴン  は [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munchlax) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -46,7 +46,7 @@ Number: 143|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Snorlax)| [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Munchlax)| 
+| [カビゴン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Snorlax)| [ゴンベ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Munchlax)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

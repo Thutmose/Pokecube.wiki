@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beldum)<- | ->[メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metagross) |
+| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beldum)<- | ->[メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metagross) |
 #メタング 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 375|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetangS.png]]
 ##説明
 メタング  は はがね/エスパー タイプのPokemobです。 
-メタング  はレベル 45　で [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metagross) に進化します。 メタング  は [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beldum) から進化します。
+メタング  はレベル 45　で [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metagross) に進化します。 メタング  は [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beldum) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -44,7 +44,7 @@ Number: 375|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Beldum)| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metang)| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Metagross)| 
+| [ダンバル ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Beldum)| [メタング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metang)| [メタグロス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Metagross)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

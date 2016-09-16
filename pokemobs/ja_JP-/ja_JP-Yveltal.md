@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Xerneas)<- | ->[Zygarde](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Zygarde) |
+| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Xerneas)<- | ->[Zygarde](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Zygarde) |
 #Yveltal
  | 
 --- | ---
@@ -43,7 +43,7 @@ Yveltal は あく/ひこう タイプのPokemobです。
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Yveltal](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Yveltal)| 
+| [Yveltal](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Yveltal)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

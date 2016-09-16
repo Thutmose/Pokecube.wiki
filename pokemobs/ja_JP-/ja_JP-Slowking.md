@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ヤミカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Murkrow)<- | ->[ムウマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Misdreavus) |
+| [ヤミカラス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Murkrow)<- | ->[ムウマ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Misdreavus) |
 #ヤドキング 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 199|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowking.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowkingS.png]]
 ##説明
 ヤドキング  は みず/エスパー タイプのPokemobです。 
-ヤドキング  は [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke) から進化します。
+ヤドキング  は [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke) から進化します。
 
 ##レベルアップで覚える技
 | レベル | 技名 | 
@@ -49,7 +49,7 @@ Number: 199|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowpoke)| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowbro)| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Slowking)| 
+| [ヤドン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowpoke)| [ヤドラン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowbro)| [ヤドキング ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Slowking)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |

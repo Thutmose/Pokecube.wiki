@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [オムスター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Omastar)<- | ->[カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabutops) |
+| [オムスター ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Omastar)<- | ->[カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabutops) |
 #カブト 
  | 
 --- | ---
@@ -10,7 +10,7 @@ Number: 140|
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kabuto.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KabutoS.png]]
 ##説明
 カブト  は いわ/みず タイプのPokemobです。 
-カブト  はレベル 40　で [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabutops) に進化します。 
+カブト  はレベル 40　で [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabutops) に進化します。 
 ##レベルアップで覚える技
 | レベル | 技名 | 
 | --- | --- | 
@@ -39,6 +39,6 @@ Number: 140|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Armaldo)| 
+| [カブト ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabuto)| [カブトプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kabutops)| [アノプス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Anorith)| [アーマルド ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Armaldo)| 
 [Pokemobのリストへ](ja_JP-pokemobList)-------[ホームへ](ja_JP-Home)
 

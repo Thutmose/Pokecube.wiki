@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Latios)<- | ->[グラードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Groudon) |
+| [ラティオス ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Latios)<- | ->[グラードン ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Groudon) |
 #カイオーガ 
  | 
 --- | ---
@@ -39,7 +39,7 @@ Number: 382|
 ##一緒にいると卵を産むポケモン
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailmer)| [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Wailord)| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-/ja_JP-Kyogre)| 
+| [ホエルコ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailmer)| [ホエルオー ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Wailord)| [カイオーガ ](https://github.com/Thutmose/Pokecube/wiki/ja_JP-Kyogre)| 
 ##生息するバイオーム
 |  |  |  |  |
 | --- | --- | --- | --- |
