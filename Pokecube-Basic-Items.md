@@ -4,7 +4,7 @@ There are 8 many stones. These stones have various uses, such as evolution, and 
 
 ### Recipes:
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Stone Recipes.png]]
+![][stones]
 
 _____
 
@@ -14,7 +14,7 @@ These items are needed to Mega Evolve a Pokemon. The items needed are: A Mega Ha
 
 ### Recipes:
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Mega Recipes.png]]
+![][mega]
 
 _____
 
@@ -24,7 +24,7 @@ The Pokedex is probably the most important item in the game. This device can sho
 
 ### Recipe:
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Pokedex Recipe.png]]
+![][pokedex]
 
 _____
 
@@ -33,10 +33,15 @@ _____
 TM‘s are used along with the TM Machine. This allows you to give moves to your Pokemobs. You can use TM‘s  to train moves to your Pokemobs.
 Recipe:
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Blank TM Recipe.png]]
+![][tm]
 
 _____
 
 ## Shiny Charm:
 
 This item can be used to turn your Pokemob Shiny. You can buy it from a Merchant for 2 Stacks of Emeralds.
+
+[stones]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Stone%20Recipes.png
+[mega]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Mega%20Recipes.png
+[pokedex]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Pokedex%20Recipe.png
+[tm]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/Blank%20TM%20Recipe.png
