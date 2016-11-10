@@ -9,7 +9,8 @@ Number: 131|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lapras.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaprasS.png]]
 ##Description
-Lapras is a Water/Ice pokemob.
+Lapras is a Water/Ice Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

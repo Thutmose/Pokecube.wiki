@@ -9,7 +9,9 @@ Number: 267|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beautifly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeautiflyS.png]]
 ##Description
-Beautifly is a Bug/Flying pokemob. Beautifly Evolves from [Silcoon](https://github.com/Thutmose/Pokecube/wiki/Silcoon).
+Beautifly is a Bug/Flying Pokemob. 
+Beautifly evolves from [Silcoon](https://github.com/Thutmose/Pokecube/wiki/Silcoon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 100|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Voltorb.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VoltorbS.png]]
 ##Description
-Voltorb is a Electric pokemob. Voltorb Evolves into [Electrode](https://github.com/Thutmose/Pokecube/wiki/Electrode) at Level 30.
+Voltorb is a Electric Pokemob. 
+Voltorb evolves into [Electrode](https://github.com/Thutmose/Pokecube/wiki/Electrode) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

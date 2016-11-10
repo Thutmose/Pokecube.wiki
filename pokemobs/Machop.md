@@ -9,7 +9,8 @@ Number: 066|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machop.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachopS.png]]
 ##Description
-Machop is a Fighting pokemob. Machop Evolves into [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke) at Level 28.
+Machop is a Fighting Pokemob. 
+Machop evolves into [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke) at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

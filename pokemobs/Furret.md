@@ -9,7 +9,9 @@ Number: 162|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Furret.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FurretS.png]]
 ##Description
-Furret is a Normal pokemob. Furret Evolves from [Sentret](https://github.com/Thutmose/Pokecube/wiki/Sentret).
+Furret is a Normal Pokemob. 
+Furret evolves from [Sentret](https://github.com/Thutmose/Pokecube/wiki/Sentret).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

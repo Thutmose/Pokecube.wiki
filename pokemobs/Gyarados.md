@@ -9,7 +9,9 @@ Number: 130|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GyaradosS.png]]
 ##Description
-Gyarados is a Water/Flying pokemob. Gyarados Evolves from [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp).
+Gyarados is a Water/Flying Pokemob. 
+Gyarados evolves from [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -67,7 +69,7 @@ Gyarados is a Water/Flying pokemob. Gyarados Evolves from [Magikarp](https://git
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 ##Alternate Formes
-##Gyarados Mega
+##Mega Gyarados
 | |
 | --- |
 | Type: Water/Dark |

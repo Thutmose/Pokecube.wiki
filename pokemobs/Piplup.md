@@ -9,7 +9,8 @@ Number: 393|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Piplup.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PiplupS.png]]
 ##Description
-Piplup is a Water pokemob. Piplup Evolves into [Prinplup](https://github.com/Thutmose/Pokecube/wiki/Prinplup) at Level 16.
+Piplup is a Water Pokemob. 
+Piplup evolves into [Prinplup](https://github.com/Thutmose/Pokecube/wiki/Prinplup) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

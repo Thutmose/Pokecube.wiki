@@ -9,7 +9,8 @@ Number: 050|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiglettS.png]]
 ##Description
-Diglett is a Ground pokemob. Diglett Evolves into [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio) at Level 26.
+Diglett is a Ground Pokemob. 
+Diglett evolves into [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio) at Level 26. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

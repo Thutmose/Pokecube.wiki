@@ -9,7 +9,9 @@ Number: 473|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mamoswine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MamoswineS.png]]
 ##Description
-Mamoswine is a Ice/Ground pokemob. Mamoswine Evolves from [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine).
+Mamoswine is a Ice/Ground Pokemob. 
+Mamoswine evolves from [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

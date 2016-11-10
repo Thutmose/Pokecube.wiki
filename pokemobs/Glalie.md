@@ -9,7 +9,9 @@ Number: 362|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GlalieS.png]]
 ##Description
-Glalie is a Ice pokemob. Glalie Evolves from [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt).
+Glalie is a Ice Pokemob. 
+Glalie evolves from [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,7 +53,7 @@ Glalie is a Ice pokemob. Glalie Evolves from [Snorunt](https://github.com/Thutmo
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 ##Alternate Formes
-##Glalie Mega
+##Mega Glalie
 | |
 | --- |
 | Type: Ice |

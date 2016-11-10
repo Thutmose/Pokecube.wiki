@@ -9,7 +9,8 @@ Number: 587|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emolga.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmolgaS.png]]
 ##Description
-Emolga is a Electric/Flying pokemob.
+Emolga is a Electric/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

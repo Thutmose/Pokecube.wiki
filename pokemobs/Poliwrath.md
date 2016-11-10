@@ -9,7 +9,9 @@ Number: 062|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwrath.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwrathS.png]]
 ##Description
-Poliwrath is a Water/Fighting pokemob. Poliwrath Evolves from [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl).
+Poliwrath is a Water/Fighting Pokemob. 
+Poliwrath evolves from [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

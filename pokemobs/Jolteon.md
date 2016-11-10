@@ -9,7 +9,9 @@ Number: 135|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jolteon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JolteonS.png]]
 ##Description
-Jolteon is a Electric pokemob. Jolteon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Jolteon is a Electric Pokemob. 
+Jolteon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

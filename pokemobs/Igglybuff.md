@@ -9,7 +9,8 @@ Number: 174|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Igglybuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/IgglybuffS.png]]
 ##Description
-Igglybuff is a Normal/Fairy pokemob. Igglybuff Evolves into [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff) when Happy.
+Igglybuff is a Normal/Fairy Pokemob. 
+Igglybuff evolves into [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

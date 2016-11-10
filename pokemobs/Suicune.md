@@ -9,7 +9,8 @@ Number: 245|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Suicune.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SuicuneS.png]]
 ##Description
-Suicune is a Water pokemob.
+Suicune is a Water Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

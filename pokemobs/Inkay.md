@@ -9,7 +9,8 @@ Number: 686|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Inkay.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InkayS.png]]
 ##Description
-Inkay is a Dark/Psychic pokemob. Inkay Evolves into [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar) at Level 30.
+Inkay is a Dark/Psychic Pokemob. 
+Inkay evolves into [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

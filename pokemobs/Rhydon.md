@@ -9,7 +9,9 @@ Number: 112|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhydon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhydonS.png]]
 ##Description
-Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](https://github.com/Thutmose/Pokecube/wiki/Rhyperior) when given Protector. Rhydon Evolves from [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn).
+Rhydon is a Ground/Rock Pokemob. 
+Rhydon evolves from [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,7 +55,6 @@ Rhydon is a Ground/Rock pokemob. Rhydon Evolves into [Rhyperior](https://github.
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Nidoqueen](https://github.com/Thutmose/Pokecube/wiki/Nidoqueen)| [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking)| [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn)| [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon)| 
-| [Rhyperior](https://github.com/Thutmose/Pokecube/wiki/Rhyperior)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -9,7 +9,9 @@ Number: 038|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ninetales.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NinetalesS.png]]
 ##Description
-Ninetales is a Fire pokemob. Ninetales Evolves from [Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix).
+Ninetales is a Fire Pokemob. 
+Ninetales evolves from [Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

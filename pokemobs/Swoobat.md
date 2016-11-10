@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)<- | ->[Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole) |
+| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)<- | ->[Audino](https://github.com/Thutmose/Pokecube/wiki/Audino) |
 #Swoobat
  | 
 --- | ---
@@ -9,7 +9,9 @@ Number: 528|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swoobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwoobatS.png]]
 ##Description
-Swoobat is a Psychic/Flying pokemob. Swoobat Evolves from [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat).
+Swoobat is a Psychic/Flying Pokemob. 
+Swoobat evolves from [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

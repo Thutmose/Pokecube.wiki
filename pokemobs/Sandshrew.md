@@ -9,7 +9,8 @@ Number: 027|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandshrew.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandshrewS.png]]
 ##Description
-Sandshrew is a Ground pokemob. Sandshrew Evolves into [Sandslash](https://github.com/Thutmose/Pokecube/wiki/Sandslash) at Level 22.
+Sandshrew is a Ground Pokemob. 
+Sandshrew evolves into [Sandslash](https://github.com/Thutmose/Pokecube/wiki/Sandslash) at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

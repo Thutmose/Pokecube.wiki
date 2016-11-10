@@ -9,7 +9,9 @@ Number: 600|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlangS.png]]
 ##Description
-Klang is a Steel pokemob. Klang Evolves into [Klinklang](https://github.com/Thutmose/Pokecube/wiki/Klinklang) at Level 49. Klang Evolves from [Klink](https://github.com/Thutmose/Pokecube/wiki/Klink).
+Klang is a Steel Pokemob. 
+Klang evolves into [Klinklang](https://github.com/Thutmose/Pokecube/wiki/Klinklang) at Level 49. Klang evolves from [Klink](https://github.com/Thutmose/Pokecube/wiki/Klink).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

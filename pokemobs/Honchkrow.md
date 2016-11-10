@@ -9,7 +9,9 @@ Number: 430|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Honchkrow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HonchkrowS.png]]
 ##Description
-Honchkrow is a Dark/Flying pokemob. Honchkrow Evolves from [Murkrow](https://github.com/Thutmose/Pokecube/wiki/Murkrow).
+Honchkrow is a Dark/Flying Pokemob. 
+Honchkrow evolves from [Murkrow](https://github.com/Thutmose/Pokecube/wiki/Murkrow).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

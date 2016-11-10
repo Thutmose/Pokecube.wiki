@@ -9,7 +9,8 @@ Number: 708|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phantump.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhantumpS.png]]
 ##Description
-Phantump is a Ghost/Grass pokemob. Phantump Evolves into [Trevenant](https://github.com/Thutmose/Pokecube/wiki/Trevenant) when traded.
+Phantump is a Ghost/Grass Pokemob. 
+Phantump evolves into [Trevenant](https://github.com/Thutmose/Pokecube/wiki/Trevenant) after being traded. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

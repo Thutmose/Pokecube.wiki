@@ -9,7 +9,9 @@ Number: 093|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Haunter.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HaunterS.png]]
 ##Description
-Haunter is a Ghost/Poison pokemob. Haunter Evolves into [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar) when traded. Haunter Evolves from [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly).
+Haunter is a Ghost/Poison Pokemob. 
+Haunter evolves into [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar) after being traded. Haunter evolves from [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 217|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ursaring.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UrsaringS.png]]
 ##Description
-Ursaring is a Normal pokemob. Ursaring Evolves from [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa).
+Ursaring is a Normal Pokemob. 
+Ursaring evolves from [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

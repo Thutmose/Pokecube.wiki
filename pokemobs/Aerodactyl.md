@@ -9,7 +9,8 @@ Number: 142|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aerodactyl.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AerodactylS.png]]
 ##Description
-Aerodactyl is a Rock/Flying pokemob.
+Aerodactyl is a Rock/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +59,7 @@ Aerodactyl is a Rock/Flying pokemob.
 | [Pidove](https://github.com/Thutmose/Pokecube/wiki/Pidove)| [Tranquill](https://github.com/Thutmose/Pokecube/wiki/Tranquill)| [Unfezant](https://github.com/Thutmose/Pokecube/wiki/Unfezant)| [Sigilyph](https://github.com/Thutmose/Pokecube/wiki/Sigilyph)| 
 | [Fletchling](https://github.com/Thutmose/Pokecube/wiki/Fletchling)| [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/Fletchinder)| [Talonflame](https://github.com/Thutmose/Pokecube/wiki/Talonflame)| 
 ##Alternate Formes
-##Aerodactyl Mega
+##Mega Aerodactyl
 | |
 | --- |
 | Type: Rock/Flying |

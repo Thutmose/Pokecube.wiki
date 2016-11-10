@@ -9,7 +9,8 @@ Number: 204|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pineco.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PinecoS.png]]
 ##Description
-Pineco is a Bug pokemob. Pineco Evolves into [Forretress](https://github.com/Thutmose/Pokecube/wiki/Forretress) at Level 31.
+Pineco is a Bug Pokemob. 
+Pineco evolves into [Forretress](https://github.com/Thutmose/Pokecube/wiki/Forretress) at Level 31. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

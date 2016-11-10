@@ -9,7 +9,9 @@ Number: 409|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rampardos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RampardosS.png]]
 ##Description
-Rampardos is a Rock pokemob. Rampardos Evolves from [Cranidos](https://github.com/Thutmose/Pokecube/wiki/Cranidos).
+Rampardos is a Rock Pokemob. 
+Rampardos evolves from [Cranidos](https://github.com/Thutmose/Pokecube/wiki/Cranidos).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

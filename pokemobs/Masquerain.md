@@ -9,7 +9,9 @@ Number: 284|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Masquerain.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MasquerainS.png]]
 ##Description
-Masquerain is a Bug/Flying pokemob. Masquerain Evolves from [Surskit](https://github.com/Thutmose/Pokecube/wiki/Surskit).
+Masquerain is a Bug/Flying Pokemob. 
+Masquerain evolves from [Surskit](https://github.com/Thutmose/Pokecube/wiki/Surskit).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

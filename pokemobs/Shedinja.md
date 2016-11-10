@@ -9,7 +9,8 @@ Number: 292|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shedinja.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShedinjaS.png]]
 ##Description
-Shedinja is a Bug/Ghost pokemob.
+Shedinja is a Bug/Ghost Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 085|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dodrio.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DodrioS.png]]
 ##Description
-Dodrio is a Normal/Flying pokemob. Dodrio Evolves from [Doduo](https://github.com/Thutmose/Pokecube/wiki/Doduo).
+Dodrio is a Normal/Flying Pokemob. 
+Dodrio evolves from [Doduo](https://github.com/Thutmose/Pokecube/wiki/Doduo).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

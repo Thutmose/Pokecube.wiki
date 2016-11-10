@@ -9,7 +9,9 @@ Number: 087|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewgong.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewgongS.png]]
 ##Description
-Dewgong is a Water/Ice pokemob. Dewgong Evolves from [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel).
+Dewgong is a Water/Ice Pokemob. 
+Dewgong evolves from [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

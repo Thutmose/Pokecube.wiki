@@ -9,7 +9,8 @@ Number: 661|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Fletchling.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FletchlingS.png]]
 ##Description
-Fletchling is a Normal/Flying pokemob. Fletchling Evolves into [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/Fletchinder) at Level 17.
+Fletchling is a Normal/Flying Pokemob. 
+Fletchling evolves into [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/Fletchinder) at Level 17. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

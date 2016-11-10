@@ -9,7 +9,9 @@ Number: 070|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weepinbell.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeepinbellS.png]]
 ##Description
-Weepinbell is a Grass/Poison pokemob. Weepinbell Evolves into [Victreebel](https://github.com/Thutmose/Pokecube/wiki/Victreebel) when given Leaf Stone. Weepinbell Evolves from [Bellsprout](https://github.com/Thutmose/Pokecube/wiki/Bellsprout).
+Weepinbell is a Grass/Poison Pokemob. 
+Weepinbell evolves into [Victreebel](https://github.com/Thutmose/Pokecube/wiki/Victreebel) when given a Leaf Stone. Weepinbell evolves from [Bellsprout](https://github.com/Thutmose/Pokecube/wiki/Bellsprout).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 103|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Exeggutor.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ExeggutorS.png]]
 ##Description
-Exeggutor is a Grass/Psychic pokemob. Exeggutor Evolves from [Exeggcute](https://github.com/Thutmose/Pokecube/wiki/Exeggcute).
+Exeggutor is a Grass/Psychic Pokemob. 
+Exeggutor evolves from [Exeggcute](https://github.com/Thutmose/Pokecube/wiki/Exeggcute).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 145|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zapdos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZapdosS.png]]
 ##Description
-Zapdos is a Electric/Flying pokemob.
+Zapdos is a Electric/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

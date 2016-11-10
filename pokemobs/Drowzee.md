@@ -9,7 +9,8 @@ Number: 096|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drowzee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrowzeeS.png]]
 ##Description
-Drowzee is a Psychic pokemob. Drowzee Evolves into [Hypno](https://github.com/Thutmose/Pokecube/wiki/Hypno) at Level 26.
+Drowzee is a Psychic Pokemob. 
+Drowzee evolves into [Hypno](https://github.com/Thutmose/Pokecube/wiki/Hypno) at Level 26. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

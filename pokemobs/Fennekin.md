@@ -9,7 +9,8 @@ Number: 653|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Fennekin.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FennekinS.png]]
 ##Description
-Fennekin is a Fire pokemob. Fennekin Evolves into [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen) at Level 16.
+Fennekin is a Fire Pokemob. 
+Fennekin evolves into [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

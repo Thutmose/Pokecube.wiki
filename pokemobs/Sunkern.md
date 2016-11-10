@@ -9,7 +9,8 @@ Number: 191|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sunkern.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SunkernS.png]]
 ##Description
-Sunkern is a Grass pokemob. Sunkern Evolves into [Sunflora](https://github.com/Thutmose/Pokecube/wiki/Sunflora) when given Sun Stone.
+Sunkern is a Grass Pokemob. 
+Sunkern evolves into [Sunflora](https://github.com/Thutmose/Pokecube/wiki/Sunflora) when given a Sun Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

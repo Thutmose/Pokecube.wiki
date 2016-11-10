@@ -9,7 +9,8 @@ Number: 570|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zorua.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZoruaS.png]]
 ##Description
-Zorua is a Dark pokemob. Zorua Evolves into [Zoroark](https://github.com/Thutmose/Pokecube/wiki/Zoroark) at Level 30.
+Zorua is a Dark Pokemob. 
+Zorua evolves into [Zoroark](https://github.com/Thutmose/Pokecube/wiki/Zoroark) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

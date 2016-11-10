@@ -9,7 +9,9 @@ Number: 012|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Butterfree.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ButterfreeS.png]]
 ##Description
-Butterfree is a Bug/Flying pokemob. Butterfree Evolves from [Metapod](https://github.com/Thutmose/Pokecube/wiki/Metapod).
+Butterfree is a Bug/Flying Pokemob. 
+Butterfree evolves from [Metapod](https://github.com/Thutmose/Pokecube/wiki/Metapod).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 350|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Milotic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MiloticS.png]]
 ##Description
-Milotic is a Water pokemob. Milotic Evolves from [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas).
+Milotic is a Water Pokemob. 
+Milotic evolves from [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

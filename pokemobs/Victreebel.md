@@ -9,7 +9,9 @@ Number: 071|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Victreebel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VictreebelS.png]]
 ##Description
-Victreebel is a Grass/Poison pokemob. Victreebel Evolves from [Weepinbell](https://github.com/Thutmose/Pokecube/wiki/Weepinbell).
+Victreebel is a Grass/Poison Pokemob. 
+Victreebel evolves from [Weepinbell](https://github.com/Thutmose/Pokecube/wiki/Weepinbell).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

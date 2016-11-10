@@ -9,7 +9,9 @@ Number: 523|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zebstrika.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZebstrikaS.png]]
 ##Description
-Zebstrika is a Electric pokemob. Zebstrika Evolves from [Blitzle](https://github.com/Thutmose/Pokecube/wiki/Blitzle).
+Zebstrika is a Electric Pokemob. 
+Zebstrika evolves from [Blitzle](https://github.com/Thutmose/Pokecube/wiki/Blitzle).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

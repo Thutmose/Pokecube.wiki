@@ -9,7 +9,8 @@ Number: 504|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Patrat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PatratS.png]]
 ##Description
-Patrat is a Normal pokemob. Patrat Evolves into [Watchog](https://github.com/Thutmose/Pokecube/wiki/Watchog) at Level 20.
+Patrat is a Normal Pokemob. 
+Patrat evolves into [Watchog](https://github.com/Thutmose/Pokecube/wiki/Watchog) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

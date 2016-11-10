@@ -9,7 +9,9 @@ Number: 269|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dustox.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DustoxS.png]]
 ##Description
-Dustox is a Bug/Poison pokemob. Dustox Evolves from [Cascoon](https://github.com/Thutmose/Pokecube/wiki/Cascoon).
+Dustox is a Bug/Poison Pokemob. 
+Dustox evolves from [Cascoon](https://github.com/Thutmose/Pokecube/wiki/Cascoon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

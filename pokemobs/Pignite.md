@@ -9,7 +9,9 @@ Number: 499|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pignite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PigniteS.png]]
 ##Description
-Pignite is a Fire/Fighting pokemob. Pignite Evolves into [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar) at Level 36. Pignite Evolves from [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig).
+Pignite is a Fire/Fighting Pokemob. 
+Pignite evolves into [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar) at Level 36. Pignite evolves from [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

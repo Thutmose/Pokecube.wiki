@@ -9,7 +9,9 @@ Number: 014|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kakuna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KakunaS.png]]
 ##Description
-Kakuna is a Bug/Poison pokemob. Kakuna Evolves into [Beedrill](https://github.com/Thutmose/Pokecube/wiki/Beedrill) at Level 10. Kakuna Evolves from [Weedle](https://github.com/Thutmose/Pokecube/wiki/Weedle).
+Kakuna is a Bug/Poison Pokemob. 
+Kakuna evolves into [Beedrill](https://github.com/Thutmose/Pokecube/wiki/Beedrill) at Level 10. Kakuna evolves from [Weedle](https://github.com/Thutmose/Pokecube/wiki/Weedle).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

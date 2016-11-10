@@ -9,7 +9,9 @@ Number: 256|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Combusken.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CombuskenS.png]]
 ##Description
-Combusken is a Fire/Fighting pokemob. Combusken Evolves into [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken) at Level 36. Combusken Evolves from [Torchic](https://github.com/Thutmose/Pokecube/wiki/Torchic).
+Combusken is a Fire/Fighting Pokemob. 
+Combusken evolves into [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken) at Level 36. Combusken evolves from [Torchic](https://github.com/Thutmose/Pokecube/wiki/Torchic).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 458|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mantyke.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MantykeS.png]]
 ##Description
-Mantyke is a Water/Flying pokemob. Mantyke Evolves into [Mantine](https://github.com/Thutmose/Pokecube/wiki/Mantine).
+Mantyke is a Water/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

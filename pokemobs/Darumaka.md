@@ -9,7 +9,8 @@ Number: 554|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darumaka.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarumakaS.png]]
 ##Description
-Darumaka is a Fire pokemob. Darumaka Evolves into [Darmanitan](https://github.com/Thutmose/Pokecube/wiki/Darmanitan) at Level 35.
+Darumaka is a Fire Pokemob. 
+Darumaka evolves into [Darmanitan](https://github.com/Thutmose/Pokecube/wiki/Darmanitan) at Level 35. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

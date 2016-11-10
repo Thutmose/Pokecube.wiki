@@ -9,7 +9,8 @@ Number: 115|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KangaskhanS.png]]
 ##Description
-Kangaskhan is a Normal pokemob.
+Kangaskhan is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,7 +53,7 @@ Kangaskhan is a Normal pokemob.
 | Savanna M| Savanna Plateau M| Savanna Plateau| Desert M| 
 | Mesa Plateau F M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
 ##Alternate Formes
-##Kangaskhan Mega
+##Mega Kangaskhan
 | |
 | --- |
 | Type: Normal |

@@ -9,7 +9,8 @@ Number: 519|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pidove.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PidoveS.png]]
 ##Description
-Pidove is a Normal/Flying pokemob. Pidove Evolves into [Tranquill](https://github.com/Thutmose/Pokecube/wiki/Tranquill) at Level 21.
+Pidove is a Normal/Flying Pokemob. 
+Pidove evolves into [Tranquill](https://github.com/Thutmose/Pokecube/wiki/Tranquill) at Level 21. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

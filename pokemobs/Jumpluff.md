@@ -9,7 +9,9 @@ Number: 189|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jumpluff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JumpluffS.png]]
 ##Description
-Jumpluff is a Grass/Flying pokemob. Jumpluff Evolves from [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom).
+Jumpluff is a Grass/Flying Pokemob. 
+Jumpluff evolves from [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

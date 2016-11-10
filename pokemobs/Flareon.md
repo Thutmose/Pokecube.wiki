@@ -9,7 +9,9 @@ Number: 136|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Flareon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FlareonS.png]]
 ##Description
-Flareon is a Fire pokemob. Flareon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Flareon is a Fire Pokemob. 
+Flareon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

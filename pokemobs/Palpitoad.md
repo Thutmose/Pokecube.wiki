@@ -9,7 +9,9 @@ Number: 536|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palpitoad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalpitoadS.png]]
 ##Description
-Palpitoad is a Water/Ground pokemob. Palpitoad Evolves into [Seismitoad](https://github.com/Thutmose/Pokecube/wiki/Seismitoad) at Level 36. Palpitoad Evolves from [Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole).
+Palpitoad is a Water/Ground Pokemob. 
+Palpitoad evolves into [Seismitoad](https://github.com/Thutmose/Pokecube/wiki/Seismitoad) at Level 36. Palpitoad evolves from [Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 609|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chandelure.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChandelureS.png]]
 ##Description
-Chandelure is a Ghost/Fire pokemob. Chandelure Evolves from [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent).
+Chandelure is a Ghost/Fire Pokemob. 
+Chandelure evolves from [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

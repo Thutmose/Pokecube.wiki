@@ -9,7 +9,9 @@ Number: 089|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Muk.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MukS.png]]
 ##Description
-Muk is a Poison pokemob. Muk Evolves from [Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer).
+Muk is a Poison Pokemob. 
+Muk evolves from [Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

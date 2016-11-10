@@ -9,7 +9,9 @@ Number: 697|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrantrum.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyrantrumS.png]]
 ##Description
-Tyrantrum is a Rock/Dragon pokemob. Tyrantrum Evolves from [Tyrunt](https://github.com/Thutmose/Pokecube/wiki/Tyrunt).
+Tyrantrum is a Rock/Dragon Pokemob. 
+Tyrantrum evolves from [Tyrunt](https://github.com/Thutmose/Pokecube/wiki/Tyrunt).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

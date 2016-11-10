@@ -9,7 +9,9 @@ Number: 059|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arcanine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArcanineS.png]]
 ##Description
-Arcanine is a Fire pokemob. Arcanine Evolves from [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe).
+Arcanine is a Fire Pokemob. 
+Arcanine evolves from [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 364|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png]]
 ##Description
-Sealeo is a Ice/Water pokemob. Sealeo Evolves into [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein) at Level 44. Sealeo Evolves from [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal).
+Sealeo is a Ice/Water Pokemob. 
+Sealeo evolves into [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein) at Level 44. Sealeo evolves from [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

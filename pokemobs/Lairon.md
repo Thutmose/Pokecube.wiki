@@ -9,7 +9,9 @@ Number: 305|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lairon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaironS.png]]
 ##Description
-Lairon is a Steel/Rock pokemob. Lairon Evolves into [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron) at Level 42. Lairon Evolves from [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron).
+Lairon is a Steel/Rock Pokemob. 
+Lairon evolves into [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron) at Level 42. Lairon evolves from [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

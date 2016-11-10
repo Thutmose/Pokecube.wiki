@@ -9,7 +9,8 @@ Number: 146|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Moltres.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MoltresS.png]]
 ##Description
-Moltres is a Fire/Flying pokemob.
+Moltres is a Fire/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

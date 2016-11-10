@@ -9,7 +9,8 @@ Number: 607|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Litwick.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LitwickS.png]]
 ##Description
-Litwick is a Ghost/Fire pokemob. Litwick Evolves into [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent) at Level 41.
+Litwick is a Ghost/Fire Pokemob. 
+Litwick evolves into [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent) at Level 41. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

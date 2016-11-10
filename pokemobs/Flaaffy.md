@@ -9,7 +9,9 @@ Number: 180|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Flaaffy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FlaaffyS.png]]
 ##Description
-Flaaffy is a Electric pokemob. Flaaffy Evolves into [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos) at Level 30. Flaaffy Evolves from [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep).
+Flaaffy is a Electric Pokemob. 
+Flaaffy evolves into [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos) at Level 30. Flaaffy evolves from [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

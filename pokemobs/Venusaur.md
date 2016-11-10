@@ -9,7 +9,9 @@ Number: 003|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venusaur.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenusaurS.png]]
 ##Description
-Venusaur is a Grass/Poison pokemob. Venusaur Evolves from [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur).
+Venusaur is a Grass/Poison Pokemob. 
+Venusaur evolves from [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -68,7 +70,7 @@ Venusaur is a Grass/Poison pokemob. Venusaur Evolves from [Ivysaur](https://gith
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 ##Alternate Formes
-##Venusaur Mega
+##Mega Venusaur
 | |
 | --- |
 | Type: Grass/Poison |

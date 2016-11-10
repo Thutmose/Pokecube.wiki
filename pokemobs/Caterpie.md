@@ -9,7 +9,8 @@ Number: 010|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Caterpie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CaterpieS.png]]
 ##Description
-Caterpie is a Bug pokemob. Caterpie Evolves into [Metapod](https://github.com/Thutmose/Pokecube/wiki/Metapod) at Level 7.
+Caterpie is a Bug Pokemob. 
+Caterpie evolves into [Metapod](https://github.com/Thutmose/Pokecube/wiki/Metapod) at Level 7. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

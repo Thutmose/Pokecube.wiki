@@ -9,7 +9,9 @@ Number: 068|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machamp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachampS.png]]
 ##Description
-Machamp is a Fighting pokemob. Machamp Evolves from [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke).
+Machamp is a Fighting Pokemob. 
+Machamp evolves from [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

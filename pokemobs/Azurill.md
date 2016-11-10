@@ -9,7 +9,8 @@ Number: 298|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Azurill.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AzurillS.png]]
 ##Description
-Azurill is a Normal/Fairy pokemob. Azurill Evolves into [Marill](https://github.com/Thutmose/Pokecube/wiki/Marill) when Happy.
+Azurill is a Normal/Fairy Pokemob. 
+Azurill evolves into [Marill](https://github.com/Thutmose/Pokecube/wiki/Marill) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

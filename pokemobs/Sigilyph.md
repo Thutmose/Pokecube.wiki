@@ -9,7 +9,8 @@ Number: 561|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sigilyph.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SigilyphS.png]]
 ##Description
-Sigilyph is a Psychic/Flying pokemob.
+Sigilyph is a Psychic/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

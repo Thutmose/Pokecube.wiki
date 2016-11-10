@@ -9,7 +9,9 @@ Number: 578|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duosion.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuosionS.png]]
 ##Description
-Duosion is a Psychic pokemob. Duosion Evolves into [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus) at Level 41. Duosion Evolves from [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis).
+Duosion is a Psychic Pokemob. 
+Duosion evolves into [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus) at Level 41. Duosion evolves from [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

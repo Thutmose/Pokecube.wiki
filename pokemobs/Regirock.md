@@ -9,7 +9,8 @@ Number: 377|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regirock.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegirockS.png]]
 ##Description
-Regirock is a Rock pokemob.
+Regirock is a Rock Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

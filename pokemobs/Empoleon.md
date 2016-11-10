@@ -9,7 +9,9 @@ Number: 395|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Empoleon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmpoleonS.png]]
 ##Description
-Empoleon is a Water/Steel pokemob. Empoleon Evolves from [Prinplup](https://github.com/Thutmose/Pokecube/wiki/Prinplup).
+Empoleon is a Water/Steel Pokemob. 
+Empoleon evolves from [Prinplup](https://github.com/Thutmose/Pokecube/wiki/Prinplup).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

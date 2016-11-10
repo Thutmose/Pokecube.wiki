@@ -9,7 +9,8 @@ Number: 418|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Buizel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BuizelS.png]]
 ##Description
-Buizel is a Water pokemob. Buizel Evolves into [Floatzel](https://github.com/Thutmose/Pokecube/wiki/Floatzel) at Level 26.
+Buizel is a Water Pokemob. 
+Buizel evolves into [Floatzel](https://github.com/Thutmose/Pokecube/wiki/Floatzel) at Level 26. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

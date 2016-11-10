@@ -9,7 +9,8 @@ Number: 252|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Treecko.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TreeckoS.png]]
 ##Description
-Treecko is a Grass pokemob. Treecko Evolves into [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle) at Level 16.
+Treecko is a Grass Pokemob. 
+Treecko evolves into [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

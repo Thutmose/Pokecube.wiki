@@ -9,7 +9,9 @@ Number: 388|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grotle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrotleS.png]]
 ##Description
-Grotle is a Grass pokemob. Grotle Evolves into [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra) at Level 32. Grotle Evolves from [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig).
+Grotle is a Grass Pokemob. 
+Grotle evolves into [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra) at Level 32. Grotle evolves from [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

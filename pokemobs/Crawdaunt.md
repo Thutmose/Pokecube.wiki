@@ -9,7 +9,9 @@ Number: 342|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png]]
 ##Description
-Crawdaunt is a Water/Dark pokemob. Crawdaunt Evolves from [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish).
+Crawdaunt is a Water/Dark Pokemob. 
+Crawdaunt evolves from [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

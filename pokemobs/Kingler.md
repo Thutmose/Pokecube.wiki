@@ -9,7 +9,9 @@ Number: 099|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kingler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KinglerS.png]]
 ##Description
-Kingler is a Water pokemob. Kingler Evolves from [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby).
+Kingler is a Water Pokemob. 
+Kingler evolves from [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

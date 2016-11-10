@@ -9,7 +9,9 @@ Number: 160|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Feraligatr.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FeraligatrS.png]]
 ##Description
-Feraligatr is a Water pokemob. Feraligatr Evolves from [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw).
+Feraligatr is a Water Pokemob. 
+Feraligatr evolves from [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

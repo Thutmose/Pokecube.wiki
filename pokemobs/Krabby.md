@@ -9,7 +9,8 @@ Number: 098|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krabby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrabbyS.png]]
 ##Description
-Krabby is a Water pokemob. Krabby Evolves into [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler) at Level 29.
+Krabby is a Water Pokemob. 
+Krabby evolves into [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler) at Level 29. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

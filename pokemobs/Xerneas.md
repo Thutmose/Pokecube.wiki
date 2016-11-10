@@ -9,7 +9,8 @@ Number: 716|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Xerneas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/XerneasS.png]]
 ##Description
-Xerneas is a Fairy pokemob.
+Xerneas is a Fairy Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

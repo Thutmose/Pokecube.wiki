@@ -9,7 +9,8 @@ Number: 659|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bunnelby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BunnelbyS.png]]
 ##Description
-Bunnelby is a Normal pokemob. Bunnelby Evolves into [Diggersby](https://github.com/Thutmose/Pokecube/wiki/Diggersby) at Level 20.
+Bunnelby is a Normal Pokemob. 
+Bunnelby evolves into [Diggersby](https://github.com/Thutmose/Pokecube/wiki/Diggersby) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

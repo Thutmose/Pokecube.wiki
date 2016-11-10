@@ -9,7 +9,9 @@ Number: 549|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lilligant.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LilligantS.png]]
 ##Description
-Lilligant is a Grass pokemob. Lilligant Evolves from [Petilil](https://github.com/Thutmose/Pokecube/wiki/Petilil).
+Lilligant is a Grass Pokemob. 
+Lilligant evolves from [Petilil](https://github.com/Thutmose/Pokecube/wiki/Petilil).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

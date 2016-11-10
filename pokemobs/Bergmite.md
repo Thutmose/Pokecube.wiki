@@ -9,7 +9,8 @@ Number: 712|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bergmite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BergmiteS.png]]
 ##Description
-Bergmite is a Ice pokemob. Bergmite Evolves into [Avalugg](https://github.com/Thutmose/Pokecube/wiki/Avalugg) at Level 37.
+Bergmite is a Ice Pokemob. 
+Bergmite evolves into [Avalugg](https://github.com/Thutmose/Pokecube/wiki/Avalugg) at Level 37. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

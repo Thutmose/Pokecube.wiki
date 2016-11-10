@@ -9,7 +9,9 @@ Number: 230|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kingdra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KingdraS.png]]
 ##Description
-Kingdra is a Water/Dragon pokemob. Kingdra Evolves from [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra).
+Kingdra is a Water/Dragon Pokemob. 
+Kingdra evolves from [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

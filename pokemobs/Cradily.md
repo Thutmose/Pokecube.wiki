@@ -9,7 +9,9 @@ Number: 346|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cradily.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CradilyS.png]]
 ##Description
-Cradily is a Rock/Grass pokemob. Cradily Evolves from [Lileep](https://github.com/Thutmose/Pokecube/wiki/Lileep).
+Cradily is a Rock/Grass Pokemob. 
+Cradily evolves from [Lileep](https://github.com/Thutmose/Pokecube/wiki/Lileep).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 060|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwag.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwagS.png]]
 ##Description
-Poliwag is a Water pokemob. Poliwag Evolves into [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl) at Level 25.
+Poliwag is a Water Pokemob. 
+Poliwag evolves into [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

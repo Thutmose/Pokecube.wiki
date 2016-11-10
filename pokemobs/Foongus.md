@@ -9,7 +9,8 @@ Number: 590|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Foongus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FoongusS.png]]
 ##Description
-Foongus is a Grass/Poison pokemob. Foongus Evolves into [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss) at Level 39.
+Foongus is a Grass/Poison Pokemob. 
+Foongus evolves into [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss) at Level 39. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 501|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oshawott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OshawottS.png]]
 ##Description
-Oshawott is a Water pokemob. Oshawott Evolves into [Dewott](https://github.com/Thutmose/Pokecube/wiki/Dewott) at Level 17.
+Oshawott is a Water Pokemob. 
+Oshawott evolves into [Dewott](https://github.com/Thutmose/Pokecube/wiki/Dewott) at Level 17. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

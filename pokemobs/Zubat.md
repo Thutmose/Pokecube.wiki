@@ -9,7 +9,8 @@ Number: 041|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zubat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZubatS.png]]
 ##Description
-Zubat is a Poison/Flying pokemob. Zubat Evolves into [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat) at Level 22.
+Zubat is a Poison/Flying Pokemob. 
+Zubat evolves into [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat) at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 654|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Braixen.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BraixenS.png]]
 ##Description
-Braixen is a Fire pokemob. Braixen Evolves into [Delphox](https://github.com/Thutmose/Pokecube/wiki/Delphox) at Level 36. Braixen Evolves from [Fennekin](https://github.com/Thutmose/Pokecube/wiki/Fennekin).
+Braixen is a Fire Pokemob. 
+Braixen evolves into [Delphox](https://github.com/Thutmose/Pokecube/wiki/Delphox) at Level 36. Braixen evolves from [Fennekin](https://github.com/Thutmose/Pokecube/wiki/Fennekin).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 330|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Flygon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FlygonS.png]]
 ##Description
-Flygon is a Ground/Dragon pokemob. Flygon Evolves from [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava).
+Flygon is a Ground/Dragon Pokemob. 
+Flygon evolves from [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

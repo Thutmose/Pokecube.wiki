@@ -9,7 +9,8 @@ Number: 347|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Anorith.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AnorithS.png]]
 ##Description
-Anorith is a Rock/Bug pokemob. Anorith Evolves into [Armaldo](https://github.com/Thutmose/Pokecube/wiki/Armaldo) at Level 40.
+Anorith is a Rock/Bug Pokemob. 
+Anorith evolves into [Armaldo](https://github.com/Thutmose/Pokecube/wiki/Armaldo) at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

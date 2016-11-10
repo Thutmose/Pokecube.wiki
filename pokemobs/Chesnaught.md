@@ -9,7 +9,9 @@ Number: 652|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chesnaught.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChesnaughtS.png]]
 ##Description
-Chesnaught is a Grass/Fighting pokemob. Chesnaught Evolves from [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin).
+Chesnaught is a Grass/Fighting Pokemob. 
+Chesnaught evolves from [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

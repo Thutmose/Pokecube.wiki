@@ -9,7 +9,9 @@ Number: 031|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidoqueen.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidoqueenS.png]]
 ##Description
-Nidoqueen is a Poison/Ground pokemob. Nidoqueen Evolves from [Nidorina](https://github.com/Thutmose/Pokecube/wiki/Nidorina).
+Nidoqueen is a Poison/Ground Pokemob. 
+Nidoqueen evolves from [Nidorina](https://github.com/Thutmose/Pokecube/wiki/Nidorina).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

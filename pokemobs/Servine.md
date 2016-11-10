@@ -9,7 +9,9 @@ Number: 496|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png]]
 ##Description
-Servine is a Grass pokemob. Servine Evolves into [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior) at Level 36. Servine Evolves from [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy).
+Servine is a Grass Pokemob. 
+Servine evolves into [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior) at Level 36. Servine evolves from [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

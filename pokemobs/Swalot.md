@@ -9,7 +9,9 @@ Number: 317|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swalot.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwalotS.png]]
 ##Description
-Swalot is a Poison pokemob. Swalot Evolves from [Gulpin](https://github.com/Thutmose/Pokecube/wiki/Gulpin).
+Swalot is a Poison Pokemob. 
+Swalot evolves from [Gulpin](https://github.com/Thutmose/Pokecube/wiki/Gulpin).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 196|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Espeon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EspeonS.png]]
 ##Description
-Espeon is a Psychic pokemob. Espeon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Espeon is a Psychic Pokemob. 
+Espeon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

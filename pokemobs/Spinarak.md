@@ -9,7 +9,8 @@ Number: 167|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spinarak.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpinarakS.png]]
 ##Description
-Spinarak is a Bug/Poison pokemob. Spinarak Evolves into [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados) at Level 22.
+Spinarak is a Bug/Poison Pokemob. 
+Spinarak evolves into [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados) at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

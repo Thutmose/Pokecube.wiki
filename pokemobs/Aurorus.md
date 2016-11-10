@@ -9,7 +9,9 @@ Number: 699|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aurorus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AurorusS.png]]
 ##Description
-Aurorus is a Rock/Ice pokemob. Aurorus Evolves from [Amaura](https://github.com/Thutmose/Pokecube/wiki/Amaura).
+Aurorus is a Rock/Ice Pokemob. 
+Aurorus evolves from [Amaura](https://github.com/Thutmose/Pokecube/wiki/Amaura).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

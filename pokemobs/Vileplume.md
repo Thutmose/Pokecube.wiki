@@ -9,7 +9,9 @@ Number: 045|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vileplume.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VileplumeS.png]]
 ##Description
-Vileplume is a Grass/Poison pokemob. Vileplume Evolves from [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom).
+Vileplume is a Grass/Poison Pokemob. 
+Vileplume evolves from [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

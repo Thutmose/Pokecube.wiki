@@ -9,7 +9,9 @@ Number: 398|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Staraptor.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StaraptorS.png]]
 ##Description
-Staraptor is a Normal/Flying pokemob. Staraptor Evolves from [Staravia](https://github.com/Thutmose/Pokecube/wiki/Staravia).
+Staraptor is a Normal/Flying Pokemob. 
+Staraptor evolves from [Staravia](https://github.com/Thutmose/Pokecube/wiki/Staravia).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 482|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Azelf.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AzelfS.png]]
 ##Description
-Azelf is a Psychic pokemob.
+Azelf is a Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

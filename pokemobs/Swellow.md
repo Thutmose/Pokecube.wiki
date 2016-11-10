@@ -9,7 +9,9 @@ Number: 277|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swellow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwellowS.png]]
 ##Description
-Swellow is a Normal/Flying pokemob. Swellow Evolves from [Taillow](https://github.com/Thutmose/Pokecube/wiki/Taillow).
+Swellow is a Normal/Flying Pokemob. 
+Swellow evolves from [Taillow](https://github.com/Thutmose/Pokecube/wiki/Taillow).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

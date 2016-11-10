@@ -9,7 +9,8 @@ Number: 123|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scyther.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScytherS.png]]
 ##Description
-Scyther is a Bug/Flying pokemob. Scyther Evolves into [Scizor](https://github.com/Thutmose/Pokecube/wiki/Scizor) when given MetalCoat.
+Scyther is a Bug/Flying Pokemob. 
+Scyther evolves into [Scizor](https://github.com/Thutmose/Pokecube/wiki/Scizor) when given a MetalCoat. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,21 +59,6 @@ Scyther is a Bug/Flying pokemob. Scyther Evolves into [Scizor](https://github.co
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
-| Swampland M| Forest| Extreme Hills M| Savanna Plateau M| 
-| Extreme Hills+| The Void| FrozenOcean| Plains| 
-| Flower Forest| River| Cold Taiga M| Redwood Taiga Hills M| 
-| Roofed Forest M| The End| Sunflower Plains| Ocean| 
-| Birch Forest M| MushroomIslandShore| Ice Plains Spikes| Savanna Plateau| 
-| Mega Taiga Hills| Stone Beach| Cold Beach| Swampland| 
-| Desert| JungleHills| Mesa Plateau| Taiga M| 
-| Extreme Hills| ForestHills| Desert M| Ice Mountains| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
-| Deep Ocean| TaigaHills| Ice Plains| Cold Taiga Hills| 
-| Cold Taiga| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| 
-| Mesa| Mesa (Bryce)| Jungle| Mesa Plateau M| 
-| Mega Taiga| Birch Forest| MushroomIsland| Hell| 
-| Taiga| Savanna| Mesa Plateau F| Beach| 
-| Jungle M| JungleEdge| 
+| The Void| Plains| Sunflower Plains| 
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

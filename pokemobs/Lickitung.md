@@ -9,7 +9,8 @@ Number: 108|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickitung.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickitungS.png]]
 ##Description
-Lickitung is a Normal pokemob. Lickitung Evolves into [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Lickilicky).
+Lickitung is a Normal Pokemob. 
+Lickitung evolves into [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Lickilicky) when leveled up and knows Rollout.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 102|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Exeggcute.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ExeggcuteS.png]]
 ##Description
-Exeggcute is a Grass/Psychic pokemob. Exeggcute Evolves into [Exeggutor](https://github.com/Thutmose/Pokecube/wiki/Exeggutor) when given Leaf Stone.
+Exeggcute is a Grass/Psychic Pokemob. 
+Exeggcute evolves into [Exeggutor](https://github.com/Thutmose/Pokecube/wiki/Exeggutor) when given a Leaf Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

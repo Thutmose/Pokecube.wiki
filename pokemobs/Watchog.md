@@ -9,7 +9,9 @@ Number: 505|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Watchog.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WatchogS.png]]
 ##Description
-Watchog is a Normal pokemob. Watchog Evolves from [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat).
+Watchog is a Normal Pokemob. 
+Watchog evolves from [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

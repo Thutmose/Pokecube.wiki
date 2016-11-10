@@ -9,7 +9,9 @@ Number: 210|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Granbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GranbullS.png]]
 ##Description
-Granbull is a Fairy pokemob. Granbull Evolves from [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull).
+Granbull is a Fairy Pokemob. 
+Granbull evolves from [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

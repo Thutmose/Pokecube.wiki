@@ -9,7 +9,8 @@ Number: 032|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidoranM.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidoranMS.png]]
 ##Description
-NidoranM is a Poison pokemob. NidoranM Evolves into [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino) at Level 16.
+NidoranM is a Poison Pokemob. 
+NidoranM evolves into [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

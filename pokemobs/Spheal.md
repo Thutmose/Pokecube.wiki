@@ -9,7 +9,8 @@ Number: 363|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spheal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SphealS.png]]
 ##Description
-Spheal is a Ice/Water pokemob. Spheal Evolves into [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo) at Level 32.
+Spheal is a Ice/Water Pokemob. 
+Spheal evolves into [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo) at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 106|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonlee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonleeS.png]]
 ##Description
-Hitmonlee is a Fighting pokemob. Hitmonlee Evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue).
+Hitmonlee is a Fighting Pokemob. 
+Hitmonlee evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

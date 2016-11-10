@@ -9,7 +9,8 @@ Number: 396|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Starly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StarlyS.png]]
 ##Description
-Starly is a Normal/Flying pokemob. Starly Evolves into [Staravia](https://github.com/Thutmose/Pokecube/wiki/Staravia) at Level 14.
+Starly is a Normal/Flying Pokemob. 
+Starly evolves into [Staravia](https://github.com/Thutmose/Pokecube/wiki/Staravia) at Level 14. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

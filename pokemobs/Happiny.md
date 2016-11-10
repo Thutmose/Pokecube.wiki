@@ -9,7 +9,8 @@ Number: 440|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Happiny.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HappinyS.png]]
 ##Description
-Happiny is a Normal pokemob. Happiny Evolves into [Chansey](https://github.com/Thutmose/Pokecube/wiki/Chansey) when given Oval Stone.
+Happiny is a Normal Pokemob. 
+Happiny evolves into [Chansey](https://github.com/Thutmose/Pokecube/wiki/Chansey) when given a Oval Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

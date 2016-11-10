@@ -9,7 +9,9 @@ Number: 603|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektrik.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrikS.png]]
 ##Description
-Eelektrik is a Electric pokemob. Eelektrik Evolves into [Eelektross](https://github.com/Thutmose/Pokecube/wiki/Eelektross) when given Thunder Stone. Eelektrik Evolves from [Tynamo](https://github.com/Thutmose/Pokecube/wiki/Tynamo).
+Eelektrik is a Electric Pokemob. 
+Eelektrik evolves into [Eelektross](https://github.com/Thutmose/Pokecube/wiki/Eelektross) when given a Thunder Stone. Eelektrik evolves from [Tynamo](https://github.com/Thutmose/Pokecube/wiki/Tynamo).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

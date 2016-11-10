@@ -9,7 +9,8 @@ Number: 243|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Raikou.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaikouS.png]]
 ##Description
-Raikou is a Electric pokemob.
+Raikou is a Electric Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

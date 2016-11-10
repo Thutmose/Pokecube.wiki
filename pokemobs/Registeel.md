@@ -9,7 +9,8 @@ Number: 379|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Registeel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegisteelS.png]]
 ##Description
-Registeel is a Steel pokemob.
+Registeel is a Steel Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 179|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mareep.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MareepS.png]]
 ##Description
-Mareep is a Electric pokemob. Mareep Evolves into [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy) at Level 15.
+Mareep is a Electric Pokemob. 
+Mareep evolves into [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy) at Level 15. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

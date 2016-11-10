@@ -9,7 +9,9 @@ Number: 472|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gliscor.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GliscorS.png]]
 ##Description
-Gliscor is a Ground/Flying pokemob. Gliscor Evolves from [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar).
+Gliscor is a Ground/Flying Pokemob. 
+Gliscor evolves from [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

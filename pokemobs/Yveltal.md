@@ -9,7 +9,8 @@ Number: 717|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yveltal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YveltalS.png]]
 ##Description
-Yveltal is a Dark/Flying pokemob.
+Yveltal is a Dark/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

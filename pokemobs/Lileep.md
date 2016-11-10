@@ -9,7 +9,8 @@ Number: 345|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lileep.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LileepS.png]]
 ##Description
-Lileep is a Rock/Grass pokemob. Lileep Evolves into [Cradily](https://github.com/Thutmose/Pokecube/wiki/Cradily) at Level 40.
+Lileep is a Rock/Grass Pokemob. 
+Lileep evolves into [Cradily](https://github.com/Thutmose/Pokecube/wiki/Cradily) at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

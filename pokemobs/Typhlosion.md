@@ -9,7 +9,9 @@ Number: 157|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Typhlosion.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyphlosionS.png]]
 ##Description
-Typhlosion is a Fire pokemob. Typhlosion Evolves from [Quilava](https://github.com/Thutmose/Pokecube/wiki/Quilava).
+Typhlosion is a Fire Pokemob. 
+Typhlosion evolves from [Quilava](https://github.com/Thutmose/Pokecube/wiki/Quilava).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

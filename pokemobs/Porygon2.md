@@ -9,7 +9,9 @@ Number: 233|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2S.png]]
 ##Description
-Porygon2 is a Normal pokemob. Porygon2 Evolves into [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z) when given Dubious disc. Porygon2 Evolves from [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon).
+Porygon2 is a Normal Pokemob. 
+Porygon2 evolves into [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z) when given a Dubious disc. Porygon2 evolves from [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

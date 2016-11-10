@@ -9,7 +9,8 @@ Number: 632|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Durant.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DurantS.png]]
 ##Description
-Durant is a Bug/Steel pokemob.
+Durant is a Bug/Steel Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

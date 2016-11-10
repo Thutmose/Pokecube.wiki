@@ -9,7 +9,8 @@ Number: 128|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tauros.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TaurosS.png]]
 ##Description
-Tauros is a Normal pokemob.
+Tauros is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

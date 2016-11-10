@@ -9,7 +9,8 @@ Number: 613|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubchoo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CubchooS.png]]
 ##Description
-Cubchoo is a Ice pokemob. Cubchoo Evolves into [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic) at Level 37.
+Cubchoo is a Ice Pokemob. 
+Cubchoo evolves into [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic) at Level 37. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 311|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Plusle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PlusleS.png]]
 ##Description
-Plusle is a Electric pokemob.
+Plusle is a Electric Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

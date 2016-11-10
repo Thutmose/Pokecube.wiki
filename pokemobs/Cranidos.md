@@ -9,7 +9,8 @@ Number: 408|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cranidos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CranidosS.png]]
 ##Description
-Cranidos is a Rock pokemob. Cranidos Evolves into [Rampardos](https://github.com/Thutmose/Pokecube/wiki/Rampardos) at Level 30.
+Cranidos is a Rock Pokemob. 
+Cranidos evolves into [Rampardos](https://github.com/Thutmose/Pokecube/wiki/Rampardos) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

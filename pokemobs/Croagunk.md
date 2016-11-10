@@ -9,7 +9,8 @@ Number: 453|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croagunk.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroagunkS.png]]
 ##Description
-Croagunk is a Poison/Fighting pokemob. Croagunk Evolves into [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak) at Level 37.
+Croagunk is a Poison/Fighting Pokemob. 
+Croagunk evolves into [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak) at Level 37. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

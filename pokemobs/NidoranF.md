@@ -9,7 +9,8 @@ Number: 029|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidoranF.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidoranFS.png]]
 ##Description
-NidoranF is a Poison pokemob. NidoranF Evolves into [Nidorina](https://github.com/Thutmose/Pokecube/wiki/Nidorina) at Level 16.
+NidoranF is a Poison Pokemob. 
+NidoranF evolves into [Nidorina](https://github.com/Thutmose/Pokecube/wiki/Nidorina) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

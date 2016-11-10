@@ -9,7 +9,8 @@ Number: 084|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Doduo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DoduoS.png]]
 ##Description
-Doduo is a Normal/Flying pokemob. Doduo Evolves into [Dodrio](https://github.com/Thutmose/Pokecube/wiki/Dodrio) at Level 31.
+Doduo is a Normal/Flying Pokemob. 
+Doduo evolves into [Dodrio](https://github.com/Thutmose/Pokecube/wiki/Dodrio) at Level 31. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

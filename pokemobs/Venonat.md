@@ -9,7 +9,8 @@ Number: 048|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venonat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenonatS.png]]
 ##Description
-Venonat is a Bug/Poison pokemob. Venonat Evolves into [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth) at Level 31.
+Venonat is a Bug/Poison Pokemob. 
+Venonat evolves into [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth) at Level 31. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

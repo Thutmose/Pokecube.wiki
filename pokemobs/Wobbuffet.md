@@ -9,7 +9,9 @@ Number: 202|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wobbuffet.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WobbuffetS.png]]
 ##Description
-Wobbuffet is a Psychic pokemob. Wobbuffet Evolves from [Wynaut](https://github.com/Thutmose/Pokecube/wiki/Wynaut).
+Wobbuffet is a Psychic Pokemob. 
+Wobbuffet evolves from [Wynaut](https://github.com/Thutmose/Pokecube/wiki/Wynaut).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

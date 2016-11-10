@@ -9,7 +9,8 @@ Number: 109|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Koffing.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KoffingS.png]]
 ##Description
-Koffing is a Poison pokemob. Koffing Evolves into [Weezing](https://github.com/Thutmose/Pokecube/wiki/Weezing) at Level 35.
+Koffing is a Poison Pokemob. 
+Koffing evolves into [Weezing](https://github.com/Thutmose/Pokecube/wiki/Weezing) at Level 35. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 249|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lugia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LugiaS.png]]
 ##Description
-Lugia is a Psychic/Flying pokemob.
+Lugia is a Psychic/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

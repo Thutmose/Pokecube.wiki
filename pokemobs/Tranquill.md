@@ -9,7 +9,9 @@ Number: 520|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tranquill.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TranquillS.png]]
 ##Description
-Tranquill is a Normal/Flying pokemob. Tranquill Evolves into [Unfezant](https://github.com/Thutmose/Pokecube/wiki/Unfezant) at Level 32. Tranquill Evolves from [Pidove](https://github.com/Thutmose/Pokecube/wiki/Pidove).
+Tranquill is a Normal/Flying Pokemob. 
+Tranquill evolves into [Unfezant](https://github.com/Thutmose/Pokecube/wiki/Unfezant) at Level 32. Tranquill evolves from [Pidove](https://github.com/Thutmose/Pokecube/wiki/Pidove).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

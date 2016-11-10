@@ -9,7 +9,9 @@ Number: 503|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Samurott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SamurottS.png]]
 ##Description
-Samurott is a Water pokemob. Samurott Evolves from [Dewott](https://github.com/Thutmose/Pokecube/wiki/Dewott).
+Samurott is a Water Pokemob. 
+Samurott evolves from [Dewott](https://github.com/Thutmose/Pokecube/wiki/Dewott).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 547|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whimsicott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhimsicottS.png]]
 ##Description
-Whimsicott is a Grass/Fairy pokemob. Whimsicott Evolves from [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee).
+Whimsicott is a Grass/Fairy Pokemob. 
+Whimsicott evolves from [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

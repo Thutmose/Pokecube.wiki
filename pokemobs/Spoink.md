@@ -9,7 +9,8 @@ Number: 325|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spoink.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpoinkS.png]]
 ##Description
-Spoink is a Psychic pokemob. Spoink Evolves into [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig) at Level 32.
+Spoink is a Psychic Pokemob. 
+Spoink evolves into [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig) at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

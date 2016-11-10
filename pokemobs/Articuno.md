@@ -9,7 +9,8 @@ Number: 144|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Articuno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArticunoS.png]]
 ##Description
-Articuno is a Ice/Flying pokemob.
+Articuno is a Ice/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

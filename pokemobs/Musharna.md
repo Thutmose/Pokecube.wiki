@@ -9,7 +9,9 @@ Number: 518|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Musharna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MusharnaS.png]]
 ##Description
-Musharna is a Psychic pokemob. Musharna Evolves from [Munna](https://github.com/Thutmose/Pokecube/wiki/Munna).
+Musharna is a Psychic Pokemob. 
+Musharna evolves from [Munna](https://github.com/Thutmose/Pokecube/wiki/Munna).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

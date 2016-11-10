@@ -9,7 +9,8 @@ Number: 357|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tropius.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TropiusS.png]]
 ##Description
-Tropius is a Grass/Flying pokemob.
+Tropius is a Grass/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 091|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cloyster.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CloysterS.png]]
 ##Description
-Cloyster is a Water/Ice pokemob. Cloyster Evolves from [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder).
+Cloyster is a Water/Ice Pokemob. 
+Cloyster evolves from [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,7 +39,7 @@ Cloyster is a Water/Ice pokemob. Cloyster Evolves from [Shellder](https://github
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder)| [Cloyster](https://github.com/Thutmose/Pokecube/wiki/Cloyster)| 
+| [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder)| [Cloyster](https://github.com/Thutmose/Pokecube/wiki/Cloyster)| [Clamperl](https://github.com/Thutmose/Pokecube/wiki/Clamperl)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -9,7 +9,9 @@ Number: 715|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noivern.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoivernS.png]]
 ##Description
-Noivern is a Flying/Dragon pokemob. Noivern Evolves from [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat).
+Noivern is a Flying/Dragon Pokemob. 
+Noivern evolves from [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

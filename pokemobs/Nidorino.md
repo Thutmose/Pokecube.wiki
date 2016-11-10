@@ -9,7 +9,9 @@ Number: 033|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidorino.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidorinoS.png]]
 ##Description
-Nidorino is a Poison pokemob. Nidorino Evolves into [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking) when given Moon Stone. Nidorino Evolves from [NidoranM](https://github.com/Thutmose/Pokecube/wiki/NidoranM).
+Nidorino is a Poison Pokemob. 
+Nidorino evolves into [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking) when given a Moon Stone. Nidorino evolves from [NidoranM](https://github.com/Thutmose/Pokecube/wiki/NidoranM).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

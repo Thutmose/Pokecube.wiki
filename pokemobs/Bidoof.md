@@ -9,7 +9,8 @@ Number: 399|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bidoof.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BidoofS.png]]
 ##Description
-Bidoof is a Normal pokemob. Bidoof Evolves into [Bibarel](https://github.com/Thutmose/Pokecube/wiki/Bibarel) at Level 15.
+Bidoof is a Normal Pokemob. 
+Bidoof evolves into [Bibarel](https://github.com/Thutmose/Pokecube/wiki/Bibarel) at Level 15. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

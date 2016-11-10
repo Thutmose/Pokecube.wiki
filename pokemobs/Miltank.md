@@ -9,7 +9,8 @@ Number: 241|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Miltank.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MiltankS.png]]
 ##Description
-Miltank is a Normal pokemob.
+Miltank is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

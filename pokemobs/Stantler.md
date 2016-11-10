@@ -9,7 +9,8 @@ Number: 234|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Stantler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StantlerS.png]]
 ##Description
-Stantler is a Normal pokemob.
+Stantler is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

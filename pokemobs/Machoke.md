@@ -9,7 +9,9 @@ Number: 067|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machoke.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachokeS.png]]
 ##Description
-Machoke is a Fighting pokemob. Machoke Evolves into [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp) when traded. Machoke Evolves from [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop).
+Machoke is a Fighting Pokemob. 
+Machoke evolves into [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp) after being traded. Machoke evolves from [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

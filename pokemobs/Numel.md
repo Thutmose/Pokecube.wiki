@@ -9,7 +9,8 @@ Number: 322|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Numel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NumelS.png]]
 ##Description
-Numel is a Fire/Ground pokemob. Numel Evolves into [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt) at Level 33.
+Numel is a Fire/Ground Pokemob. 
+Numel evolves into [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt) at Level 33. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

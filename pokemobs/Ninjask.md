@@ -9,7 +9,9 @@ Number: 291|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ninjask.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NinjaskS.png]]
 ##Description
-Ninjask is a Bug/Flying pokemob. Ninjask Evolves from [Nincada](https://github.com/Thutmose/Pokecube/wiki/Nincada).
+Ninjask is a Bug/Flying Pokemob. 
+Ninjask evolves from [Nincada](https://github.com/Thutmose/Pokecube/wiki/Nincada).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

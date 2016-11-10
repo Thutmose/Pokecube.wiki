@@ -9,7 +9,9 @@ Number: 348|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Armaldo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArmaldoS.png]]
 ##Description
-Armaldo is a Rock/Bug pokemob. Armaldo Evolves from [Anorith](https://github.com/Thutmose/Pokecube/wiki/Anorith).
+Armaldo is a Rock/Bug Pokemob. 
+Armaldo evolves from [Anorith](https://github.com/Thutmose/Pokecube/wiki/Anorith).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 133|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eevee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EeveeS.png]]
 ##Description
-Eevee is a Normal pokemob. Eevee Evolves into [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon) when given Water Stone. Eevee Evolves into [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon) when given Thunder Stone. Eevee Evolves into [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon) when given Fire Stone. Eevee Evolves into [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon) when Happy. Eevee Evolves into [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon) when Happy. Eevee Evolves into [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon) when given Moss Stone. Eevee Evolves into [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon) when given Packed Ice. Eevee Evolves into [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon) when given Enigma Berry.
+Eevee is a Normal Pokemob. 
+Eevee evolves into [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon) when given a Water Stone. Eevee evolves into [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon) when given a Thunder Stone. Eevee evolves into [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon) when given a Fire Stone. Eevee evolves into [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon) when leveled up when Happy. Eevee evolves into [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon) when leveled up when Happy. Eevee evolves into [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon) when given a Moss Stone. Eevee evolves into [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon) when given a Packed Ice. Eevee evolves into [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon) when given a Enigma Berry. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

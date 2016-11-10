@@ -9,7 +9,8 @@ Number: 037|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vulpix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VulpixS.png]]
 ##Description
-Vulpix is a Fire pokemob. Vulpix Evolves into [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales) when given Fire Stone.
+Vulpix is a Fire Pokemob. 
+Vulpix evolves into [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales) when given a Fire Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

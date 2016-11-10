@@ -9,7 +9,8 @@ Number: 487|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Giratina.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GiratinaS.png]]
 ##Description
-Giratina is a Ghost/Dragon pokemob.
+Giratina is a Ghost/Dragon Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +44,7 @@ Giratina is a Ghost/Dragon pokemob.
 | --- | --- | --- | --- |
 | [Giratina](https://github.com/Thutmose/Pokecube/wiki/Giratina)| 
 ##Alternate Formes
-##Giratina Origin
+##pkmn.Giratina Origin.name
 | |
 | --- |
 | Type: Ghost/Dragon |

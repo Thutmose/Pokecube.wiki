@@ -9,7 +9,8 @@ Number: 447|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Riolu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RioluS.png]]
 ##Description
-Riolu is a Fighting pokemob. Riolu Evolves into [Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario) when Happy.
+Riolu is a Fighting Pokemob. 
+Riolu evolves into [Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

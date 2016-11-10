@@ -9,7 +9,9 @@ Number: 005|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmeleon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmeleonS.png]]
 ##Description
-Charmeleon is a Fire pokemob. Charmeleon Evolves into [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard) at Level 36. Charmeleon Evolves from [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander).
+Charmeleon is a Fire Pokemob. 
+Charmeleon evolves into [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard) at Level 36. Charmeleon evolves from [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

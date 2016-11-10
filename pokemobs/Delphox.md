@@ -9,7 +9,9 @@ Number: 655|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delphox.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelphoxS.png]]
 ##Description
-Delphox is a Fire/Psychic pokemob. Delphox Evolves from [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen).
+Delphox is a Fire/Psychic Pokemob. 
+Delphox evolves from [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 577|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Solosis.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SolosisS.png]]
 ##Description
-Solosis is a Psychic pokemob. Solosis Evolves into [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion) at Level 32.
+Solosis is a Psychic Pokemob. 
+Solosis evolves into [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion) at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

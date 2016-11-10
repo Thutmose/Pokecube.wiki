@@ -9,7 +9,9 @@ Number: 663|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Talonflame.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TalonflameS.png]]
 ##Description
-Talonflame is a Fire/Flying pokemob. Talonflame Evolves from [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/Fletchinder).
+Talonflame is a Fire/Flying Pokemob. 
+Talonflame evolves from [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/Fletchinder).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

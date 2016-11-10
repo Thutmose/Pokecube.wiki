@@ -9,7 +9,8 @@ Number: 318|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Carvanha.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CarvanhaS.png]]
 ##Description
-Carvanha is a Water/Dark pokemob. Carvanha Evolves into [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo) at Level 30.
+Carvanha is a Water/Dark Pokemob. 
+Carvanha evolves into [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +45,8 @@ Carvanha is a Water/Dark pokemob. Carvanha Evolves into [Sharpedo](https://githu
 | [Goldeen](https://github.com/Thutmose/Pokecube/wiki/Goldeen)| [Seaking](https://github.com/Thutmose/Pokecube/wiki/Seaking)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)| 
 | [Lanturn](https://github.com/Thutmose/Pokecube/wiki/Lanturn)| [Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish)| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)| 
 | [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)| [Barboach](https://github.com/Thutmose/Pokecube/wiki/Barboach)| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| 
-| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
+| [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail)| [Gorebyss](https://github.com/Thutmose/Pokecube/wiki/Gorebyss)| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| 
+| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

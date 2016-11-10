@@ -9,7 +9,9 @@ Number: 002|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ivysaur.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/IvysaurS.png]]
 ##Description
-Ivysaur is a Grass/Poison pokemob. Ivysaur Evolves into [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur) at Level 32. Ivysaur Evolves from [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur).
+Ivysaur is a Grass/Poison Pokemob. 
+Ivysaur evolves into [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur) at Level 32. Ivysaur evolves from [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 349|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Feebas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FeebasS.png]]
 ##Description
-Feebas is a Water pokemob. Feebas Evolves into [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic) when given Prism Scale.
+Feebas is a Water Pokemob. 
+Feebas evolves into [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic) when given a Prism Scale. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -32,7 +33,8 @@ Feebas is a Water pokemob. Feebas Evolves into [Milotic](https://github.com/Thut
 | [Goldeen](https://github.com/Thutmose/Pokecube/wiki/Goldeen)| [Seaking](https://github.com/Thutmose/Pokecube/wiki/Seaking)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)| 
 | [Lanturn](https://github.com/Thutmose/Pokecube/wiki/Lanturn)| [Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish)| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)| 
 | [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)| [Barboach](https://github.com/Thutmose/Pokecube/wiki/Barboach)| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| 
-| [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic)| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
+| [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic)| [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail)| [Gorebyss](https://github.com/Thutmose/Pokecube/wiki/Gorebyss)| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| 
+| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

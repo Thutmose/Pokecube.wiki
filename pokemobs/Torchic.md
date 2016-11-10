@@ -9,7 +9,8 @@ Number: 255|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torchic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorchicS.png]]
 ##Description
-Torchic is a Fire pokemob. Torchic Evolves into [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken) at Level 16.
+Torchic is a Fire Pokemob. 
+Torchic evolves into [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

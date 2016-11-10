@@ -9,7 +9,9 @@ Number: 634|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zweilous.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZweilousS.png]]
 ##Description
-Zweilous is a Dark/Dragon pokemob. Zweilous Evolves into [Hydreigon](https://github.com/Thutmose/Pokecube/wiki/Hydreigon) at Level 64. Zweilous Evolves from [Deino](https://github.com/Thutmose/Pokecube/wiki/Deino).
+Zweilous is a Dark/Dragon Pokemob. 
+Zweilous evolves into [Hydreigon](https://github.com/Thutmose/Pokecube/wiki/Hydreigon) at Level 64. Zweilous evolves from [Deino](https://github.com/Thutmose/Pokecube/wiki/Deino).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

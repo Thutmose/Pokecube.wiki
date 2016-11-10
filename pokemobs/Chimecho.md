@@ -9,7 +9,9 @@ Number: 358|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chimecho.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChimechoS.png]]
 ##Description
-Chimecho is a Psychic pokemob. Chimecho Evolves from [Chingling](https://github.com/Thutmose/Pokecube/wiki/Chingling).
+Chimecho is a Psychic Pokemob. 
+Chimecho evolves from [Chingling](https://github.com/Thutmose/Pokecube/wiki/Chingling).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 278|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wingull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WingullS.png]]
 ##Description
-Wingull is a Water/Flying pokemob. Wingull Evolves into [Pelipper](https://github.com/Thutmose/Pokecube/wiki/Pelipper) at Level 25.
+Wingull is a Water/Flying Pokemob. 
+Wingull evolves into [Pelipper](https://github.com/Thutmose/Pokecube/wiki/Pelipper) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

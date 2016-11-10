@@ -9,7 +9,9 @@ Number: 026|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Raichu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaichuS.png]]
 ##Description
-Raichu is a Electric pokemob. Raichu Evolves from [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu).
+Raichu is a Electric Pokemob. 
+Raichu evolves from [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

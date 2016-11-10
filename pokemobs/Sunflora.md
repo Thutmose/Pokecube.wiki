@@ -9,7 +9,9 @@ Number: 192|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sunflora.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SunfloraS.png]]
 ##Description
-Sunflora is a Grass pokemob. Sunflora Evolves from [Sunkern](https://github.com/Thutmose/Pokecube/wiki/Sunkern).
+Sunflora is a Grass Pokemob. 
+Sunflora evolves from [Sunkern](https://github.com/Thutmose/Pokecube/wiki/Sunkern).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 454|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Toxicroak.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ToxicroakS.png]]
 ##Description
-Toxicroak is a Poison/Fighting pokemob. Toxicroak Evolves from [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk).
+Toxicroak is a Poison/Fighting Pokemob. 
+Toxicroak evolves from [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

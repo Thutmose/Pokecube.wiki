@@ -9,7 +9,9 @@ Number: 022|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Fearow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FearowS.png]]
 ##Description
-Fearow is a Normal/Flying pokemob. Fearow Evolves from [Spearow](https://github.com/Thutmose/Pokecube/wiki/Spearow).
+Fearow is a Normal/Flying Pokemob. 
+Fearow evolves from [Spearow](https://github.com/Thutmose/Pokecube/wiki/Spearow).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

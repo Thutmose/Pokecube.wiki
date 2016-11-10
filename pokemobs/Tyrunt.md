@@ -9,7 +9,8 @@ Number: 696|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyruntS.png]]
 ##Description
-Tyrunt is a Rock/Dragon pokemob. Tyrunt Evolves into [Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum) at Level 39.
+Tyrunt is a Rock/Dragon Pokemob. 
+Tyrunt evolves into [Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum) at Level 39. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

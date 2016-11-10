@@ -9,7 +9,8 @@ Number: 338|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Solrock.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SolrockS.png]]
 ##Description
-Solrock is a Rock/Psychic pokemob.
+Solrock is a Rock/Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

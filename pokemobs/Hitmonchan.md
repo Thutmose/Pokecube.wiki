@@ -9,7 +9,9 @@ Number: 107|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonchan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonchanS.png]]
 ##Description
-Hitmonchan is a Fighting pokemob. Hitmonchan Evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue).
+Hitmonchan is a Fighting Pokemob. 
+Hitmonchan evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

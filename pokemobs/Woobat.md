@@ -9,7 +9,8 @@ Number: 527|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Woobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WoobatS.png]]
 ##Description
-Woobat is a Psychic/Flying pokemob. Woobat Evolves into [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat) when Happy.
+Woobat is a Psychic/Flying Pokemob. 
+Woobat evolves into [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

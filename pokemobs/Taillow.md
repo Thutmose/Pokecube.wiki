@@ -9,7 +9,8 @@ Number: 276|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Taillow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TaillowS.png]]
 ##Description
-Taillow is a Normal/Flying pokemob. Taillow Evolves into [Swellow](https://github.com/Thutmose/Pokecube/wiki/Swellow) at Level 22.
+Taillow is a Normal/Flying Pokemob. 
+Taillow evolves into [Swellow](https://github.com/Thutmose/Pokecube/wiki/Swellow) at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

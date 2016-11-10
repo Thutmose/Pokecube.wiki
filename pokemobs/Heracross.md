@@ -9,7 +9,8 @@ Number: 214|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Heracross.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HeracrossS.png]]
 ##Description
-Heracross is a Bug/Fighting pokemob.
+Heracross is a Bug/Fighting Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -64,7 +65,7 @@ Heracross is a Bug/Fighting pokemob.
 | Taiga M| ForestHills| Birch Forest Hills M| Jungle| 
 | Jungle M| JungleEdge| 
 ##Alternate Formes
-##Heracross Mega
+##Mega Heracross
 | |
 | --- |
 | Type: Bug/Fighting |

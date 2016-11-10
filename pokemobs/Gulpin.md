@@ -9,7 +9,8 @@ Number: 316|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gulpin.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GulpinS.png]]
 ##Description
-Gulpin is a Poison pokemob. Gulpin Evolves into [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot) at Level 26.
+Gulpin is a Poison Pokemob. 
+Gulpin evolves into [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot) at Level 26. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

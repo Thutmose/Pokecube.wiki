@@ -9,7 +9,8 @@ Number: 120|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Staryu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StaryuS.png]]
 ##Description
-Staryu is a Water pokemob. Staryu Evolves into [Starmie](https://github.com/Thutmose/Pokecube/wiki/Starmie) when given Water Stone.
+Staryu is a Water Pokemob. 
+Staryu evolves into [Starmie](https://github.com/Thutmose/Pokecube/wiki/Starmie) when given a Water Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

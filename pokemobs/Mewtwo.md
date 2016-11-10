@@ -9,7 +9,8 @@ Number: 150|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewtwoS.png]]
 ##Description
-Mewtwo is a Psychic pokemob.
+Mewtwo is a Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,12 +44,12 @@ Mewtwo is a Psychic pokemob.
 | --- | --- | --- | --- |
 | [Mewtwo](https://github.com/Thutmose/Pokecube/wiki/Mewtwo)| 
 ##Alternate Formes
-##Mewtwo Mega-Y
+##Mega Mewtwo Y
 | |
 | --- |
 | Type: Psychic |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo Mega-Y.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo Mega-YS.png]]
-##Mewtwo Mega-X
+##Mega Mewtwo X
 | |
 | --- |
 | Type: Psychic/Fighting |

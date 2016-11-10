@@ -9,7 +9,9 @@ Number: 075|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GravelerS.png]]
 ##Description
-Graveler is a Rock/Ground pokemob. Graveler Evolves into [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem) when traded. Graveler Evolves from [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude).
+Graveler is a Rock/Ground Pokemob. 
+Graveler evolves into [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem) after being traded. Graveler evolves from [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

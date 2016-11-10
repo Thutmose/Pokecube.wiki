@@ -9,7 +9,8 @@ Number: 707|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klefki.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlefkiS.png]]
 ##Description
-Klefki is a Steel/Fairy pokemob.
+Klefki is a Steel/Fairy Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

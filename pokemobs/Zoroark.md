@@ -9,7 +9,9 @@ Number: 571|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zoroark.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZoroarkS.png]]
 ##Description
-Zoroark is a Dark pokemob. Zoroark Evolves from [Zorua](https://github.com/Thutmose/Pokecube/wiki/Zorua).
+Zoroark is a Dark Pokemob. 
+Zoroark evolves from [Zorua](https://github.com/Thutmose/Pokecube/wiki/Zorua).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

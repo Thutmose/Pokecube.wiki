@@ -9,7 +9,9 @@ Number: 053|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Persian.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PersianS.png]]
 ##Description
-Persian is a Normal pokemob. Persian Evolves from [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth).
+Persian is a Normal Pokemob. 
+Persian evolves from [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,7 +50,8 @@ Persian is a Normal pokemob. Persian Evolves from [Meowth](https://github.com/Th
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| 
+| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
+| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

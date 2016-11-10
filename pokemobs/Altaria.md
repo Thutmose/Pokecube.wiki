@@ -9,7 +9,9 @@ Number: 334|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Altaria.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AltariaS.png]]
 ##Description
-Altaria is a Dragon/Flying pokemob. Altaria Evolves from [Swablu](https://github.com/Thutmose/Pokecube/wiki/Swablu).
+Altaria is a Dragon/Flying Pokemob. 
+Altaria evolves from [Swablu](https://github.com/Thutmose/Pokecube/wiki/Swablu).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -65,7 +67,7 @@ Altaria is a Dragon/Flying pokemob. Altaria Evolves from [Swablu](https://github
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 ##Alternate Formes
-##Altaria Mega
+##Mega Altaria
 | |
 | --- |
 | Type: Dragon/Flying |

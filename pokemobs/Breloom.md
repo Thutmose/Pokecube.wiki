@@ -9,7 +9,9 @@ Number: 286|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Breloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BreloomS.png]]
 ##Description
-Breloom is a Grass/Fighting pokemob. Breloom Evolves from [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish).
+Breloom is a Grass/Fighting Pokemob. 
+Breloom evolves from [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 263|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zigzagoon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZigzagoonS.png]]
 ##Description
-Zigzagoon is a Normal pokemob. Zigzagoon Evolves into [Linoone](https://github.com/Thutmose/Pokecube/wiki/Linoone) at Level 20.
+Zigzagoon is a Normal Pokemob. 
+Zigzagoon evolves into [Linoone](https://github.com/Thutmose/Pokecube/wiki/Linoone) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

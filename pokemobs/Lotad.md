@@ -9,7 +9,8 @@ Number: 270|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lotad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LotadS.png]]
 ##Description
-Lotad is a Water/Grass pokemob. Lotad Evolves into [Lombre](https://github.com/Thutmose/Pokecube/wiki/Lombre) at Level 14.
+Lotad is a Water/Grass Pokemob. 
+Lotad evolves into [Lombre](https://github.com/Thutmose/Pokecube/wiki/Lombre) at Level 14. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

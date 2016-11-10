@@ -9,7 +9,9 @@ Number: 373|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Salamence.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SalamenceS.png]]
 ##Description
-Salamence is a Dragon/Flying pokemob. Salamence Evolves from [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon).
+Salamence is a Dragon/Flying Pokemob. 
+Salamence evolves from [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -61,7 +63,7 @@ Salamence is a Dragon/Flying pokemob. Salamence Evolves from [Shelgon](https://g
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 ##Alternate Formes
-##Salamence Mega
+##Mega Salamence
 | |
 | --- |
 | Type: Dragon/Flying |

@@ -9,7 +9,8 @@ Number: 548|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Petilil.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PetililS.png]]
 ##Description
-Petilil is a Grass pokemob. Petilil Evolves into [Lilligant](https://github.com/Thutmose/Pokecube/wiki/Lilligant) when given Sun Stone.
+Petilil is a Grass Pokemob. 
+Petilil evolves into [Lilligant](https://github.com/Thutmose/Pokecube/wiki/Lilligant) when given a Sun Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

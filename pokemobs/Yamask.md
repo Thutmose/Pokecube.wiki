@@ -9,7 +9,8 @@ Number: 562|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yamask.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YamaskS.png]]
 ##Description
-Yamask is a Ghost pokemob. Yamask Evolves into [Cofagrigus](https://github.com/Thutmose/Pokecube/wiki/Cofagrigus) at Level 34.
+Yamask is a Ghost Pokemob. 
+Yamask evolves into [Cofagrigus](https://github.com/Thutmose/Pokecube/wiki/Cofagrigus) at Level 34. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

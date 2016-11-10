@@ -9,7 +9,8 @@ Number: 111|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png]]
 ##Description
-Rhyhorn is a Ground/Rock pokemob. Rhyhorn Evolves into [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon) at Level 42.
+Rhyhorn is a Ground/Rock Pokemob. 
+Rhyhorn evolves into [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon) at Level 42. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 459|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snover.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnoverS.png]]
 ##Description
-Snover is a Grass/Ice pokemob. Snover Evolves into [Abomasnow](https://github.com/Thutmose/Pokecube/wiki/Abomasnow) at Level 40.
+Snover is a Grass/Ice Pokemob. 
+Snover evolves into [Abomasnow](https://github.com/Thutmose/Pokecube/wiki/Abomasnow) at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

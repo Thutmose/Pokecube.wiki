@@ -9,7 +9,9 @@ Number: 612|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Haxorus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HaxorusS.png]]
 ##Description
-Haxorus is a Dragon pokemob. Haxorus Evolves from [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure).
+Haxorus is a Dragon Pokemob. 
+Haxorus evolves from [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

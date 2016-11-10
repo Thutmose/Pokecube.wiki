@@ -9,7 +9,9 @@ Number: 242|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blissey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlisseyS.png]]
 ##Description
-Blissey is a Normal pokemob. Blissey Evolves from [Chansey](https://github.com/Thutmose/Pokecube/wiki/Chansey).
+Blissey is a Normal Pokemob. 
+Blissey evolves from [Chansey](https://github.com/Thutmose/Pokecube/wiki/Chansey).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

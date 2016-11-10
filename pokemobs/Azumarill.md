@@ -9,7 +9,9 @@ Number: 184|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Azumarill.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AzumarillS.png]]
 ##Description
-Azumarill is a Water/Fairy pokemob. Azumarill Evolves from [Marill](https://github.com/Thutmose/Pokecube/wiki/Marill).
+Azumarill is a Water/Fairy Pokemob. 
+Azumarill evolves from [Marill](https://github.com/Thutmose/Pokecube/wiki/Marill).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

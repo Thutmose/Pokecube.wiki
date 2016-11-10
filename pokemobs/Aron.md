@@ -9,7 +9,8 @@ Number: 304|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AronS.png]]
 ##Description
-Aron is a Steel/Rock pokemob. Aron Evolves into [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon) at Level 32.
+Aron is a Steel/Rock Pokemob. 
+Aron evolves into [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon) at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

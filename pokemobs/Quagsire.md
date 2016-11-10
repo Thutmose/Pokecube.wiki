@@ -9,7 +9,9 @@ Number: 195|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quagsire.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuagsireS.png]]
 ##Description
-Quagsire is a Water/Ground pokemob. Quagsire Evolves from [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper).
+Quagsire is a Water/Ground Pokemob. 
+Quagsire evolves from [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

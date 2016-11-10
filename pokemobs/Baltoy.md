@@ -9,7 +9,8 @@ Number: 343|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Baltoy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BaltoyS.png]]
 ##Description
-Baltoy is a Ground/Psychic pokemob. Baltoy Evolves into [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol) at Level 36.
+Baltoy is a Ground/Psychic Pokemob. 
+Baltoy evolves into [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol) at Level 36. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

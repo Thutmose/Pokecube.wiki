@@ -9,7 +9,8 @@ Number: 546|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cottonee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CottoneeS.png]]
 ##Description
-Cottonee is a Grass/Fairy pokemob. Cottonee Evolves into [Whimsicott](https://github.com/Thutmose/Pokecube/wiki/Whimsicott) when given Sun Stone.
+Cottonee is a Grass/Fairy Pokemob. 
+Cottonee evolves into [Whimsicott](https://github.com/Thutmose/Pokecube/wiki/Whimsicott) when given a Sun Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

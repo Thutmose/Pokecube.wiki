@@ -9,7 +9,9 @@ Number: 036|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefable.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefableS.png]]
 ##Description
-Clefable is a Fairy pokemob. Clefable Evolves from [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy).
+Clefable is a Fairy Pokemob. 
+Clefable evolves from [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

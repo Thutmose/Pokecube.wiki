@@ -9,7 +9,9 @@ Number: 148|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dragonair.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DragonairS.png]]
 ##Description
-Dragonair is a Dragon pokemob. Dragonair Evolves into [Dragonite](https://github.com/Thutmose/Pokecube/wiki/Dragonite) at Level 55. Dragonair Evolves from [Dratini](https://github.com/Thutmose/Pokecube/wiki/Dratini).
+Dragonair is a Dragon Pokemob. 
+Dragonair evolves into [Dragonite](https://github.com/Thutmose/Pokecube/wiki/Dragonite) at Level 55. Dragonair evolves from [Dratini](https://github.com/Thutmose/Pokecube/wiki/Dratini).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

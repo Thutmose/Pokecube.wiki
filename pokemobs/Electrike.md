@@ -9,7 +9,8 @@ Number: 309|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrike.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrikeS.png]]
 ##Description
-Electrike is a Electric pokemob. Electrike Evolves into [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric) at Level 26.
+Electrike is a Electric Pokemob. 
+Electrike evolves into [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric) at Level 26. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

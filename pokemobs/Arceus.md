@@ -9,7 +9,8 @@ Number: 493|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArceusS.png]]
 ##Description
-Arceus is a Normal pokemob.
+Arceus is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,87 +48,87 @@ Arceus is a Normal pokemob.
 | --- | --- | --- | --- |
 | [Arceus](https://github.com/Thutmose/Pokecube/wiki/Arceus)| 
 ##Alternate Formes
-##Arceus Ghost
+##pkmn.Arceus Ghost.name
 | |
 | --- |
 | Type: Ghost |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Ghost.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus GhostS.png]]
-##Arceus Fire
+##pkmn.Arceus Fire.name
 | |
 | --- |
 | Type: Fire |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Fire.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FireS.png]]
-##Arceus Grass
+##pkmn.Arceus Grass.name
 | |
 | --- |
 | Type: Grass |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Grass.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus GrassS.png]]
-##Arceus Dark
+##pkmn.Arceus Dark.name
 | |
 | --- |
 | Type: Dark |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Dark.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus DarkS.png]]
-##Arceus Ice
+##pkmn.Arceus Ice.name
 | |
 | --- |
 | Type: Ice |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Ice.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus IceS.png]]
-##Arceus Poison
+##pkmn.Arceus Poison.name
 | |
 | --- |
 | Type: Poison |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Poison.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus PoisonS.png]]
-##Arceus Psychic
+##pkmn.Arceus Psychic.name
 | |
 | --- |
 | Type: Psychic |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Psychic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus PsychicS.png]]
-##Arceus Fairy
+##pkmn.Arceus Fairy.name
 | |
 | --- |
 | Type: Fairy |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Fairy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FairyS.png]]
-##Arceus Steel
+##pkmn.Arceus Steel.name
 | |
 | --- |
 | Type: Steel |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Steel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus SteelS.png]]
-##Arceus Fighting
+##pkmn.Arceus Fighting.name
 | |
 | --- |
 | Type: Fighting |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Fighting.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FightingS.png]]
-##Arceus Electric
+##pkmn.Arceus Electric.name
 | |
 | --- |
 | Type: Electric |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Electric.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus ElectricS.png]]
-##Arceus Dragon
+##pkmn.Arceus Dragon.name
 | |
 | --- |
 | Type: Dragon |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Dragon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus DragonS.png]]
-##Arceus Ground
+##pkmn.Arceus Ground.name
 | |
 | --- |
 | Type: Ground |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Ground.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus GroundS.png]]
-##Arceus Water
-| |
-| --- |
-| Type: Water |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Water.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus WaterS.png]]
-##Arceus Flying
+##pkmn.Arceus Flying.name
 | |
 | --- |
 | Type: Flying |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Flying.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus FlyingS.png]]
-##Arceus Rock
+##pkmn.Arceus Water.name
+| |
+| --- |
+| Type: Water |
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Water.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus WaterS.png]]
+##pkmn.Arceus Rock.name
 | |
 | --- |
 | Type: Rock |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus Rock.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus RockS.png]]
-##Arceus Bug
+##pkmn.Arceus Bug.name
 | |
 | --- |
 | Type: Bug |

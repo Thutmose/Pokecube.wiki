@@ -9,7 +9,9 @@ Number: 182|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bellossom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BellossomS.png]]
 ##Description
-Bellossom is a Grass pokemob. Bellossom Evolves from [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom).
+Bellossom is a Grass Pokemob. 
+Bellossom evolves from [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

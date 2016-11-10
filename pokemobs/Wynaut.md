@@ -9,7 +9,8 @@ Number: 360|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wynaut.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WynautS.png]]
 ##Description
-Wynaut is a Psychic pokemob. Wynaut Evolves into [Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuffet) at Level 15.
+Wynaut is a Psychic Pokemob. 
+Wynaut evolves into [Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuffet) at Level 15. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

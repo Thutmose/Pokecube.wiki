@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)<- | ->[Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava) |
+| [Spinda](https://github.com/Thutmose/Pokecube/wiki/Spinda)<- | ->[Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava) |
 #Trapinch
  | 
 --- | ---
@@ -9,7 +9,8 @@ Number: 328|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Trapinch.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TrapinchS.png]]
 ##Description
-Trapinch is a Ground pokemob. Trapinch Evolves into [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava) at Level 35.
+Trapinch is a Ground Pokemob. 
+Trapinch evolves into [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava) at Level 35. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

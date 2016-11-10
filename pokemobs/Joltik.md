@@ -9,7 +9,8 @@ Number: 595|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Joltik.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JoltikS.png]]
 ##Description
-Joltik is a Bug/Electric pokemob. Joltik Evolves into [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula) at Level 36.
+Joltik is a Bug/Electric Pokemob. 
+Joltik evolves into [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula) at Level 36. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 018|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pidgeot.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PidgeotS.png]]
 ##Description
-Pidgeot is a Normal/Flying pokemob. Pidgeot Evolves from [Pidgeotto](https://github.com/Thutmose/Pokecube/wiki/Pidgeotto).
+Pidgeot is a Normal/Flying Pokemob. 
+Pidgeot evolves from [Pidgeotto](https://github.com/Thutmose/Pokecube/wiki/Pidgeotto).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +60,7 @@ Pidgeot is a Normal/Flying pokemob. Pidgeot Evolves from [Pidgeotto](https://git
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
 ##Alternate Formes
-##Pidgeot Mega
+##Mega Pidgeot
 | |
 | --- |
 | Type: Normal/Flying |

@@ -9,7 +9,8 @@ Number: 132|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ditto.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DittoS.png]]
 ##Description
-Ditto is a Normal pokemob.
+Ditto is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 420|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cherubi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CherubiS.png]]
 ##Description
-Cherubi is a Grass pokemob. Cherubi Evolves into [Cherrim](https://github.com/Thutmose/Pokecube/wiki/Cherrim) at Level 25.
+Cherubi is a Grass Pokemob. 
+Cherubi evolves into [Cherrim](https://github.com/Thutmose/Pokecube/wiki/Cherrim) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

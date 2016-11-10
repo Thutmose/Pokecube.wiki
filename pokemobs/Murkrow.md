@@ -9,7 +9,8 @@ Number: 198|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Murkrow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MurkrowS.png]]
 ##Description
-Murkrow is a Dark/Flying pokemob. Murkrow Evolves into [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow) when given Dusk Stone.
+Murkrow is a Dark/Flying Pokemob. 
+Murkrow evolves into [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow) when given a Dusk Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

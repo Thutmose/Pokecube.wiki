@@ -9,7 +9,9 @@ Number: 709|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Trevenant.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TrevenantS.png]]
 ##Description
-Trevenant is a Ghost/Grass pokemob. Trevenant Evolves from [Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump).
+Trevenant is a Ghost/Grass Pokemob. 
+Trevenant evolves from [Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 625|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bisharp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BisharpS.png]]
 ##Description
-Bisharp is a Dark/Steel pokemob. Bisharp Evolves from [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard).
+Bisharp is a Dark/Steel Pokemob. 
+Bisharp evolves from [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

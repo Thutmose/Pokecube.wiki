@@ -9,7 +9,8 @@ Number: 158|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Totodile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TotodileS.png]]
 ##Description
-Totodile is a Water pokemob. Totodile Evolves into [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw) at Level 18.
+Totodile is a Water Pokemob. 
+Totodile evolves into [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw) at Level 18. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

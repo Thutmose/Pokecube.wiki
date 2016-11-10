@@ -9,7 +9,9 @@ Number: 497|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Serperior.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SerperiorS.png]]
 ##Description
-Serperior is a Grass pokemob. Serperior Evolves from [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine).
+Serperior is a Grass Pokemob. 
+Serperior evolves from [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

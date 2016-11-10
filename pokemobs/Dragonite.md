@@ -9,7 +9,9 @@ Number: 149|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dragonite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DragoniteS.png]]
 ##Description
-Dragonite is a Dragon/Flying pokemob. Dragonite Evolves from [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair).
+Dragonite is a Dragon/Flying Pokemob. 
+Dragonite evolves from [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

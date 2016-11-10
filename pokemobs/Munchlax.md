@@ -9,7 +9,8 @@ Number: 446|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munchlax.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunchlaxS.png]]
 ##Description
-Munchlax is a Normal pokemob. Munchlax Evolves into [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorlax) when Happy.
+Munchlax is a Normal Pokemob. 
+Munchlax evolves into [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorlax) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

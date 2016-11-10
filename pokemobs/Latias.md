@@ -9,7 +9,8 @@ Number: 380|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LatiasS.png]]
 ##Description
-Latias is a Dragon/Psychic pokemob.
+Latias is a Dragon/Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,10 +50,10 @@ Latias is a Dragon/Psychic pokemob.
 | --- | --- | --- | --- |
 | MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
 ##Alternate Formes
-##Latias Mega
+##Mega Latias
 | |
 | --- |
 | Type: Dragon/Psychic |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias Mega.png]]
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias MegaS.png]]
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

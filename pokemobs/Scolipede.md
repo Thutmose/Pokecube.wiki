@@ -9,7 +9,9 @@ Number: 545|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scolipede.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScolipedeS.png]]
 ##Description
-Scolipede is a Bug/Poison pokemob. Scolipede Evolves from [Whirlipede](https://github.com/Thutmose/Pokecube/wiki/Whirlipede).
+Scolipede is a Bug/Poison Pokemob. 
+Scolipede evolves from [Whirlipede](https://github.com/Thutmose/Pokecube/wiki/Whirlipede).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

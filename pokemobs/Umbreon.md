@@ -9,7 +9,9 @@ Number: 197|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Umbreon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UmbreonS.png]]
 ##Description
-Umbreon is a Dark pokemob. Umbreon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Umbreon is a Dark Pokemob. 
+Umbreon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

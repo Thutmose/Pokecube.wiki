@@ -9,7 +9,9 @@ Number: 266|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Silcoon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SilcoonS.png]]
 ##Description
-Silcoon is a Bug pokemob. Silcoon Evolves into [Beautifly](https://github.com/Thutmose/Pokecube/wiki/Beautifly) at Level 10. Silcoon Evolves from [Wurmple](https://github.com/Thutmose/Pokecube/wiki/Wurmple).
+Silcoon is a Bug Pokemob. 
+Silcoon evolves into [Beautifly](https://github.com/Thutmose/Pokecube/wiki/Beautifly) at Level 10. Silcoon evolves from [Wurmple](https://github.com/Thutmose/Pokecube/wiki/Wurmple).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

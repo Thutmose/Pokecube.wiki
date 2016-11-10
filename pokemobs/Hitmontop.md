@@ -9,7 +9,9 @@ Number: 237|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmontop.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmontopS.png]]
 ##Description
-Hitmontop is a Fighting pokemob. Hitmontop Evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue).
+Hitmontop is a Fighting Pokemob. 
+Hitmontop evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

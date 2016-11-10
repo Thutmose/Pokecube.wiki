@@ -9,7 +9,9 @@ Number: 375|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetangS.png]]
 ##Description
-Metang is a Steel/Psychic pokemob. Metang Evolves into [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross) at Level 45. Metang Evolves from [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum).
+Metang is a Steel/Psychic Pokemob. 
+Metang evolves into [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross) at Level 45. Metang evolves from [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

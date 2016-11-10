@@ -9,7 +9,9 @@ Number: 651|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quilladin.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuilladinS.png]]
 ##Description
-Quilladin is a Grass pokemob. Quilladin Evolves into [Chesnaught](https://github.com/Thutmose/Pokecube/wiki/Chesnaught) at Level 36. Quilladin Evolves from [Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin).
+Quilladin is a Grass Pokemob. 
+Quilladin evolves into [Chesnaught](https://github.com/Thutmose/Pokecube/wiki/Chesnaught) at Level 36. Quilladin evolves from [Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

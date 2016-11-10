@@ -9,7 +9,9 @@ Number: 675|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png]]
 ##Description
-Pangoro is a Fighting/Dark pokemob. Pangoro Evolves from [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham).
+Pangoro is a Fighting/Dark Pokemob. 
+Pangoro evolves from [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

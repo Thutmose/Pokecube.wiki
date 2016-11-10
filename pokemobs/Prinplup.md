@@ -9,7 +9,9 @@ Number: 394|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Prinplup.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PrinplupS.png]]
 ##Description
-Prinplup is a Water pokemob. Prinplup Evolves into [Empoleon](https://github.com/Thutmose/Pokecube/wiki/Empoleon) at Level 36. Prinplup Evolves from [Piplup](https://github.com/Thutmose/Pokecube/wiki/Piplup).
+Prinplup is a Water Pokemob. 
+Prinplup evolves into [Empoleon](https://github.com/Thutmose/Pokecube/wiki/Empoleon) at Level 36. Prinplup evolves from [Piplup](https://github.com/Thutmose/Pokecube/wiki/Piplup).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

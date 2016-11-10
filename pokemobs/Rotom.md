@@ -9,7 +9,8 @@ Number: 479|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RotomS.png]]
 ##Description
-Rotom is a Electric/Ghost pokemob.
+Rotom is a Electric/Ghost Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,27 +46,27 @@ Rotom is a Electric/Ghost pokemob.
 | --- | --- | --- | --- |
 | Industrial Area| 
 ##Alternate Formes
-##Rotom Frost
+##pkmn.Rotom Frost.name
 | |
 | --- |
 | Type: Electric/Ice |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Frost.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom FrostS.png]]
-##Rotom Wash
+##pkmn.Rotom Wash.name
 | |
 | --- |
 | Type: Electric/Water |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Wash.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom WashS.png]]
-##Rotom Fan
+##pkmn.Rotom Fan.name
 | |
 | --- |
 | Type: Electric/Flying |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Fan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom FanS.png]]
-##Rotom Mow
+##pkmn.Rotom Mow.name
 | |
 | --- |
 | Type: Electric/Grass |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Mow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom MowS.png]]
-##Rotom Heat
+##pkmn.Rotom Heat.name
 | |
 | --- |
 | Type: Electric/Fire |

@@ -9,7 +9,8 @@ Number: 173|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cleffa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CleffaS.png]]
 ##Description
-Cleffa is a Fairy pokemob. Cleffa Evolves into [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy) when Happy.
+Cleffa is a Fairy Pokemob. 
+Cleffa evolves into [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

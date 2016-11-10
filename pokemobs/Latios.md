@@ -9,7 +9,8 @@ Number: 381|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LatiosS.png]]
 ##Description
-Latios is a Dragon/Psychic pokemob.
+Latios is a Dragon/Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,10 +50,10 @@ Latios is a Dragon/Psychic pokemob.
 | --- | --- | --- | --- |
 | MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
 ##Alternate Formes
-##Latios Mega
+##Mega Latios
 | |
 | --- |
 | Type: Dragon/Psychic |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios Mega.png]]
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios MegaS.png]]
 [List of Pokemobs](pokemobList)-------[Home](Home)
 

@@ -9,7 +9,9 @@ Number: 253|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grovyle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrovyleS.png]]
 ##Description
-Grovyle is a Grass pokemob. Grovyle Evolves into [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile) at Level 36. Grovyle Evolves from [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko).
+Grovyle is a Grass Pokemob. 
+Grovyle evolves into [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile) at Level 36. Grovyle evolves from [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

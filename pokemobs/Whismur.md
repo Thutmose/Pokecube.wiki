@@ -9,7 +9,8 @@ Number: 293|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whismur.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhismurS.png]]
 ##Description
-Whismur is a Normal pokemob. Whismur Evolves into [Loudred](https://github.com/Thutmose/Pokecube/wiki/Loudred) at Level 20.
+Whismur is a Normal Pokemob. 
+Whismur evolves into [Loudred](https://github.com/Thutmose/Pokecube/wiki/Loudred) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

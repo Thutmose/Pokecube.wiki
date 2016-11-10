@@ -9,7 +9,8 @@ Number: 215|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sneasel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SneaselS.png]]
 ##Description
-Sneasel is a Dark/Ice pokemob. Sneasel Evolves into [Weavile](https://github.com/Thutmose/Pokecube/wiki/Weavile) when given Iron Axe.
+Sneasel is a Dark/Ice Pokemob. 
+Sneasel evolves into [Weavile](https://github.com/Thutmose/Pokecube/wiki/Weavile) when given a Iron Axe. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

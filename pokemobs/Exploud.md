@@ -9,7 +9,9 @@ Number: 295|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Exploud.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ExploudS.png]]
 ##Description
-Exploud is a Normal pokemob. Exploud Evolves from [Loudred](https://github.com/Thutmose/Pokecube/wiki/Loudred).
+Exploud is a Normal Pokemob. 
+Exploud evolves from [Loudred](https://github.com/Thutmose/Pokecube/wiki/Loudred).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

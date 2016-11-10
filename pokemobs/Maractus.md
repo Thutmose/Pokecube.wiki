@@ -9,7 +9,8 @@ Number: 556|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Maractus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MaractusS.png]]
 ##Description
-Maractus is a Grass pokemob.
+Maractus is a Grass Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

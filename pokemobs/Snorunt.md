@@ -9,7 +9,8 @@ Number: 361|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnoruntS.png]]
 ##Description
-Snorunt is a Ice pokemob. Snorunt Evolves into [Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie) at Level 42. Snorunt Evolves into [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass) when female and given Dawn Stone.
+Snorunt is a Ice Pokemob. 
+Snorunt evolves into [Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie) at Level 42. Snorunt evolves into [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass) when female and given a Dawn Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

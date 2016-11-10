@@ -9,7 +9,9 @@ Number: 426|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifblim.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifblimS.png]]
 ##Description
-Drifblim is a Ghost/Flying pokemob. Drifblim Evolves from [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon).
+Drifblim is a Ghost/Flying Pokemob. 
+Drifblim evolves from [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

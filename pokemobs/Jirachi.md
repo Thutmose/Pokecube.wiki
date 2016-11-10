@@ -9,7 +9,8 @@ Number: 385|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jirachi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JirachiS.png]]
 ##Description
-Jirachi is a Steel/Psychic pokemob.
+Jirachi is a Steel/Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

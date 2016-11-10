@@ -9,7 +9,8 @@ Number: 227|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skarmory.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkarmoryS.png]]
 ##Description
-Skarmory is a Steel/Flying pokemob.
+Skarmory is a Steel/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

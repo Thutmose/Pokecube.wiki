@@ -9,7 +9,8 @@ Number: 175|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togepi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogepiS.png]]
 ##Description
-Togepi is a Fairy pokemob. Togepi Evolves into [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic) when Happy.
+Togepi is a Fairy Pokemob. 
+Togepi evolves into [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 442|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spiritomb.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpiritombS.png]]
 ##Description
-Spiritomb is a Ghost/Dark pokemob.
+Spiritomb is a Ghost/Dark Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

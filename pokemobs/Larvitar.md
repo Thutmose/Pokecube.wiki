@@ -9,7 +9,8 @@ Number: 246|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Larvitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LarvitarS.png]]
 ##Description
-Larvitar is a Rock/Ground pokemob. Larvitar Evolves into [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar) at Level 30.
+Larvitar is a Rock/Ground Pokemob. 
+Larvitar evolves into [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

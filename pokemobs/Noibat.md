@@ -9,7 +9,8 @@ Number: 714|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noibat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoibatS.png]]
 ##Description
-Noibat is a Flying/Dragon pokemob. Noibat Evolves into [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern) at Level 48.
+Noibat is a Flying/Dragon Pokemob. 
+Noibat evolves into [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern) at Level 48. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 611|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Fraxure.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FraxureS.png]]
 ##Description
-Fraxure is a Dragon pokemob. Fraxure Evolves into [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus) at Level 48. Fraxure Evolves from [Axew](https://github.com/Thutmose/Pokecube/wiki/Axew).
+Fraxure is a Dragon Pokemob. 
+Fraxure evolves into [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus) at Level 48. Fraxure evolves from [Axew](https://github.com/Thutmose/Pokecube/wiki/Axew).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

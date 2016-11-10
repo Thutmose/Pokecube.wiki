@@ -9,7 +9,8 @@ Number: 333|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swablu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwabluS.png]]
 ##Description
-Swablu is a Normal/Flying pokemob. Swablu Evolves into [Altaria](https://github.com/Thutmose/Pokecube/wiki/Altaria) at Level 35.
+Swablu is a Normal/Flying Pokemob. 
+Swablu evolves into [Altaria](https://github.com/Thutmose/Pokecube/wiki/Altaria) at Level 35. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

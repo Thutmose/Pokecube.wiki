@@ -9,7 +9,9 @@ Number: 445|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Garchomp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GarchompS.png]]
 ##Description
-Garchomp is a Dragon/Ground pokemob. Garchomp Evolves from [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite).
+Garchomp is a Dragon/Ground Pokemob. 
+Garchomp evolves from [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -59,7 +61,7 @@ Garchomp is a Dragon/Ground pokemob. Garchomp Evolves from [Gabite](https://gith
 | --- | --- | --- | --- |
 | Desert| DesertHills| Cave| 
 ##Alternate Formes
-##Garchomp Mega
+##Mega Garchomp
 | |
 | --- |
 | Type: Dragon/Ground |

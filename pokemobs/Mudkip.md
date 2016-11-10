@@ -9,7 +9,8 @@ Number: 258|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mudkip.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MudkipS.png]]
 ##Description
-Mudkip is a Water pokemob. Mudkip Evolves into [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp) at Level 16.
+Mudkip is a Water Pokemob. 
+Mudkip evolves into [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

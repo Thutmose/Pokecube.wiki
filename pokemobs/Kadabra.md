@@ -9,7 +9,9 @@ Number: 064|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kadabra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KadabraS.png]]
 ##Description
-Kadabra is a Psychic pokemob. Kadabra Evolves into [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam) when traded. Kadabra Evolves from [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra).
+Kadabra is a Psychic Pokemob. 
+Kadabra evolves into [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam) after being traded. Kadabra evolves from [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

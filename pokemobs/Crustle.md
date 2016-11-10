@@ -9,7 +9,9 @@ Number: 558|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crustle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrustleS.png]]
 ##Description
-Crustle is a Bug/Rock pokemob. Crustle Evolves from [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble).
+Crustle is a Bug/Rock Pokemob. 
+Crustle evolves from [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 007|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Squirtle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SquirtleS.png]]
 ##Description
-Squirtle is a Water pokemob. Squirtle Evolves into [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle) at Level 16.
+Squirtle is a Water Pokemob. 
+Squirtle evolves into [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

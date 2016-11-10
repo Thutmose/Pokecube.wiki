@@ -9,7 +9,8 @@ Number: 436|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bronzor.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BronzorS.png]]
 ##Description
-Bronzor is a Steel/Psychic pokemob. Bronzor Evolves into [Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong) at Level 33.
+Bronzor is a Steel/Psychic Pokemob. 
+Bronzor evolves into [Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong) at Level 33. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

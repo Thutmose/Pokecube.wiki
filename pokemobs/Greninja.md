@@ -9,7 +9,9 @@ Number: 658|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GreninjaS.png]]
 ##Description
-Greninja is a Water/Dark pokemob. Greninja Evolves from [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier).
+Greninja is a Water/Dark Pokemob. 
+Greninja evolves from [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

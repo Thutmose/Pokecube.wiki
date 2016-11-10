@@ -9,7 +9,8 @@ Number: 718|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zygarde.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZygardeS.png]]
 ##Description
-Zygarde is a Dragon/Ground pokemob.
+Zygarde is a Dragon/Ground Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

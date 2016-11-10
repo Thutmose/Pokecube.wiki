@@ -9,7 +9,9 @@ Number: 030|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidorina.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidorinaS.png]]
 ##Description
-Nidorina is a Poison pokemob. Nidorina Evolves into [Nidoqueen](https://github.com/Thutmose/Pokecube/wiki/Nidoqueen) when given Moon Stone. Nidorina Evolves from [NidoranF](https://github.com/Thutmose/Pokecube/wiki/NidoranF).
+Nidorina is a Poison Pokemob. 
+Nidorina evolves into [Nidoqueen](https://github.com/Thutmose/Pokecube/wiki/Nidoqueen) when given a Moon Stone. Nidorina evolves from [NidoranF](https://github.com/Thutmose/Pokecube/wiki/NidoranF).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

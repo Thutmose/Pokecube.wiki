@@ -9,7 +9,9 @@ Number: 584|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vanilluxe.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VanilluxeS.png]]
 ##Description
-Vanilluxe is a Ice pokemob. Vanilluxe Evolves from [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish).
+Vanilluxe is a Ice Pokemob. 
+Vanilluxe evolves from [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

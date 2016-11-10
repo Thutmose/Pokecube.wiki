@@ -9,7 +9,8 @@ Number: 433|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chingling.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChinglingS.png]]
 ##Description
-Chingling is a Psychic pokemob. Chingling Evolves into [Chimecho](https://github.com/Thutmose/Pokecube/wiki/Chimecho) when Happy.
+Chingling is a Psychic Pokemob. 
+Chingling evolves into [Chimecho](https://github.com/Thutmose/Pokecube/wiki/Chimecho) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

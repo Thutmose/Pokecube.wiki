@@ -9,7 +9,8 @@ Number: 147|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dratini.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DratiniS.png]]
 ##Description
-Dratini is a Dragon pokemob. Dratini Evolves into [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair) at Level 30.
+Dratini is a Dragon Pokemob. 
+Dratini evolves into [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

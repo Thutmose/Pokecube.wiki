@@ -9,7 +9,9 @@ Number: 275|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shiftry.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShiftryS.png]]
 ##Description
-Shiftry is a Grass/Dark pokemob. Shiftry Evolves from [Nuzleaf](https://github.com/Thutmose/Pokecube/wiki/Nuzleaf).
+Shiftry is a Grass/Dark Pokemob. 
+Shiftry evolves from [Nuzleaf](https://github.com/Thutmose/Pokecube/wiki/Nuzleaf).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

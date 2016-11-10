@@ -9,7 +9,9 @@ Number: 614|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beartic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BearticS.png]]
 ##Description
-Beartic is a Ice pokemob. Beartic Evolves from [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo).
+Beartic is a Ice Pokemob. 
+Beartic evolves from [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 206|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dunsparce.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DunsparceS.png]]
 ##Description
-Dunsparce is a Normal pokemob.
+Dunsparce is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

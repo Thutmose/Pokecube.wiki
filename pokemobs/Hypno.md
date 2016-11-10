@@ -9,7 +9,9 @@ Number: 097|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hypno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HypnoS.png]]
 ##Description
-Hypno is a Psychic pokemob. Hypno Evolves from [Drowzee](https://github.com/Thutmose/Pokecube/wiki/Drowzee).
+Hypno is a Psychic Pokemob. 
+Hypno evolves from [Drowzee](https://github.com/Thutmose/Pokecube/wiki/Drowzee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

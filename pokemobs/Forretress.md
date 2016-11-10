@@ -9,7 +9,9 @@ Number: 205|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Forretress.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ForretressS.png]]
 ##Description
-Forretress is a Bug/Steel pokemob. Forretress Evolves from [Pineco](https://github.com/Thutmose/Pokecube/wiki/Pineco).
+Forretress is a Bug/Steel Pokemob. 
+Forretress evolves from [Pineco](https://github.com/Thutmose/Pokecube/wiki/Pineco).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

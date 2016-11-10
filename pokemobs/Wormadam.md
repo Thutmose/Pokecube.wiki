@@ -9,7 +9,9 @@ Number: 413|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wormadam.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WormadamS.png]]
 ##Description
-Wormadam is a Bug/Steel pokemob. Wormadam Evolves from [Burmy](https://github.com/Thutmose/Pokecube/wiki/Burmy).
+Wormadam is a Bug/Steel Pokemob. 
+Wormadam evolves from [Burmy](https://github.com/Thutmose/Pokecube/wiki/Burmy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,12 +50,12 @@ Wormadam is a Bug/Steel pokemob. Wormadam Evolves from [Burmy](https://github.co
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| Cave| 
 ##Alternate Formes
-##Wormadam Trash
+##pkmn.Wormadam Trash.name
 | |
 | --- |
 | Type: Bug/Steel |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wormadam Trash.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wormadam TrashS.png]]
-##Wormadam Sandy
+##pkmn.Wormadam Sandy.name
 | |
 | --- |
 | Type: Bug/Ground |

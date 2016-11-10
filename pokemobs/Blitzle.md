@@ -9,7 +9,8 @@ Number: 522|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blitzle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlitzleS.png]]
 ##Description
-Blitzle is a Electric pokemob. Blitzle Evolves into [Zebstrika](https://github.com/Thutmose/Pokecube/wiki/Zebstrika) at Level 27.
+Blitzle is a Electric Pokemob. 
+Blitzle evolves into [Zebstrika](https://github.com/Thutmose/Pokecube/wiki/Zebstrika) at Level 27. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

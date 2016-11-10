@@ -9,7 +9,8 @@ Number: 643|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Reshiram.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ReshiramS.png]]
 ##Description
-Reshiram is a Dragon/Fire pokemob.
+Reshiram is a Dragon/Fire Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

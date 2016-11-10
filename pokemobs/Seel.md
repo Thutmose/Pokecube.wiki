@@ -9,7 +9,8 @@ Number: 086|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeelS.png]]
 ##Description
-Seel is a Water pokemob. Seel Evolves into [Dewgong](https://github.com/Thutmose/Pokecube/wiki/Dewgong) at Level 34.
+Seel is a Water Pokemob. 
+Seel evolves into [Dewgong](https://github.com/Thutmose/Pokecube/wiki/Dewgong) at Level 34. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

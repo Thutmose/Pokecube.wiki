@@ -9,7 +9,9 @@ Number: 105|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarowakS.png]]
 ##Description
-Marowak is a Ground pokemob. Marowak Evolves from [Cubone](https://github.com/Thutmose/Pokecube/wiki/Cubone).
+Marowak is a Ground Pokemob. 
+Marowak evolves from [Cubone](https://github.com/Thutmose/Pokecube/wiki/Cubone).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

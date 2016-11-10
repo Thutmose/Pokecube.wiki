@@ -9,7 +9,9 @@ Number: 232|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Donphan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DonphanS.png]]
 ##Description
-Donphan is a Ground pokemob. Donphan Evolves from [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy).
+Donphan is a Ground Pokemob. 
+Donphan evolves from [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

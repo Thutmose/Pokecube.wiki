@@ -9,7 +9,9 @@ Number: 039|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jigglypuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JigglypuffS.png]]
 ##Description
-Jigglypuff is a Normal/Fairy pokemob. Jigglypuff Evolves into [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff) when given Moon Stone. Jigglypuff Evolves from [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff).
+Jigglypuff is a Normal/Fairy Pokemob. 
+Jigglypuff evolves into [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff) when given a Moon Stone. Jigglypuff evolves from [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

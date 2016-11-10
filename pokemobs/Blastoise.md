@@ -9,7 +9,9 @@ Number: 009|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blastoise.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlastoiseS.png]]
 ##Description
-Blastoise is a Water pokemob. Blastoise Evolves from [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle).
+Blastoise is a Water Pokemob. 
+Blastoise evolves from [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,7 +56,7 @@ Blastoise is a Water pokemob. Blastoise Evolves from [Wartortle](https://github.
 | --- | --- | --- | --- |
 | Lake| 
 ##Alternate Formes
-##Blastoise Mega
+##Mega Blastoise
 | |
 | --- |
 | Type: Water |

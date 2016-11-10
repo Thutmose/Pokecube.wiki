@@ -9,7 +9,8 @@ Number: 480|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Uxie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UxieS.png]]
 ##Description
-Uxie is a Psychic pokemob.
+Uxie is a Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

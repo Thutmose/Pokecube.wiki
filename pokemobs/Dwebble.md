@@ -9,7 +9,8 @@ Number: 557|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dwebble.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DwebbleS.png]]
 ##Description
-Dwebble is a Bug/Rock pokemob. Dwebble Evolves into [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle) at Level 34.
+Dwebble is a Bug/Rock Pokemob. 
+Dwebble evolves into [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle) at Level 34. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

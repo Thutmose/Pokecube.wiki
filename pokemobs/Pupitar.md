@@ -9,7 +9,9 @@ Number: 247|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pupitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png]]
 ##Description
-Pupitar is a Rock/Ground pokemob. Pupitar Evolves into [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar) at Level 55. Pupitar Evolves from [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar).
+Pupitar is a Rock/Ground Pokemob. 
+Pupitar evolves into [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar) at Level 55. Pupitar evolves from [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

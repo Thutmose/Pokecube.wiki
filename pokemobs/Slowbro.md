@@ -9,7 +9,9 @@ Number: 080|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowbroS.png]]
 ##Description
-Slowbro is a Water/Psychic pokemob. Slowbro Evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke).
+Slowbro is a Water/Psychic Pokemob. 
+Slowbro evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -75,7 +77,7 @@ Slowbro is a Water/Psychic pokemob. Slowbro Evolves from [Slowpoke](https://gith
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
 ##Alternate Formes
-##Slowbro Mega
+##Mega Slowbro
 | |
 | --- |
 | Type: Water/Psychic |

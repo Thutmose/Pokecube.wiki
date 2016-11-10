@@ -9,7 +9,8 @@ Number: 483|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dialga.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DialgaS.png]]
 ##Description
-Dialga is a Steel/Dragon pokemob.
+Dialga is a Steel/Dragon Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

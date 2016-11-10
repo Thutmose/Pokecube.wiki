@@ -9,7 +9,9 @@ Number: 281|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kirlia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KirliaS.png]]
 ##Description
-Kirlia is a Psychic/Fairy pokemob. Kirlia Evolves into [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir) at Level 30. Kirlia Evolves into [Gallade](https://github.com/Thutmose/Pokecube/wiki/Gallade) when male and given Dawn Stone. Kirlia Evolves from [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts).
+Kirlia is a Psychic/Fairy Pokemob. 
+Kirlia evolves into [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir) at Level 30. Kirlia evolves into [Gallade](https://github.com/Thutmose/Pokecube/wiki/Gallade) when male and given a Dawn Stone. Kirlia evolves from [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

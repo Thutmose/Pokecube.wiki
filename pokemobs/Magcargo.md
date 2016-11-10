@@ -9,7 +9,9 @@ Number: 219|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magcargo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagcargoS.png]]
 ##Description
-Magcargo is a Fire/Rock pokemob. Magcargo Evolves from [Slugma](https://github.com/Thutmose/Pokecube/wiki/Slugma).
+Magcargo is a Fire/Rock Pokemob. 
+Magcargo evolves from [Slugma](https://github.com/Thutmose/Pokecube/wiki/Slugma).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

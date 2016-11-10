@@ -9,7 +9,9 @@ Number: 185|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sudowoodo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SudowoodoS.png]]
 ##Description
-Sudowoodo is a Rock pokemob. Sudowoodo Evolves from [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly).
+Sudowoodo is a Rock Pokemob. 
+Sudowoodo evolves from [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

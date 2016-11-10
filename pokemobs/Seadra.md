@@ -9,7 +9,9 @@ Number: 117|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seadra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeadraS.png]]
 ##Description
-Seadra is a Water pokemob. Seadra Evolves into [Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra) when given Emerald. Seadra Evolves from [Horsea](https://github.com/Thutmose/Pokecube/wiki/Horsea).
+Seadra is a Water Pokemob. 
+Seadra evolves into [Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra) when given a Emerald. Seadra evolves from [Horsea](https://github.com/Thutmose/Pokecube/wiki/Horsea).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

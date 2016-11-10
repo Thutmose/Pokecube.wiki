@@ -9,7 +9,8 @@ Number: 218|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slugma.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlugmaS.png]]
 ##Description
-Slugma is a Fire pokemob. Slugma Evolves into [Magcargo](https://github.com/Thutmose/Pokecube/wiki/Magcargo) at Level 38.
+Slugma is a Fire Pokemob. 
+Slugma evolves into [Magcargo](https://github.com/Thutmose/Pokecube/wiki/Magcargo) at Level 38. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

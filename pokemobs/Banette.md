@@ -9,7 +9,9 @@ Number: 354|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BanetteS.png]]
 ##Description
-Banette is a Ghost pokemob. Banette Evolves from [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet).
+Banette is a Ghost Pokemob. 
+Banette evolves from [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,7 +50,7 @@ Banette is a Ghost pokemob. Banette Evolves from [Shuppet](https://github.com/Th
 | --- | --- | --- | --- |
 | Roofed Forest| 
 ##Alternate Formes
-##Banette Mega
+##Mega Banette
 | |
 | --- |
 | Type: Ghost |

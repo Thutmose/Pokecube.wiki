@@ -9,7 +9,8 @@ Number: 486|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regigigas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegigigasS.png]]
 ##Description
-Regigigas is a Normal pokemob.
+Regigigas is a Normal Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

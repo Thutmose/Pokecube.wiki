@@ -9,7 +9,8 @@ Number: 494|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Victini.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VictiniS.png]]
 ##Description
-Victini is a Psychic/Fire pokemob.
+Victini is a Psychic/Fire Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

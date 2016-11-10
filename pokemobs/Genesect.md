@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Meloetta Aria](https://github.com/Thutmose/Pokecube/wiki/Meloetta Aria)<- | ->[Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin) |
+| [Meloetta](https://github.com/Thutmose/Pokecube/wiki/Meloetta Aria)<- | ->[Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin) |
 #Genesect
  | 
 --- | ---
@@ -9,7 +9,8 @@ Number: 649|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Genesect.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GenesectS.png]]
 ##Description
-Genesect is a Bug/Steel pokemob.
+Genesect is a Bug/Steel Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -57,22 +58,22 @@ Genesect is a Bug/Steel pokemob.
 | [Durant](https://github.com/Thutmose/Pokecube/wiki/Durant)| [Larvesta](https://github.com/Thutmose/Pokecube/wiki/Larvesta)| [Volcarona](https://github.com/Thutmose/Pokecube/wiki/Volcarona)| [Genesect](https://github.com/Thutmose/Pokecube/wiki/Genesect)| 
 | [Scatterbug](https://github.com/Thutmose/Pokecube/wiki/Scatterbug)| [Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon)| 
 ##Alternate Formes
-##GenesectBDrive
+##Genesect
 | |
 | --- |
 | Type: Bug/Steel |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GenesectBDrive.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GenesectBDriveS.png]]
-##GenesectDDrive
+##Genesect
 | |
 | --- |
 | Type: Bug/Steel |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GenesectDDrive.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GenesectDDriveS.png]]
-##GenesectCDrive
+##Genesect
 | |
 | --- |
 | Type: Bug/Steel |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GenesectCDrive.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GenesectCDriveS.png]]
-##GenesectSDrive
+##Genesect
 | |
 | --- |
 | Type: Bug/Steel |

@@ -9,7 +9,8 @@ Number: 312|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Minun.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MinunS.png]]
 ##Description
-Minun is a Electric pokemob.
+Minun is a Electric Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

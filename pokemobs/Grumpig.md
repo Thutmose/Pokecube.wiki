@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)<- | ->[Trapinch](https://github.com/Thutmose/Pokecube/wiki/Trapinch) |
+| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)<- | ->[Spinda](https://github.com/Thutmose/Pokecube/wiki/Spinda) |
 #Grumpig
  | 
 --- | ---
@@ -9,7 +9,9 @@ Number: 326|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grumpig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrumpigS.png]]
 ##Description
-Grumpig is a Psychic pokemob. Grumpig Evolves from [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink).
+Grumpig is a Psychic Pokemob. 
+Grumpig evolves from [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

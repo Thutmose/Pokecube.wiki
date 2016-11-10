@@ -9,7 +9,9 @@ Number: 188|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skiploom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkiploomS.png]]
 ##Description
-Skiploom is a Grass/Flying pokemob. Skiploom Evolves into [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff) at Level 27. Skiploom Evolves from [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip).
+Skiploom is a Grass/Flying Pokemob. 
+Skiploom evolves into [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff) at Level 27. Skiploom evolves from [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

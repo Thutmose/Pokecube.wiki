@@ -9,7 +9,9 @@ Number: 020|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Raticate.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaticateS.png]]
 ##Description
-Raticate is a Normal pokemob. Raticate Evolves from [Rattata](https://github.com/Thutmose/Pokecube/wiki/Rattata).
+Raticate is a Normal Pokemob. 
+Raticate evolves from [Rattata](https://github.com/Thutmose/Pokecube/wiki/Rattata).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

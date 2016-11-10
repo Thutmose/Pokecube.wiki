@@ -9,7 +9,9 @@ Number: 178|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Xatu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/XatuS.png]]
 ##Description
-Xatu is a Psychic/Flying pokemob. Xatu Evolves from [Natu](https://github.com/Thutmose/Pokecube/wiki/Natu).
+Xatu is a Psychic/Flying Pokemob. 
+Xatu evolves from [Natu](https://github.com/Thutmose/Pokecube/wiki/Natu).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

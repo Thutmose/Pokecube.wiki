@@ -9,7 +9,8 @@ Number: 378|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regice.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegiceS.png]]
 ##Description
-Regice is a Ice pokemob.
+Regice is a Ice Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

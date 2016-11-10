@@ -9,7 +9,9 @@ Number: 706|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Goodra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GoodraS.png]]
 ##Description
-Goodra is a Dragon pokemob. Goodra Evolves from [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo).
+Goodra is a Dragon Pokemob. 
+Goodra evolves from [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

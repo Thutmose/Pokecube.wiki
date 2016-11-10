@@ -9,7 +9,8 @@ Number: 207|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gligar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GligarS.png]]
 ##Description
-Gligar is a Ground/Flying pokemob. Gligar Evolves into [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor) when given Iron Pickaxe.
+Gligar is a Ground/Flying Pokemob. 
+Gligar evolves into [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor) when given a Iron Pickaxe. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

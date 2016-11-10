@@ -9,7 +9,8 @@ Number: 438|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bonsly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BonslyS.png]]
 ##Description
-Bonsly is a Rock pokemob. Bonsly Evolves into [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowoodo).
+Bonsly is a Rock Pokemob. 
+Bonsly evolves into [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowoodo) when leveled up and knows Mimic.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 425|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifloon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifloonS.png]]
 ##Description
-Drifloon is a Ghost/Flying pokemob. Drifloon Evolves into [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim) at Level 28.
+Drifloon is a Ghost/Flying Pokemob. 
+Drifloon evolves into [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim) at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 052|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meowth.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeowthS.png]]
 ##Description
-Meowth is a Normal pokemob. Meowth Evolves into [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian) at Level 28.
+Meowth is a Normal Pokemob. 
+Meowth evolves into [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian) at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +44,8 @@ Meowth is a Normal pokemob. Meowth Evolves into [Persian](https://github.com/Thu
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| 
+| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
+| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

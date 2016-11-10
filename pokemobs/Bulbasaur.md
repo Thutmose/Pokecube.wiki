@@ -9,7 +9,8 @@ Number: 001|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bulbasaur.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BulbasaurS.png]]
 ##Description
-Bulbasaur is a Grass/Poison pokemob. Bulbasaur Evolves into [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur) at Level 16.
+Bulbasaur is a Grass/Poison Pokemob. 
+Bulbasaur evolves into [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 216|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Teddiursa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TeddiursaS.png]]
 ##Description
-Teddiursa is a Normal pokemob. Teddiursa Evolves into [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring) at Level 30.
+Teddiursa is a Normal Pokemob. 
+Teddiursa evolves into [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 331|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacnea.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacneaS.png]]
 ##Description
-Cacnea is a Grass pokemob. Cacnea Evolves into [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne) at Level 32.
+Cacnea is a Grass Pokemob. 
+Cacnea evolves into [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne) at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

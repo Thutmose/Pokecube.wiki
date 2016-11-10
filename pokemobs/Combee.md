@@ -9,7 +9,8 @@ Number: 415|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Combee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CombeeS.png]]
 ##Description
-Combee is a Bug/Flying pokemob. Combee Evolves into [Vespiquen](https://github.com/Thutmose/Pokecube/wiki/Vespiquen) at Level 21.
+Combee is a Bug/Flying Pokemob. 
+Combee evolves into [Vespiquen](https://github.com/Thutmose/Pokecube/wiki/Vespiquen) at Level 21. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

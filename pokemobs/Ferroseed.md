@@ -9,7 +9,8 @@ Number: 597|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ferroseed.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FerroseedS.png]]
 ##Description
-Ferroseed is a Grass/Steel pokemob. Ferroseed Evolves into [Ferrothorn](https://github.com/Thutmose/Pokecube/wiki/Ferrothorn) at Level 40.
+Ferroseed is a Grass/Steel Pokemob. 
+Ferroseed evolves into [Ferrothorn](https://github.com/Thutmose/Pokecube/wiki/Ferrothorn) at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 300|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skitty.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkittyS.png]]
 ##Description
-Skitty is a Normal pokemob. Skitty Evolves into [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty) when given Moon Stone.
+Skitty is a Normal Pokemob. 
+Skitty evolves into [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty) when given a Moon Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,7 +46,8 @@ Skitty is a Normal pokemob. Skitty Evolves into [Delcatty](https://github.com/Th
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| 
+| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
+| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

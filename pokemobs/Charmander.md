@@ -9,7 +9,8 @@ Number: 004|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmander.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmanderS.png]]
 ##Description
-Charmander is a Fire pokemob. Charmander Evolves into [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon) at Level 16.
+Charmander is a Fire Pokemob. 
+Charmander evolves into [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

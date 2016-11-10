@@ -9,7 +9,9 @@ Number: 229|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundoomS.png]]
 ##Description
-Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour).
+Houndoom is a Dark/Fire Pokemob. 
+Houndoom evolves from [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,7 +55,7 @@ Houndoom is a Dark/Fire pokemob. Houndoom Evolves from [Houndour](https://github
 | --- | --- | --- | --- |
 | Hell| 
 ##Alternate Formes
-##Houndoom Mega
+##Mega Houndoom
 | |
 | --- |
 | Type: Dark/Fire |

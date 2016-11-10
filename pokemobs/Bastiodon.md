@@ -9,7 +9,9 @@ Number: 411|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bastiodon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BastiodonS.png]]
 ##Description
-Bastiodon is a Rock/Steel pokemob. Bastiodon Evolves from [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shieldon).
+Bastiodon is a Rock/Steel Pokemob. 
+Bastiodon evolves from [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shieldon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

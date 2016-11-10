@@ -9,7 +9,8 @@ Number: 056|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mankey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MankeyS.png]]
 ##Description
-Mankey is a Fighting pokemob. Mankey Evolves into [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape) at Level 28.
+Mankey is a Fighting Pokemob. 
+Mankey evolves into [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape) at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 285|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shroomish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShroomishS.png]]
 ##Description
-Shroomish is a Grass pokemob. Shroomish Evolves into [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom) at Level 23.
+Shroomish is a Grass Pokemob. 
+Shroomish evolves into [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom) at Level 23. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

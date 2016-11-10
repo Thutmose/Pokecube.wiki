@@ -9,7 +9,9 @@ Number: 186|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Politoed.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PolitoedS.png]]
 ##Description
-Politoed is a Water pokemob. Politoed Evolves from [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl).
+Politoed is a Water Pokemob. 
+Politoed evolves from [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

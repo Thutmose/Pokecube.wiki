@@ -9,7 +9,9 @@ Number: 294|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Loudred.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LoudredS.png]]
 ##Description
-Loudred is a Normal pokemob. Loudred Evolves into [Exploud](https://github.com/Thutmose/Pokecube/wiki/Exploud) at Level 40. Loudred Evolves from [Whismur](https://github.com/Thutmose/Pokecube/wiki/Whismur).
+Loudred is a Normal Pokemob. 
+Loudred evolves into [Exploud](https://github.com/Thutmose/Pokecube/wiki/Exploud) at Level 40. Loudred evolves from [Whismur](https://github.com/Thutmose/Pokecube/wiki/Whismur).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

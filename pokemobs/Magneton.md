@@ -9,7 +9,9 @@ Number: 082|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magneton.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnetonS.png]]
 ##Description
-Magneton is a Electric/Steel pokemob. Magneton Evolves into [Magnezone](https://github.com/Thutmose/Pokecube/wiki/Magnezone). Magneton Evolves from [Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite).
+Magneton is a Electric/Steel Pokemob. 
+Magneton evolves from [Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

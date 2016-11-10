@@ -9,7 +9,8 @@ Number: 265|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wurmple.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WurmpleS.png]]
 ##Description
-Wurmple is a Bug pokemob. Wurmple Evolves into [Silcoon](https://github.com/Thutmose/Pokecube/wiki/Silcoon) at Level 7. Wurmple Evolves into [Cascoon](https://github.com/Thutmose/Pokecube/wiki/Cascoon) at Level 7.
+Wurmple is a Bug Pokemob. 
+Wurmple evolves into [Silcoon](https://github.com/Thutmose/Pokecube/wiki/Silcoon) at Level 7. Wurmple evolves into [Cascoon](https://github.com/Thutmose/Pokecube/wiki/Cascoon) at Level 7. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

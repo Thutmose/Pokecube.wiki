@@ -9,7 +9,8 @@ Number: 698|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amaura.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmauraS.png]]
 ##Description
-Amaura is a Rock/Ice pokemob. Amaura Evolves into [Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus) at Level 39.
+Amaura is a Rock/Ice Pokemob. 
+Amaura evolves into [Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus) at Level 39. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

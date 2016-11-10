@@ -9,7 +9,9 @@ Number: 502|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewottS.png]]
 ##Description
-Dewott is a Water pokemob. Dewott Evolves into [Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurott) at Level 36. Dewott Evolves from [Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott).
+Dewott is a Water Pokemob. 
+Dewott evolves into [Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurott) at Level 36. Dewott evolves from [Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

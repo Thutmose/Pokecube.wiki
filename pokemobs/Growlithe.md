@@ -9,7 +9,8 @@ Number: 058|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Growlithe.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrowlitheS.png]]
 ##Description
-Growlithe is a Fire pokemob. Growlithe Evolves into [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine) when given Fire Stone.
+Growlithe is a Fire Pokemob. 
+Growlithe evolves into [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine) when given a Fire Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

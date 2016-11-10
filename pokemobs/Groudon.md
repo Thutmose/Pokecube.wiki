@@ -9,7 +9,8 @@ Number: 383|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GroudonS.png]]
 ##Description
-Groudon is a Ground pokemob.
+Groudon is a Ground Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,7 +49,7 @@ Groudon is a Ground pokemob.
 | --- | --- | --- | --- |
 | Hell| Cave| 
 ##Alternate Formes
-##Groudon Primal
+##Primal Groudon
 | |
 | --- |
 | Type: Ground |

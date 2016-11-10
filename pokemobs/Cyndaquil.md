@@ -9,7 +9,8 @@ Number: 155|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cyndaquil.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CyndaquilS.png]]
 ##Description
-Cyndaquil is a Fire pokemob. Cyndaquil Evolves into [Quilava](https://github.com/Thutmose/Pokecube/wiki/Quilava) at Level 14.
+Cyndaquil is a Fire Pokemob. 
+Cyndaquil evolves into [Quilava](https://github.com/Thutmose/Pokecube/wiki/Quilava) at Level 14. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 460|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abomasnow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbomasnowS.png]]
 ##Description
-Abomasnow is a Grass/Ice pokemob. Abomasnow Evolves from [Snover](https://github.com/Thutmose/Pokecube/wiki/Snover).
+Abomasnow is a Grass/Ice Pokemob. 
+Abomasnow evolves from [Snover](https://github.com/Thutmose/Pokecube/wiki/Snover).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -59,7 +61,7 @@ Abomasnow is a Grass/Ice pokemob. Abomasnow Evolves from [Snover](https://github
 | Cold Beach| Ice Mountains| Cold Taiga Hills| Cold Taiga| 
 | Cave| 
 ##Alternate Formes
-##Abomasnow Mega
+##Mega Abomasnow
 | |
 | --- |
 | Type: Grass/Ice |

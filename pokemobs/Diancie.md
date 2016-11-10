@@ -9,7 +9,8 @@ Number: 719|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diancie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiancieS.png]]
 ##Description
-Diancie is a Rock/Fairy pokemob.
+Diancie is a Rock/Fairy Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +44,7 @@ Diancie is a Rock/Fairy pokemob.
 | --- | --- | --- | --- |
 | Cave| 
 ##Alternate Formes
-##Diancie Mega
+##Mega Diancie
 | |
 | --- |
 | Type: Rock/Fairy |

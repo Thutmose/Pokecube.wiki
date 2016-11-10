@@ -9,7 +9,8 @@ Number: 046|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Paras.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ParasS.png]]
 ##Description
-Paras is a Bug/Grass pokemob. Paras Evolves into [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect) at Level 24.
+Paras is a Bug/Grass Pokemob. 
+Paras evolves into [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect) at Level 24. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 200|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Misdreavus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MisdreavusS.png]]
 ##Description
-Misdreavus is a Ghost pokemob. Misdreavus Evolves into [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius) when given Dusk Stone.
+Misdreavus is a Ghost Pokemob. 
+Misdreavus evolves into [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius) when given a Dusk Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

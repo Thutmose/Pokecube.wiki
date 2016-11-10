@@ -9,7 +9,8 @@ Number: 337|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lunatone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LunatoneS.png]]
 ##Description
-Lunatone is a Rock/Psychic pokemob.
+Lunatone is a Rock/Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 355|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duskull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuskullS.png]]
 ##Description
-Duskull is a Ghost pokemob. Duskull Evolves into [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops) at Level 37.
+Duskull is a Ghost Pokemob. 
+Duskull evolves into [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops) at Level 37. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

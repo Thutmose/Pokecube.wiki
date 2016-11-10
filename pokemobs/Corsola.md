@@ -9,7 +9,8 @@ Number: 222|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Corsola.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CorsolaS.png]]
 ##Description
-Corsola is a Water/Rock pokemob.
+Corsola is a Water/Rock Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 159|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croconaw.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroconawS.png]]
 ##Description
-Croconaw is a Water pokemob. Croconaw Evolves into [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr) at Level 30. Croconaw Evolves from [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile).
+Croconaw is a Water Pokemob. 
+Croconaw evolves into [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr) at Level 30. Croconaw evolves from [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

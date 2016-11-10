@@ -9,7 +9,9 @@ Number: 034|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidoking.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidokingS.png]]
 ##Description
-Nidoking is a Poison/Ground pokemob. Nidoking Evolves from [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino).
+Nidoking is a Poison/Ground Pokemob. 
+Nidoking evolves from [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

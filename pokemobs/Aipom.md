@@ -9,7 +9,8 @@ Number: 190|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aipom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AipomS.png]]
 ##Description
-Aipom is a Normal pokemob. Aipom Evolves into [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom).
+Aipom is a Normal Pokemob. 
+Aipom evolves into [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom) when leveled up and knows Double Hit.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

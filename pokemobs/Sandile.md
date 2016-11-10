@@ -9,7 +9,8 @@ Number: 551|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandileS.png]]
 ##Description
-Sandile is a Ground/Dark pokemob. Sandile Evolves into [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok) at Level 29.
+Sandile is a Ground/Dark Pokemob. 
+Sandile evolves into [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok) at Level 29. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

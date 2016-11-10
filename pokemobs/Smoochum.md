@@ -9,7 +9,8 @@ Number: 238|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smoochum.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmoochumS.png]]
 ##Description
-Smoochum is a Ice/Psychic pokemob. Smoochum Evolves into [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx) at Level 30.
+Smoochum is a Ice/Psychic Pokemob. 
+Smoochum evolves into [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

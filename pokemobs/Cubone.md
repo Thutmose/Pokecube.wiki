@@ -9,7 +9,8 @@ Number: 104|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CuboneS.png]]
 ##Description
-Cubone is a Ground pokemob. Cubone Evolves into [Marowak](https://github.com/Thutmose/Pokecube/wiki/Marowak) at Level 28.
+Cubone is a Ground Pokemob. 
+Cubone evolves into [Marowak](https://github.com/Thutmose/Pokecube/wiki/Marowak) at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

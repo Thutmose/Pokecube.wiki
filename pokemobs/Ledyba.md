@@ -9,7 +9,8 @@ Number: 165|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ledyba.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LedybaS.png]]
 ##Description
-Ledyba is a Bug/Flying pokemob. Ledyba Evolves into [Ledian](https://github.com/Thutmose/Pokecube/wiki/Ledian) at Level 18.
+Ledyba is a Bug/Flying Pokemob. 
+Ledyba evolves into [Ledian](https://github.com/Thutmose/Pokecube/wiki/Ledian) at Level 18. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 386|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DeoxysS.png]]
 ##Description
-Deoxys is a Psychic pokemob.
+Deoxys is a Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,17 +52,17 @@ Deoxys is a Psychic pokemob.
 | --- | --- | --- | --- |
 | Meteor Area| 
 ##Alternate Formes
-##Deoxys Speed
+##Deoxys
 | |
 | --- |
 | Type: Psychic |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys Speed.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys SpeedS.png]]
-##Deoxys Attack
+##Deoxys
 | |
 | --- |
 | Type: Psychic |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys Attack.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys AttackS.png]]
-##Deoxys Defense
+##Deoxys
 | |
 | --- |
 | Type: Psychic |

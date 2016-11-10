@@ -9,7 +9,8 @@ Number: 021|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spearow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpearowS.png]]
 ##Description
-Spearow is a Normal/Flying pokemob. Spearow Evolves into [Fearow](https://github.com/Thutmose/Pokecube/wiki/Fearow) at Level 20.
+Spearow is a Normal/Flying Pokemob. 
+Spearow evolves into [Fearow](https://github.com/Thutmose/Pokecube/wiki/Fearow) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

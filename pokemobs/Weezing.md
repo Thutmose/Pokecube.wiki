@@ -9,7 +9,9 @@ Number: 110|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weezing.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeezingS.png]]
 ##Description
-Weezing is a Poison/Rock pokemob. Weezing Evolves from [Koffing](https://github.com/Thutmose/Pokecube/wiki/Koffing).
+Weezing is a Poison/Rock Pokemob. 
+Weezing evolves from [Koffing](https://github.com/Thutmose/Pokecube/wiki/Koffing).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

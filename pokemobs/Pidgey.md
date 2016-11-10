@@ -9,7 +9,8 @@ Number: 016|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pidgey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PidgeyS.png]]
 ##Description
-Pidgey is a Normal/Flying pokemob. Pidgey Evolves into [Pidgeotto](https://github.com/Thutmose/Pokecube/wiki/Pidgeotto) at Level 18.
+Pidgey is a Normal/Flying Pokemob. 
+Pidgey evolves into [Pidgeotto](https://github.com/Thutmose/Pokecube/wiki/Pidgeotto) at Level 18. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

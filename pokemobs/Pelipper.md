@@ -9,7 +9,9 @@ Number: 279|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pelipper.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PelipperS.png]]
 ##Description
-Pelipper is a Water/Flying pokemob. Pelipper Evolves from [Wingull](https://github.com/Thutmose/Pokecube/wiki/Wingull).
+Pelipper is a Water/Flying Pokemob. 
+Pelipper evolves from [Wingull](https://github.com/Thutmose/Pokecube/wiki/Wingull).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

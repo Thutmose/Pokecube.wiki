@@ -9,7 +9,8 @@ Number: 495|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snivy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnivyS.png]]
 ##Description
-Snivy is a Grass pokemob. Snivy Evolves into [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) at Level 17.
+Snivy is a Grass Pokemob. 
+Snivy evolves into [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) at Level 17. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

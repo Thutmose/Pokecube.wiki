@@ -9,7 +9,8 @@ Number: 283|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Surskit.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SurskitS.png]]
 ##Description
-Surskit is a Bug/Water pokemob. Surskit Evolves into [Masquerain](https://github.com/Thutmose/Pokecube/wiki/Masquerain) at Level 22.
+Surskit is a Bug/Water Pokemob. 
+Surskit evolves into [Masquerain](https://github.com/Thutmose/Pokecube/wiki/Masquerain) at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

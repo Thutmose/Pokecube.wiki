@@ -9,7 +9,8 @@ Number: 228|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndour.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundourS.png]]
 ##Description
-Houndour is a Dark/Fire pokemob. Houndour Evolves into [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom) at Level 24.
+Houndour is a Dark/Fire Pokemob. 
+Houndour evolves into [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom) at Level 24. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 203|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Girafarig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GirafarigS.png]]
 ##Description
-Girafarig is a Normal/Psychic pokemob.
+Girafarig is a Normal/Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

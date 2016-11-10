@@ -9,7 +9,9 @@ Number: 470|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Leafeon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LeafeonS.png]]
 ##Description
-Leafeon is a Grass pokemob. Leafeon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Leafeon is a Grass Pokemob. 
+Leafeon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

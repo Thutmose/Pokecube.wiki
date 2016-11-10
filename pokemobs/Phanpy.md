@@ -9,7 +9,8 @@ Number: 231|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phanpy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhanpyS.png]]
 ##Description
-Phanpy is a Ground pokemob. Phanpy Evolves into [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan) at Level 25.
+Phanpy is a Ground Pokemob. 
+Phanpy evolves into [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

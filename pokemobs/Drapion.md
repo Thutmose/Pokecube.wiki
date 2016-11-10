@@ -9,7 +9,9 @@ Number: 452|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drapion.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrapionS.png]]
 ##Description
-Drapion is a Poison/Dark pokemob. Drapion Evolves from [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi).
+Drapion is a Poison/Dark Pokemob. 
+Drapion evolves from [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

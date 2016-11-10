@@ -9,7 +9,9 @@ Number: 471|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glaceon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GlaceonS.png]]
 ##Description
-Glaceon is a Ice pokemob. Glaceon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Glaceon is a Ice Pokemob. 
+Glaceon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 244|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Entei.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EnteiS.png]]
 ##Description
-Entei is a Fire pokemob.
+Entei is a Fire Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

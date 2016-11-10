@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Bibarel](https://github.com/Thutmose/Pokecube/wiki/Bibarel)<- | ->[Roserade](https://github.com/Thutmose/Pokecube/wiki/Roserade) |
+| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)<- | ->[Roserade](https://github.com/Thutmose/Pokecube/wiki/Roserade) |
 #Budew
  | 
 --- | ---
@@ -9,7 +9,8 @@ Number: 406|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Budew.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BudewS.png]]
 ##Description
-Budew is a Grass/Poison pokemob. Budew Evolves into [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia) when Happy.
+Budew is a Grass/Poison Pokemob. 
+Budew evolves into [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

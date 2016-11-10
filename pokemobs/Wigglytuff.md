@@ -9,7 +9,9 @@ Number: 040|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wigglytuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WigglytuffS.png]]
 ##Description
-Wigglytuff is a Normal/Fairy pokemob. Wigglytuff Evolves from [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff).
+Wigglytuff is a Normal/Fairy Pokemob. 
+Wigglytuff evolves from [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

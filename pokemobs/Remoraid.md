@@ -9,7 +9,8 @@ Number: 223|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Remoraid.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RemoraidS.png]]
 ##Description
-Remoraid is a Water pokemob. Remoraid Evolves into [Octillery](https://github.com/Thutmose/Pokecube/wiki/Octillery) at Level 25.
+Remoraid is a Water Pokemob. 
+Remoraid evolves into [Octillery](https://github.com/Thutmose/Pokecube/wiki/Octillery) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +43,8 @@ Remoraid is a Water pokemob. Remoraid Evolves into [Octillery](https://github.co
 | [Goldeen](https://github.com/Thutmose/Pokecube/wiki/Goldeen)| [Seaking](https://github.com/Thutmose/Pokecube/wiki/Seaking)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)| 
 | [Lanturn](https://github.com/Thutmose/Pokecube/wiki/Lanturn)| [Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish)| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| [Octillery](https://github.com/Thutmose/Pokecube/wiki/Octillery)| 
 | [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)| [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)| [Barboach](https://github.com/Thutmose/Pokecube/wiki/Barboach)| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)| 
-| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
+| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail)| [Gorebyss](https://github.com/Thutmose/Pokecube/wiki/Gorebyss)| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| 
+| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -9,7 +9,8 @@ Number: 656|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Froakie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FroakieS.png]]
 ##Description
-Froakie is a Water pokemob. Froakie Evolves into [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier) at Level 16.
+Froakie is a Water Pokemob. 
+Froakie evolves into [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

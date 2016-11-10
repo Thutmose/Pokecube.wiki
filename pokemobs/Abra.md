@@ -9,7 +9,8 @@ Number: 063|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png]]
 ##Description
-Abra is a Psychic pokemob. Abra Evolves into [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra) at Level 16.
+Abra is a Psychic Pokemob. 
+Abra evolves into [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -30,7 +31,7 @@ Abra is a Psychic pokemob. Abra Evolves into [Kadabra](https://github.com/Thutmo
 | --- | --- | --- | --- |
 | [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| 
 | [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| 
-| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| 
+| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -9,7 +9,8 @@ Number: 498|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tepig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TepigS.png]]
 ##Description
-Tepig is a Fire pokemob. Tepig Evolves into [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite) at Level 17.
+Tepig is a Fire Pokemob. 
+Tepig evolves into [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite) at Level 17. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

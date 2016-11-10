@@ -9,7 +9,9 @@ Number: 166|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ledian.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LedianS.png]]
 ##Description
-Ledian is a Bug/Flying pokemob. Ledian Evolves from [Ledyba](https://github.com/Thutmose/Pokecube/wiki/Ledyba).
+Ledian is a Bug/Flying Pokemob. 
+Ledian evolves from [Ledyba](https://github.com/Thutmose/Pokecube/wiki/Ledyba).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

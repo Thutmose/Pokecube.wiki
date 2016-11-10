@@ -9,7 +9,9 @@ Number: 221|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Piloswine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PiloswineS.png]]
 ##Description
-Piloswine is a Ice/Ground pokemob. Piloswine Evolves into [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine). Piloswine Evolves from [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub).
+Piloswine is a Ice/Ground Pokemob. 
+Piloswine evolves into [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine) when leveled up and knows Ancient Power.Piloswine evolves from [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

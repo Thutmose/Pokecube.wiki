@@ -9,7 +9,8 @@ Number: 449|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hippopotas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HippopotasS.png]]
 ##Description
-Hippopotas is a Ground pokemob. Hippopotas Evolves into [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon) at Level 34.
+Hippopotas is a Ground Pokemob. 
+Hippopotas evolves into [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon) at Level 34. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

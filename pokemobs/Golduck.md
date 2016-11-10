@@ -9,7 +9,9 @@ Number: 055|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golduck.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolduckS.png]]
 ##Description
-Golduck is a Water pokemob. Golduck Evolves from [Psyduck](https://github.com/Thutmose/Pokecube/wiki/Psyduck).
+Golduck is a Water Pokemob. 
+Golduck evolves from [Psyduck](https://github.com/Thutmose/Pokecube/wiki/Psyduck).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

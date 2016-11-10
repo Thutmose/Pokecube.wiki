@@ -9,7 +9,9 @@ Number: 332|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacturne.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacturneS.png]]
 ##Description
-Cacturne is a Grass/Dark pokemob. Cacturne Evolves from [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea).
+Cacturne is a Grass/Dark Pokemob. 
+Cacturne evolves from [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

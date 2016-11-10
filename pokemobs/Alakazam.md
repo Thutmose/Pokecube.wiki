@@ -9,7 +9,9 @@ Number: 065|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AlakazamS.png]]
 ##Description
-Alakazam is a Psychic pokemob. Alakazam Evolves from [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra).
+Alakazam is a Psychic Pokemob. 
+Alakazam evolves from [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -61,7 +63,7 @@ Alakazam is a Psychic pokemob. Alakazam Evolves from [Kadabra](https://github.co
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 ##Alternate Formes
-##Alakazam Mega
+##Mega Alakazam
 | |
 | --- |
 | Type: Psychic |

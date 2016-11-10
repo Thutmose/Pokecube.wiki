@@ -9,7 +9,9 @@ Number: 591|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amoonguss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmoongussS.png]]
 ##Description
-Amoonguss is a Grass/Poison pokemob. Amoonguss Evolves from [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus).
+Amoonguss is a Grass/Poison Pokemob. 
+Amoonguss evolves from [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

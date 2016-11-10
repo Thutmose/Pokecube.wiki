@@ -9,7 +9,9 @@ Number: 687|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Malamar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MalamarS.png]]
 ##Description
-Malamar is a Dark/Psychic pokemob. Malamar Evolves from [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay).
+Malamar is a Dark/Psychic Pokemob. 
+Malamar evolves from [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

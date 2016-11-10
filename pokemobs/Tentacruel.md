@@ -9,7 +9,9 @@ Number: 073|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tentacruel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TentacruelS.png]]
 ##Description
-Tentacruel is a Water/Poison pokemob. Tentacruel Evolves from [Tentacool](https://github.com/Thutmose/Pokecube/wiki/Tentacool).
+Tentacruel is a Water/Poison Pokemob. 
+Tentacruel evolves from [Tentacool](https://github.com/Thutmose/Pokecube/wiki/Tentacool).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

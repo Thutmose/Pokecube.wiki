@@ -9,7 +9,8 @@ Number: 488|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cresselia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CresseliaS.png]]
 ##Description
-Cresselia is a Psychic pokemob.
+Cresselia is a Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 310|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManectricS.png]]
 ##Description
-Manectric is a Electric pokemob. Manectric Evolves from [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike).
+Manectric is a Electric Pokemob. 
+Manectric evolves from [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,7 +53,7 @@ Manectric is a Electric pokemob. Manectric Evolves from [Electrike](https://gith
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
 ##Alternate Formes
-##Manectric Mega
+##Mega Manectric
 | |
 | --- |
 | Type: Electric |

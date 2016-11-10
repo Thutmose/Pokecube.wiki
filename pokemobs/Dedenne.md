@@ -9,7 +9,8 @@ Number: 702|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dedenne.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DedenneS.png]]
 ##Description
-Dedenne is a Electric/Fairy pokemob.
+Dedenne is a Electric/Fairy Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

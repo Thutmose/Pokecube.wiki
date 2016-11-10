@@ -9,7 +9,9 @@ Number: 264|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Linoone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LinooneS.png]]
 ##Description
-Linoone is a Normal pokemob. Linoone Evolves from [Zigzagoon](https://github.com/Thutmose/Pokecube/wiki/Zigzagoon).
+Linoone is a Normal Pokemob. 
+Linoone evolves from [Zigzagoon](https://github.com/Thutmose/Pokecube/wiki/Zigzagoon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

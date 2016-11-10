@@ -9,7 +9,9 @@ Number: 121|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Starmie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StarmieS.png]]
 ##Description
-Starmie is a Water/Psychic pokemob. Starmie Evolves from [Staryu](https://github.com/Thutmose/Pokecube/wiki/Staryu).
+Starmie is a Water/Psychic Pokemob. 
+Starmie evolves from [Staryu](https://github.com/Thutmose/Pokecube/wiki/Staryu).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

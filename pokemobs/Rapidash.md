@@ -9,7 +9,9 @@ Number: 078|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rapidash.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RapidashS.png]]
 ##Description
-Rapidash is a Fire pokemob. Rapidash Evolves from [Ponyta](https://github.com/Thutmose/Pokecube/wiki/Ponyta).
+Rapidash is a Fire Pokemob. 
+Rapidash evolves from [Ponyta](https://github.com/Thutmose/Pokecube/wiki/Ponyta).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 579|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Reuniclus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ReuniclusS.png]]
 ##Description
-Reuniclus is a Psychic pokemob. Reuniclus Evolves from [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion).
+Reuniclus is a Psychic Pokemob. 
+Reuniclus evolves from [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

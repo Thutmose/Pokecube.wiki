@@ -9,7 +9,9 @@ Number: 199|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowking.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowkingS.png]]
 ##Description
-Slowking is a Water/Psychic pokemob. Slowking Evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke).
+Slowking is a Water/Psychic Pokemob. 
+Slowking evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

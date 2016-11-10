@@ -9,7 +9,9 @@ Number: 414|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mothim.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MothimS.png]]
 ##Description
-Mothim is a Bug/Flying pokemob. Mothim Evolves from [Burmy](https://github.com/Thutmose/Pokecube/wiki/Burmy).
+Mothim is a Bug/Flying Pokemob. 
+Mothim evolves from [Burmy](https://github.com/Thutmose/Pokecube/wiki/Burmy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

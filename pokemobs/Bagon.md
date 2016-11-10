@@ -9,7 +9,8 @@ Number: 371|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bagon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BagonS.png]]
 ##Description
-Bagon is a Dragon pokemob. Bagon Evolves into [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon) at Level 30.
+Bagon is a Dragon Pokemob. 
+Bagon evolves into [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Bidoof](https://github.com/Thutmose/Pokecube/wiki/Bidoof)<- | ->[Budew](https://github.com/Thutmose/Pokecube/wiki/Budew) |
+| [Bidoof](https://github.com/Thutmose/Pokecube/wiki/Bidoof)<- | ->[Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx) |
 #Bibarel
  | 
 --- | ---
@@ -9,7 +9,9 @@ Number: 400|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bibarel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BibarelS.png]]
 ##Description
-Bibarel is a Normal/Water pokemob. Bibarel Evolves from [Bidoof](https://github.com/Thutmose/Pokecube/wiki/Bidoof).
+Bibarel is a Normal/Water Pokemob. 
+Bibarel evolves from [Bidoof](https://github.com/Thutmose/Pokecube/wiki/Bidoof).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

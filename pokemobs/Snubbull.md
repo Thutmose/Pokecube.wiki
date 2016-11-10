@@ -9,7 +9,8 @@ Number: 209|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snubbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnubbullS.png]]
 ##Description
-Snubbull is a Fairy pokemob. Snubbull Evolves into [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull) at Level 23.
+Snubbull is a Fairy Pokemob. 
+Snubbull evolves into [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull) at Level 23. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

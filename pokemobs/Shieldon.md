@@ -9,7 +9,8 @@ Number: 410|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shieldon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShieldonS.png]]
 ##Description
-Shieldon is a Rock/Steel pokemob. Shieldon Evolves into [Bastiodon](https://github.com/Thutmose/Pokecube/wiki/Bastiodon) at Level 30.
+Shieldon is a Rock/Steel Pokemob. 
+Shieldon evolves into [Bastiodon](https://github.com/Thutmose/Pokecube/wiki/Bastiodon) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

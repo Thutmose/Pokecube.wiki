@@ -9,7 +9,8 @@ Number: 213|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuckle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuckleS.png]]
 ##Description
-Shuckle is a Bug/Rock pokemob.
+Shuckle is a Bug/Rock Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

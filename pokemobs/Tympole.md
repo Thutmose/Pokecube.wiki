@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)<- | ->[Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad) |
+| [Audino](https://github.com/Thutmose/Pokecube/wiki/Audino)<- | ->[Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad) |
 #Tympole
  | 
 --- | ---
@@ -9,7 +9,8 @@ Number: 535|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tympole.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TympoleS.png]]
 ##Description
-Tympole is a Water pokemob. Tympole Evolves into [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad) at Level 25.
+Tympole is a Water Pokemob. 
+Tympole evolves into [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

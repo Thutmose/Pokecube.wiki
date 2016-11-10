@@ -9,7 +9,9 @@ Number: 437|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bronzong.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BronzongS.png]]
 ##Description
-Bronzong is a Steel/Psychic pokemob. Bronzong Evolves from [Bronzor](https://github.com/Thutmose/Pokecube/wiki/Bronzor).
+Bronzong is a Steel/Psychic Pokemob. 
+Bronzong evolves from [Bronzor](https://github.com/Thutmose/Pokecube/wiki/Bronzor).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

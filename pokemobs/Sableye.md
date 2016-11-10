@@ -9,7 +9,8 @@ Number: 302|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SableyeS.png]]
 ##Description
-Sableye is a Dark/Ghost pokemob.
+Sableye is a Dark/Ghost Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,7 +53,7 @@ Sableye is a Dark/Ghost pokemob.
 | Extreme Hills Edge| Extreme Hills+| Desert| Extreme Hills| 
 | Ice Mountains| DesertHills| Cave| 
 ##Alternate Formes
-##Sableye Mega
+##Mega Sableye
 | |
 | --- |
 | Type: Dark/Ghost |

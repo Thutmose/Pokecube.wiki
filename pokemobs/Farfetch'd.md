@@ -9,7 +9,8 @@ Number: 083|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Farfetch'd.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Farfetch'dS.png]]
 ##Description
-Farfetch'd is a Normal/Flying pokemob.
+Farfetch'd is a Normal/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

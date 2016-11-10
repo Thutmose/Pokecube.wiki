@@ -9,7 +9,8 @@ Number: 624|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pawniard.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PawniardS.png]]
 ##Description
-Pawniard is a Dark/Steel pokemob. Pawniard Evolves into [Bisharp](https://github.com/Thutmose/Pokecube/wiki/Bisharp) at Level 52.
+Pawniard is a Dark/Steel Pokemob. 
+Pawniard evolves into [Bisharp](https://github.com/Thutmose/Pokecube/wiki/Bisharp) at Level 52. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 280|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ralts.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaltsS.png]]
 ##Description
-Ralts is a Psychic/Fairy pokemob. Ralts Evolves into [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia) at Level 20.
+Ralts is a Psychic/Fairy Pokemob. 
+Ralts evolves into [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

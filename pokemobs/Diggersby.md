@@ -9,7 +9,9 @@ Number: 660|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diggersby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiggersbyS.png]]
 ##Description
-Diggersby is a Normal/Ground pokemob. Diggersby Evolves from [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/Bunnelby).
+Diggersby is a Normal/Ground Pokemob. 
+Diggersby evolves from [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/Bunnelby).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

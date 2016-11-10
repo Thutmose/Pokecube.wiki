@@ -9,7 +9,9 @@ Number: 181|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmpharosS.png]]
 ##Description
-Ampharos is a Electric pokemob. Ampharos Evolves from [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy).
+Ampharos is a Electric Pokemob. 
+Ampharos evolves from [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +60,7 @@ Ampharos is a Electric pokemob. Ampharos Evolves from [Flaaffy](https://github.c
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
 ##Alternate Formes
-##Ampharos Mega
+##Mega Ampharos
 | |
 | --- |
 | Type: Electric/Dragon |

@@ -9,7 +9,8 @@ Number: 412|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Burmy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BurmyS.png]]
 ##Description
-Burmy is a Bug pokemob. Burmy Evolves into [Wormadam](https://github.com/Thutmose/Pokecube/wiki/Wormadam) at Level 20. Burmy Evolves into [Mothim](https://github.com/Thutmose/Pokecube/wiki/Mothim) at Level 20.
+Burmy is a Bug Pokemob. 
+Burmy evolves into [Wormadam](https://github.com/Thutmose/Pokecube/wiki/Wormadam) at Level 20. Burmy evolves into [Mothim](https://github.com/Thutmose/Pokecube/wiki/Mothim) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

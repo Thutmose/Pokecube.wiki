@@ -9,7 +9,9 @@ Number: 372|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shelgon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShelgonS.png]]
 ##Description
-Shelgon is a Dragon pokemob. Shelgon Evolves into [Salamence](https://github.com/Thutmose/Pokecube/wiki/Salamence) at Level 50. Shelgon Evolves from [Bagon](https://github.com/Thutmose/Pokecube/wiki/Bagon).
+Shelgon is a Dragon Pokemob. 
+Shelgon evolves into [Salamence](https://github.com/Thutmose/Pokecube/wiki/Salamence) at Level 50. Shelgon evolves from [Bagon](https://github.com/Thutmose/Pokecube/wiki/Bagon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

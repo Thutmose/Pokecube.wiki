@@ -9,7 +9,9 @@ Number: 017|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pidgeotto.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PidgeottoS.png]]
 ##Description
-Pidgeotto is a Normal/Flying pokemob. Pidgeotto Evolves into [Pidgeot](https://github.com/Thutmose/Pokecube/wiki/Pidgeot) at Level 36. Pidgeotto Evolves from [Pidgey](https://github.com/Thutmose/Pokecube/wiki/Pidgey).
+Pidgeotto is a Normal/Flying Pokemob. 
+Pidgeotto evolves into [Pidgeot](https://github.com/Thutmose/Pokecube/wiki/Pidgeot) at Level 36. Pidgeotto evolves from [Pidgey](https://github.com/Thutmose/Pokecube/wiki/Pidgey).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 051|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png]]
 ##Description
-Dugtrio is a Ground pokemob. Dugtrio Evolves from [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett).
+Dugtrio is a Ground Pokemob. 
+Dugtrio evolves from [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

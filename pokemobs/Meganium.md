@@ -9,7 +9,9 @@ Number: 154|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meganium.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeganiumS.png]]
 ##Description
-Meganium is a Grass pokemob. Meganium Evolves from [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef).
+Meganium is a Grass Pokemob. 
+Meganium evolves from [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

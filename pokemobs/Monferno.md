@@ -9,7 +9,9 @@ Number: 391|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Monferno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MonfernoS.png]]
 ##Description
-Monferno is a Fire/Fighting pokemob. Monferno Evolves into [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape) at Level 36. Monferno Evolves from [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar).
+Monferno is a Fire/Fighting Pokemob. 
+Monferno evolves into [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape) at Level 36. Monferno evolves from [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

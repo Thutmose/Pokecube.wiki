@@ -9,7 +9,9 @@ Number: 028|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandslash.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandslashS.png]]
 ##Description
-Sandslash is a Ground pokemob. Sandslash Evolves from [Sandshrew](https://github.com/Thutmose/Pokecube/wiki/Sandshrew).
+Sandslash is a Ground Pokemob. 
+Sandslash evolves from [Sandshrew](https://github.com/Thutmose/Pokecube/wiki/Sandshrew).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

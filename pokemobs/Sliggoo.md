@@ -9,7 +9,9 @@ Number: 705|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sliggoo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SliggooS.png]]
 ##Description
-Sliggoo is a Dragon pokemob. Sliggoo Evolves into [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra) at Level 50. Sliggoo Evolves from [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy).
+Sliggoo is a Dragon Pokemob. 
+Sliggoo evolves into [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra) at Level 50. Sliggoo evolves from [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

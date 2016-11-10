@@ -9,7 +9,8 @@ Number: 074|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png]]
 ##Description
-Geodude is a Rock/Ground pokemob. Geodude Evolves into [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler) at Level 25.
+Geodude is a Rock/Ground Pokemob. 
+Geodude evolves into [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

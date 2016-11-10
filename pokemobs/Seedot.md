@@ -9,7 +9,8 @@ Number: 273|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seedot.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeedotS.png]]
 ##Description
-Seedot is a Grass pokemob. Seedot Evolves into [Nuzleaf](https://github.com/Thutmose/Pokecube/wiki/Nuzleaf) at Level 14.
+Seedot is a Grass Pokemob. 
+Seedot evolves into [Nuzleaf](https://github.com/Thutmose/Pokecube/wiki/Nuzleaf) at Level 14. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

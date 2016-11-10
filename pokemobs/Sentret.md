@@ -9,7 +9,8 @@ Number: 161|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sentret.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SentretS.png]]
 ##Description
-Sentret is a Normal pokemob. Sentret Evolves into [Furret](https://github.com/Thutmose/Pokecube/wiki/Furret) at Level 15.
+Sentret is a Normal Pokemob. 
+Sentret evolves into [Furret](https://github.com/Thutmose/Pokecube/wiki/Furret) at Level 15. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

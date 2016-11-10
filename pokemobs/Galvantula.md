@@ -9,7 +9,9 @@ Number: 596|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Galvantula.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalvantulaS.png]]
 ##Description
-Galvantula is a Bug/Electric pokemob. Galvantula Evolves from [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik).
+Galvantula is a Bug/Electric Pokemob. 
+Galvantula evolves from [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 451|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skorupi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkorupiS.png]]
 ##Description
-Skorupi is a Poison/Bug pokemob. Skorupi Evolves into [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion) at Level 40.
+Skorupi is a Poison/Bug Pokemob. 
+Skorupi evolves into [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion) at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

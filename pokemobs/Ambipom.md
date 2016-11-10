@@ -9,7 +9,9 @@ Number: 424|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ambipom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmbipomS.png]]
 ##Description
-Ambipom is a Normal pokemob. Ambipom Evolves from [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom).
+Ambipom is a Normal Pokemob. 
+Ambipom evolves from [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

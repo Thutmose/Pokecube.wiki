@@ -9,7 +9,9 @@ Number: 392|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Infernape.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InfernapeS.png]]
 ##Description
-Infernape is a Fire/Fighting pokemob. Infernape Evolves from [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno).
+Infernape is a Fire/Fighting Pokemob. 
+Infernape evolves from [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

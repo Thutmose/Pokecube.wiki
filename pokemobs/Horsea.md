@@ -9,7 +9,8 @@ Number: 116|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Horsea.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HorseaS.png]]
 ##Description
-Horsea is a Water pokemob. Horsea Evolves into [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra) at Level 32.
+Horsea is a Water Pokemob. 
+Horsea evolves into [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra) at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

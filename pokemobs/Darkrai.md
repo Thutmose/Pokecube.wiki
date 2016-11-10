@@ -9,7 +9,8 @@ Number: 491|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darkrai.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarkraiS.png]]
 ##Description
-Darkrai is a Dark pokemob.
+Darkrai is a Dark Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

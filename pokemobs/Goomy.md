@@ -9,7 +9,8 @@ Number: 704|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Goomy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GoomyS.png]]
 ##Description
-Goomy is a Dragon pokemob. Goomy Evolves into [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo) at Level 40.
+Goomy is a Dragon Pokemob. 
+Goomy evolves into [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo) at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

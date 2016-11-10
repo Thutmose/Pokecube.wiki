@@ -9,7 +9,8 @@ Number: 261|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poochyena.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoochyenaS.png]]
 ##Description
-Poochyena is a Dark pokemob. Poochyena Evolves into [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena) at Level 18.
+Poochyena is a Dark Pokemob. 
+Poochyena evolves into [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena) at Level 18. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

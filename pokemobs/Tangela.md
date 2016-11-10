@@ -9,7 +9,8 @@ Number: 114|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tangela.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TangelaS.png]]
 ##Description
-Tangela is a Grass pokemob. Tangela Evolves into [Tangrowth](https://github.com/Thutmose/Pokecube/wiki/Tangrowth).
+Tangela is a Grass Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,9 +50,9 @@ Tangela is a Grass pokemob. Tangela Evolves into [Tangrowth](https://github.com/
 | [Ludicolo](https://github.com/Thutmose/Pokecube/wiki/Ludicolo)| [Seedot](https://github.com/Thutmose/Pokecube/wiki/Seedot)| [Nuzleaf](https://github.com/Thutmose/Pokecube/wiki/Nuzleaf)| [Shiftry](https://github.com/Thutmose/Pokecube/wiki/Shiftry)| 
 | [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia)| [Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius)| [Budew](https://github.com/Thutmose/Pokecube/wiki/Budew)| [Roserade](https://github.com/Thutmose/Pokecube/wiki/Roserade)| 
 | [Cherubi](https://github.com/Thutmose/Pokecube/wiki/Cherubi)| [Cherrim](https://github.com/Thutmose/Pokecube/wiki/Cherrim)| [Snover](https://github.com/Thutmose/Pokecube/wiki/Snover)| [Abomasnow](https://github.com/Thutmose/Pokecube/wiki/Abomasnow)| 
-| [Tangrowth](https://github.com/Thutmose/Pokecube/wiki/Tangrowth)| [Petilil](https://github.com/Thutmose/Pokecube/wiki/Petilil)| [Lilligant](https://github.com/Thutmose/Pokecube/wiki/Lilligant)| [Ferroseed](https://github.com/Thutmose/Pokecube/wiki/Ferroseed)| 
-| [Ferrothorn](https://github.com/Thutmose/Pokecube/wiki/Ferrothorn)| [Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin)| [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin)| [Chesnaught](https://github.com/Thutmose/Pokecube/wiki/Chesnaught)| 
-| [Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump)| [Trevenant](https://github.com/Thutmose/Pokecube/wiki/Trevenant)| 
+| [Petilil](https://github.com/Thutmose/Pokecube/wiki/Petilil)| [Lilligant](https://github.com/Thutmose/Pokecube/wiki/Lilligant)| [Ferroseed](https://github.com/Thutmose/Pokecube/wiki/Ferroseed)| [Ferrothorn](https://github.com/Thutmose/Pokecube/wiki/Ferrothorn)| 
+| [Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin)| [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin)| [Chesnaught](https://github.com/Thutmose/Pokecube/wiki/Chesnaught)| [Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump)| 
+| [Trevenant](https://github.com/Thutmose/Pokecube/wiki/Trevenant)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

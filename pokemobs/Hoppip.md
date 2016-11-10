@@ -9,7 +9,8 @@ Number: 187|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hoppip.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoppipS.png]]
 ##Description
-Hoppip is a Grass/Flying pokemob. Hoppip Evolves into [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom) at Level 18.
+Hoppip is a Grass/Flying Pokemob. 
+Hoppip evolves into [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom) at Level 18. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

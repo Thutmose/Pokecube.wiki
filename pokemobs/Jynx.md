@@ -9,7 +9,9 @@ Number: 124|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jynx.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JynxS.png]]
 ##Description
-Jynx is a Ice/Psychic pokemob. Jynx Evolves from [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum).
+Jynx is a Ice/Psychic Pokemob. 
+Jynx evolves from [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

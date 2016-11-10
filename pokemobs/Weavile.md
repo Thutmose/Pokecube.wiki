@@ -9,7 +9,9 @@ Number: 461|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weavile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeavileS.png]]
 ##Description
-Weavile is a Dark/Ice pokemob. Weavile Evolves from [Sneasel](https://github.com/Thutmose/Pokecube/wiki/Sneasel).
+Weavile is a Dark/Ice Pokemob. 
+Weavile evolves from [Sneasel](https://github.com/Thutmose/Pokecube/wiki/Sneasel).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

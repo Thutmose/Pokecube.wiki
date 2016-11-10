@@ -9,7 +9,9 @@ Number: 024|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arbok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArbokS.png]]
 ##Description
-Arbok is a Poison pokemob. Arbok Evolves from [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans).
+Arbok is a Poison Pokemob. 
+Arbok evolves from [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

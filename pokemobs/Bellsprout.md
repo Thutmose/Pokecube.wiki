@@ -9,7 +9,8 @@ Number: 069|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bellsprout.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BellsproutS.png]]
 ##Description
-Bellsprout is a Grass/Poison pokemob. Bellsprout Evolves into [Weepinbell](https://github.com/Thutmose/Pokecube/wiki/Weepinbell) at Level 21.
+Bellsprout is a Grass/Poison Pokemob. 
+Bellsprout evolves into [Weepinbell](https://github.com/Thutmose/Pokecube/wiki/Weepinbell) at Level 21. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

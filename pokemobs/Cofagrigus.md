@@ -9,7 +9,9 @@ Number: 563|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cofagrigus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CofagrigusS.png]]
 ##Description
-Cofagrigus is a Ghost pokemob. Cofagrigus Evolves from [Yamask](https://github.com/Thutmose/Pokecube/wiki/Yamask).
+Cofagrigus is a Ghost Pokemob. 
+Cofagrigus evolves from [Yamask](https://github.com/Thutmose/Pokecube/wiki/Yamask).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 344|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Claydol.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClaydolS.png]]
 ##Description
-Claydol is a Ground/Psychic pokemob. Claydol Evolves from [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy).
+Claydol is a Ground/Psychic Pokemob. 
+Claydol evolves from [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

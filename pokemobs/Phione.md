@@ -9,7 +9,8 @@ Number: 489|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phione.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhioneS.png]]
 ##Description
-Phione is a Water pokemob.
+Phione is a Water Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 703|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Carbink.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CarbinkS.png]]
 ##Description
-Carbink is a Rock/Fairy pokemob.
+Carbink is a Rock/Fairy Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

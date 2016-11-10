@@ -9,7 +9,8 @@ Number: 088|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grimer.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrimerS.png]]
 ##Description
-Grimer is a Poison pokemob. Grimer Evolves into [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk) at Level 38.
+Grimer is a Poison Pokemob. 
+Grimer evolves into [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk) at Level 38. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

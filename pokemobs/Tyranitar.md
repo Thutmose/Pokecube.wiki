@@ -9,7 +9,9 @@ Number: 248|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png]]
 ##Description
-Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar).
+Tyranitar is a Rock/Dark Pokemob. 
+Tyranitar evolves from [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -60,7 +62,7 @@ Tyranitar is a Rock/Dark pokemob. Tyranitar Evolves from [Pupitar](https://githu
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
 | Cave| 
 ##Alternate Formes
-##Tyranitar Mega
+##Mega Tyranitar
 | |
 | --- |
 | Type: Rock/Dark |

@@ -9,7 +9,8 @@ Number: 250|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-Oh.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-OhS.png]]
 ##Description
-Ho-Oh is a Fire/Flying pokemob.
+Ho-Oh is a Fire/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

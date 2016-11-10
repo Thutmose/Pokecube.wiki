@@ -9,7 +9,9 @@ Number: 101|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrode.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrodeS.png]]
 ##Description
-Electrode is a Electric pokemob. Electrode Evolves from [Voltorb](https://github.com/Thutmose/Pokecube/wiki/Voltorb).
+Electrode is a Electric Pokemob. 
+Electrode evolves from [Voltorb](https://github.com/Thutmose/Pokecube/wiki/Voltorb).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

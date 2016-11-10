@@ -9,7 +9,9 @@ Number: 122|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mr. Mime.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mr. MimeS.png]]
 ##Description
-Mr. Mime is a Psychic/Fairy pokemob. Mr. Mime Evolves from [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.).
+Mr. Mime is a Psychic/Fairy Pokemob. 
+Mr. Mime evolves from [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

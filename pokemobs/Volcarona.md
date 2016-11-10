@@ -9,7 +9,9 @@ Number: 637|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Volcarona.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VolcaronaS.png]]
 ##Description
-Volcarona is a Bug/Fire pokemob. Volcarona Evolves from [Larvesta](https://github.com/Thutmose/Pokecube/wiki/Larvesta).
+Volcarona is a Bug/Fire Pokemob. 
+Volcarona evolves from [Larvesta](https://github.com/Thutmose/Pokecube/wiki/Larvesta).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

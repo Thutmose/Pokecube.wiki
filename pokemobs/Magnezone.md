@@ -9,7 +9,9 @@ Number: 462|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magnezone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnezoneS.png]]
 ##Description
-Magnezone is a Electric/Steel pokemob. Magnezone Evolves from [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton).
+Magnezone is a Electric/Steel Pokemob. 
+Magnezone evolves from [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 019|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rattata.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RattataS.png]]
 ##Description
-Rattata is a Normal pokemob. Rattata Evolves into [Raticate](https://github.com/Thutmose/Pokecube/wiki/Raticate) at Level 20.
+Rattata is a Normal Pokemob. 
+Rattata evolves into [Raticate](https://github.com/Thutmose/Pokecube/wiki/Raticate) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

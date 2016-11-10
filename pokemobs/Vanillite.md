@@ -9,7 +9,8 @@ Number: 582|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vanillite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VanilliteS.png]]
 ##Description
-Vanillite is a Ice pokemob. Vanillite Evolves into [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish) at Level 35.
+Vanillite is a Ice Pokemob. 
+Vanillite evolves into [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish) at Level 35. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

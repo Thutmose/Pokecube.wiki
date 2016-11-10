@@ -9,7 +9,9 @@ Number: 700|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sylveon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SylveonS.png]]
 ##Description
-Sylveon is a Fairy pokemob. Sylveon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Sylveon is a Fairy Pokemob. 
+Sylveon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

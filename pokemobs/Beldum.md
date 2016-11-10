@@ -9,7 +9,8 @@ Number: 374|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beldum.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeldumS.png]]
 ##Description
-Beldum is a Steel/Psychic pokemob. Beldum Evolves into [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang) at Level 20.
+Beldum is a Steel/Psychic Pokemob. 
+Beldum evolves into [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

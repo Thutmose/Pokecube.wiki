@@ -9,7 +9,8 @@ Number: 251|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Celebi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CelebiS.png]]
 ##Description
-Celebi is a Psychic/Grass pokemob.
+Celebi is a Psychic/Grass Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

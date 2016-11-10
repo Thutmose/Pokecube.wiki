@@ -9,7 +9,8 @@ Number: 054|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Psyduck.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PsyduckS.png]]
 ##Description
-Psyduck is a Water pokemob. Psyduck Evolves into [Golduck](https://github.com/Thutmose/Pokecube/wiki/Golduck) at Level 33.
+Psyduck is a Water Pokemob. 
+Psyduck evolves into [Golduck](https://github.com/Thutmose/Pokecube/wiki/Golduck) at Level 33. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

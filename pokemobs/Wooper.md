@@ -9,7 +9,8 @@ Number: 194|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wooper.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WooperS.png]]
 ##Description
-Wooper is a Water/Ground pokemob. Wooper Evolves into [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire) at Level 20.
+Wooper is a Water/Ground Pokemob. 
+Wooper evolves into [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

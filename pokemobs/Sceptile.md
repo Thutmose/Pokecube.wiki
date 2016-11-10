@@ -9,7 +9,9 @@ Number: 254|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sceptile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SceptileS.png]]
 ##Description
-Sceptile is a Grass pokemob. Sceptile Evolves from [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle).
+Sceptile is a Grass Pokemob. 
+Sceptile evolves from [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -72,7 +74,7 @@ Sceptile is a Grass pokemob. Sceptile Evolves from [Grovyle](https://github.com/
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 ##Alternate Formes
-##Sceptile Mega
+##Mega Sceptile
 | |
 | --- |
 | Type: Grass |

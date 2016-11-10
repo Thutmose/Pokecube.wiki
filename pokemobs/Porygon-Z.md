@@ -9,7 +9,9 @@ Number: 474|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon-Z.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon-ZS.png]]
 ##Description
-Porygon-Z is a Normal pokemob. Porygon-Z Evolves from [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2).
+Porygon-Z is a Normal Pokemob. 
+Porygon-Z evolves from [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

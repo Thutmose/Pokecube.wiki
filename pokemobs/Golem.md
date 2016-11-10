@@ -9,7 +9,9 @@ Number: 076|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png]]
 ##Description
-Golem is a Rock/Ground pokemob. Golem Evolves from [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler).
+Golem is a Rock/Ground Pokemob. 
+Golem evolves from [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

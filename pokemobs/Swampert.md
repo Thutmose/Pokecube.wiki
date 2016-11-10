@@ -9,7 +9,9 @@ Number: 260|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwampertS.png]]
 ##Description
-Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp).
+Swampert is a Water/Ground Pokemob. 
+Swampert evolves from [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,7 +55,7 @@ Swampert is a Water/Ground pokemob. Swampert Evolves from [Marshtomp](https://gi
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 ##Alternate Formes
-##Swampert Mega
+##Mega Swampert
 | |
 | --- |
 | Type: Water/Ground |

@@ -9,7 +9,9 @@ Number: 274|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nuzleaf.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NuzleafS.png]]
 ##Description
-Nuzleaf is a Grass/Dark pokemob. Nuzleaf Evolves into [Shiftry](https://github.com/Thutmose/Pokecube/wiki/Shiftry) when given Leaf Stone. Nuzleaf Evolves from [Seedot](https://github.com/Thutmose/Pokecube/wiki/Seedot).
+Nuzleaf is a Grass/Dark Pokemob. 
+Nuzleaf evolves into [Shiftry](https://github.com/Thutmose/Pokecube/wiki/Shiftry) when given a Leaf Stone. Nuzleaf evolves from [Seedot](https://github.com/Thutmose/Pokecube/wiki/Seedot).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

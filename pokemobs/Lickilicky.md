@@ -9,7 +9,9 @@ Number: 463|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickilicky.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickilickyS.png]]
 ##Description
-Lickilicky is a Normal pokemob. Lickilicky Evolves from [Lickitung](https://github.com/Thutmose/Pokecube/wiki/Lickitung).
+Lickilicky is a Normal Pokemob. 
+Lickilicky evolves from [Lickitung](https://github.com/Thutmose/Pokecube/wiki/Lickitung).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

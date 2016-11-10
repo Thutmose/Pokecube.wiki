@@ -9,7 +9,8 @@ Number: 390|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chimchar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChimcharS.png]]
 ##Description
-Chimchar is a Fire pokemob. Chimchar Evolves into [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno) at Level 14.
+Chimchar is a Fire Pokemob. 
+Chimchar evolves into [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno) at Level 14. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

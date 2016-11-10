@@ -9,7 +9,9 @@ Number: 376|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetagrossS.png]]
 ##Description
-Metagross is a Steel/Psychic pokemob. Metagross Evolves from [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang).
+Metagross is a Steel/Psychic Pokemob. 
+Metagross evolves from [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,7 +56,7 @@ Metagross is a Steel/Psychic pokemob. Metagross Evolves from [Metang](https://gi
 | TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
 | Jungle M| Meteor Area| Cave| 
 ##Alternate Formes
-##Metagross Mega
+##Mega Metagross
 | |
 | --- |
 | Type: Steel/Psychic |

@@ -9,7 +9,8 @@ Number: 599|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klink.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlinkS.png]]
 ##Description
-Klink is a Steel pokemob. Klink Evolves into [Klang](https://github.com/Thutmose/Pokecube/wiki/Klang) at Level 38.
+Klink is a Steel Pokemob. 
+Klink evolves into [Klang](https://github.com/Thutmose/Pokecube/wiki/Klang) at Level 38. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

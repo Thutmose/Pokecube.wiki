@@ -9,7 +9,9 @@ Number: 141|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kabutops.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KabutopsS.png]]
 ##Description
-Kabutops is a Rock/Water pokemob. Kabutops Evolves from [Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto).
+Kabutops is a Rock/Water Pokemob. 
+Kabutops evolves from [Kabuto](https://github.com/Thutmose/Pokecube/wiki/Kabuto).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

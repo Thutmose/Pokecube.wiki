@@ -9,7 +9,8 @@ Number: 324|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torkoal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorkoalS.png]]
 ##Description
-Torkoal is a Fire pokemob.
+Torkoal is a Fire Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

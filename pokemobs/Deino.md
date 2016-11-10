@@ -9,7 +9,8 @@ Number: 633|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deino.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DeinoS.png]]
 ##Description
-Deino is a Dark/Dragon pokemob. Deino Evolves into [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous) at Level 50.
+Deino is a Dark/Dragon Pokemob. 
+Deino evolves into [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous) at Level 50. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

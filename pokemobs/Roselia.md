@@ -9,7 +9,9 @@ Number: 315|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Roselia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RoseliaS.png]]
 ##Description
-Roselia is a Grass/Poison pokemob. Roselia Evolves into [Roserade](https://github.com/Thutmose/Pokecube/wiki/Roserade) when given Shiny Stone. Roselia Evolves from [Budew](https://github.com/Thutmose/Pokecube/wiki/Budew).
+Roselia is a Grass/Poison Pokemob. 
+Roselia evolves into [Roserade](https://github.com/Thutmose/Pokecube/wiki/Roserade) when given a Shiny Stone. Roselia evolves from [Budew](https://github.com/Thutmose/Pokecube/wiki/Budew).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

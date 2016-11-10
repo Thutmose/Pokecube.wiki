@@ -9,7 +9,8 @@ Number: 443|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gible.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GibleS.png]]
 ##Description
-Gible is a Dragon/Ground pokemob. Gible Evolves into [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite) at Level 24.
+Gible is a Dragon/Ground Pokemob. 
+Gible evolves into [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite) at Level 24. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

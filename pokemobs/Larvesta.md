@@ -9,7 +9,8 @@ Number: 636|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Larvesta.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LarvestaS.png]]
 ##Description
-Larvesta is a Bug/Fire pokemob. Larvesta Evolves into [Volcarona](https://github.com/Thutmose/Pokecube/wiki/Volcarona) at Level 59.
+Larvesta is a Bug/Fire Pokemob. 
+Larvesta evolves into [Volcarona](https://github.com/Thutmose/Pokecube/wiki/Volcarona) at Level 59. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

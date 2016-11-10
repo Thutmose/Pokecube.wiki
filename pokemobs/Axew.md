@@ -9,7 +9,8 @@ Number: 610|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Axew.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AxewS.png]]
 ##Description
-Axew is a Dragon pokemob. Axew Evolves into [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure) at Level 38.
+Axew is a Dragon Pokemob. 
+Axew evolves into [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure) at Level 38. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

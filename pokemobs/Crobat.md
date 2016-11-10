@@ -9,7 +9,9 @@ Number: 169|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrobatS.png]]
 ##Description
-Crobat is a Poison/Flying pokemob. Crobat Evolves from [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat).
+Crobat is a Poison/Flying Pokemob. 
+Crobat evolves from [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

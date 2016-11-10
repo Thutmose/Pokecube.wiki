@@ -9,7 +9,8 @@ Number: 177|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Natu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NatuS.png]]
 ##Description
-Natu is a Psychic/Flying pokemob. Natu Evolves into [Xatu](https://github.com/Thutmose/Pokecube/wiki/Xatu) at Level 25.
+Natu is a Psychic/Flying Pokemob. 
+Natu evolves into [Xatu](https://github.com/Thutmose/Pokecube/wiki/Xatu) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

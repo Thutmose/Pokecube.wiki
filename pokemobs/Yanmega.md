@@ -9,7 +9,9 @@ Number: 469|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yanmega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YanmegaS.png]]
 ##Description
-Yanmega is a Bug/Flying pokemob. Yanmega Evolves from [Yanma](https://github.com/Thutmose/Pokecube/wiki/Yanma).
+Yanmega is a Bug/Flying Pokemob. 
+Yanmega evolves from [Yanma](https://github.com/Thutmose/Pokecube/wiki/Yanma).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

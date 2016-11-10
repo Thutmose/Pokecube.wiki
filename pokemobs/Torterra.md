@@ -9,7 +9,9 @@ Number: 389|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torterra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorterraS.png]]
 ##Description
-Torterra is a Grass/Ground pokemob. Torterra Evolves from [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle).
+Torterra is a Grass/Ground Pokemob. 
+Torterra evolves from [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 306|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AggronS.png]]
 ##Description
-Aggron is a Steel/Rock pokemob. Aggron Evolves from [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon).
+Aggron is a Steel/Rock Pokemob. 
+Aggron evolves from [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -61,7 +63,7 @@ Aggron is a Steel/Rock pokemob. Aggron Evolves from [Lairon](https://github.com/
 | TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
 | Jungle M| Cave| 
 ##Alternate Formes
-##Aggron Mega
+##Mega Aggron
 | |
 | --- |
 | Type: Steel |

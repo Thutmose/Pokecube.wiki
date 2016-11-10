@@ -9,7 +9,9 @@ Number: 555|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarmanitanS.png]]
 ##Description
-Darmanitan is a Fire/Psychic pokemob. Darmanitan Evolves from [Darumaka](https://github.com/Thutmose/Pokecube/wiki/Darumaka).
+Darmanitan is a Fire/Psychic Pokemob. 
+Darmanitan evolves from [Darumaka](https://github.com/Thutmose/Pokecube/wiki/Darumaka).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -57,7 +59,7 @@ Darmanitan is a Fire/Psychic pokemob. Darmanitan Evolves from [Darumaka](https:/
 | Desert| Mesa Plateau| DesertHills| Mesa| 
 | Mesa Plateau F| Cave| 
 ##Alternate Formes
-##Darmanitan Zen
+##Darmanitan
 | |
 | --- |
 | Type: Fire/Psychic |

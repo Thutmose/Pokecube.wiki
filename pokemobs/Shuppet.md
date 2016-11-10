@@ -9,7 +9,8 @@ Number: 353|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuppet.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuppetS.png]]
 ##Description
-Shuppet is a Ghost pokemob. Shuppet Evolves into [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette) at Level 37.
+Shuppet is a Ghost Pokemob. 
+Shuppet evolves into [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette) at Level 37. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

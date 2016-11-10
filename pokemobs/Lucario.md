@@ -9,7 +9,9 @@ Number: 448|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LucarioS.png]]
 ##Description
-Lucario is a Fighting/Steel pokemob. Lucario Evolves from [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu).
+Lucario is a Fighting/Steel Pokemob. 
+Lucario evolves from [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -56,7 +58,7 @@ Lucario is a Fighting/Steel pokemob. Lucario Evolves from [Riolu](https://github
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 ##Alternate Formes
-##Lucario Mega
+##Mega Lucario
 | |
 | --- |
 | Type: Fighting/Steel |

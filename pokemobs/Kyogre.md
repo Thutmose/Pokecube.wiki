@@ -9,7 +9,8 @@ Number: 382|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyogreS.png]]
 ##Description
-Kyogre is a Water pokemob.
+Kyogre is a Water Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +45,7 @@ Kyogre is a Water pokemob.
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 ##Alternate Formes
-##Kyogre Primal
+##Primal Kyogre
 | |
 | --- |
 | Type: Water |

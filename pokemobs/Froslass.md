@@ -9,7 +9,9 @@ Number: 478|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Froslass.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FroslassS.png]]
 ##Description
-Froslass is a Ice/Ghost pokemob. Froslass Evolves from [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt).
+Froslass is a Ice/Ghost Pokemob. 
+Froslass evolves from [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

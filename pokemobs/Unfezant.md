@@ -9,7 +9,9 @@ Number: 521|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unfezant.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UnfezantS.png]]
 ##Description
-Unfezant is a Normal/Flying pokemob. Unfezant Evolves from [Tranquill](https://github.com/Thutmose/Pokecube/wiki/Tranquill).
+Unfezant is a Normal/Flying Pokemob. 
+Unfezant evolves from [Tranquill](https://github.com/Thutmose/Pokecube/wiki/Tranquill).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

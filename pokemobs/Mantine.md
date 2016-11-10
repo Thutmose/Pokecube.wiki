@@ -9,7 +9,9 @@ Number: 226|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mantine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MantineS.png]]
 ##Description
-Mantine is a Water/Flying pokemob. Mantine Evolves from [Mantyke](https://github.com/Thutmose/Pokecube/wiki/Mantyke).
+Mantine is a Water/Flying Pokemob. 
+Mantine evolves from [Mantyke](https://github.com/Thutmose/Pokecube/wiki/Mantyke).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,8 @@ Number: 481|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mesprit.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MespritS.png]]
 ##Description
-Mesprit is a Psychic pokemob.
+Mesprit is a Psychic Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

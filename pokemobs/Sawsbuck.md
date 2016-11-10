@@ -9,7 +9,9 @@ Number: 586|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sawsbuck.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SawsbuckS.png]]
 ##Description
-Sawsbuck is a Normal/Grass pokemob. Sawsbuck Evolves from [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling).
+Sawsbuck is a Normal/Grass Pokemob. 
+Sawsbuck evolves from [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

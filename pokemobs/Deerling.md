@@ -9,7 +9,8 @@ Number: 585|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deerling.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DeerlingS.png]]
 ##Description
-Deerling is a Normal/Grass pokemob. Deerling Evolves into [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck) at Level 34.
+Deerling is a Normal/Grass Pokemob. 
+Deerling evolves into [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck) at Level 34. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

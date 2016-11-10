@@ -9,7 +9,9 @@ Number: 224|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Octillery.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OctilleryS.png]]
 ##Description
-Octillery is a Water pokemob. Octillery Evolves from [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid).
+Octillery is a Water Pokemob. 
+Octillery evolves from [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

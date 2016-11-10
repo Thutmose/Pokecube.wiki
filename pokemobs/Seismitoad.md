@@ -9,7 +9,9 @@ Number: 537|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seismitoad.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeismitoadS.png]]
 ##Description
-Seismitoad is a Water/Ground pokemob. Seismitoad Evolves from [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad).
+Seismitoad is a Water/Ground Pokemob. 
+Seismitoad evolves from [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

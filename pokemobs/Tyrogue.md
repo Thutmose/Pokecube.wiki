@@ -9,7 +9,8 @@ Number: 236|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrogue.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyrogueS.png]]
 ##Description
-Tyrogue is a Fighting pokemob. Tyrogue Evolves into [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee) at Level 20. Tyrogue Evolves into [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan) at Level 20. Tyrogue Evolves into [Hitmontop](https://github.com/Thutmose/Pokecube/wiki/Hitmontop) at Level 20.
+Tyrogue is a Fighting Pokemob. 
+Tyrogue evolves into [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee) at Level 20. Tyrogue evolves into [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan) at Level 20. Tyrogue evolves into [Hitmontop](https://github.com/Thutmose/Pokecube/wiki/Hitmontop) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

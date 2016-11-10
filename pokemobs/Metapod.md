@@ -9,7 +9,9 @@ Number: 011|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metapod.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetapodS.png]]
 ##Description
-Metapod is a Bug pokemob. Metapod Evolves into [Butterfree](https://github.com/Thutmose/Pokecube/wiki/Butterfree) at Level 10. Metapod Evolves from [Caterpie](https://github.com/Thutmose/Pokecube/wiki/Caterpie).
+Metapod is a Bug Pokemob. 
+Metapod evolves into [Butterfree](https://github.com/Thutmose/Pokecube/wiki/Butterfree) at Level 10. Metapod evolves from [Caterpie](https://github.com/Thutmose/Pokecube/wiki/Caterpie).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

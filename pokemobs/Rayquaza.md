@@ -9,7 +9,8 @@ Number: 384|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rayquaza.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RayquazaS.png]]
 ##Description
-Rayquaza is a Dragon/Flying pokemob.
+Rayquaza is a Dragon/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,7 +51,7 @@ Rayquaza is a Dragon/Flying pokemob.
 | --- | --- | --- | --- |
 | Sky| 
 ##Alternate Formes
-##Rayquaza Mega
+##Mega Rayquaza
 | |
 | --- |
 | Type: Dragon/Flying |

@@ -9,7 +9,8 @@ Number: 650|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chespin.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChespinS.png]]
 ##Description
-Chespin is a Grass pokemob. Chespin Evolves into [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin) at Level 16.
+Chespin is a Grass Pokemob. 
+Chespin evolves into [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin) at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

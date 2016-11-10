@@ -9,7 +9,8 @@ Number: 193|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yanma.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YanmaS.png]]
 ##Description
-Yanma is a Bug/Flying pokemob. Yanma Evolves into [Yanmega](https://github.com/Thutmose/Pokecube/wiki/Yanmega).
+Yanma is a Bug/Flying Pokemob. 
+Yanma evolves into [Yanmega](https://github.com/Thutmose/Pokecube/wiki/Yanmega) when leveled up and knows Ancient Power.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

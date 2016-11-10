@@ -9,7 +9,9 @@ Number: 329|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vibrava.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VibravaS.png]]
 ##Description
-Vibrava is a Ground/Dragon pokemob. Vibrava Evolves into [Flygon](https://github.com/Thutmose/Pokecube/wiki/Flygon) at Level 45. Vibrava Evolves from [Trapinch](https://github.com/Thutmose/Pokecube/wiki/Trapinch).
+Vibrava is a Ground/Dragon Pokemob. 
+Vibrava evolves into [Flygon](https://github.com/Thutmose/Pokecube/wiki/Flygon) at Level 45. Vibrava evolves from [Trapinch](https://github.com/Thutmose/Pokecube/wiki/Trapinch).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

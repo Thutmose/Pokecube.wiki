@@ -9,7 +9,8 @@ Number: 387|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Turtwig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TurtwigS.png]]
 ##Description
-Turtwig is a Grass pokemob. Turtwig Evolves into [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle) at Level 18.
+Turtwig is a Grass Pokemob. 
+Turtwig evolves into [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle) at Level 18. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 262|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mightyena.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MightyenaS.png]]
 ##Description
-Mightyena is a Dark pokemob. Mightyena Evolves from [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena).
+Mightyena is a Dark Pokemob. 
+Mightyena evolves from [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

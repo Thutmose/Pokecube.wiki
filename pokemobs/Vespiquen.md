@@ -9,7 +9,9 @@ Number: 416|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vespiquen.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VespiquenS.png]]
 ##Description
-Vespiquen is a Bug/Flying pokemob. Vespiquen Evolves from [Combee](https://github.com/Thutmose/Pokecube/wiki/Combee).
+Vespiquen is a Bug/Flying Pokemob. 
+Vespiquen evolves from [Combee](https://github.com/Thutmose/Pokecube/wiki/Combee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

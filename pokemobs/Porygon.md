@@ -9,7 +9,8 @@ Number: 137|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PorygonS.png]]
 ##Description
-Porygon is a Normal pokemob. Porygon Evolves into [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2) when given Up grade.
+Porygon is a Normal Pokemob. 
+Porygon evolves into [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2) when given a Up grade. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

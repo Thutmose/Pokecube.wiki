@@ -9,7 +9,8 @@ Number: 140|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kabuto.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KabutoS.png]]
 ##Description
-Kabuto is a Rock/Water pokemob. Kabuto Evolves into [Kabutops](https://github.com/Thutmose/Pokecube/wiki/Kabutops) at Level 40.
+Kabuto is a Rock/Water Pokemob. 
+Kabuto evolves into [Kabutops](https://github.com/Thutmose/Pokecube/wiki/Kabutops) at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

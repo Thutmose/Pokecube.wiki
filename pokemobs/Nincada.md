@@ -9,7 +9,8 @@ Number: 290|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nincada.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NincadaS.png]]
 ##Description
-Nincada is a Bug/Ground pokemob. Nincada Evolves into [Ninjask](https://github.com/Thutmose/Pokecube/wiki/Ninjask) at Level 20.
+Nincada is a Bug/Ground Pokemob. 
+Nincada evolves into [Ninjask](https://github.com/Thutmose/Pokecube/wiki/Ninjask) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

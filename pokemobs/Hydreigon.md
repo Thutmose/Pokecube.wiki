@@ -9,7 +9,9 @@ Number: 635|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hydreigon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HydreigonS.png]]
 ##Description
-Hydreigon is a Dark/Dragon pokemob. Hydreigon Evolves from [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous).
+Hydreigon is a Dark/Dragon Pokemob. 
+Hydreigon evolves from [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

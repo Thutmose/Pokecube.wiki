@@ -9,7 +9,9 @@ Number: 113|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chansey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChanseyS.png]]
 ##Description
-Chansey is a Normal pokemob. Chansey Evolves into [Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey) when Happy. Chansey Evolves from [Happiny](https://github.com/Thutmose/Pokecube/wiki/Happiny).
+Chansey is a Normal Pokemob. 
+Chansey evolves into [Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey) when leveled up when Happy. Chansey evolves from [Happiny](https://github.com/Thutmose/Pokecube/wiki/Happiny).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

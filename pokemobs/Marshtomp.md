@@ -9,7 +9,9 @@ Number: 259|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marshtomp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarshtompS.png]]
 ##Description
-Marshtomp is a Water/Ground pokemob. Marshtomp Evolves into [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert) at Level 36. Marshtomp Evolves from [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip).
+Marshtomp is a Water/Ground Pokemob. 
+Marshtomp evolves into [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert) at Level 36. Marshtomp evolves from [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

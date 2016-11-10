@@ -9,7 +9,9 @@ Number: 044|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GloomS.png]]
 ##Description
-Gloom is a Grass/Poison pokemob. Gloom Evolves into [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume) when given Leaf Stone. Gloom Evolves into [Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom) when given Sun Stone. Gloom Evolves from [Oddish](https://github.com/Thutmose/Pokecube/wiki/Oddish).
+Gloom is a Grass/Poison Pokemob. 
+Gloom evolves into [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume) when given a Leaf Stone. Gloom evolves into [Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom) when given a Sun Stone. Gloom evolves from [Oddish](https://github.com/Thutmose/Pokecube/wiki/Oddish).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

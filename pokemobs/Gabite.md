@@ -9,7 +9,9 @@ Number: 444|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gabite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GabiteS.png]]
 ##Description
-Gabite is a Dragon/Ground pokemob. Gabite Evolves into [Garchomp](https://github.com/Thutmose/Pokecube/wiki/Garchomp) at Level 48. Gabite Evolves from [Gible](https://github.com/Thutmose/Pokecube/wiki/Gible).
+Gabite is a Dragon/Ground Pokemob. 
+Gabite evolves into [Garchomp](https://github.com/Thutmose/Pokecube/wiki/Garchomp) at Level 48. Gabite evolves from [Gible](https://github.com/Thutmose/Pokecube/wiki/Gible).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 212|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scizor.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScizorS.png]]
 ##Description
-Scizor is a Bug/Steel pokemob. Scizor Evolves from [Scyther](https://github.com/Thutmose/Pokecube/wiki/Scyther).
+Scizor is a Bug/Steel Pokemob. 
+Scizor evolves from [Scyther](https://github.com/Thutmose/Pokecube/wiki/Scyther).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -61,24 +63,9 @@ Scizor is a Bug/Steel pokemob. Scizor Evolves from [Scyther](https://github.com/
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
-| Swampland M| Forest| Extreme Hills M| Savanna Plateau M| 
-| Extreme Hills+| The Void| FrozenOcean| Plains| 
-| Flower Forest| River| Cold Taiga M| Redwood Taiga Hills M| 
-| Roofed Forest M| The End| Sunflower Plains| Ocean| 
-| Birch Forest M| MushroomIslandShore| Ice Plains Spikes| Savanna Plateau| 
-| Mega Taiga Hills| Stone Beach| Cold Beach| Swampland| 
-| Desert| JungleHills| Mesa Plateau| Taiga M| 
-| Extreme Hills| ForestHills| Desert M| Ice Mountains| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
-| Deep Ocean| TaigaHills| Ice Plains| Cold Taiga Hills| 
-| Cold Taiga| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| 
-| Mesa| Mesa (Bryce)| Jungle| Mesa Plateau M| 
-| Mega Taiga| Birch Forest| MushroomIsland| Hell| 
-| Taiga| Savanna| Mesa Plateau F| Beach| 
-| Jungle M| JungleEdge| 
+| The Void| Plains| Sunflower Plains| 
 ##Alternate Formes
-##Scizor Mega
+##Mega Scizor
 | |
 | --- |
 | Type: Bug/Steel |

@@ -9,7 +9,8 @@ Number: 127|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pinsir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PinsirS.png]]
 ##Description
-Pinsir is a Bug pokemob.
+Pinsir is a Bug Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -61,7 +62,7 @@ Pinsir is a Bug pokemob.
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
 ##Alternate Formes
-##Pinsir Mega
+##Mega Pinsir
 | |
 | --- |
 | Type: Bug/Flying |

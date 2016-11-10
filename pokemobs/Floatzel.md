@@ -9,7 +9,9 @@ Number: 419|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Floatzel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FloatzelS.png]]
 ##Description
-Floatzel is a Water pokemob. Floatzel Evolves from [Buizel](https://github.com/Thutmose/Pokecube/wiki/Buizel).
+Floatzel is a Water Pokemob. 
+Floatzel evolves from [Buizel](https://github.com/Thutmose/Pokecube/wiki/Buizel).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

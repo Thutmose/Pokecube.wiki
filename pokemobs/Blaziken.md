@@ -9,7 +9,9 @@ Number: 257|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlazikenS.png]]
 ##Description
-Blaziken is a Fire/Fighting pokemob. Blaziken Evolves from [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken).
+Blaziken is a Fire/Fighting Pokemob. 
+Blaziken evolves from [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -74,7 +76,7 @@ Blaziken is a Fire/Fighting pokemob. Blaziken Evolves from [Combusken](https://g
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 ##Alternate Formes
-##Blaziken Mega
+##Mega Blaziken
 | |
 | --- |
 | Type: Fire/Fighting |

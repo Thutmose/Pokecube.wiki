@@ -9,7 +9,9 @@ Number: 061|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwhirl.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwhirlS.png]]
 ##Description
-Poliwhirl is a Water pokemob. Poliwhirl Evolves into [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath) when given Water Stone. Poliwhirl Evolves into [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed) when given King's Rock. Poliwhirl Evolves from [Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag).
+Poliwhirl is a Water Pokemob. 
+Poliwhirl evolves into [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath) when given a Water Stone. Poliwhirl evolves into [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed) when given a King's Rock. Poliwhirl evolves from [Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

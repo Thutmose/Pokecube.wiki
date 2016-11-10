@@ -9,7 +9,8 @@ Number: 092|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gastly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GastlyS.png]]
 ##Description
-Gastly is a Ghost/Poison pokemob. Gastly Evolves into [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter) at Level 25.
+Gastly is a Ghost/Poison Pokemob. 
+Gastly evolves into [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter) at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

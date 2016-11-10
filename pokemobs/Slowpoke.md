@@ -9,7 +9,8 @@ Number: 079|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowpoke.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowpokeS.png]]
 ##Description
-Slowpoke is a Water/Psychic pokemob. Slowpoke Evolves into [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro) at Level 37. Slowpoke Evolves into [Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking) when given King's Rock.
+Slowpoke is a Water/Psychic Pokemob. 
+Slowpoke evolves into [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro) at Level 37. Slowpoke evolves into [Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking) when given a King's Rock. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

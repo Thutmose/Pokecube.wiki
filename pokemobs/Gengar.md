@@ -9,7 +9,9 @@ Number: 094|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GengarS.png]]
 ##Description
-Gengar is a Ghost/Poison pokemob. Gengar Evolves from [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter).
+Gengar is a Ghost/Poison Pokemob. 
+Gengar evolves from [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,7 +51,7 @@ Gengar is a Ghost/Poison pokemob. Gengar Evolves from [Haunter](https://github.c
 | --- | --- | --- | --- |
 | Roofed Forest| Hell| 
 ##Alternate Formes
-##Gengar Mega
+##Mega Gengar
 | |
 | --- |
 | Type: Ghost/Poison |

@@ -9,7 +9,9 @@ Number: 164|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noctowl.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoctowlS.png]]
 ##Description
-Noctowl is a Normal/Flying pokemob. Noctowl Evolves from [Hoothoot](https://github.com/Thutmose/Pokecube/wiki/Hoothoot).
+Noctowl is a Normal/Flying Pokemob. 
+Noctowl evolves from [Hoothoot](https://github.com/Thutmose/Pokecube/wiki/Hoothoot).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

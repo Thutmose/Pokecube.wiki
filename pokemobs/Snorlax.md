@@ -9,7 +9,9 @@ Number: 143|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorlax.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnorlaxS.png]]
 ##Description
-Snorlax is a Normal pokemob. Snorlax Evolves from [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax).
+Snorlax is a Normal Pokemob. 
+Snorlax evolves from [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

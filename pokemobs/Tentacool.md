@@ -9,7 +9,8 @@ Number: 072|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tentacool.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TentacoolS.png]]
 ##Description
-Tentacool is a Water/Poison pokemob. Tentacool Evolves into [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel) at Level 30.
+Tentacool is a Water/Poison Pokemob. 
+Tentacool evolves into [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

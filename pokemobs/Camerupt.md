@@ -9,7 +9,9 @@ Number: 323|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Camerupt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CameruptS.png]]
 ##Description
-Camerupt is a Fire/Ground pokemob. Camerupt Evolves from [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel).
+Camerupt is a Fire/Ground Pokemob. 
+Camerupt evolves from [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +60,7 @@ Camerupt is a Fire/Ground pokemob. Camerupt Evolves from [Numel](https://github.
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Hell| 
 | Cave| 
 ##Alternate Formes
-##Camerupt Mega
+##Mega Camerupt
 | |
 | --- |
 | Type: Fire/Ground |

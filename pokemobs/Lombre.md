@@ -9,7 +9,9 @@ Number: 271|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lombre.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LombreS.png]]
 ##Description
-Lombre is a Water/Grass pokemob. Lombre Evolves into [Ludicolo](https://github.com/Thutmose/Pokecube/wiki/Ludicolo) when given Water Stone. Lombre Evolves from [Lotad](https://github.com/Thutmose/Pokecube/wiki/Lotad).
+Lombre is a Water/Grass Pokemob. 
+Lombre evolves into [Ludicolo](https://github.com/Thutmose/Pokecube/wiki/Ludicolo) when given a Water Stone. Lombre evolves from [Lotad](https://github.com/Thutmose/Pokecube/wiki/Lotad).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

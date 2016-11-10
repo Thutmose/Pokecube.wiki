@@ -9,7 +9,8 @@ Number: 417|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pachirisu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PachirisuS.png]]
 ##Description
-Pachirisu is a Electric pokemob.
+Pachirisu is a Electric Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

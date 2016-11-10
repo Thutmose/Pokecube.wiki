@@ -9,7 +9,9 @@ Number: 049|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venomoth.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenomothS.png]]
 ##Description
-Venomoth is a Bug/Poison pokemob. Venomoth Evolves from [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat).
+Venomoth is a Bug/Poison Pokemob. 
+Venomoth evolves from [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

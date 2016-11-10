@@ -9,7 +9,8 @@ Number: 172|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pichu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PichuS.png]]
 ##Description
-Pichu is a Electric pokemob. Pichu Evolves into [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu) when Happy.
+Pichu is a Electric Pokemob. 
+Pichu evolves into [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu) when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

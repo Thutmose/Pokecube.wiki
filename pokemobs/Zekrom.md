@@ -9,7 +9,8 @@ Number: 644|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zekrom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZekromS.png]]
 ##Description
-Zekrom is a Dragon/Electric pokemob.
+Zekrom is a Dragon/Electric Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

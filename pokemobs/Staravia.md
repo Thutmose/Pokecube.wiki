@@ -9,7 +9,9 @@ Number: 397|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Staravia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StaraviaS.png]]
 ##Description
-Staravia is a Normal/Flying pokemob. Staravia Evolves into [Staraptor](https://github.com/Thutmose/Pokecube/wiki/Staraptor) at Level 34. Staravia Evolves from [Starly](https://github.com/Thutmose/Pokecube/wiki/Starly).
+Staravia is a Normal/Flying Pokemob. 
+Staravia evolves into [Staraptor](https://github.com/Thutmose/Pokecube/wiki/Staraptor) at Level 34. Staravia evolves from [Starly](https://github.com/Thutmose/Pokecube/wiki/Starly).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

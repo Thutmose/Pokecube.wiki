@@ -9,7 +9,9 @@ Number: 183|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marill.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarillS.png]]
 ##Description
-Marill is a Water/Fairy pokemob. Marill Evolves into [Azumarill](https://github.com/Thutmose/Pokecube/wiki/Azumarill) at Level 18. Marill Evolves from [Azurill](https://github.com/Thutmose/Pokecube/wiki/Azurill).
+Marill is a Water/Fairy Pokemob. 
+Marill evolves into [Azumarill](https://github.com/Thutmose/Pokecube/wiki/Azumarill) at Level 18. Marill evolves from [Azurill](https://github.com/Thutmose/Pokecube/wiki/Azurill).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

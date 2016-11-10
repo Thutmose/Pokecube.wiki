@@ -9,7 +9,8 @@ Number: 013|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weedle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeedleS.png]]
 ##Description
-Weedle is a Bug/Poison pokemob. Weedle Evolves into [Kakuna](https://github.com/Thutmose/Pokecube/wiki/Kakuna) at Level 7.
+Weedle is a Bug/Poison Pokemob. 
+Weedle evolves into [Kakuna](https://github.com/Thutmose/Pokecube/wiki/Kakuna) at Level 7. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 015|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beedrill.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeedrillS.png]]
 ##Description
-Beedrill is a Bug/Poison pokemob. Beedrill Evolves from [Kakuna](https://github.com/Thutmose/Pokecube/wiki/Kakuna).
+Beedrill is a Bug/Poison Pokemob. 
+Beedrill evolves from [Kakuna](https://github.com/Thutmose/Pokecube/wiki/Kakuna).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +60,7 @@ Beedrill is a Bug/Poison pokemob. Beedrill Evolves from [Kakuna](https://github.
 | ForestHills| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| 
 | Jungle| Birch Forest| Jungle M| JungleEdge| 
 ##Alternate Formes
-##Beedrill Mega
+##Mega Beedrill
 | |
 | --- |
 | Type: Bug/Poison |

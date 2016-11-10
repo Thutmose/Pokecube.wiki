@@ -9,7 +9,8 @@ Number: 341|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Corphish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CorphishS.png]]
 ##Description
-Corphish is a Water pokemob. Corphish Evolves into [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt) at Level 30.
+Corphish is a Water Pokemob. 
+Corphish evolves into [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

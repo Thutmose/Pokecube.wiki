@@ -9,7 +9,9 @@ Number: 006|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharizardS.png]]
 ##Description
-Charizard is a Fire/Flying pokemob. Charizard Evolves from [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon).
+Charizard is a Fire/Flying Pokemob. 
+Charizard evolves from [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -73,12 +75,12 @@ Charizard is a Fire/Flying pokemob. Charizard Evolves from [Charmeleon](https://
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 ##Alternate Formes
-##Charizard Mega-X
+##Mega Charizard X
 | |
 | --- |
 | Type: Fire/Dragon |
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard Mega-X.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard Mega-XS.png]]
-##Charizard Mega-Y
+##Mega Charizard Y
 | |
 | --- |
 | Type: Fire/Flying |

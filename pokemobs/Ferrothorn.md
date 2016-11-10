@@ -9,7 +9,9 @@ Number: 598|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ferrothorn.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FerrothornS.png]]
 ##Description
-Ferrothorn is a Grass/Steel pokemob. Ferrothorn Evolves from [Ferroseed](https://github.com/Thutmose/Pokecube/wiki/Ferroseed).
+Ferrothorn is a Grass/Steel Pokemob. 
+Ferrothorn evolves from [Ferroseed](https://github.com/Thutmose/Pokecube/wiki/Ferroseed).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

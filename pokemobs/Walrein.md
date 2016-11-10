@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo)<- | ->[Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth) |
+| [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo)<- | ->[Clamperl](https://github.com/Thutmose/Pokecube/wiki/Clamperl) |
 #Walrein
  | 
 --- | ---
@@ -9,7 +9,9 @@ Number: 365|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Walrein.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WalreinS.png]]
 ##Description
-Walrein is a Ice/Water pokemob. Walrein Evolves from [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo).
+Walrein is a Ice/Water Pokemob. 
+Walrein evolves from [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

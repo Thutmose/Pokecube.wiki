@@ -9,7 +9,9 @@ Number: 552|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png]]
 ##Description
-Krokorok is a Ground/Dark pokemob. Krokorok Evolves into [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile) at Level 40. Krokorok Evolves from [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile).
+Krokorok is a Ground/Dark Pokemob. 
+Krokorok evolves into [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile) at Level 40. Krokorok evolves from [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

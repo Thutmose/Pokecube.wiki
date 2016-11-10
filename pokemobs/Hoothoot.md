@@ -9,7 +9,8 @@ Number: 163|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hoothoot.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoothootS.png]]
 ##Description
-Hoothoot is a Normal/Flying pokemob. Hoothoot Evolves into [Noctowl](https://github.com/Thutmose/Pokecube/wiki/Noctowl) at Level 20.
+Hoothoot is a Normal/Flying Pokemob. 
+Hoothoot evolves into [Noctowl](https://github.com/Thutmose/Pokecube/wiki/Noctowl) at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 475|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png]]
 ##Description
-Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
+Gallade is a Psychic/Fighting Pokemob. 
+Gallade evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +60,7 @@ Gallade is a Psychic/Fighting pokemob. Gallade Evolves from [Kirlia](https://git
 | --- | --- | --- | --- |
 | Village| 
 ##Alternate Formes
-##Gallade Mega
+##Mega Gallade
 | |
 | --- |
 | Type: Psychic/Fighting |

@@ -9,7 +9,8 @@ Number: 517|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunnaS.png]]
 ##Description
-Munna is a Psychic pokemob. Munna Evolves into [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna) when given Moon Stone.
+Munna is a Psychic Pokemob. 
+Munna evolves into [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna) when given a Moon Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

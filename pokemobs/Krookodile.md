@@ -9,7 +9,9 @@ Number: 553|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krookodile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrookodileS.png]]
 ##Description
-Krookodile is a Ground/Dark pokemob. Krookodile Evolves from [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok).
+Krookodile is a Ground/Dark Pokemob. 
+Krookodile evolves from [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

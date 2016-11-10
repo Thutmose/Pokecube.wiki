@@ -9,7 +9,8 @@ Number: 225|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delibird.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelibirdS.png]]
 ##Description
-Delibird is a Ice/Flying pokemob.
+Delibird is a Ice/Flying Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

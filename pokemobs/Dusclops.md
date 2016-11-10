@@ -9,7 +9,9 @@ Number: 356|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusclops.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusclopsS.png]]
 ##Description
-Dusclops is a Ghost pokemob. Dusclops Evolves into [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir) when given Reaper cloth. Dusclops Evolves from [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull).
+Dusclops is a Ghost Pokemob. 
+Dusclops evolves into [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir) when given a Reaper cloth. Dusclops evolves from [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

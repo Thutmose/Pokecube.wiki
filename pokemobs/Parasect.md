@@ -9,7 +9,9 @@ Number: 047|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Parasect.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ParasectS.png]]
 ##Description
-Parasect is a Bug/Grass pokemob. Parasect Evolves from [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras).
+Parasect is a Bug/Grass Pokemob. 
+Parasect evolves from [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 601|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klinklang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlinklangS.png]]
 ##Description
-Klinklang is a Steel pokemob. Klinklang Evolves from [Klang](https://github.com/Thutmose/Pokecube/wiki/Klang).
+Klinklang is a Steel Pokemob. 
+Klinklang evolves from [Klang](https://github.com/Thutmose/Pokecube/wiki/Klang).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 421|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cherrim.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CherrimS.png]]
 ##Description
-Cherrim is a Grass pokemob. Cherrim Evolves from [Cherubi](https://github.com/Thutmose/Pokecube/wiki/Cherubi).
+Cherrim is a Grass Pokemob. 
+Cherrim evolves from [Cherubi](https://github.com/Thutmose/Pokecube/wiki/Cherubi).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,7 +54,7 @@ Cherrim is a Grass pokemob. Cherrim Evolves from [Cherubi](https://github.com/Th
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| 
 ##Alternate Formes
-##Cherrim Sunny
+##pkmn.Cherrim Sunny.name
 | |
 | --- |
 | Type: Grass |

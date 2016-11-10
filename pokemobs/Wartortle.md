@@ -9,7 +9,9 @@ Number: 008|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wartortle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WartortleS.png]]
 ##Description
-Wartortle is a Water pokemob. Wartortle Evolves into [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise) at Level 36. Wartortle Evolves from [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle).
+Wartortle is a Water Pokemob. 
+Wartortle evolves into [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise) at Level 36. Wartortle evolves from [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

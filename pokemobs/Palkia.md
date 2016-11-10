@@ -9,7 +9,8 @@ Number: 484|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palkia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalkiaS.png]]
 ##Description
-Palkia is a Water/Dragon pokemob.
+Palkia is a Water/Dragon Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

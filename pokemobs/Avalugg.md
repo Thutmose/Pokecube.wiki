@@ -9,7 +9,9 @@ Number: 713|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png]]
 ##Description
-Avalugg is a Ice pokemob. Avalugg Evolves from [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite).
+Avalugg is a Ice Pokemob. 
+Avalugg evolves from [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

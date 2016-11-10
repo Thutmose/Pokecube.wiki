@@ -9,7 +9,9 @@ Number: 168|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ariados.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AriadosS.png]]
 ##Description
-Ariados is a Bug/Poison pokemob. Ariados Evolves from [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak).
+Ariados is a Bug/Poison Pokemob. 
+Ariados evolves from [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

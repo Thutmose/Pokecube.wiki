@@ -9,7 +9,9 @@ Number: 477|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusknoir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusknoirS.png]]
 ##Description
-Dusknoir is a Ghost pokemob. Dusknoir Evolves from [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops).
+Dusknoir is a Ghost Pokemob. 
+Dusknoir evolves from [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

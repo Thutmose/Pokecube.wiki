@@ -9,7 +9,9 @@ Number: 468|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togekiss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogekissS.png]]
 ##Description
-Togekiss is a Fairy/Flying pokemob. Togekiss Evolves from [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic).
+Togekiss is a Fairy/Flying Pokemob. 
+Togekiss evolves from [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

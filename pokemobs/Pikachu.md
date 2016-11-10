@@ -9,7 +9,9 @@ Number: 025|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pikachu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PikachuS.png]]
 ##Description
-Pikachu is a Electric pokemob. Pikachu Evolves into [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu) when given Thunder Stone. Pikachu Evolves from [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu).
+Pikachu is a Electric Pokemob. 
+Pikachu evolves into [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu) when given a Thunder Stone. Pikachu evolves from [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

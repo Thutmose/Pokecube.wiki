@@ -9,7 +9,9 @@ Number: 583|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vanillish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VanillishS.png]]
 ##Description
-Vanillish is a Ice pokemob. Vanillish Evolves into [Vanilluxe](https://github.com/Thutmose/Pokecube/wiki/Vanilluxe) at Level 47. Vanillish Evolves from [Vanillite](https://github.com/Thutmose/Pokecube/wiki/Vanillite).
+Vanillish is a Ice Pokemob. 
+Vanillish evolves into [Vanilluxe](https://github.com/Thutmose/Pokecube/wiki/Vanilluxe) at Level 47. Vanillish evolves from [Vanillite](https://github.com/Thutmose/Pokecube/wiki/Vanillite).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

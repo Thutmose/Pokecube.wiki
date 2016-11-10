@@ -9,7 +9,8 @@ Number: 303|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MawileS.png]]
 ##Description
-Mawile is a Steel/Fairy pokemob.
+Mawile is a Steel/Fairy Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,7 +54,7 @@ Mawile is a Steel/Fairy pokemob.
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
 | Ice Plains| 
 ##Alternate Formes
-##Mawile Mega
+##Mega Mawile
 | |
 | --- |
 | Type: Steel/Fairy |

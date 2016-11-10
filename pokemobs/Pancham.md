@@ -9,7 +9,8 @@ Number: 674|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pancham.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PanchamS.png]]
 ##Description
-Pancham is a Fighting pokemob. Pancham Evolves into [Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro) when given Dusk Stone.
+Pancham is a Fighting Pokemob. 
+Pancham evolves into [Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro) when given a Dusk Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

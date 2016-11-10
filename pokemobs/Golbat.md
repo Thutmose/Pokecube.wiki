@@ -9,7 +9,9 @@ Number: 042|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golbat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolbatS.png]]
 ##Description
-Golbat is a Poison/Flying pokemob. Golbat Evolves into [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat) when Happy. Golbat Evolves from [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat).
+Golbat is a Poison/Flying Pokemob. 
+Golbat evolves into [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat) when leveled up when Happy. Golbat evolves from [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 657|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Frogadier.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FrogadierS.png]]
 ##Description
-Frogadier is a Water pokemob. Frogadier Evolves into [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja) at Level 36. Frogadier Evolves from [Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie).
+Frogadier is a Water Pokemob. 
+Frogadier evolves into [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja) at Level 36. Frogadier evolves from [Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

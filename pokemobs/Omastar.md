@@ -9,7 +9,9 @@ Number: 139|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Omastar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OmastarS.png]]
 ##Description
-Omastar is a Rock/Water pokemob. Omastar Evolves from [Omanyte](https://github.com/Thutmose/Pokecube/wiki/Omanyte).
+Omastar is a Rock/Water Pokemob. 
+Omastar evolves from [Omanyte](https://github.com/Thutmose/Pokecube/wiki/Omanyte).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

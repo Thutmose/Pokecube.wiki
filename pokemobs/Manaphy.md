@@ -9,7 +9,8 @@ Number: 490|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manaphy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManaphyS.png]]
 ##Description
-Manaphy is a Water pokemob.
+Manaphy is a Water Pokemob. 
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

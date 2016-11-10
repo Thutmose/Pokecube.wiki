@@ -9,7 +9,9 @@ Number: 407|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Roserade.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RoseradeS.png]]
 ##Description
-Roserade is a Grass/Poison pokemob. Roserade Evolves from [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia).
+Roserade is a Grass/Poison Pokemob. 
+Roserade evolves from [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

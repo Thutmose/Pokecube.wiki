@@ -9,7 +9,8 @@ Number: 602|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tynamo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TynamoS.png]]
 ##Description
-Tynamo is a Electric pokemob. Tynamo Evolves into [Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik) at Level 39.
+Tynamo is a Electric Pokemob. 
+Tynamo evolves into [Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik) at Level 39. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,9 @@ Number: 272|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ludicolo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LudicoloS.png]]
 ##Description
-Ludicolo is a Water/Grass pokemob. Ludicolo Evolves from [Lombre](https://github.com/Thutmose/Pokecube/wiki/Lombre).
+Ludicolo is a Water/Grass Pokemob. 
+Ludicolo evolves from [Lombre](https://github.com/Thutmose/Pokecube/wiki/Lombre).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

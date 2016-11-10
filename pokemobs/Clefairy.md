@@ -9,7 +9,9 @@ Number: 035|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefairy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefairyS.png]]
 ##Description
-Clefairy is a Fairy pokemob. Clefairy Evolves into [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable) when given Moon Stone. Clefairy Evolves from [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa).
+Clefairy is a Fairy Pokemob. 
+Clefairy evolves into [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable) when given a Moon Stone. Clefairy evolves from [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

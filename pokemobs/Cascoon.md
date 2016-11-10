@@ -9,7 +9,9 @@ Number: 268|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cascoon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CascoonS.png]]
 ##Description
-Cascoon is a Bug pokemob. Cascoon Evolves into [Dustox](https://github.com/Thutmose/Pokecube/wiki/Dustox) at Level 10. Cascoon Evolves from [Wurmple](https://github.com/Thutmose/Pokecube/wiki/Wurmple).
+Cascoon is a Bug Pokemob. 
+Cascoon evolves into [Dustox](https://github.com/Thutmose/Pokecube/wiki/Dustox) at Level 10. Cascoon evolves from [Wurmple](https://github.com/Thutmose/Pokecube/wiki/Wurmple).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

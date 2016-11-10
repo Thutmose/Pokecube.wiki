@@ -9,7 +9,8 @@ Number: 043|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oddish.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OddishS.png]]
 ##Description
-Oddish is a Grass/Poison pokemob. Oddish Evolves into [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom) at Level 21.
+Oddish is a Grass/Poison Pokemob. 
+Oddish evolves into [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom) at Level 21. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

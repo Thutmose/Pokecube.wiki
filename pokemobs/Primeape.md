@@ -9,7 +9,9 @@ Number: 057|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Primeape.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PrimeapeS.png]]
 ##Description
-Primeape is a Fighting pokemob. Primeape Evolves from [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey).
+Primeape is a Fighting Pokemob. 
+Primeape evolves from [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

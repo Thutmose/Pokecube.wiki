@@ -9,7 +9,9 @@ Number: 500|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emboar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmboarS.png]]
 ##Description
-Emboar is a Fire/Fighting pokemob. Emboar Evolves from [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite).
+Emboar is a Fire/Fighting Pokemob. 
+Emboar evolves from [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

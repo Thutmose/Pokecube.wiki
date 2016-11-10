@@ -9,7 +9,9 @@ Number: 134|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vaporeon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VaporeonS.png]]
 ##Description
-Vaporeon is a Water pokemob. Vaporeon Evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+Vaporeon is a Water Pokemob. 
+Vaporeon evolves from [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

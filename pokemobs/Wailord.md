@@ -9,7 +9,9 @@ Number: 321|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailord.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailordS.png]]
 ##Description
-Wailord is a Water pokemob. Wailord Evolves from [Wailmer](https://github.com/Thutmose/Pokecube/wiki/Wailmer).
+Wailord is a Water Pokemob. 
+Wailord evolves from [Wailmer](https://github.com/Thutmose/Pokecube/wiki/Wailmer).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

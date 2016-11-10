@@ -9,7 +9,8 @@ Number: 439|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime Jr..png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime Jr.S.png]]
 ##Description
-Mime Jr. is a Psychic/Fairy pokemob. Mime Jr. Evolves into [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime).
+Mime Jr. is a Psychic/Fairy Pokemob. 
+Mime Jr. evolves into [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime) when leveled up and knows Mimic.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

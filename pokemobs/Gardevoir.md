@@ -9,7 +9,9 @@ Number: 282|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gardevoir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GardevoirS.png]]
 ##Description
-Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
+Gardevoir is a Psychic/Fairy Pokemob. 
+Gardevoir evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +60,7 @@ Gardevoir is a Psychic/Fairy pokemob. Gardevoir Evolves from [Kirlia](https://gi
 | --- | --- | --- | --- |
 | Village| 
 ##Alternate Formes
-##Gardevoir Mega
+##Mega Gardevoir
 | |
 | --- |
 | Type: Psychic/Fairy |

@@ -9,7 +9,8 @@ Number: 664|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scatterbug.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScatterbugS.png]]
 ##Description
-Scatterbug is a Bug pokemob. Scatterbug Evolves into [Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa) at Level 9.
+Scatterbug is a Bug Pokemob. 
+Scatterbug evolves into [Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa) at Level 9. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,10 +35,10 @@ Scatterbug is a Bug pokemob. Scatterbug Evolves into [Spewpa](https://github.com
 | [Burmy](https://github.com/Thutmose/Pokecube/wiki/Burmy)| [Wormadam](https://github.com/Thutmose/Pokecube/wiki/Wormadam)| [Mothim](https://github.com/Thutmose/Pokecube/wiki/Mothim)| [Combee](https://github.com/Thutmose/Pokecube/wiki/Combee)| 
 | [Vespiquen](https://github.com/Thutmose/Pokecube/wiki/Vespiquen)| [Yanmega](https://github.com/Thutmose/Pokecube/wiki/Yanmega)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
 | [Durant](https://github.com/Thutmose/Pokecube/wiki/Durant)| [Larvesta](https://github.com/Thutmose/Pokecube/wiki/Larvesta)| [Volcarona](https://github.com/Thutmose/Pokecube/wiki/Volcarona)| [Genesect](https://github.com/Thutmose/Pokecube/wiki/Genesect)| 
-| [Scatterbug](https://github.com/Thutmose/Pokecube/wiki/Scatterbug)| [Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa)| [Vivillon Sun](https://github.com/Thutmose/Pokecube/wiki/Vivillon Sun)| [Vivillon Modern](https://github.com/Thutmose/Pokecube/wiki/Vivillon Modern)| 
-| [Vivillon Highplains](https://github.com/Thutmose/Pokecube/wiki/Vivillon Highplains)| [Vivillon Polar](https://github.com/Thutmose/Pokecube/wiki/Vivillon Polar)| [Vivillon IcySnow](https://github.com/Thutmose/Pokecube/wiki/Vivillon IcySnow)| [Vivillon Monsoon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Monsoon)| 
-| [Vivillon End](https://github.com/Thutmose/Pokecube/wiki/Vivillon End)| [Vivillon Elegant](https://github.com/Thutmose/Pokecube/wiki/Vivillon Elegant)| [Vivillon Ocean](https://github.com/Thutmose/Pokecube/wiki/Vivillon Ocean)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon)| 
-| [Vivillon Sandstorm](https://github.com/Thutmose/Pokecube/wiki/Vivillon Sandstorm)| [Vivillon Hell](https://github.com/Thutmose/Pokecube/wiki/Vivillon Hell)| 
+| [Scatterbug](https://github.com/Thutmose/Pokecube/wiki/Scatterbug)| [Spewpa](https://github.com/Thutmose/Pokecube/wiki/Spewpa)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Sun)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Modern)| 
+| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Highplains)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Polar)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon IcySnow)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Monsoon)| 
+| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon End)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Elegant)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Ocean)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon)| 
+| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Sandstorm)| [Vivillon](https://github.com/Thutmose/Pokecube/wiki/Vivillon Hell)| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

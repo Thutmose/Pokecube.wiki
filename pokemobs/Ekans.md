@@ -9,7 +9,8 @@ Number: 023|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ekans.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EkansS.png]]
 ##Description
-Ekans is a Poison pokemob. Ekans Evolves into [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok) at Level 22.
+Ekans is a Poison Pokemob. 
+Ekans evolves into [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok) at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

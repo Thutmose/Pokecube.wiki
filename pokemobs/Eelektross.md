@@ -9,7 +9,9 @@ Number: 604|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektross.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrossS.png]]
 ##Description
-Eelektross is a Electric pokemob. Eelektross Evolves from [Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik).
+Eelektross is a Electric Pokemob. 
+Eelektross evolves from [Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

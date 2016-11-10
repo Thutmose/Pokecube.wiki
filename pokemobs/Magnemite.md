@@ -9,7 +9,8 @@ Number: 081|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magnemite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnemiteS.png]]
 ##Description
-Magnemite is a Electric/Steel pokemob. Magnemite Evolves into [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton) at Level 30.
+Magnemite is a Electric/Steel Pokemob. 
+Magnemite evolves into [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton) at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

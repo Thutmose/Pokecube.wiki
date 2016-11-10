@@ -9,7 +9,9 @@ Number: 429|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mismagius.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MismagiusS.png]]
 ##Description
-Mismagius is a Ghost pokemob. Mismagius Evolves from [Misdreavus](https://github.com/Thutmose/Pokecube/wiki/Misdreavus).
+Mismagius is a Ghost Pokemob. 
+Mismagius evolves from [Misdreavus](https://github.com/Thutmose/Pokecube/wiki/Misdreavus).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 

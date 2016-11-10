@@ -9,7 +9,9 @@ Number: 450|
 
 [[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hippowdon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HippowdonS.png]]
 ##Description
-Hippowdon is a Ground pokemob. Hippowdon Evolves from [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas).
+Hippowdon is a Ground Pokemob. 
+Hippowdon evolves from [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas).
+
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,5 +53,11 @@ Hippowdon is a Ground pokemob. Hippowdon Evolves from [Hippopotas](https://githu
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| DesertHills| Mesa| 
 | Mesa Plateau F| Cave| 
+##Alternate Formes
+##Hippowdon
+| |
+| --- |
+| Type: Ground |
+[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hippowdon Female.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hippowdon FemaleS.png]]
 [List of Pokemobs](pokemobList)-------[Home](Home)
 
