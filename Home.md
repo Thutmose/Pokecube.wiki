@@ -6,6 +6,7 @@ Welcome to the Pokecube wiki!
 
 [現在PokecubeにいるPokemobのリスト](https://github.com/Thutmose/Pokecube/wiki/ja_JP-pokemobList)
 
+[Basic Items and Recipes](https://github.com/Thutmose/Pokecube/wiki/Pokecube-Basic-Items)
 
 More to be added here eventually.
 
