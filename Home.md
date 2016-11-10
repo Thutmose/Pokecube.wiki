@@ -8,6 +8,8 @@ Welcome to the Pokecube wiki!
 
 [Basic Items and Recipes](https://github.com/Thutmose/Pokecube/wiki/Pokecube-Basic-Items)
 
+[Pokecubes and Recipes](https://github.com/Thutmose/Pokecube/wiki/Pokecubes)
+
 More to be added here eventually.
 
 [Development Setup](https://github.com/Thutmose/Pokecube/wiki/Development-Environment-Setup-(Eclipse---Windows))
