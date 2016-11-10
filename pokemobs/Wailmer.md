@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)<- | ->[Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord) |
+| <- | ->[Sharpedo][2] |
 #Wailmer
  | 
 --- | ---
 | Type: Water
 Number: 320| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailmer.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailmerS.png]]
+![][3]![][4]
 ##Description
 Wailmer is a Water Pokemob. 
-Wailmer evolves into [Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord) at Level 40. 
+Wailmer evolves into [Wailord][5] at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,10 +42,21 @@ Wailmer evolves into [Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wailmer](https://github.com/Thutmose/Pokecube/wiki/Wailmer)| [Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord)| [Kyogre](https://github.com/Thutmose/Pokecube/wiki/Kyogre)| 
+| [Wailmer][6]| [Wailord][7]| [Kyogre][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Wailord
+[2]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailmer.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailmerS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Wailord
+[6]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
+[7]: https://github.com/Thutmose/Pokecube/wiki/Wailord
+[8]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
+[9]: pokemobList
+[10]: Home

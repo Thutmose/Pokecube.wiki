@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Latias](https://github.com/Thutmose/Pokecube/wiki/Latias)<- | ->[Kyogre](https://github.com/Thutmose/Pokecube/wiki/Kyogre) |
+| <- | ->[Latias][2] |
 #Latios
  | 
 --- | ---
 | Type: Dragon/Psychic
 Number: 381| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LatiosS.png]]
+![][3]![][4]
 ##Description
 Latios is a Dragon/Psychic Pokemob. 
 
@@ -44,7 +44,7 @@ Latios is a Dragon/Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Latias](https://github.com/Thutmose/Pokecube/wiki/Latias)| [Latios](https://github.com/Thutmose/Pokecube/wiki/Latios)| 
+| [Latias][5]| [Latios][6]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,6 +54,17 @@ Latios is a Dragon/Psychic Pokemob.
 | |
 | --- |
 | Type: Dragon/Psychic |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][7]![][8]
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
+[2]: https://github.com/Thutmose/Pokecube/wiki/Latias
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LatiosS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Latias
+[6]: https://github.com/Thutmose/Pokecube/wiki/Latios
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios%20Mega.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latios%20MegaS.png
+[9]: pokemobList
+[10]: Home

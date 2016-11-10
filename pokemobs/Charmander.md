@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur)<- | ->[Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon) |
+| <- | ->[Venusaur][2] |
 #Charmander
  | 
 --- | ---
 | Type: Fire
 Number: 004| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmander.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmanderS.png]]
+![][3]![][4]
 ##Description
 Charmander is a Fire Pokemob. 
-Charmander evolves into [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon) at Level 16. 
+Charmander evolves into [Charmeleon][5] at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Charmander evolves into [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/C
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander)| [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon)| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| 
-| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko)| [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle)| [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile)| 
+| [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 
+| [Slowbro][10]| [Treecko][11]| [Grovyle][12]| [Sceptile][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,5 +54,21 @@ Charmander evolves into [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/C
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
+[2]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmander.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmanderS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
+[6]: https://github.com/Thutmose/Pokecube/wiki/Charmander
+[7]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Charizard
+[9]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[10]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[11]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[12]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[13]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[14]: pokemobList
+[15]: Home

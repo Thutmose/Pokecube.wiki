@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Chimecho](https://github.com/Thutmose/Pokecube/wiki/Chimecho)<- | ->[Wynaut](https://github.com/Thutmose/Pokecube/wiki/Wynaut) |
+| <- | ->[Chimecho][2] |
 #Absol
  | 
 --- | ---
 | Type: Dark
 Number: 359| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbsolS.png]]
+![][3]![][4]
 ##Description
 Absol is a Dark Pokemob. 
 
@@ -53,9 +53,9 @@ Absol is a Dark Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
-| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
+| [Meowth][5]| [Persian][6]| [Abra][7]| [Mew][8]| 
+| [Skitty][9]| [Delcatty][10]| [Absol][11]| [Shinx][12]| 
+| [Luxio][13]| [Luxray][14]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,6 +68,25 @@ Absol is a Dark Pokemob.
 | |
 | --- |
 | Type: Dark |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][15]![][16]
 
+[List of Pokemobs][17]-------[Home][18]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Wynaut
+[2]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbsolS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[6]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[7]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[8]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[9]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[10]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[11]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[12]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[13]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[14]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol%20Mega.png
+[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol%20MegaS.png
+[17]: pokemobList
+[18]: Home

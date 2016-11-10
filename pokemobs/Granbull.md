@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)<- | ->[Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish) |
+| <- | ->[Snubbull][2] |
 #Granbull
  | 
 --- | ---
 | Type: Fairy
 Number: 210| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Granbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GranbullS.png]]
+![][3]![][4]
 ##Description
 Granbull is a Fairy Pokemob. 
-Granbull evolves from [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull).
+Granbull evolves from [Snubbull][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -51,11 +51,24 @@ Granbull evolves from [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubb
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| 
-| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
+| [Clefairy][6]| [Clefable][7]| [Cleffa][8]| [Snubbull][9]| 
+| [Granbull][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
+[2]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Granbull.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GranbullS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[6]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
+[7]: https://github.com/Thutmose/Pokecube/wiki/Clefable
+[8]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
+[9]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[10]: https://github.com/Thutmose/Pokecube/wiki/Granbull
+[11]: pokemobList
+[12]: Home

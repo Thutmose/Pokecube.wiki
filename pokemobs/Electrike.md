@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron)<- | ->[Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric) |
+| <- | ->[Aggron][2] |
 #Electrike
  | 
 --- | ---
 | Type: Electric
 Number: 309| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrike.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrikeS.png]]
+![][3]![][4]
 ##Description
 Electrike is a Electric Pokemob. 
-Electrike evolves into [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric) at Level 26. 
+Electrike evolves into [Manectric][5] at Level 26. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,12 +41,28 @@ Electrike evolves into [Manectric](https://github.com/Thutmose/Pokecube/wiki/Man
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
-| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
+| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
+| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[2]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrike.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrikeS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
+[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[14]: pokemobList
+[15]: Home

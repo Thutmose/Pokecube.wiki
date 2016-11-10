@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)<- | ->[Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite) |
+| <- | ->[Serperior][2] |
 #Tepig
  | 
 --- | ---
 | Type: Fire
 Number: 498| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tepig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TepigS.png]]
+![][3]![][4]
 ##Description
 Tepig is a Fire Pokemob. 
-Tepig evolves into [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite) at Level 17. 
+Tepig evolves into [Pignite][5] at Level 17. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,9 +41,9 @@ Tepig evolves into [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| 
-| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| 
-| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
+| [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 
+| [Spoink][10]| [Grumpig][11]| [Mamoswine][12]| [Tepig][13]| 
+| [Pignite][14]| [Emboar][15]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,5 +53,23 @@ Tepig evolves into [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite) 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[2]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tepig.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TepigS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[8]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[9]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
+[10]: https://github.com/Thutmose/Pokecube/wiki/Spoink
+[11]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
+[12]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
+[13]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[14]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[15]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[16]: pokemobList
+[17]: Home

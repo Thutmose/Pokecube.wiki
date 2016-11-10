@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)<- | ->[Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl) |
+| <- | ->[Arcanine][2] |
 #Poliwag
  | 
 --- | ---
 | Type: Water
 Number: 060| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwag.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwagS.png]]
+![][3]![][4]
 ##Description
 Poliwag is a Water Pokemob. 
-Poliwag evolves into [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl) at Level 25. 
+Poliwag evolves into [Poliwhirl][5] at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,11 +39,26 @@ Poliwag evolves into [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliw
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag)| [Poliwhirl](https://github.com/Thutmose/Pokecube/wiki/Poliwhirl)| [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath)| [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed)| 
-| [Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole)| [Palpitoad](https://github.com/Thutmose/Pokecube/wiki/Palpitoad)| [Seismitoad](https://github.com/Thutmose/Pokecube/wiki/Seismitoad)| 
+| [Poliwag][6]| [Poliwhirl][7]| [Poliwrath][8]| [Politoed][9]| 
+| [Tympole][10]| [Palpitoad][11]| [Seismitoad][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| River| Swampland| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[2]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwag.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwagS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[6]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
+[7]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[8]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
+[9]: https://github.com/Thutmose/Pokecube/wiki/Politoed
+[10]: https://github.com/Thutmose/Pokecube/wiki/Tympole
+[11]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
+[12]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
+[13]: pokemobList
+[14]: Home

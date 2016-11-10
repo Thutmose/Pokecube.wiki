@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Gallade](https://github.com/Thutmose/Pokecube/wiki/Gallade)<- | ->[Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass) |
+| <- | ->[Gallade][2] |
 #Dusknoir
  | 
 --- | ---
 | Type: Ghost
 Number: 477| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusknoir.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusknoirS.png]]
+![][3]![][4]
 ##Description
 Dusknoir is a Ghost Pokemob. 
-Dusknoir evolves from [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops).
+Dusknoir evolves from [Dusclops][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,11 +50,27 @@ Dusknoir evolves from [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Duscl
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly)| [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)| [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar)| [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull)| 
-| [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops)| [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius)| [Spiritomb](https://github.com/Thutmose/Pokecube/wiki/Spiritomb)| [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir)| 
+| [Gastly][6]| [Haunter][7]| [Gengar][8]| [Duskull][9]| 
+| [Dusclops][10]| [Mismagius][11]| [Spiritomb][12]| [Dusknoir][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Froslass
+[2]: https://github.com/Thutmose/Pokecube/wiki/Gallade
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusknoir.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusknoirS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
+[6]: https://github.com/Thutmose/Pokecube/wiki/Gastly
+[7]: https://github.com/Thutmose/Pokecube/wiki/Haunter
+[8]: https://github.com/Thutmose/Pokecube/wiki/Gengar
+[9]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[10]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
+[12]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
+[13]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[14]: pokemobList
+[15]: Home

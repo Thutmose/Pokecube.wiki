@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Cherrim](https://github.com/Thutmose/Pokecube/wiki/Cherrim)<- | ->[Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon) |
+| <- | ->[Cherrim][2] |
 #Ambipom
  | 
 --- | ---
 | Type: Normal
 Number: 424| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ambipom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmbipomS.png]]
+![][3]![][4]
 ##Description
 Ambipom is a Normal Pokemob. 
-Ambipom evolves from [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom).
+Ambipom evolves from [Aipom][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,11 +47,26 @@ Ambipom evolves from [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom)| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)| 
-| [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno)| [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape)| [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom)| 
+| [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 
+| [Monferno][10]| [Infernape][11]| [Ambipom][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | JungleHills| Jungle| Jungle M| JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[2]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ambipom.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmbipomS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Aipom
+[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[8]: https://github.com/Thutmose/Pokecube/wiki/Aipom
+[9]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[10]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[11]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[12]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[13]: pokemobList
+[14]: Home

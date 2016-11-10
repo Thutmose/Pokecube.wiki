@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)<- | ->[Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra) |
+| <- | ->[Houndour][2] |
 #Houndoom
  | 
 --- | ---
 | Type: Dark/Fire
 Number: 229| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundoomS.png]]
+![][3]![][4]
 ##Description
 Houndoom is a Dark/Fire Pokemob. 
-Houndoom evolves from [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour).
+Houndoom evolves from [Houndour][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -48,8 +48,8 @@ Houndoom evolves from [Houndour](https://github.com/Thutmose/Pokecube/wiki/Hound
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
-| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
+| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
+| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,6 +59,24 @@ Houndoom evolves from [Houndour](https://github.com/Thutmose/Pokecube/wiki/Hound
 | |
 | --- |
 | Type: Dark/Fire |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][14]![][15]
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
+[2]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundoomS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
+[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom%20Mega.png
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndoom%20MegaS.png
+[16]: pokemobList
+[17]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern)<- | ->[Yveltal](https://github.com/Thutmose/Pokecube/wiki/Yveltal) |
+| <- | ->[Noivern][2] |
 #Xerneas
  | 
 --- | ---
 | Type: Fairy
 Number: 716| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Xerneas.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/XerneasS.png]]
+![][3]![][4]
 ##Description
 Xerneas is a Fairy Pokemob. 
 
@@ -39,7 +39,7 @@ Xerneas is a Fairy Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/Xerneas)| 
+| [Xerneas][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -49,5 +49,13 @@ Xerneas is a Fairy Pokemob.
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Yveltal
+[2]: https://github.com/Thutmose/Pokecube/wiki/Noivern
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Xerneas.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/XerneasS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Xerneas
+[6]: pokemobList
+[7]: Home

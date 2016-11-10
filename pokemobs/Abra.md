@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Poliwrath](https://github.com/Thutmose/Pokecube/wiki/Poliwrath)<- | ->[Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra) |
+| <- | ->[Poliwrath][2] |
 #Abra
  | 
 --- | ---
 | Type: Psychic
 Number: 063| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png]]
+![][3]![][4]
 ##Description
 Abra is a Psychic Pokemob. 
-Abra evolves into [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra) at Level 16. 
+Abra evolves into [Kadabra][5] at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -29,9 +29,9 @@ Abra evolves into [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra) a
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| 
-| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| 
-| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
+| [Meowth][6]| [Persian][7]| [Abra][8]| [Kadabra][9]| 
+| [Alakazam][10]| [Mew][11]| [Skitty][12]| [Delcatty][13]| 
+| [Absol][14]| [Shinx][15]| [Luxio][16]| [Luxray][17]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -51,5 +51,25 @@ Abra evolves into [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra) a
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][18]-------[Home][19]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[2]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[7]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[8]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[9]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[10]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[12]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[13]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[14]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[15]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[16]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[17]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[18]: pokemobList
+[19]: Home

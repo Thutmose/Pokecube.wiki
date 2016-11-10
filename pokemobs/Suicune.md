@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Entei](https://github.com/Thutmose/Pokecube/wiki/Entei)<- | ->[Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar) |
+| <- | ->[Entei][2] |
 #Suicune
  | 
 --- | ---
 | Type: Water
 Number: 245| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Suicune.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SuicuneS.png]]
+![][3]![][4]
 ##Description
 Suicune is a Water Pokemob. 
 
@@ -41,7 +41,7 @@ Suicune is a Water Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Suicune](https://github.com/Thutmose/Pokecube/wiki/Suicune)| 
+| [Suicune][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -50,5 +50,13 @@ Suicune is a Water Pokemob.
 | Cold Beach| Desert M| Ice Mountains| Ice Plains| 
 | Cold Taiga Hills| Cold Taiga| Mesa (Bryce)| Mesa Plateau M| 
 | Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Entei
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Suicune.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SuicuneS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Suicune
+[6]: pokemobList
+[7]: Home

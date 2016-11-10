@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet)<- | ->[Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull) |
+| <- | ->[Shuppet][2] |
 #Banette
  | 
 --- | ---
 | Type: Ghost
 Number: 354| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BanetteS.png]]
+![][3]![][4]
 ##Description
 Banette is a Ghost Pokemob. 
-Banette evolves from [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet).
+Banette evolves from [Shuppet][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,7 +44,7 @@ Banette evolves from [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy)| [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol)| [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet)| [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette)| 
+| [Baltoy][6]| [Claydol][7]| [Shuppet][8]| [Banette][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,6 +54,20 @@ Banette evolves from [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet
 | |
 | --- |
 | Type: Ghost |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][10]![][11]
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[2]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BanetteS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
+[6]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
+[7]: https://github.com/Thutmose/Pokecube/wiki/Claydol
+[8]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
+[9]: https://github.com/Thutmose/Pokecube/wiki/Banette
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette%20Mega.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Banette%20MegaS.png
+[12]: pokemobList
+[13]: Home

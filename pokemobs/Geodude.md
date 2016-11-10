@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel)<- | ->[Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler) |
+| <- | ->[Tentacruel][2] |
 #Geodude
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 074| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png]]
+![][3]![][4]
 ##Description
 Geodude is a Rock/Ground Pokemob. 
-Geodude evolves into [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler) at Level 25. 
+Geodude evolves into [Graveler][5] at Level 25. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Geodude evolves into [Graveler](https://github.com/Thutmose/Pokecube/wiki/Gravel
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)| [Shuckle](https://github.com/Thutmose/Pokecube/wiki/Shuckle)| 
+| [Geodude][6]| [Graveler][7]| [Golem][8]| [Shuckle][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,5 +64,17 @@ Geodude evolves into [Graveler](https://github.com/Thutmose/Pokecube/wiki/Gravel
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[2]: https://github.com/Thutmose/Pokecube/wiki/Tentacruel
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
+[7]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[8]: https://github.com/Thutmose/Pokecube/wiki/Golem
+[9]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
+[10]: pokemobList
+[11]: Home

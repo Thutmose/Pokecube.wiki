@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)<- | ->[Machop](https://github.com/Thutmose/Pokecube/wiki/Machop) |
+| <- | ->[Kadabra][2] |
 #Alakazam
  | 
 --- | ---
 | Type: Psychic
 Number: 065| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AlakazamS.png]]
+![][3]![][4]
 ##Description
 Alakazam is a Psychic Pokemob. 
-Alakazam evolves from [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra).
+Alakazam evolves from [Kadabra][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -39,10 +39,10 @@ Alakazam evolves from [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabr
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| 
-| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime)| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)| 
-| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)| 
-| [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.)| 
+| [Abra][6]| [Kadabra][7]| [Alakazam][8]| [Machop][9]| 
+| [Machoke][10]| [Machamp][11]| [Mr. Mime][12]| [Jynx][13]| 
+| [Ralts][14]| [Kirlia][15]| [Gardevoir][16]| [Smoochum][17]| 
+| [Mime Jr.][18]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,6 +67,29 @@ Alakazam evolves from [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabr
 | |
 | --- |
 | Type: Psychic |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][19]![][20]
 
+[List of Pokemobs][21]-------[Home][22]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[2]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AlakazamS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[6]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[7]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[8]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
+[9]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[10]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[11]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[12]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
+[13]: https://github.com/Thutmose/Pokecube/wiki/Jynx
+[14]: https://github.com/Thutmose/Pokecube/wiki/Ralts
+[15]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[16]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
+[17]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
+[18]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[19]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam%20Mega.png
+[20]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Alakazam%20MegaS.png
+[21]: pokemobList
+[22]: Home

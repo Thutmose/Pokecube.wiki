@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)<- | ->[Audino](https://github.com/Thutmose/Pokecube/wiki/Audino) |
+| <- | ->[Woobat][2] |
 #Swoobat
  | 
 --- | ---
 | Type: Psychic/Flying
 Number: 528| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swoobat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwoobatS.png]]
+![][3]![][4]
 ##Description
 Swoobat is a Psychic/Flying Pokemob. 
-Swoobat evolves from [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat).
+Swoobat evolves from [Woobat][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,11 +44,26 @@ Swoobat evolves from [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat)| [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat)| [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat)| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)| 
-| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern)| 
+| [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 
+| [Swoobat][10]| [Noibat][11]| [Noivern][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Audino
+[2]: https://github.com/Thutmose/Pokecube/wiki/Woobat
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swoobat.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwoobatS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Woobat
+[6]: https://github.com/Thutmose/Pokecube/wiki/Zubat
+[7]: https://github.com/Thutmose/Pokecube/wiki/Golbat
+[8]: https://github.com/Thutmose/Pokecube/wiki/Crobat
+[9]: https://github.com/Thutmose/Pokecube/wiki/Woobat
+[10]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
+[11]: https://github.com/Thutmose/Pokecube/wiki/Noibat
+[12]: https://github.com/Thutmose/Pokecube/wiki/Noivern
+[13]: pokemobList
+[14]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)<- | ->[Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu) |
+| <- | ->[Ekans][2] |
 #Arbok
  | 
 --- | ---
 | Type: Poison
 Number: 024| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arbok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArbokS.png]]
+![][3]![][4]
 ##Description
 Arbok is a Poison Pokemob. 
-Arbok evolves from [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans).
+Arbok evolves from [Ekans][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -49,8 +49,8 @@ Arbok evolves from [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)| 
-| [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine)| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)| 
+| [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 
+| [Servine][10]| [Serperior][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,5 +60,19 @@ Arbok evolves from [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans).
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
+[2]: https://github.com/Thutmose/Pokecube/wiki/Ekans
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arbok.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArbokS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Ekans
+[6]: https://github.com/Thutmose/Pokecube/wiki/Ekans
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[8]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
+[9]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[10]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[11]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[12]: pokemobList
+[13]: Home

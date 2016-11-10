@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi)<- | ->[Natu](https://github.com/Thutmose/Pokecube/wiki/Natu) |
+| <- | ->[Togepi][2] |
 #Togetic
  | 
 --- | ---
 | Type: Fairy/Flying
 Number: 176| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togetic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogeticS.png]]
+![][3]![][4]
 ##Description
 Togetic is a Fairy/Flying Pokemob. 
-Togetic evolves into [Togekiss](https://github.com/Thutmose/Pokecube/wiki/Togekiss) when given a Shiny Stone. Togetic evolves from [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi).
+Togetic evolves into [Togekiss][5] when given a Shiny Stone. Togetic evolves from [Togepi][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,11 +45,24 @@ Togetic evolves into [Togekiss](https://github.com/Thutmose/Pokecube/wiki/Togeki
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi)| [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic)| [Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey)| [Togekiss](https://github.com/Thutmose/Pokecube/wiki/Togekiss)| 
+| [Togepi][7]| [Togetic][8]| [Blissey][9]| [Togekiss][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Natu
+[2]: https://github.com/Thutmose/Pokecube/wiki/Togepi
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togetic.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogeticS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
+[6]: https://github.com/Thutmose/Pokecube/wiki/Togepi
+[7]: https://github.com/Thutmose/Pokecube/wiki/Togepi
+[8]: https://github.com/Thutmose/Pokecube/wiki/Togetic
+[9]: https://github.com/Thutmose/Pokecube/wiki/Blissey
+[10]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
+[11]: pokemobList
+[12]: Home

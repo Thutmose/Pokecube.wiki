@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)<- | ->[Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon) |
+| <- | ->[Wooper][2] |
 #Quagsire
  | 
 --- | ---
 | Type: Water/Ground
 Number: 195| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quagsire.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuagsireS.png]]
+![][3]![][4]
 ##Description
 Quagsire is a Water/Ground Pokemob. 
-Quagsire evolves from [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper).
+Quagsire evolves from [Wooper][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,11 +44,24 @@ Quagsire evolves from [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
-| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
+| [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 
+| [Swampert][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Espeon
+[2]: https://github.com/Thutmose/Pokecube/wiki/Wooper
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quagsire.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuagsireS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Wooper
+[6]: https://github.com/Thutmose/Pokecube/wiki/Wooper
+[7]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
+[8]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
+[9]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
+[10]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[11]: pokemobList
+[12]: Home

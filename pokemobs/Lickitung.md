@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan)<- | ->[Koffing](https://github.com/Thutmose/Pokecube/wiki/Koffing) |
+| <- | ->[Hitmonchan][2] |
 #Lickitung
  | 
 --- | ---
 | Type: Normal
 Number: 108| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickitung.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickitungS.png]]
+![][3]![][4]
 ##Description
 Lickitung is a Normal Pokemob. 
-Lickitung evolves into [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Lickilicky) when leveled up and knows Rollout.
+Lickitung evolves into [Lickilicky][5] when leveled up and knows Rollout.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Lickitung evolves into [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Li
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lickitung](https://github.com/Thutmose/Pokecube/wiki/Lickitung)| [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Lickilicky)| 
+| [Lickitung][6]| [Lickilicky][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -52,5 +52,15 @@ Lickitung evolves into [Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Li
 | Flower Forest| Roofed Forest M| Birch Forest M| Taiga M| 
 | Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
 | DesertHills| Extreme Hills+ M| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Koffing
+[2]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lickitung.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LickitungS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Lickilicky
+[6]: https://github.com/Thutmose/Pokecube/wiki/Lickitung
+[7]: https://github.com/Thutmose/Pokecube/wiki/Lickilicky
+[8]: pokemobList
+[9]: Home

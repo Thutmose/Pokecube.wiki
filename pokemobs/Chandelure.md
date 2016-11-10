@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent)<- | ->[Axew](https://github.com/Thutmose/Pokecube/wiki/Axew) |
+| <- | ->[Lampent][2] |
 #Chandelure
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 609| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chandelure.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChandelureS.png]]
+![][3]![][4]
 ##Description
 Chandelure is a Ghost/Fire Pokemob. 
-Chandelure evolves from [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent).
+Chandelure evolves from [Lampent][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -34,10 +34,21 @@ Chandelure evolves from [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lamp
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick](https://github.com/Thutmose/Pokecube/wiki/Litwick)| [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent)| [Chandelure](https://github.com/Thutmose/Pokecube/wiki/Chandelure)| 
+| [Litwick][6]| [Lampent][7]| [Chandelure][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Hell| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[2]: https://github.com/Thutmose/Pokecube/wiki/Lampent
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chandelure.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChandelureS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Lampent
+[6]: https://github.com/Thutmose/Pokecube/wiki/Litwick
+[7]: https://github.com/Thutmose/Pokecube/wiki/Lampent
+[8]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
+[9]: pokemobList
+[10]: Home

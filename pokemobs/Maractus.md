@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Darmanitan](https://github.com/Thutmose/Pokecube/wiki/Darmanitan)<- | ->[Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble) |
+| <- | ->[Darmanitan][2] |
 #Maractus
  | 
 --- | ---
 | Type: Grass
 Number: 556| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Maractus.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MaractusS.png]]
+![][3]![][4]
 ##Description
 Maractus is a Grass Pokemob. 
 
@@ -43,11 +43,21 @@ Maractus is a Grass Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea)| [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne)| [Maractus](https://github.com/Thutmose/Pokecube/wiki/Maractus)| 
+| [Cacnea][5]| [Cacturne][6]| [Maractus][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| DesertHills| Mesa| 
 | Mesa Plateau F| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[2]: https://github.com/Thutmose/Pokecube/wiki/Darmanitan
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Maractus.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MaractusS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
+[6]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
+[7]: https://github.com/Thutmose/Pokecube/wiki/Maractus
+[8]: pokemobList
+[9]: Home

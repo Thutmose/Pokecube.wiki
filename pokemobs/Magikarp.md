@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Tauros](https://github.com/Thutmose/Pokecube/wiki/Tauros)<- | ->[Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados) |
+| <- | ->[Tauros][2] |
 #Magikarp
  | 
 --- | ---
 | Type: Water
 Number: 129| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magikarp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagikarpS.png]]
+![][3]![][4]
 ##Description
 Magikarp is a Water Pokemob. 
-Magikarp evolves into [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados) at Level 20. 
+Magikarp evolves into [Gyarados][5] at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -19,11 +19,11 @@ Magikarp evolves into [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyara
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen](https://github.com/Thutmose/Pokecube/wiki/Goldeen)| [Seaking](https://github.com/Thutmose/Pokecube/wiki/Seaking)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados)| 
-| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)| [Lanturn](https://github.com/Thutmose/Pokecube/wiki/Lanturn)| [Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish)| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| 
-| [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)| [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)| [Barboach](https://github.com/Thutmose/Pokecube/wiki/Barboach)| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)| 
-| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail)| [Gorebyss](https://github.com/Thutmose/Pokecube/wiki/Gorebyss)| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| 
-| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
+| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Gyarados][9]| 
+| [Chinchou][10]| [Lanturn][11]| [Qwilfish][12]| [Remoraid][13]| 
+| [Carvanha][14]| [Sharpedo][15]| [Barboach][16]| [Whiscash][17]| 
+| [Feebas][18]| [Huntail][19]| [Gorebyss][20]| [Relicanth][21]| 
+| [Alomomola][22]| [Stunfisk][23]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -43,5 +43,31 @@ Magikarp evolves into [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyara
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][24]-------[Home][25]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[2]: https://github.com/Thutmose/Pokecube/wiki/Tauros
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magikarp.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagikarpS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[6]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
+[7]: https://github.com/Thutmose/Pokecube/wiki/Seaking
+[8]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[10]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
+[11]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
+[12]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
+[13]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
+[14]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
+[15]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
+[16]: https://github.com/Thutmose/Pokecube/wiki/Barboach
+[17]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
+[18]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[19]: https://github.com/Thutmose/Pokecube/wiki/Huntail
+[20]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
+[21]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
+[22]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
+[23]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
+[24]: pokemobList
+[25]: Home

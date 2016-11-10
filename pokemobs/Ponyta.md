@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)<- | ->[Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidash) |
+| <- | ->[Golem][2] |
 #Ponyta
  | 
 --- | ---
 | Type: Fire
 Number: 077| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ponyta.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PonytaS.png]]
+![][3]![][4]
 ##Description
 Ponyta is a Fire Pokemob. 
-Ponyta evolves into [Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidash) at Level 40. 
+Ponyta evolves into [Rapidash][5] at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,11 +41,21 @@ Ponyta evolves into [Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidas
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ponyta](https://github.com/Thutmose/Pokecube/wiki/Ponyta)| [Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidash)| 
+| [Ponyta][6]| [Rapidash][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Rapidash
+[2]: https://github.com/Thutmose/Pokecube/wiki/Golem
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ponyta.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PonytaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Rapidash
+[6]: https://github.com/Thutmose/Pokecube/wiki/Ponyta
+[7]: https://github.com/Thutmose/Pokecube/wiki/Rapidash
+[8]: pokemobList
+[9]: Home

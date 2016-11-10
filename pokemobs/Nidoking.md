@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino)<- | ->[Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy) |
+| <- | ->[Nidorino][2] |
 #Nidoking
  | 
 --- | ---
 | Type: Poison/Ground
 Number: 034| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidoking.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidokingS.png]]
+![][3]![][4]
 ##Description
 Nidoking is a Poison/Ground Pokemob. 
-Nidoking evolves from [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino).
+Nidoking evolves from [Nidorino][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,18 +45,55 @@ Nidoking evolves from [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidor
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rattata](https://github.com/Thutmose/Pokecube/wiki/Rattata)| [Raticate](https://github.com/Thutmose/Pokecube/wiki/Raticate)| [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu)| [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu)| 
-| [Sandshrew](https://github.com/Thutmose/Pokecube/wiki/Sandshrew)| [Sandslash](https://github.com/Thutmose/Pokecube/wiki/Sandslash)| [NidoranF](https://github.com/Thutmose/Pokecube/wiki/NidoranF)| [Nidorina](https://github.com/Thutmose/Pokecube/wiki/Nidorina)| 
-| [Nidoqueen](https://github.com/Thutmose/Pokecube/wiki/Nidoqueen)| [NidoranM](https://github.com/Thutmose/Pokecube/wiki/NidoranM)| [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino)| [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking)| 
-| [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon)| [Cyndaquil](https://github.com/Thutmose/Pokecube/wiki/Cyndaquil)| [Sentret](https://github.com/Thutmose/Pokecube/wiki/Sentret)| [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu)| 
-| [Marill](https://github.com/Thutmose/Pokecube/wiki/Marill)| [Azumarill](https://github.com/Thutmose/Pokecube/wiki/Azumarill)| [Whismur](https://github.com/Thutmose/Pokecube/wiki/Whismur)| [Loudred](https://github.com/Thutmose/Pokecube/wiki/Loudred)| 
-| [Exploud](https://github.com/Thutmose/Pokecube/wiki/Exploud)| [Azurill](https://github.com/Thutmose/Pokecube/wiki/Azurill)| [Plusle](https://github.com/Thutmose/Pokecube/wiki/Plusle)| [Minun](https://github.com/Thutmose/Pokecube/wiki/Minun)| 
-| [Bidoof](https://github.com/Thutmose/Pokecube/wiki/Bidoof)| [Bibarel](https://github.com/Thutmose/Pokecube/wiki/Bibarel)| [Pachirisu](https://github.com/Thutmose/Pokecube/wiki/Pachirisu)| [Emolga](https://github.com/Thutmose/Pokecube/wiki/Emolga)| 
-| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/Dedenne)| 
+| [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 
+| [Sandshrew][10]| [Sandslash][11]| [NidoranF][12]| [Nidorina][13]| 
+| [Nidoqueen][14]| [NidoranM][15]| [Nidorino][16]| [Nidoking][17]| 
+| [Rhydon][18]| [Cyndaquil][19]| [Sentret][20]| [Pichu][21]| 
+| [Marill][22]| [Azumarill][23]| [Whismur][24]| [Loudred][25]| 
+| [Exploud][26]| [Azurill][27]| [Plusle][28]| [Minun][29]| 
+| [Bidoof][30]| [Bibarel][31]| [Pachirisu][32]| [Emolga][33]| 
+| [Dedenne][34]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][35]-------[Home][36]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
+[2]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidoking.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidokingS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
+[6]: https://github.com/Thutmose/Pokecube/wiki/Rattata
+[7]: https://github.com/Thutmose/Pokecube/wiki/Raticate
+[8]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
+[9]: https://github.com/Thutmose/Pokecube/wiki/Raichu
+[10]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew
+[11]: https://github.com/Thutmose/Pokecube/wiki/Sandslash
+[12]: https://github.com/Thutmose/Pokecube/wiki/NidoranF
+[13]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
+[14]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
+[15]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
+[16]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
+[17]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
+[18]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[21]: https://github.com/Thutmose/Pokecube/wiki/Pichu
+[22]: https://github.com/Thutmose/Pokecube/wiki/Marill
+[23]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
+[24]: https://github.com/Thutmose/Pokecube/wiki/Whismur
+[25]: https://github.com/Thutmose/Pokecube/wiki/Loudred
+[26]: https://github.com/Thutmose/Pokecube/wiki/Exploud
+[27]: https://github.com/Thutmose/Pokecube/wiki/Azurill
+[28]: https://github.com/Thutmose/Pokecube/wiki/Plusle
+[29]: https://github.com/Thutmose/Pokecube/wiki/Minun
+[30]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
+[31]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
+[32]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
+[33]: https://github.com/Thutmose/Pokecube/wiki/Emolga
+[34]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
+[35]: pokemobList
+[36]: Home

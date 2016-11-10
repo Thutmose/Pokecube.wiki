@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)<- | ->[Corsola](https://github.com/Thutmose/Pokecube/wiki/Corsola) |
+| <- | ->[Swinub][2] |
 #Piloswine
  | 
 --- | ---
 | Type: Ice/Ground
 Number: 221| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Piloswine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PiloswineS.png]]
+![][3]![][4]
 ##Description
 Piloswine is a Ice/Ground Pokemob. 
-Piloswine evolves into [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine) when leveled up and knows Ancient Power.Piloswine evolves from [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub).
+Piloswine evolves into [Mamoswine][5] when leveled up and knows Ancient Power.Piloswine evolves from [Swinub][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,14 +46,33 @@ Piloswine evolves into [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mam
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| 
-| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| 
-| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
+| [Mankey][7]| [Primeape][8]| [Swinub][9]| [Piloswine][10]| 
+| [Spoink][11]| [Grumpig][12]| [Mamoswine][13]| [Tepig][14]| 
+| [Pignite][15]| [Emboar][16]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][17]-------[Home][18]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Corsola
+[2]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Piloswine.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PiloswineS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
+[6]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[7]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[8]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[9]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[10]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
+[11]: https://github.com/Thutmose/Pokecube/wiki/Spoink
+[12]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
+[13]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
+[14]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[15]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[16]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[17]: pokemobList
+[18]: Home

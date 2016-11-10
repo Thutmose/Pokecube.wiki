@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuffet)<- | ->[Pineco](https://github.com/Thutmose/Pokecube/wiki/Pineco) |
+| <- | ->[Wobbuffet][2] |
 #Girafarig
  | 
 --- | ---
 | Type: Normal/Psychic
 Number: 203| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Girafarig.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GirafarigS.png]]
+![][3]![][4]
 ##Description
 Girafarig is a Normal/Psychic Pokemob. 
 
@@ -43,10 +43,10 @@ Girafarig is a Normal/Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep)| [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy)| 
-| [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos)| [Girafarig](https://github.com/Thutmose/Pokecube/wiki/Girafarig)| [Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler)| [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel)| 
-| [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt)| [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas)| [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon)| [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling)| 
-| [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck)| 
+| [Slowpoke][5]| [Slowbro][6]| [Mareep][7]| [Flaaffy][8]| 
+| [Ampharos][9]| [Girafarig][10]| [Stantler][11]| [Numel][12]| 
+| [Camerupt][13]| [Hippopotas][14]| [Hippowdon][15]| [Deerling][16]| 
+| [Sawsbuck][17]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -56,5 +56,25 @@ Girafarig is a Normal/Psychic Pokemob.
 | Desert M| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| 
 | Mega Spruce Taiga| Mesa (Bryce)| Mesa Plateau M| Birch Forest| 
 | Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][18]-------[Home][19]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Pineco
+[2]: https://github.com/Thutmose/Pokecube/wiki/Wobbuffet
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Girafarig.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GirafarigS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[7]: https://github.com/Thutmose/Pokecube/wiki/Mareep
+[8]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[9]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
+[10]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
+[11]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[12]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[13]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[14]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[15]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[16]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[17]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[18]: pokemobList
+[19]: Home

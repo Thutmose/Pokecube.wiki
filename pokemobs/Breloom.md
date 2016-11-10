@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)<- | ->[Nincada](https://github.com/Thutmose/Pokecube/wiki/Nincada) |
+| <- | ->[Shroomish][2] |
 #Breloom
  | 
 --- | ---
 | Type: Grass/Fighting
 Number: 286| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Breloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BreloomS.png]]
+![][3]![][4]
 ##Description
 Breloom is a Grass/Fighting Pokemob. 
-Breloom evolves from [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish).
+Breloom evolves from [Shroomish][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,10 +46,10 @@ Breloom evolves from [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| 
-| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee)| [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan)| [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue)| 
-| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)| 
-| [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss)| 
+| [Paras][6]| [Parasect][7]| [Machop][8]| [Machoke][9]| 
+| [Machamp][10]| [Hitmonlee][11]| [Hitmonchan][12]| [Tyrogue][13]| 
+| [Blaziken][14]| [Shroomish][15]| [Breloom][16]| [Foongus][17]| 
+| [Amoonguss][18]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,5 +58,26 @@ Breloom evolves from [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroo
 | Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
 | Roofed Forest| Mega Spruce Taiga| Jungle| Birch Forest| 
 | MushroomIsland| Jungle M| JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][19]-------[Home][20]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Nincada
+[2]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Breloom.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BreloomS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
+[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
+[8]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[9]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[11]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
+[12]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[13]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[14]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[15]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[16]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[17]: https://github.com/Thutmose/Pokecube/wiki/Foongus
+[18]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss
+[19]: pokemobList
+[20]: Home

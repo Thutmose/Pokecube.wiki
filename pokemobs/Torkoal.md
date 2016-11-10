@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt)<- | ->[Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink) |
+| <- | ->[Camerupt][2] |
 #Torkoal
  | 
 --- | ---
 | Type: Fire
 Number: 324| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torkoal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorkoalS.png]]
+![][3]![][4]
 ##Description
 Torkoal is a Fire Pokemob. 
 
@@ -45,12 +45,26 @@ Torkoal is a Fire Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle)| [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle)| [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise)| [Torkoal](https://github.com/Thutmose/Pokecube/wiki/Torkoal)| 
-| [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig)| [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)| [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra)| 
+| [Squirtle][5]| [Wartortle][6]| [Blastoise][7]| [Torkoal][8]| 
+| [Turtwig][9]| [Grotle][10]| [Torterra][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Hell| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Spoink
+[2]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torkoal.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorkoalS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
+[6]: https://github.com/Thutmose/Pokecube/wiki/Wartortle
+[7]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
+[8]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
+[9]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
+[10]: https://github.com/Thutmose/Pokecube/wiki/Grotle
+[11]: https://github.com/Thutmose/Pokecube/wiki/Torterra
+[12]: pokemobList
+[13]: Home

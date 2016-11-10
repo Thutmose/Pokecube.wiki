@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon)<- | ->[Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike) |
+| <- | ->[Lairon][2] |
 #Aggron
  | 
 --- | ---
 | Type: Steel/Rock
 Number: 306| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AggronS.png]]
+![][3]![][4]
 ##Description
 Aggron is a Steel/Rock Pokemob. 
-Aggron evolves from [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon).
+Aggron evolves from [Lairon][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -52,7 +52,7 @@ Aggron evolves from [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron)| [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon)| [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron)| 
+| [Aron][6]| [Lairon][7]| [Aggron][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,6 +67,19 @@ Aggron evolves from [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon).
 | |
 | --- |
 | Type: Steel |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][9]![][10]
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[2]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AggronS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[6]: https://github.com/Thutmose/Pokecube/wiki/Aron
+[7]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron%20Mega.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron%20MegaS.png
+[11]: pokemobList
+[12]: Home

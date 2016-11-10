@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott)<- | ->[Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurott) |
+| <- | ->[Oshawott][2] |
 #Dewott
  | 
 --- | ---
 | Type: Water
 Number: 502| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewottS.png]]
+![][3]![][4]
 ##Description
 Dewott is a Water Pokemob. 
-Dewott evolves into [Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurott) at Level 36. Dewott evolves from [Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott).
+Dewott evolves into [Samurott][5] at Level 36. Dewott evolves from [Oshawott][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,13 +46,36 @@ Dewott evolves into [Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurot
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava](https://github.com/Thutmose/Pokecube/wiki/Quilava)| [Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typhlosion)| [Furret](https://github.com/Thutmose/Pokecube/wiki/Furret)| [Sneasel](https://github.com/Thutmose/Pokecube/wiki/Sneasel)| 
-| [Zigzagoon](https://github.com/Thutmose/Pokecube/wiki/Zigzagoon)| [Linoone](https://github.com/Thutmose/Pokecube/wiki/Linoone)| [Buizel](https://github.com/Thutmose/Pokecube/wiki/Buizel)| [Floatzel](https://github.com/Thutmose/Pokecube/wiki/Floatzel)| 
-| [Weavile](https://github.com/Thutmose/Pokecube/wiki/Weavile)| [Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott)| [Dewott](https://github.com/Thutmose/Pokecube/wiki/Dewott)| [Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurott)| 
-| [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat)| [Watchog](https://github.com/Thutmose/Pokecube/wiki/Watchog)| 
+| [Quilava][7]| [Typhlosion][8]| [Furret][9]| [Sneasel][10]| 
+| [Zigzagoon][11]| [Linoone][12]| [Buizel][13]| [Floatzel][14]| 
+| [Weavile][15]| [Oshawott][16]| [Dewott][17]| [Samurott][18]| 
+| [Patrat][19]| [Watchog][20]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][21]-------[Home][22]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[2]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewott.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewottS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[6]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[7]: https://github.com/Thutmose/Pokecube/wiki/Quilava
+[8]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
+[9]: https://github.com/Thutmose/Pokecube/wiki/Furret
+[10]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
+[11]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
+[12]: https://github.com/Thutmose/Pokecube/wiki/Linoone
+[13]: https://github.com/Thutmose/Pokecube/wiki/Buizel
+[14]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
+[15]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[16]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[17]: https://github.com/Thutmose/Pokecube/wiki/Dewott
+[18]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[19]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[20]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[21]: pokemobList
+[22]: Home

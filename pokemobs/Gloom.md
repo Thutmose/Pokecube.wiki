@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Oddish](https://github.com/Thutmose/Pokecube/wiki/Oddish)<- | ->[Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume) |
+| <- | ->[Oddish][2] |
 #Gloom
  | 
 --- | ---
 | Type: Grass/Poison
 Number: 044| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gloom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GloomS.png]]
+![][3]![][4]
 ##Description
 Gloom is a Grass/Poison Pokemob. 
-Gloom evolves into [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume) when given a Leaf Stone. Gloom evolves into [Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom) when given a Sun Stone. Gloom evolves from [Oddish](https://github.com/Thutmose/Pokecube/wiki/Oddish).
+Gloom evolves into [Vileplume][5] when given a Leaf Stone. Gloom evolves into [Bellossom][6] when given a Sun Stone. Gloom evolves from [Oddish][7].
 
 ##Natural Moves List
 | Level | Move | 
@@ -41,10 +41,24 @@ Gloom evolves into [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplu
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Oddish](https://github.com/Thutmose/Pokecube/wiki/Oddish)| [Gloom](https://github.com/Thutmose/Pokecube/wiki/Gloom)| [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume)| [Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom)| 
+| [Oddish][8]| [Gloom][9]| [Vileplume][10]| [Bellossom][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Vileplume
+[2]: https://github.com/Thutmose/Pokecube/wiki/Oddish
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gloom.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GloomS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Vileplume
+[6]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
+[7]: https://github.com/Thutmose/Pokecube/wiki/Oddish
+[8]: https://github.com/Thutmose/Pokecube/wiki/Oddish
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gloom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Vileplume
+[11]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
+[12]: pokemobList
+[13]: Home

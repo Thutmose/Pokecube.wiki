@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik)<- | ->[Ferroseed](https://github.com/Thutmose/Pokecube/wiki/Ferroseed) |
+| <- | ->[Joltik][2] |
 #Galvantula
  | 
 --- | ---
 | Type: Bug/Electric
 Number: 596| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Galvantula.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalvantulaS.png]]
+![][3]![][4]
 ##Description
 Galvantula is a Bug/Electric Pokemob. 
-Galvantula evolves from [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik).
+Galvantula evolves from [Joltik][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,12 +47,31 @@ Galvantula evolves from [Joltik](https://github.com/Thutmose/Pokecube/wiki/Jolti
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat)| [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak)| 
-| [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados)| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)| [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi)| [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion)| 
-| [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor)| [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik)| [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula)| 
+| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
+| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
+| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][17]-------[Home][18]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[2]: https://github.com/Thutmose/Pokecube/wiki/Joltik
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Galvantula.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalvantulaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Joltik
+[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
+[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
+[8]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[9]: https://github.com/Thutmose/Pokecube/wiki/Spinarak
+[10]: https://github.com/Thutmose/Pokecube/wiki/Ariados
+[11]: https://github.com/Thutmose/Pokecube/wiki/Gligar
+[12]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
+[13]: https://github.com/Thutmose/Pokecube/wiki/Drapion
+[14]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
+[15]: https://github.com/Thutmose/Pokecube/wiki/Joltik
+[16]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
+[17]: pokemobList
+[18]: Home

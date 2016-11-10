@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Skarmory](https://github.com/Thutmose/Pokecube/wiki/Skarmory)<- | ->[Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom) |
+| <- | ->[Skarmory][2] |
 #Houndour
  | 
 --- | ---
 | Type: Dark/Fire
 Number: 228| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndour.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundourS.png]]
+![][3]![][4]
 ##Description
 Houndour is a Dark/Fire Pokemob. 
-Houndour evolves into [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom) at Level 24. 
+Houndour evolves into [Houndoom][5] at Level 24. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,11 +42,27 @@ Houndour evolves into [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Hound
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
-| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
+| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
+| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[2]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Houndour.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HoundourS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
+[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[14]: pokemobList
+[15]: Home

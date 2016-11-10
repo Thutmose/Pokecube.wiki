@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)<- | ->[Voltorb](https://github.com/Thutmose/Pokecube/wiki/Voltorb) |
+| <- | ->[Krabby][2] |
 #Kingler
  | 
 --- | ---
 | Type: Water
 Number: 099| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kingler.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KinglerS.png]]
+![][3]![][4]
 ##Description
 Kingler is a Water Pokemob. 
-Kingler evolves from [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby).
+Kingler evolves from [Krabby][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,8 +46,8 @@ Kingler evolves from [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)| [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler)| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)| 
-| [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
+| [Slowbro][6]| [Krabby][7]| [Kingler][8]| [Corphish][9]| 
+| [Crawdaunt][10]| [Dwebble][11]| [Crustle][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,5 +67,20 @@ Kingler evolves from [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby).
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Voltorb
+[2]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kingler.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KinglerS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[7]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[8]: https://github.com/Thutmose/Pokecube/wiki/Kingler
+[9]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[10]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[12]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[13]: pokemobList
+[14]: Home

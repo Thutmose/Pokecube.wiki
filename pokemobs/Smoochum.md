@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Hitmontop](https://github.com/Thutmose/Pokecube/wiki/Hitmontop)<- | ->[Elekid](https://github.com/Thutmose/Pokecube/wiki/Elekid) |
+| <- | ->[Hitmontop][2] |
 #Smoochum
  | 
 --- | ---
 | Type: Ice/Psychic
 Number: 238| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smoochum.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmoochumS.png]]
+![][3]![][4]
 ##Description
 Smoochum is a Ice/Psychic Pokemob. 
-Smoochum evolves into [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx) at Level 30. 
+Smoochum evolves into [Jynx][5] at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +40,28 @@ Smoochum evolves into [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| 
-| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime)| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)| 
-| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 
+| [Machamp][10]| [Mr. Mime][11]| [Jynx][12]| [Smoochum][13]| 
+| [Ralts][14]| [Kirlia][15]| [Gardevoir][16]| [Mime Jr.][17]| 
 
+[List of Pokemobs][18]-------[Home][19]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Elekid
+[2]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smoochum.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmoochumS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Jynx
+[6]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[7]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
+[8]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[9]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
+[12]: https://github.com/Thutmose/Pokecube/wiki/Jynx
+[13]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
+[14]: https://github.com/Thutmose/Pokecube/wiki/Ralts
+[15]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[16]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
+[17]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[18]: pokemobList
+[19]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea)<- | ->[Swablu](https://github.com/Thutmose/Pokecube/wiki/Swablu) |
+| <- | ->[Cacnea][2] |
 #Cacturne
  | 
 --- | ---
 | Type: Grass/Dark
 Number: 332| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacturne.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacturneS.png]]
+![][3]![][4]
 ##Description
 Cacturne is a Grass/Dark Pokemob. 
-Cacturne evolves from [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea).
+Cacturne evolves from [Cacnea][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -49,11 +49,22 @@ Cacturne evolves from [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea)| [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne)| [Maractus](https://github.com/Thutmose/Pokecube/wiki/Maractus)| 
+| [Cacnea][6]| [Cacturne][7]| [Maractus][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| DesertHills| Mesa| 
 | Mesa Plateau F| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[2]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacturne.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacturneS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
+[6]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
+[7]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
+[8]: https://github.com/Thutmose/Pokecube/wiki/Maractus
+[9]: pokemobList
+[10]: Home

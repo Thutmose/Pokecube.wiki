@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff)<- | ->[Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat) |
+| <- | ->[Jigglypuff][2] |
 #Wigglytuff
  | 
 --- | ---
 | Type: Normal/Fairy
 Number: 040| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wigglytuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WigglytuffS.png]]
+![][3]![][4]
 ##Description
 Wigglytuff is a Normal/Fairy Pokemob. 
-Wigglytuff evolves from [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff).
+Wigglytuff evolves from [Jigglypuff][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -39,7 +39,20 @@ Wigglytuff evolves from [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/J
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff)| [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff)| [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff)| [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon)| 
-| [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 
+| [Drifblim][10]| 
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Zubat
+[2]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wigglytuff.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WigglytuffS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
+[6]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
+[7]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
+[8]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
+[9]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
+[11]: pokemobList
+[12]: Home

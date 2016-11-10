@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Kyogre](https://github.com/Thutmose/Pokecube/wiki/Kyogre)<- | ->[Rayquaza](https://github.com/Thutmose/Pokecube/wiki/Rayquaza) |
+| <- | ->[Kyogre][2] |
 #Groudon
  | 
 --- | ---
 | Type: Ground
 Number: 383| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GroudonS.png]]
+![][3]![][4]
 ##Description
 Groudon is a Ground Pokemob. 
 
@@ -43,7 +43,7 @@ Groudon is a Ground Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Groudon](https://github.com/Thutmose/Pokecube/wiki/Groudon)| 
+| [Groudon][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,6 +53,16 @@ Groudon is a Ground Pokemob.
 | |
 | --- |
 | Type: Ground |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon Primal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon PrimalS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][6]![][7]
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Rayquaza
+[2]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GroudonS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Groudon
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon%20Primal.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon%20PrimalS.png
+[8]: pokemobList
+[9]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra)<- | ->[Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump) |
+| <- | ->[Goodra][2] |
 #Klefki
  | 
 --- | ---
 | Type: Steel/Fairy
 Number: 707| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klefki.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlefkiS.png]]
+![][3]![][4]
 ##Description
 Klefki is a Steel/Fairy Pokemob. 
 
@@ -35,10 +35,18 @@ Klefki is a Steel/Fairy Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klefki](https://github.com/Thutmose/Pokecube/wiki/Klefki)| 
+| [Klefki][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Ruins| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[2]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Klefki.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KlefkiS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Klefki
+[6]: pokemobList
+[7]: Home

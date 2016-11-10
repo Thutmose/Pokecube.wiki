@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Mewtwo](https://github.com/Thutmose/Pokecube/wiki/Mewtwo)<- | ->[Chikorita](https://github.com/Thutmose/Pokecube/wiki/Chikorita) |
+| <- | ->[Mewtwo][2] |
 #Mew
  | 
 --- | ---
 | Type: Psychic
 Number: 151| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mew.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewS.png]]
+![][3]![][4]
 ##Description
 Mew is a Psychic Pokemob. 
 
@@ -52,12 +52,29 @@ Mew is a Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
-| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
+| [Meowth][5]| [Persian][6]| [Abra][7]| [Mew][8]| 
+| [Skitty][9]| [Delcatty][10]| [Absol][11]| [Shinx][12]| 
+| [Luxio][13]| [Luxray][14]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | JungleHills| Jungle M| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
+[2]: https://github.com/Thutmose/Pokecube/wiki/Mewtwo
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mew.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[6]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[7]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[8]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[9]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[10]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[11]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[12]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[13]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[14]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[15]: pokemobList
+[16]: Home

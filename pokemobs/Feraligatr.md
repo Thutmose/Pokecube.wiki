@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw)<- | ->[Sentret](https://github.com/Thutmose/Pokecube/wiki/Sentret) |
+| <- | ->[Croconaw][2] |
 #Feraligatr
  | 
 --- | ---
 | Type: Water
 Number: 160| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Feraligatr.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FeraligatrS.png]]
+![][3]![][4]
 ##Description
 Feraligatr is a Water Pokemob. 
-Feraligatr evolves from [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw).
+Feraligatr evolves from [Croconaw][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -52,11 +52,25 @@ Feraligatr evolves from [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Cro
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile)| [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw)| [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr)| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)| 
-| [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok)| [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile)| 
+| [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 
+| [Krokorok][10]| [Krookodile][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[2]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Feraligatr.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FeraligatrS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
+[6]: https://github.com/Thutmose/Pokecube/wiki/Totodile
+[7]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
+[8]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
+[9]: https://github.com/Thutmose/Pokecube/wiki/Sandile
+[10]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
+[11]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
+[12]: pokemobList
+[13]: Home

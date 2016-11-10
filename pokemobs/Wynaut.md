@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)<- | ->[Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt) |
+| <- | ->[Absol][2] |
 #Wynaut
  | 
 --- | ---
 | Type: Psychic
 Number: 360| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wynaut.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WynautS.png]]
+![][3]![][4]
 ##Description
 Wynaut is a Psychic Pokemob. 
-Wynaut evolves into [Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuffet) at Level 15. 
+Wynaut evolves into [Wobbuffet][5] at Level 15. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -21,6 +21,16 @@ Wynaut evolves into [Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuf
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wobbuffet](https://github.com/Thutmose/Pokecube/wiki/Wobbuffet)| [Wynaut](https://github.com/Thutmose/Pokecube/wiki/Wynaut)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Wobbuffet][6]| [Wynaut][7]| 
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
+[2]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wynaut.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WynautS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Wobbuffet
+[6]: https://github.com/Thutmose/Pokecube/wiki/Wobbuffet
+[7]: https://github.com/Thutmose/Pokecube/wiki/Wynaut
+[8]: pokemobList
+[9]: Home

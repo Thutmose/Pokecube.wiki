@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)<- | ->[Poliwag](https://github.com/Thutmose/Pokecube/wiki/Poliwag) |
+| <- | ->[Growlithe][2] |
 #Arcanine
  | 
 --- | ---
 | Type: Fire
 Number: 059| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arcanine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArcanineS.png]]
+![][3]![][4]
 ##Description
 Arcanine is a Fire Pokemob. 
-Arcanine evolves from [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe).
+Arcanine evolves from [Growlithe][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -37,12 +37,28 @@ Arcanine evolves from [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Grow
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
-| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
+| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
+| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
+[2]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arcanine.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ArcanineS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
+[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[14]: pokemobList
+[15]: Home

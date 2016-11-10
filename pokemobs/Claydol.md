@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy)<- | ->[Lileep](https://github.com/Thutmose/Pokecube/wiki/Lileep) |
+| <- | ->[Baltoy][2] |
 #Claydol
  | 
 --- | ---
 | Type: Ground/Psychic
 Number: 344| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Claydol.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClaydolS.png]]
+![][3]![][4]
 ##Description
 Claydol is a Ground/Psychic Pokemob. 
-Claydol evolves from [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy).
+Claydol evolves from [Baltoy][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -49,10 +49,22 @@ Claydol evolves from [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy)| [Claydol](https://github.com/Thutmose/Pokecube/wiki/Claydol)| [Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet)| [Banette](https://github.com/Thutmose/Pokecube/wiki/Banette)| 
+| [Baltoy][6]| [Claydol][7]| [Shuppet][8]| [Banette][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | DesertHills| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Lileep
+[2]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Claydol.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClaydolS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
+[6]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
+[7]: https://github.com/Thutmose/Pokecube/wiki/Claydol
+[8]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
+[9]: https://github.com/Thutmose/Pokecube/wiki/Banette
+[10]: pokemobList
+[11]: Home

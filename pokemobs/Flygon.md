@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava)<- | ->[Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea) |
+| <- | ->[Vibrava][2] |
 #Flygon
  | 
 --- | ---
 | Type: Ground/Dragon
 Number: 330| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Flygon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FlygonS.png]]
+![][3]![][4]
 ##Description
 Flygon is a Ground/Dragon Pokemob. 
-Flygon evolves from [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava).
+Flygon evolves from [Vibrava][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,17 +50,52 @@ Flygon evolves from [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Horsea](https://github.com/Thutmose/Pokecube/wiki/Horsea)| [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra)| [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados)| 
-| [Dratini](https://github.com/Thutmose/Pokecube/wiki/Dratini)| [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair)| [Dragonite](https://github.com/Thutmose/Pokecube/wiki/Dragonite)| [Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra)| 
-| [Trapinch](https://github.com/Thutmose/Pokecube/wiki/Trapinch)| [Vibrava](https://github.com/Thutmose/Pokecube/wiki/Vibrava)| [Flygon](https://github.com/Thutmose/Pokecube/wiki/Flygon)| [Altaria](https://github.com/Thutmose/Pokecube/wiki/Altaria)| 
-| [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic)| [Bagon](https://github.com/Thutmose/Pokecube/wiki/Bagon)| [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon)| [Salamence](https://github.com/Thutmose/Pokecube/wiki/Salamence)| 
-| [Gible](https://github.com/Thutmose/Pokecube/wiki/Gible)| [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite)| [Garchomp](https://github.com/Thutmose/Pokecube/wiki/Garchomp)| [Axew](https://github.com/Thutmose/Pokecube/wiki/Axew)| 
-| [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure)| [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus)| [Deino](https://github.com/Thutmose/Pokecube/wiki/Deino)| [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous)| 
-| [Hydreigon](https://github.com/Thutmose/Pokecube/wiki/Hydreigon)| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra)| 
+| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
+| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
+| [Trapinch][14]| [Vibrava][15]| [Flygon][16]| [Altaria][17]| 
+| [Milotic][18]| [Bagon][19]| [Shelgon][20]| [Salamence][21]| 
+| [Gible][22]| [Gabite][23]| [Garchomp][24]| [Axew][25]| 
+| [Fraxure][26]| [Haxorus][27]| [Deino][28]| [Zweilous][29]| 
+| [Hydreigon][30]| [Sliggoo][31]| [Goodra][32]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| DesertHills| Mesa| 
 | Mesa Plateau F| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][33]-------[Home][34]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
+[2]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Flygon.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FlygonS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
+[7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
+[8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[10]: https://github.com/Thutmose/Pokecube/wiki/Dratini
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
+[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
+[13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
+[14]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
+[15]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[16]: https://github.com/Thutmose/Pokecube/wiki/Flygon
+[17]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[18]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[19]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[23]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[24]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[25]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[26]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[27]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[28]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[29]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[30]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[31]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[32]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[33]: pokemobList
+[34]: Home

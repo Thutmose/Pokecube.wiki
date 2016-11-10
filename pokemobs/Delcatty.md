@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)<- | ->[Sableye](https://github.com/Thutmose/Pokecube/wiki/Sableye) |
+| <- | ->[Skitty][2] |
 #Delcatty
  | 
 --- | ---
 | Type: Normal
 Number: 301| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delcatty.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelcattyS.png]]
+![][3]![][4]
 ##Description
 Delcatty is a Normal Pokemob. 
-Delcatty evolves from [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty).
+Delcatty evolves from [Skitty][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -36,9 +36,9 @@ Delcatty evolves from [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
-| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
+| [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 
+| [Skitty][10]| [Delcatty][11]| [Absol][12]| [Shinx][13]| 
+| [Luxio][14]| [Luxray][15]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -48,5 +48,23 @@ Delcatty evolves from [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Sableye
+[2]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delcatty.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelcattyS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[7]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[8]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[9]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[10]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[11]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[12]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[13]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[14]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[15]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[16]: pokemobList
+[17]: Home

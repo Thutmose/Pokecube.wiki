@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur)<- | ->[Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander) |
+| <- | ->[Ivysaur][2] |
 #Venusaur
  | 
 --- | ---
 | Type: Grass/Poison
 Number: 003| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venusaur.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenusaurS.png]]
+![][3]![][4]
 ##Description
 Venusaur is a Grass/Poison Pokemob. 
-Venusaur evolves from [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur).
+Venusaur evolves from [Ivysaur][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -48,18 +48,18 @@ Venusaur evolves from [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysau
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur)| [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur)| [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur)| [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume)| 
-| [Bellsprout](https://github.com/Thutmose/Pokecube/wiki/Bellsprout)| [Weepinbell](https://github.com/Thutmose/Pokecube/wiki/Weepinbell)| [Victreebel](https://github.com/Thutmose/Pokecube/wiki/Victreebel)| [Exeggcute](https://github.com/Thutmose/Pokecube/wiki/Exeggcute)| 
-| [Exeggutor](https://github.com/Thutmose/Pokecube/wiki/Exeggutor)| [Tangela](https://github.com/Thutmose/Pokecube/wiki/Tangela)| [Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom)| [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed)| 
-| [Sunkern](https://github.com/Thutmose/Pokecube/wiki/Sunkern)| [Sunflora](https://github.com/Thutmose/Pokecube/wiki/Sunflora)| [Pineco](https://github.com/Thutmose/Pokecube/wiki/Pineco)| [Forretress](https://github.com/Thutmose/Pokecube/wiki/Forretress)| 
-| [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko)| [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle)| [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile)| [Lotad](https://github.com/Thutmose/Pokecube/wiki/Lotad)| 
-| [Lombre](https://github.com/Thutmose/Pokecube/wiki/Lombre)| [Ludicolo](https://github.com/Thutmose/Pokecube/wiki/Ludicolo)| [Seedot](https://github.com/Thutmose/Pokecube/wiki/Seedot)| [Nuzleaf](https://github.com/Thutmose/Pokecube/wiki/Nuzleaf)| 
-| [Shiftry](https://github.com/Thutmose/Pokecube/wiki/Shiftry)| [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia)| [Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius)| [Budew](https://github.com/Thutmose/Pokecube/wiki/Budew)| 
-| [Roserade](https://github.com/Thutmose/Pokecube/wiki/Roserade)| [Cherubi](https://github.com/Thutmose/Pokecube/wiki/Cherubi)| [Cherrim](https://github.com/Thutmose/Pokecube/wiki/Cherrim)| [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk)| 
-| [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak)| [Snover](https://github.com/Thutmose/Pokecube/wiki/Snover)| [Abomasnow](https://github.com/Thutmose/Pokecube/wiki/Abomasnow)| [Petilil](https://github.com/Thutmose/Pokecube/wiki/Petilil)| 
-| [Lilligant](https://github.com/Thutmose/Pokecube/wiki/Lilligant)| [Ferroseed](https://github.com/Thutmose/Pokecube/wiki/Ferroseed)| [Ferrothorn](https://github.com/Thutmose/Pokecube/wiki/Ferrothorn)| [Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin)| 
-| [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin)| [Chesnaught](https://github.com/Thutmose/Pokecube/wiki/Chesnaught)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier)| 
-| [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja)| [Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump)| [Trevenant](https://github.com/Thutmose/Pokecube/wiki/Trevenant)| 
+| [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 
+| [Bellsprout][10]| [Weepinbell][11]| [Victreebel][12]| [Exeggcute][13]| 
+| [Exeggutor][14]| [Tangela][15]| [Bellossom][16]| [Politoed][17]| 
+| [Sunkern][18]| [Sunflora][19]| [Pineco][20]| [Forretress][21]| 
+| [Treecko][22]| [Grovyle][23]| [Sceptile][24]| [Lotad][25]| 
+| [Lombre][26]| [Ludicolo][27]| [Seedot][28]| [Nuzleaf][29]| 
+| [Shiftry][30]| [Roselia][31]| [Tropius][32]| [Budew][33]| 
+| [Roserade][34]| [Cherubi][35]| [Cherrim][36]| [Croagunk][37]| 
+| [Toxicroak][38]| [Snover][39]| [Abomasnow][40]| [Petilil][41]| 
+| [Lilligant][42]| [Ferroseed][43]| [Ferrothorn][44]| [Chespin][45]| 
+| [Quilladin][46]| [Chesnaught][47]| [Froakie][48]| [Frogadier][49]| 
+| [Greninja][50]| [Phantump][51]| [Trevenant][52]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,6 +74,63 @@ Venusaur evolves from [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysau
 | |
 | --- |
 | Type: Grass/Poison |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venusaur Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venusaur MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][53]![][54]
 
+[List of Pokemobs][55]-------[Home][56]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Charmander
+[2]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venusaur.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenusaurS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
+[6]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
+[8]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
+[9]: https://github.com/Thutmose/Pokecube/wiki/Vileplume
+[10]: https://github.com/Thutmose/Pokecube/wiki/Bellsprout
+[11]: https://github.com/Thutmose/Pokecube/wiki/Weepinbell
+[12]: https://github.com/Thutmose/Pokecube/wiki/Victreebel
+[13]: https://github.com/Thutmose/Pokecube/wiki/Exeggcute
+[14]: https://github.com/Thutmose/Pokecube/wiki/Exeggutor
+[15]: https://github.com/Thutmose/Pokecube/wiki/Tangela
+[16]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
+[17]: https://github.com/Thutmose/Pokecube/wiki/Politoed
+[18]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
+[19]: https://github.com/Thutmose/Pokecube/wiki/Sunflora
+[20]: https://github.com/Thutmose/Pokecube/wiki/Pineco
+[21]: https://github.com/Thutmose/Pokecube/wiki/Forretress
+[22]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[23]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[24]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[25]: https://github.com/Thutmose/Pokecube/wiki/Lotad
+[26]: https://github.com/Thutmose/Pokecube/wiki/Lombre
+[27]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
+[28]: https://github.com/Thutmose/Pokecube/wiki/Seedot
+[29]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
+[30]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
+[31]: https://github.com/Thutmose/Pokecube/wiki/Roselia
+[32]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[33]: https://github.com/Thutmose/Pokecube/wiki/Budew
+[34]: https://github.com/Thutmose/Pokecube/wiki/Roserade
+[35]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
+[36]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[37]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
+[38]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
+[39]: https://github.com/Thutmose/Pokecube/wiki/Snover
+[40]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
+[41]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[42]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
+[43]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[44]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
+[45]: https://github.com/Thutmose/Pokecube/wiki/Chespin
+[46]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
+[47]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
+[48]: https://github.com/Thutmose/Pokecube/wiki/Froakie
+[49]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
+[50]: https://github.com/Thutmose/Pokecube/wiki/Greninja
+[51]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[52]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
+[53]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venusaur%20Mega.png
+[54]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venusaur%20MegaS.png
+[55]: pokemobList
+[56]: Home

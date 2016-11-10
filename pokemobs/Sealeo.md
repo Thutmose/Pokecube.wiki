@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal)<- | ->[Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein) |
+| <- | ->[Spheal][2] |
 #Sealeo
  | 
 --- | ---
 | Type: Ice/Water
 Number: 364| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png]]
+![][3]![][4]
 ##Description
 Sealeo is a Ice/Water Pokemob. 
-Sealeo evolves into [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein) at Level 44. Sealeo evolves from [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal).
+Sealeo evolves into [Walrein][5] at Level 44. Sealeo evolves from [Spheal][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -43,12 +43,26 @@ Sealeo evolves into [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel)| [Dewgong](https://github.com/Thutmose/Pokecube/wiki/Dewgong)| [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal)| [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo)| 
-| [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein)| 
+| [Seel][7]| [Dewgong][8]| [Spheal][9]| [Sealeo][10]| 
+| [Walrein][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Walrein
+[2]: https://github.com/Thutmose/Pokecube/wiki/Spheal
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Walrein
+[6]: https://github.com/Thutmose/Pokecube/wiki/Spheal
+[7]: https://github.com/Thutmose/Pokecube/wiki/Seel
+[8]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
+[9]: https://github.com/Thutmose/Pokecube/wiki/Spheal
+[10]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
+[11]: https://github.com/Thutmose/Pokecube/wiki/Walrein
+[12]: pokemobList
+[13]: Home

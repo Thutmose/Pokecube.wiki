@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pidgey](https://github.com/Thutmose/Pokecube/wiki/Pidgey)<- | ->[Pidgeot](https://github.com/Thutmose/Pokecube/wiki/Pidgeot) |
+| <- | ->[Pidgey][2] |
 #Pidgeotto
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 017| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pidgeotto.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PidgeottoS.png]]
+![][3]![][4]
 ##Description
 Pidgeotto is a Normal/Flying Pokemob. 
-Pidgeotto evolves into [Pidgeot](https://github.com/Thutmose/Pokecube/wiki/Pidgeot) at Level 36. Pidgeotto evolves from [Pidgey](https://github.com/Thutmose/Pokecube/wiki/Pidgey).
+Pidgeotto evolves into [Pidgeot][5] at Level 36. Pidgeotto evolves from [Pidgey][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -41,20 +41,68 @@ Pidgeotto evolves into [Pidgeot](https://github.com/Thutmose/Pokecube/wiki/Pidge
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey](https://github.com/Thutmose/Pokecube/wiki/Pidgey)| [Pidgeotto](https://github.com/Thutmose/Pokecube/wiki/Pidgeotto)| [Pidgeot](https://github.com/Thutmose/Pokecube/wiki/Pidgeot)| [Spearow](https://github.com/Thutmose/Pokecube/wiki/Spearow)| 
-| [Fearow](https://github.com/Thutmose/Pokecube/wiki/Fearow)| [Psyduck](https://github.com/Thutmose/Pokecube/wiki/Psyduck)| [Golduck](https://github.com/Thutmose/Pokecube/wiki/Golduck)| [Farfetch'd](https://github.com/Thutmose/Pokecube/wiki/Farfetch'd)| 
-| [Doduo](https://github.com/Thutmose/Pokecube/wiki/Doduo)| [Dodrio](https://github.com/Thutmose/Pokecube/wiki/Dodrio)| [Aerodactyl](https://github.com/Thutmose/Pokecube/wiki/Aerodactyl)| [Hoothoot](https://github.com/Thutmose/Pokecube/wiki/Hoothoot)| 
-| [Noctowl](https://github.com/Thutmose/Pokecube/wiki/Noctowl)| [Natu](https://github.com/Thutmose/Pokecube/wiki/Natu)| [Xatu](https://github.com/Thutmose/Pokecube/wiki/Xatu)| [Delibird](https://github.com/Thutmose/Pokecube/wiki/Delibird)| 
-| [Skarmory](https://github.com/Thutmose/Pokecube/wiki/Skarmory)| [Torchic](https://github.com/Thutmose/Pokecube/wiki/Torchic)| [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken)| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)| 
-| [Taillow](https://github.com/Thutmose/Pokecube/wiki/Taillow)| [Swellow](https://github.com/Thutmose/Pokecube/wiki/Swellow)| [Wingull](https://github.com/Thutmose/Pokecube/wiki/Wingull)| [Pelipper](https://github.com/Thutmose/Pokecube/wiki/Pelipper)| 
-| [Swablu](https://github.com/Thutmose/Pokecube/wiki/Swablu)| [Piplup](https://github.com/Thutmose/Pokecube/wiki/Piplup)| [Prinplup](https://github.com/Thutmose/Pokecube/wiki/Prinplup)| [Empoleon](https://github.com/Thutmose/Pokecube/wiki/Empoleon)| 
-| [Starly](https://github.com/Thutmose/Pokecube/wiki/Starly)| [Staravia](https://github.com/Thutmose/Pokecube/wiki/Staravia)| [Staraptor](https://github.com/Thutmose/Pokecube/wiki/Staraptor)| [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow)| 
-| [Pidove](https://github.com/Thutmose/Pokecube/wiki/Pidove)| [Tranquill](https://github.com/Thutmose/Pokecube/wiki/Tranquill)| [Unfezant](https://github.com/Thutmose/Pokecube/wiki/Unfezant)| [Sigilyph](https://github.com/Thutmose/Pokecube/wiki/Sigilyph)| 
-| [Fletchling](https://github.com/Thutmose/Pokecube/wiki/Fletchling)| [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/Fletchinder)| [Talonflame](https://github.com/Thutmose/Pokecube/wiki/Talonflame)| 
+| [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 
+| [Fearow][11]| [Psyduck][12]| [Golduck][13]| [Farfetch'd][14]| 
+| [Doduo][15]| [Dodrio][16]| [Aerodactyl][17]| [Hoothoot][18]| 
+| [Noctowl][19]| [Natu][20]| [Xatu][21]| [Delibird][22]| 
+| [Skarmory][23]| [Torchic][24]| [Combusken][25]| [Blaziken][26]| 
+| [Taillow][27]| [Swellow][28]| [Wingull][29]| [Pelipper][30]| 
+| [Swablu][31]| [Piplup][32]| [Prinplup][33]| [Empoleon][34]| 
+| [Starly][35]| [Staravia][36]| [Staraptor][37]| [Honchkrow][38]| 
+| [Pidove][39]| [Tranquill][40]| [Unfezant][41]| [Sigilyph][42]| 
+| [Fletchling][43]| [Fletchinder][44]| [Talonflame][45]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][46]-------[Home][47]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Pidgeot
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pidgey
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pidgeotto.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PidgeottoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Pidgeot
+[6]: https://github.com/Thutmose/Pokecube/wiki/Pidgey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Pidgey
+[8]: https://github.com/Thutmose/Pokecube/wiki/Pidgeotto
+[9]: https://github.com/Thutmose/Pokecube/wiki/Pidgeot
+[10]: https://github.com/Thutmose/Pokecube/wiki/Spearow
+[11]: https://github.com/Thutmose/Pokecube/wiki/Fearow
+[12]: https://github.com/Thutmose/Pokecube/wiki/Psyduck
+[13]: https://github.com/Thutmose/Pokecube/wiki/Golduck
+[14]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd
+[15]: https://github.com/Thutmose/Pokecube/wiki/Doduo
+[16]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
+[17]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
+[18]: https://github.com/Thutmose/Pokecube/wiki/Hoothoot
+[19]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
+[20]: https://github.com/Thutmose/Pokecube/wiki/Natu
+[21]: https://github.com/Thutmose/Pokecube/wiki/Xatu
+[22]: https://github.com/Thutmose/Pokecube/wiki/Delibird
+[23]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
+[24]: https://github.com/Thutmose/Pokecube/wiki/Torchic
+[25]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[26]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[27]: https://github.com/Thutmose/Pokecube/wiki/Taillow
+[28]: https://github.com/Thutmose/Pokecube/wiki/Swellow
+[29]: https://github.com/Thutmose/Pokecube/wiki/Wingull
+[30]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
+[31]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[32]: https://github.com/Thutmose/Pokecube/wiki/Piplup
+[33]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
+[34]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
+[35]: https://github.com/Thutmose/Pokecube/wiki/Starly
+[36]: https://github.com/Thutmose/Pokecube/wiki/Staravia
+[37]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
+[38]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[39]: https://github.com/Thutmose/Pokecube/wiki/Pidove
+[40]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
+[41]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
+[42]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
+[43]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
+[44]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
+[45]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
+[46]: pokemobList
+[47]: Home

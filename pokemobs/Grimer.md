@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Dewgong](https://github.com/Thutmose/Pokecube/wiki/Dewgong)<- | ->[Muk](https://github.com/Thutmose/Pokecube/wiki/Muk) |
+| <- | ->[Dewgong][2] |
 #Grimer
  | 
 --- | ---
 | Type: Poison
 Number: 088| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grimer.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrimerS.png]]
+![][3]![][4]
 ##Description
 Grimer is a Poison Pokemob. 
-Grimer evolves into [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk) at Level 38. 
+Grimer evolves into [Muk][5] at Level 38. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,12 +43,29 @@ Grimer evolves into [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk) at Leve
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer)| [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk)| [Gulpin](https://github.com/Thutmose/Pokecube/wiki/Gulpin)| [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot)| 
-| [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis)| [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion)| [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| 
+| [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 
+| [Solosis][10]| [Duosion][11]| [Reuniclus][12]| [Goomy][13]| 
+| [Sliggoo][14]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Muk
+[2]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grimer.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrimerS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Muk
+[6]: https://github.com/Thutmose/Pokecube/wiki/Grimer
+[7]: https://github.com/Thutmose/Pokecube/wiki/Muk
+[8]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
+[9]: https://github.com/Thutmose/Pokecube/wiki/Swalot
+[10]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[11]: https://github.com/Thutmose/Pokecube/wiki/Duosion
+[12]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[13]: https://github.com/Thutmose/Pokecube/wiki/Goomy
+[14]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[15]: pokemobList
+[16]: Home

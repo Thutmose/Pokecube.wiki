@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Azelf](https://github.com/Thutmose/Pokecube/wiki/Azelf)<- | ->[Palkia](https://github.com/Thutmose/Pokecube/wiki/Palkia) |
+| <- | ->[Azelf][2] |
 #Dialga
  | 
 --- | ---
 | Type: Steel/Dragon
 Number: 483| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dialga.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DialgaS.png]]
+![][3]![][4]
 ##Description
 Dialga is a Steel/Dragon Pokemob. 
 
@@ -43,6 +43,14 @@ Dialga is a Steel/Dragon Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Dialga](https://github.com/Thutmose/Pokecube/wiki/Dialga)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Dialga][5]| 
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Palkia
+[2]: https://github.com/Thutmose/Pokecube/wiki/Azelf
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dialga.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DialgaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Dialga
+[6]: pokemobList
+[7]: Home

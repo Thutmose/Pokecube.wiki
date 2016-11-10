@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar)<- | ->[Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar) |
+| <- | ->[Larvitar][2] |
 #Pupitar
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 247| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pupitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png]]
+![][3]![][4]
 ##Description
 Pupitar is a Rock/Ground Pokemob. 
-Pupitar evolves into [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar) at Level 55. Pupitar evolves from [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar).
+Pupitar evolves into [Tyranitar][5] at Level 55. Pupitar evolves from [Larvitar][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,11 +46,23 @@ Pupitar evolves into [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyran
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar)| [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar)| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)| 
+| [Larvitar][7]| [Pupitar][8]| [Tyranitar][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pupitar.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[7]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[8]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[9]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[10]: pokemobList
+[11]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Manaphy](https://github.com/Thutmose/Pokecube/wiki/Manaphy)<- | ->[Arceus](https://github.com/Thutmose/Pokecube/wiki/Arceus) |
+| <- | ->[Manaphy][2] |
 #Darkrai
  | 
 --- | ---
 | Type: Dark
 Number: 491| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darkrai.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarkraiS.png]]
+![][3]![][4]
 ##Description
 Darkrai is a Dark Pokemob. 
 
@@ -39,10 +39,18 @@ Darkrai is a Dark Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darkrai](https://github.com/Thutmose/Pokecube/wiki/Darkrai)| 
+| [Darkrai][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Arceus
+[2]: https://github.com/Thutmose/Pokecube/wiki/Manaphy
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darkrai.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarkraiS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Darkrai
+[6]: pokemobList
+[7]: Home

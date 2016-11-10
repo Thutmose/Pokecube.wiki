@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Weavile](https://github.com/Thutmose/Pokecube/wiki/Weavile)<- | ->[Lickilicky](https://github.com/Thutmose/Pokecube/wiki/Lickilicky) |
+| <- | ->[Weavile][2] |
 #Magnezone
  | 
 --- | ---
 | Type: Electric/Steel
 Number: 462| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magnezone.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnezoneS.png]]
+![][3]![][4]
 ##Description
 Magnezone is a Electric/Steel Pokemob. 
-Magnezone evolves from [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton).
+Magnezone evolves from [Magneton][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,10 +47,21 @@ Magnezone evolves from [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magn
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite)| [Magneton](https://github.com/Thutmose/Pokecube/wiki/Magneton)| [Magnezone](https://github.com/Thutmose/Pokecube/wiki/Magnezone)| 
+| [Magnemite][6]| [Magneton][7]| [Magnezone][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Lickilicky
+[2]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magnezone.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagnezoneS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Magneton
+[6]: https://github.com/Thutmose/Pokecube/wiki/Magnemite
+[7]: https://github.com/Thutmose/Pokecube/wiki/Magneton
+[8]: https://github.com/Thutmose/Pokecube/wiki/Magnezone
+[9]: pokemobList
+[10]: Home

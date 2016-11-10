@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull)<- | ->[Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius) |
+| <- | ->[Duskull][2] |
 #Dusclops
  | 
 --- | ---
 | Type: Ghost
 Number: 356| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusclops.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusclopsS.png]]
+![][3]![][4]
 ##Description
 Dusclops is a Ghost Pokemob. 
-Dusclops evolves into [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir) when given a Reaper cloth. Dusclops evolves from [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull).
+Dusclops evolves into [Dusknoir][5] when given a Reaper cloth. Dusclops evolves from [Duskull][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -49,11 +49,28 @@ Dusclops evolves into [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Duskn
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly)| [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)| [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar)| [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull)| 
-| [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops)| [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius)| [Spiritomb](https://github.com/Thutmose/Pokecube/wiki/Spiritomb)| [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir)| 
+| [Gastly][7]| [Haunter][8]| [Gengar][9]| [Duskull][10]| 
+| [Dusclops][11]| [Mismagius][12]| [Spiritomb][13]| [Dusknoir][14]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[2]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusclops.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusclopsS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[6]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[7]: https://github.com/Thutmose/Pokecube/wiki/Gastly
+[8]: https://github.com/Thutmose/Pokecube/wiki/Haunter
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gengar
+[10]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
+[12]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
+[13]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
+[14]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[15]: pokemobList
+[16]: Home

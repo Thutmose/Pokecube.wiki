@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan)<- | ->[Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler) |
+| <- | ->[Donphan][2] |
 #Porygon2
  | 
 --- | ---
 | Type: Normal
 Number: 233| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2S.png]]
+![][3]![][4]
 ##Description
 Porygon2 is a Normal Pokemob. 
-Porygon2 evolves into [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z) when given a Dubious disc. Porygon2 evolves from [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon).
+Porygon2 evolves into [Porygon-Z][5] when given a Dubious disc. Porygon2 evolves from [Porygon][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -39,10 +39,22 @@ Porygon2 evolves into [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Pory
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon)| [Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2)| [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z)| 
+| [Porygon][7]| [Porygon2][8]| [Porygon-Z][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[2]: https://github.com/Thutmose/Pokecube/wiki/Donphan
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Porygon2S.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
+[6]: https://github.com/Thutmose/Pokecube/wiki/Porygon
+[7]: https://github.com/Thutmose/Pokecube/wiki/Porygon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Porygon2
+[9]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
+[10]: pokemobList
+[11]: Home

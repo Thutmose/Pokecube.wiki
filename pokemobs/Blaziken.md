@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken)<- | ->[Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip) |
+| <- | ->[Combusken][2] |
 #Blaziken
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 257| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlazikenS.png]]
+![][3]![][4]
 ##Description
 Blaziken is a Fire/Fighting Pokemob. 
-Blaziken evolves from [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken).
+Blaziken evolves from [Combusken][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -54,18 +54,18 @@ Blaziken evolves from [Combusken](https://github.com/Thutmose/Pokecube/wiki/Comb
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey](https://github.com/Thutmose/Pokecube/wiki/Pidgey)| [Pidgeotto](https://github.com/Thutmose/Pokecube/wiki/Pidgeotto)| [Pidgeot](https://github.com/Thutmose/Pokecube/wiki/Pidgeot)| [Spearow](https://github.com/Thutmose/Pokecube/wiki/Spearow)| 
-| [Fearow](https://github.com/Thutmose/Pokecube/wiki/Fearow)| [Psyduck](https://github.com/Thutmose/Pokecube/wiki/Psyduck)| [Golduck](https://github.com/Thutmose/Pokecube/wiki/Golduck)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| 
-| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Farfetch'd](https://github.com/Thutmose/Pokecube/wiki/Farfetch'd)| [Doduo](https://github.com/Thutmose/Pokecube/wiki/Doduo)| 
-| [Dodrio](https://github.com/Thutmose/Pokecube/wiki/Dodrio)| [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee)| [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan)| [Aerodactyl](https://github.com/Thutmose/Pokecube/wiki/Aerodactyl)| 
-| [Hoothoot](https://github.com/Thutmose/Pokecube/wiki/Hoothoot)| [Noctowl](https://github.com/Thutmose/Pokecube/wiki/Noctowl)| [Natu](https://github.com/Thutmose/Pokecube/wiki/Natu)| [Xatu](https://github.com/Thutmose/Pokecube/wiki/Xatu)| 
-| [Delibird](https://github.com/Thutmose/Pokecube/wiki/Delibird)| [Skarmory](https://github.com/Thutmose/Pokecube/wiki/Skarmory)| [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue)| [Torchic](https://github.com/Thutmose/Pokecube/wiki/Torchic)| 
-| [Combusken](https://github.com/Thutmose/Pokecube/wiki/Combusken)| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)| [Taillow](https://github.com/Thutmose/Pokecube/wiki/Taillow)| [Swellow](https://github.com/Thutmose/Pokecube/wiki/Swellow)| 
-| [Wingull](https://github.com/Thutmose/Pokecube/wiki/Wingull)| [Pelipper](https://github.com/Thutmose/Pokecube/wiki/Pelipper)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| [Swablu](https://github.com/Thutmose/Pokecube/wiki/Swablu)| 
-| [Piplup](https://github.com/Thutmose/Pokecube/wiki/Piplup)| [Prinplup](https://github.com/Thutmose/Pokecube/wiki/Prinplup)| [Empoleon](https://github.com/Thutmose/Pokecube/wiki/Empoleon)| [Starly](https://github.com/Thutmose/Pokecube/wiki/Starly)| 
-| [Staravia](https://github.com/Thutmose/Pokecube/wiki/Staravia)| [Staraptor](https://github.com/Thutmose/Pokecube/wiki/Staraptor)| [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow)| [Pidove](https://github.com/Thutmose/Pokecube/wiki/Pidove)| 
-| [Tranquill](https://github.com/Thutmose/Pokecube/wiki/Tranquill)| [Unfezant](https://github.com/Thutmose/Pokecube/wiki/Unfezant)| [Sigilyph](https://github.com/Thutmose/Pokecube/wiki/Sigilyph)| [Fletchling](https://github.com/Thutmose/Pokecube/wiki/Fletchling)| 
-| [Fletchinder](https://github.com/Thutmose/Pokecube/wiki/Fletchinder)| [Talonflame](https://github.com/Thutmose/Pokecube/wiki/Talonflame)| 
+| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
+| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Machop][13]| 
+| [Machoke][14]| [Machamp][15]| [Farfetch'd][16]| [Doduo][17]| 
+| [Dodrio][18]| [Hitmonlee][19]| [Hitmonchan][20]| [Aerodactyl][21]| 
+| [Hoothoot][22]| [Noctowl][23]| [Natu][24]| [Xatu][25]| 
+| [Delibird][26]| [Skarmory][27]| [Tyrogue][28]| [Torchic][29]| 
+| [Combusken][30]| [Blaziken][31]| [Taillow][32]| [Swellow][33]| 
+| [Wingull][34]| [Pelipper][35]| [Breloom][36]| [Swablu][37]| 
+| [Piplup][38]| [Prinplup][39]| [Empoleon][40]| [Starly][41]| 
+| [Staravia][42]| [Staraptor][43]| [Honchkrow][44]| [Pidove][45]| 
+| [Tranquill][46]| [Unfezant][47]| [Sigilyph][48]| [Fletchling][49]| 
+| [Fletchinder][50]| [Talonflame][51]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -80,6 +80,62 @@ Blaziken evolves from [Combusken](https://github.com/Thutmose/Pokecube/wiki/Comb
 | |
 | --- |
 | Type: Fire/Fighting |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][52]![][53]
 
+[List of Pokemobs][54]-------[Home][55]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
+[2]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlazikenS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[6]: https://github.com/Thutmose/Pokecube/wiki/Pidgey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Pidgeotto
+[8]: https://github.com/Thutmose/Pokecube/wiki/Pidgeot
+[9]: https://github.com/Thutmose/Pokecube/wiki/Spearow
+[10]: https://github.com/Thutmose/Pokecube/wiki/Fearow
+[11]: https://github.com/Thutmose/Pokecube/wiki/Psyduck
+[12]: https://github.com/Thutmose/Pokecube/wiki/Golduck
+[13]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[14]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[15]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[16]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd
+[17]: https://github.com/Thutmose/Pokecube/wiki/Doduo
+[18]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
+[19]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
+[20]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[21]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
+[22]: https://github.com/Thutmose/Pokecube/wiki/Hoothoot
+[23]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
+[24]: https://github.com/Thutmose/Pokecube/wiki/Natu
+[25]: https://github.com/Thutmose/Pokecube/wiki/Xatu
+[26]: https://github.com/Thutmose/Pokecube/wiki/Delibird
+[27]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
+[28]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[29]: https://github.com/Thutmose/Pokecube/wiki/Torchic
+[30]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[31]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[32]: https://github.com/Thutmose/Pokecube/wiki/Taillow
+[33]: https://github.com/Thutmose/Pokecube/wiki/Swellow
+[34]: https://github.com/Thutmose/Pokecube/wiki/Wingull
+[35]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
+[36]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[37]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[38]: https://github.com/Thutmose/Pokecube/wiki/Piplup
+[39]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
+[40]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
+[41]: https://github.com/Thutmose/Pokecube/wiki/Starly
+[42]: https://github.com/Thutmose/Pokecube/wiki/Staravia
+[43]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
+[44]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[45]: https://github.com/Thutmose/Pokecube/wiki/Pidove
+[46]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
+[47]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
+[48]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
+[49]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
+[50]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
+[51]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
+[52]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken%20Mega.png
+[53]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken%20MegaS.png
+[54]: pokemobList
+[55]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shieldon)<- | ->[Burmy](https://github.com/Thutmose/Pokecube/wiki/Burmy) |
+| <- | ->[Shieldon][2] |
 #Bastiodon
  | 
 --- | ---
 | Type: Rock/Steel
 Number: 411| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bastiodon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BastiodonS.png]]
+![][3]![][4]
 ##Description
 Bastiodon is a Rock/Steel Pokemob. 
-Bastiodon evolves from [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shieldon).
+Bastiodon evolves from [Shieldon][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -41,8 +41,25 @@ Bastiodon evolves from [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shie
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius)| [Cranidos](https://github.com/Thutmose/Pokecube/wiki/Cranidos)| [Rampardos](https://github.com/Thutmose/Pokecube/wiki/Rampardos)| [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shieldon)| 
-| [Bastiodon](https://github.com/Thutmose/Pokecube/wiki/Bastiodon)| [Tyrunt](https://github.com/Thutmose/Pokecube/wiki/Tyrunt)| [Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum)| [Amaura](https://github.com/Thutmose/Pokecube/wiki/Amaura)| 
-| [Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
+| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
+| [Aurorus][14]| 
 
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Burmy
+[2]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bastiodon.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BastiodonS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
+[6]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[7]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
+[8]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
+[9]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
+[12]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
+[13]: https://github.com/Thutmose/Pokecube/wiki/Amaura
+[14]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
+[15]: pokemobList
+[16]: Home

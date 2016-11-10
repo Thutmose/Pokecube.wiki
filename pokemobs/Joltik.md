@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)<- | ->[Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula) |
+| <- | ->[Alomomola][2] |
 #Joltik
  | 
 --- | ---
 | Type: Bug/Electric
 Number: 595| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Joltik.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JoltikS.png]]
+![][3]![][4]
 ##Description
 Joltik is a Bug/Electric Pokemob. 
-Joltik evolves into [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula) at Level 36. 
+Joltik evolves into [Galvantula][5] at Level 36. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,12 +42,31 @@ Joltik evolves into [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galva
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat)| [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak)| 
-| [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados)| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)| [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi)| [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion)| 
-| [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor)| [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik)| [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula)| 
+| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
+| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
+| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][17]-------[Home][18]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
+[2]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Joltik.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JoltikS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
+[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
+[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
+[8]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[9]: https://github.com/Thutmose/Pokecube/wiki/Spinarak
+[10]: https://github.com/Thutmose/Pokecube/wiki/Ariados
+[11]: https://github.com/Thutmose/Pokecube/wiki/Gligar
+[12]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
+[13]: https://github.com/Thutmose/Pokecube/wiki/Drapion
+[14]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
+[15]: https://github.com/Thutmose/Pokecube/wiki/Joltik
+[16]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
+[17]: pokemobList
+[18]: Home

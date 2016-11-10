@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Azumarill](https://github.com/Thutmose/Pokecube/wiki/Azumarill)<- | ->[Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed) |
+| <- | ->[Azumarill][2] |
 #Sudowoodo
  | 
 --- | ---
 | Type: Rock
 Number: 185| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sudowoodo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SudowoodoS.png]]
+![][3]![][4]
 ##Description
 Sudowoodo is a Rock Pokemob. 
-Sudowoodo evolves from [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly).
+Sudowoodo evolves from [Bonsly][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,7 +44,7 @@ Sudowoodo evolves from [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowoodo)| [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly)| 
+| [Sudowoodo][6]| [Bonsly][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,5 +53,15 @@ Sudowoodo evolves from [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly
 | Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Politoed
+[2]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sudowoodo.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SudowoodoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
+[6]: https://github.com/Thutmose/Pokecube/wiki/Sudowoodo
+[7]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
+[8]: pokemobList
+[9]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)<- | ->[Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull) |
+| <- | ->[Gligar][2] |
 #Steelix
  | 
 --- | ---
 | Type: Steel/Ground
 Number: 208| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SteelixS.png]]
+![][3]![][4]
 ##Description
 Steelix is a Steel/Ground Pokemob. 
-Steelix evolves from [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix).
+Steelix evolves from [Onix][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -54,7 +54,7 @@ Steelix evolves from [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix)| [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix)| 
+| [Onix][6]| [Steelix][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,6 +79,18 @@ Steelix evolves from [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix).
 | |
 | --- |
 | Type: Steel/Ground |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][8]![][9]
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[2]: https://github.com/Thutmose/Pokecube/wiki/Gligar
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SteelixS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Onix
+[6]: https://github.com/Thutmose/Pokecube/wiki/Onix
+[7]: https://github.com/Thutmose/Pokecube/wiki/Steelix
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix%20Mega.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix%20MegaS.png
+[10]: pokemobList
+[11]: Home

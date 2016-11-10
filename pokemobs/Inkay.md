@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro)<- | ->[Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar) |
+| <- | ->[Pangoro][2] |
 #Inkay
  | 
 --- | ---
 | Type: Dark/Psychic
 Number: 686| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Inkay.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InkayS.png]]
+![][3]![][4]
 ##Description
 Inkay is a Dark/Psychic Pokemob. 
-Inkay evolves into [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar) at Level 30. 
+Inkay evolves into [Malamar][5] at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,11 +41,22 @@ Inkay evolves into [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Octillery](https://github.com/Thutmose/Pokecube/wiki/Octillery)| [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay)| [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar)| 
+| [Octillery][6]| [Inkay][7]| [Malamar][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Inkay.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InkayS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Octillery
+[7]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[8]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[9]: pokemobList
+[10]: Home

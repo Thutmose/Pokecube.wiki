@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham)<- | ->[Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay) |
+| <- | ->[Pancham][2] |
 #Pangoro
  | 
 --- | ---
 | Type: Fighting/Dark
 Number: 675| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png]]
+![][3]![][4]
 ##Description
 Pangoro is a Fighting/Dark Pokemob. 
-Pangoro evolves from [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham).
+Pangoro evolves from [Pancham][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -49,7 +49,7 @@ Pangoro evolves from [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham)| [Pangoro](https://github.com/Thutmose/Pokecube/wiki/Pangoro)| 
+| [Pancham][6]| [Pangoro][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,5 +58,15 @@ Pangoro evolves from [Pancham](https://github.com/Thutmose/Pokecube/wiki/Pancham
 | Taiga M| ForestHills| Birch Forest Hills M| Roofed Forest| 
 | TaigaHills| Cold Taiga Hills| Cold Taiga| Mega Spruce Taiga| 
 | Mega Taiga| Birch Forest| Taiga| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pancham
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Pancham
+[6]: https://github.com/Thutmose/Pokecube/wiki/Pancham
+[7]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
+[8]: pokemobList
+[9]: Home

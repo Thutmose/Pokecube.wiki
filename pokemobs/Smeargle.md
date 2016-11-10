@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler)<- | ->[Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue) |
+| <- | ->[Stantler][2] |
 #Smeargle
  | 
 --- | ---
 | Type: Normal
 Number: 235| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smeargle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmeargleS.png]]
+![][3]![][4]
 ##Description
 Smeargle is a Normal Pokemob. 
 
@@ -27,10 +27,18 @@ Smeargle is a Normal Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Smeargle](https://github.com/Thutmose/Pokecube/wiki/Smeargle)| 
+| [Smeargle][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[2]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smeargle.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmeargleS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Smeargle
+[6]: pokemobList
+[7]: Home

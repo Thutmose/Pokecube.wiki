@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Porygon](https://github.com/Thutmose/Pokecube/wiki/Porygon)<- | ->[Omastar](https://github.com/Thutmose/Pokecube/wiki/Omastar) |
+| <- | ->[Porygon][2] |
 #Omanyte
  | 
 --- | ---
 | Type: Rock/Water
 Number: 138| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Omanyte.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OmanyteS.png]]
+![][3]![][4]
 ##Description
 Omanyte is a Rock/Water Pokemob. 
-Omanyte evolves into [Omastar](https://github.com/Thutmose/Pokecube/wiki/Omastar) at Level 40. 
+Omanyte evolves into [Omastar][5] at Level 40. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,6 +43,16 @@ Omanyte evolves into [Omastar](https://github.com/Thutmose/Pokecube/wiki/Omastar
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Omanyte](https://github.com/Thutmose/Pokecube/wiki/Omanyte)| [Omastar](https://github.com/Thutmose/Pokecube/wiki/Omastar)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Omanyte][6]| [Omastar][7]| 
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Omastar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Porygon
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Omanyte.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OmanyteS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Omastar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Omanyte
+[7]: https://github.com/Thutmose/Pokecube/wiki/Omastar
+[8]: pokemobList
+[9]: Home

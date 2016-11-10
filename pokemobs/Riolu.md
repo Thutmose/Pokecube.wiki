@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax)<- | ->[Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario) |
+| <- | ->[Munchlax][2] |
 #Riolu
  | 
 --- | ---
 | Type: Fighting
 Number: 447| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Riolu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RioluS.png]]
+![][3]![][4]
 ##Description
 Riolu is a Fighting Pokemob. 
-Riolu evolves into [Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario) when leveled up when Happy. 
+Riolu evolves into [Lucario][5] when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -37,10 +37,20 @@ Riolu evolves into [Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu)| [Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario)| 
+| [Riolu][6]| [Lucario][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Lucario
+[2]: https://github.com/Thutmose/Pokecube/wiki/Munchlax
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Riolu.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RioluS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Lucario
+[6]: https://github.com/Thutmose/Pokecube/wiki/Riolu
+[7]: https://github.com/Thutmose/Pokecube/wiki/Lucario
+[8]: pokemobList
+[9]: Home

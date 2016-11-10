@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Salamence](https://github.com/Thutmose/Pokecube/wiki/Salamence)<- | ->[Metang](https://github.com/Thutmose/Pokecube/wiki/Metang) |
+| <- | ->[Salamence][2] |
 #Beldum
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 374| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beldum.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeldumS.png]]
+![][3]![][4]
 ##Description
 Beldum is a Steel/Psychic Pokemob. 
-Beldum evolves into [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang) at Level 20. 
+Beldum evolves into [Metang][5] at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -22,7 +22,7 @@ Beldum evolves into [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang) a
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum)| [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang)| [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross)| 
+| [Beldum][6]| [Metang][7]| [Metagross][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -32,5 +32,16 @@ Beldum evolves into [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang) a
 | Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
 | TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
 | Jungle M| Meteor Area| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[2]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beldum.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeldumS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[6]: https://github.com/Thutmose/Pokecube/wiki/Beldum
+[7]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[8]: https://github.com/Thutmose/Pokecube/wiki/Metagross
+[9]: pokemobList
+[10]: Home

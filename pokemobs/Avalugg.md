@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite)<- | ->[Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat) |
+| <- | ->[Bergmite][2] |
 #Avalugg
  | 
 --- | ---
 | Type: Ice
 Number: 713| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png]]
+![][3]![][4]
 ##Description
 Avalugg is a Ice Pokemob. 
-Avalugg evolves from [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite).
+Avalugg evolves from [Bergmite][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -49,11 +49,27 @@ Avalugg evolves from [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt)| [Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie)| [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass)| [Vanillite](https://github.com/Thutmose/Pokecube/wiki/Vanillite)| 
-| [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish)| [Vanilluxe](https://github.com/Thutmose/Pokecube/wiki/Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/Avalugg)| 
+| [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 
+| [Vanillish][10]| [Vanilluxe][11]| [Bergmite][12]| [Avalugg][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Ice Mountains| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Noibat
+[2]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
+[6]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
+[7]: https://github.com/Thutmose/Pokecube/wiki/Glalie
+[8]: https://github.com/Thutmose/Pokecube/wiki/Froslass
+[9]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
+[10]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
+[11]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
+[12]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
+[13]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
+[14]: pokemobList
+[15]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis)<- | ->[Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus) |
+| <- | ->[Solosis][2] |
 #Duosion
  | 
 --- | ---
 | Type: Psychic
 Number: 578| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duosion.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuosionS.png]]
+![][3]![][4]
 ##Description
 Duosion is a Psychic Pokemob. 
-Duosion evolves into [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus) at Level 41. Duosion evolves from [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis).
+Duosion evolves into [Reuniclus][5] at Level 41. Duosion evolves from [Solosis][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -37,13 +37,31 @@ Duosion evolves into [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuni
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer)| [Muk](https://github.com/Thutmose/Pokecube/wiki/Muk)| [Gulpin](https://github.com/Thutmose/Pokecube/wiki/Gulpin)| [Swalot](https://github.com/Thutmose/Pokecube/wiki/Swalot)| 
-| [Solosis](https://github.com/Thutmose/Pokecube/wiki/Solosis)| [Duosion](https://github.com/Thutmose/Pokecube/wiki/Duosion)| [Reuniclus](https://github.com/Thutmose/Pokecube/wiki/Reuniclus)| [Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| 
+| [Grimer][7]| [Muk][8]| [Gulpin][9]| [Swalot][10]| 
+| [Solosis][11]| [Duosion][12]| [Reuniclus][13]| [Goomy][14]| 
+| [Sliggoo][15]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[2]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duosion.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuosionS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[6]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[7]: https://github.com/Thutmose/Pokecube/wiki/Grimer
+[8]: https://github.com/Thutmose/Pokecube/wiki/Muk
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
+[10]: https://github.com/Thutmose/Pokecube/wiki/Swalot
+[11]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[12]: https://github.com/Thutmose/Pokecube/wiki/Duosion
+[13]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[14]: https://github.com/Thutmose/Pokecube/wiki/Goomy
+[15]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[16]: pokemobList
+[17]: Home

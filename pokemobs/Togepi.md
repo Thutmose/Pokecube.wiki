@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff)<- | ->[Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic) |
+| <- | ->[Igglybuff][2] |
 #Togepi
  | 
 --- | ---
 | Type: Fairy
 Number: 175| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togepi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogepiS.png]]
+![][3]![][4]
 ##Description
 Togepi is a Fairy Pokemob. 
-Togepi evolves into [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic) when leveled up when Happy. 
+Togepi evolves into [Togetic][5] when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,11 +38,22 @@ Togepi evolves into [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi)| [Togetic](https://github.com/Thutmose/Pokecube/wiki/Togetic)| [Togekiss](https://github.com/Thutmose/Pokecube/wiki/Togekiss)| 
+| [Togepi][6]| [Togetic][7]| [Togekiss][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Togetic
+[2]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togepi.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogepiS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Togetic
+[6]: https://github.com/Thutmose/Pokecube/wiki/Togepi
+[7]: https://github.com/Thutmose/Pokecube/wiki/Togetic
+[8]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
+[9]: pokemobList
+[10]: Home

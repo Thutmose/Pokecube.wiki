@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Latios](https://github.com/Thutmose/Pokecube/wiki/Latios)<- | ->[Groudon](https://github.com/Thutmose/Pokecube/wiki/Groudon) |
+| <- | ->[Latios][2] |
 #Kyogre
  | 
 --- | ---
 | Type: Water
 Number: 382| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyogreS.png]]
+![][3]![][4]
 ##Description
 Kyogre is a Water Pokemob. 
 
@@ -39,7 +39,7 @@ Kyogre is a Water Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wailmer](https://github.com/Thutmose/Pokecube/wiki/Wailmer)| [Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord)| [Kyogre](https://github.com/Thutmose/Pokecube/wiki/Kyogre)| 
+| [Wailmer][5]| [Wailord][6]| [Kyogre][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -49,6 +49,18 @@ Kyogre is a Water Pokemob.
 | |
 | --- |
 | Type: Water |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre Primal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre PrimalS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][8]![][9]
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Groudon
+[2]: https://github.com/Thutmose/Pokecube/wiki/Latios
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyogreS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
+[6]: https://github.com/Thutmose/Pokecube/wiki/Wailord
+[7]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre%20Primal.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre%20PrimalS.png
+[10]: pokemobList
+[11]: Home

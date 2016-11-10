@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)<- | ->[Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu) |
+| <- | ->[Arbok][2] |
 #Pikachu
  | 
 --- | ---
 | Type: Electric
 Number: 025| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pikachu.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PikachuS.png]]
+![][3]![][4]
 ##Description
 Pikachu is a Electric Pokemob. 
-Pikachu evolves into [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu) when given a Thunder Stone. Pikachu evolves from [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu).
+Pikachu evolves into [Raichu][5] when given a Thunder Stone. Pikachu evolves from [Pichu][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,19 +46,58 @@ Pikachu evolves into [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rattata](https://github.com/Thutmose/Pokecube/wiki/Rattata)| [Raticate](https://github.com/Thutmose/Pokecube/wiki/Raticate)| [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu)| [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu)| 
-| [Sandshrew](https://github.com/Thutmose/Pokecube/wiki/Sandshrew)| [Sandslash](https://github.com/Thutmose/Pokecube/wiki/Sandslash)| [NidoranF](https://github.com/Thutmose/Pokecube/wiki/NidoranF)| [Nidorina](https://github.com/Thutmose/Pokecube/wiki/Nidorina)| 
-| [Nidoqueen](https://github.com/Thutmose/Pokecube/wiki/Nidoqueen)| [NidoranM](https://github.com/Thutmose/Pokecube/wiki/NidoranM)| [Nidorino](https://github.com/Thutmose/Pokecube/wiki/Nidorino)| [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking)| 
-| [Cyndaquil](https://github.com/Thutmose/Pokecube/wiki/Cyndaquil)| [Sentret](https://github.com/Thutmose/Pokecube/wiki/Sentret)| [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu)| [Marill](https://github.com/Thutmose/Pokecube/wiki/Marill)| 
-| [Azumarill](https://github.com/Thutmose/Pokecube/wiki/Azumarill)| [Whismur](https://github.com/Thutmose/Pokecube/wiki/Whismur)| [Loudred](https://github.com/Thutmose/Pokecube/wiki/Loudred)| [Exploud](https://github.com/Thutmose/Pokecube/wiki/Exploud)| 
-| [Azurill](https://github.com/Thutmose/Pokecube/wiki/Azurill)| [Plusle](https://github.com/Thutmose/Pokecube/wiki/Plusle)| [Minun](https://github.com/Thutmose/Pokecube/wiki/Minun)| [Bidoof](https://github.com/Thutmose/Pokecube/wiki/Bidoof)| 
-| [Bibarel](https://github.com/Thutmose/Pokecube/wiki/Bibarel)| [Pachirisu](https://github.com/Thutmose/Pokecube/wiki/Pachirisu)| [Emolga](https://github.com/Thutmose/Pokecube/wiki/Emolga)| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/Bunnelby)| 
-| [Diggersby](https://github.com/Thutmose/Pokecube/wiki/Diggersby)| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/Dedenne)| 
+| [Rattata][7]| [Raticate][8]| [Pikachu][9]| [Raichu][10]| 
+| [Sandshrew][11]| [Sandslash][12]| [NidoranF][13]| [Nidorina][14]| 
+| [Nidoqueen][15]| [NidoranM][16]| [Nidorino][17]| [Nidoking][18]| 
+| [Cyndaquil][19]| [Sentret][20]| [Pichu][21]| [Marill][22]| 
+| [Azumarill][23]| [Whismur][24]| [Loudred][25]| [Exploud][26]| 
+| [Azurill][27]| [Plusle][28]| [Minun][29]| [Bidoof][30]| 
+| [Bibarel][31]| [Pachirisu][32]| [Emolga][33]| [Bunnelby][34]| 
+| [Diggersby][35]| [Dedenne][36]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Flower Forest| Redwood Taiga Hills M| 
 | Birch Forest M| Taiga M| ForestHills| Birch Forest Hills M| 
 | Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][37]-------[Home][38]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Raichu
+[2]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pikachu.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PikachuS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Raichu
+[6]: https://github.com/Thutmose/Pokecube/wiki/Pichu
+[7]: https://github.com/Thutmose/Pokecube/wiki/Rattata
+[8]: https://github.com/Thutmose/Pokecube/wiki/Raticate
+[9]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
+[10]: https://github.com/Thutmose/Pokecube/wiki/Raichu
+[11]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew
+[12]: https://github.com/Thutmose/Pokecube/wiki/Sandslash
+[13]: https://github.com/Thutmose/Pokecube/wiki/NidoranF
+[14]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
+[15]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
+[16]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
+[17]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
+[18]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
+[19]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[21]: https://github.com/Thutmose/Pokecube/wiki/Pichu
+[22]: https://github.com/Thutmose/Pokecube/wiki/Marill
+[23]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
+[24]: https://github.com/Thutmose/Pokecube/wiki/Whismur
+[25]: https://github.com/Thutmose/Pokecube/wiki/Loudred
+[26]: https://github.com/Thutmose/Pokecube/wiki/Exploud
+[27]: https://github.com/Thutmose/Pokecube/wiki/Azurill
+[28]: https://github.com/Thutmose/Pokecube/wiki/Plusle
+[29]: https://github.com/Thutmose/Pokecube/wiki/Minun
+[30]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
+[31]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
+[32]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
+[33]: https://github.com/Thutmose/Pokecube/wiki/Emolga
+[34]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
+[35]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
+[36]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
+[37]: pokemobList
+[38]: Home

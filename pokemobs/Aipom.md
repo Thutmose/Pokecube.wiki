@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff)<- | ->[Sunkern](https://github.com/Thutmose/Pokecube/wiki/Sunkern) |
+| <- | ->[Jumpluff][2] |
 #Aipom
  | 
 --- | ---
 | Type: Normal
 Number: 190| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aipom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AipomS.png]]
+![][3]![][4]
 ##Description
 Aipom is a Normal Pokemob. 
-Aipom evolves into [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom) when leveled up and knows Double Hit.
+Aipom evolves into [Ambipom][5] when leveled up and knows Double Hit.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,11 +43,26 @@ Aipom evolves into [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom)| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)| 
-| [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno)| [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape)| [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom)| 
+| [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 
+| [Monferno][10]| [Infernape][11]| [Ambipom][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | JungleHills| Jungle| Jungle M| JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
+[2]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aipom.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AipomS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[8]: https://github.com/Thutmose/Pokecube/wiki/Aipom
+[9]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[10]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[11]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[12]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[13]: pokemobList
+[14]: Home

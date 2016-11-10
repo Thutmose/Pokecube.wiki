@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales)<- | ->[Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff) |
+| <- | ->[Ninetales][2] |
 #Jigglypuff
  | 
 --- | ---
 | Type: Normal/Fairy
 Number: 039| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jigglypuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JigglypuffS.png]]
+![][3]![][4]
 ##Description
 Jigglypuff is a Normal/Fairy Pokemob. 
-Jigglypuff evolves into [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff) when given a Moon Stone. Jigglypuff evolves from [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff).
+Jigglypuff evolves into [Wigglytuff][5] when given a Moon Stone. Jigglypuff evolves from [Igglybuff][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,11 +46,25 @@ Jigglypuff evolves into [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/W
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff)| [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff)| [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff)| [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon)| 
-| [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim)| 
+| [Jigglypuff][7]| [Wigglytuff][8]| [Igglybuff][9]| [Drifloon][10]| 
+| [Drifblim][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
+[2]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jigglypuff.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JigglypuffS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
+[6]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
+[7]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
+[8]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
+[9]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
+[10]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
+[12]: pokemobList
+[13]: Home

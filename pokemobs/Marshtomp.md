@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)<- | ->[Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert) |
+| <- | ->[Mudkip][2] |
 #Marshtomp
  | 
 --- | ---
 | Type: Water/Ground
 Number: 259| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marshtomp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarshtompS.png]]
+![][3]![][4]
 ##Description
 Marshtomp is a Water/Ground Pokemob. 
-Marshtomp evolves into [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert) at Level 36. Marshtomp evolves from [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip).
+Marshtomp evolves into [Swampert][5] at Level 36. Marshtomp evolves from [Mudkip][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,11 +45,25 @@ Marshtomp evolves into [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swam
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
-| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
+| [Wooper][7]| [Quagsire][8]| [Mudkip][9]| [Marshtomp][10]| 
+| [Swampert][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[2]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marshtomp.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarshtompS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[6]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
+[7]: https://github.com/Thutmose/Pokecube/wiki/Wooper
+[8]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
+[9]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
+[10]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
+[11]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[12]: pokemobList
+[13]: Home

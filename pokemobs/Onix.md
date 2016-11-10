@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar)<- | ->[Drowzee](https://github.com/Thutmose/Pokecube/wiki/Drowzee) |
+| <- | ->[Gengar][2] |
 #Onix
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 095| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Onix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OnixS.png]]
+![][3]![][4]
 ##Description
 Onix is a Rock/Ground Pokemob. 
-Onix evolves into [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix) when given a MetalCoat. 
+Onix evolves into [Steelix][5] when given a MetalCoat. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,7 +49,7 @@ Onix evolves into [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix) w
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Onix](https://github.com/Thutmose/Pokecube/wiki/Onix)| [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix)| 
+| [Onix][6]| [Steelix][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -69,5 +69,15 @@ Onix evolves into [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix) w
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Drowzee
+[2]: https://github.com/Thutmose/Pokecube/wiki/Gengar
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Onix.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OnixS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Steelix
+[6]: https://github.com/Thutmose/Pokecube/wiki/Onix
+[7]: https://github.com/Thutmose/Pokecube/wiki/Steelix
+[8]: pokemobList
+[9]: Home

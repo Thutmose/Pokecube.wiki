@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados)<- | ->[Ditto](https://github.com/Thutmose/Pokecube/wiki/Ditto) |
+| <- | ->[Gyarados][2] |
 #Lapras
  | 
 --- | ---
 | Type: Water/Ice
 Number: 131| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lapras.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaprasS.png]]
+![][3]![][4]
 ##Description
 Lapras is a Water/Ice Pokemob. 
 
@@ -42,10 +42,18 @@ Lapras is a Water/Ice Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lapras](https://github.com/Thutmose/Pokecube/wiki/Lapras)| 
+| [Lapras][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Ditto
+[2]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lapras.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaprasS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Lapras
+[6]: pokemobList
+[7]: Home

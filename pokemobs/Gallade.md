@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Porygon-Z](https://github.com/Thutmose/Pokecube/wiki/Porygon-Z)<- | ->[Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir) |
+| <- | ->[Porygon-Z][2] |
 #Gallade
  | 
 --- | ---
 | Type: Psychic/Fighting
 Number: 475| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png]]
+![][3]![][4]
 ##Description
 Gallade is a Psychic/Fighting Pokemob. 
-Gallade evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
+Gallade evolves from [Kirlia][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -54,7 +54,7 @@ Gallade evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Gallade](https://github.com/Thutmose/Pokecube/wiki/Gallade)| 
+| [Ralts][6]| [Kirlia][7]| [Gardevoir][8]| [Gallade][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,6 +64,20 @@ Gallade evolves from [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia).
 | |
 | --- |
 | Type: Psychic/Fighting |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][10]![][11]
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[2]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[6]: https://github.com/Thutmose/Pokecube/wiki/Ralts
+[7]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[8]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gallade
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20Mega.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20MegaS.png
+[12]: pokemobList
+[13]: Home

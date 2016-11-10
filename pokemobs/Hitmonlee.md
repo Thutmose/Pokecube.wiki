@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Marowak](https://github.com/Thutmose/Pokecube/wiki/Marowak)<- | ->[Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan) |
+| <- | ->[Marowak][2] |
 #Hitmonlee
  | 
 --- | ---
 | Type: Fighting
 Number: 106| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonlee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonleeS.png]]
+![][3]![][4]
 ##Description
 Hitmonlee is a Fighting Pokemob. 
-Hitmonlee evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue).
+Hitmonlee evolves from [Tyrogue][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,12 +44,29 @@ Hitmonlee evolves from [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrog
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee)| 
-| [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan)| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue)| 
-| [Hitmontop](https://github.com/Thutmose/Pokecube/wiki/Hitmontop)| 
+| [Machop][6]| [Machoke][7]| [Machamp][8]| [Hitmonlee][9]| 
+| [Hitmonchan][10]| [Blaziken][11]| [Breloom][12]| [Tyrogue][13]| 
+| [Hitmontop][14]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[2]: https://github.com/Thutmose/Pokecube/wiki/Marowak
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonlee.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonleeS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[6]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[7]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[8]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[9]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
+[10]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[11]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[12]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[13]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[14]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
+[15]: pokemobList
+[16]: Home

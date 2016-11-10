@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)<- | ->[Togepi](https://github.com/Thutmose/Pokecube/wiki/Togepi) |
+| <- | ->[Cleffa][2] |
 #Igglybuff
  | 
 --- | ---
 | Type: Normal/Fairy
 Number: 174| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Igglybuff.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/IgglybuffS.png]]
+![][3]![][4]
 ##Description
 Igglybuff is a Normal/Fairy Pokemob. 
-Igglybuff evolves into [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff) when leveled up when Happy. 
+Igglybuff evolves into [Jigglypuff][5] when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -34,7 +34,20 @@ Igglybuff evolves into [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Ji
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff)| [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff)| [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff)| [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon)| 
-| [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 
+| [Drifblim][10]| 
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Togepi
+[2]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Igglybuff.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/IgglybuffS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
+[6]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
+[7]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
+[8]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
+[9]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
+[11]: pokemobList
+[12]: Home

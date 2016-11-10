@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Rotom](https://github.com/Thutmose/Pokecube/wiki/Rotom)<- | ->[Mesprit](https://github.com/Thutmose/Pokecube/wiki/Mesprit) |
+| <- | ->[Rotom][2] |
 #Uxie
  | 
 --- | ---
 | Type: Psychic
 Number: 480| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Uxie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UxieS.png]]
+![][3]![][4]
 ##Description
 Uxie is a Psychic Pokemob. 
 
@@ -37,10 +37,18 @@ Uxie is a Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Uxie](https://github.com/Thutmose/Pokecube/wiki/Uxie)| 
+| [Uxie][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Mesprit
+[2]: https://github.com/Thutmose/Pokecube/wiki/Rotom
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Uxie.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UxieS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Uxie
+[6]: pokemobList
+[7]: Home

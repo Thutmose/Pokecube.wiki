@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Wailord](https://github.com/Thutmose/Pokecube/wiki/Wailord)<- | ->[Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt) |
+| <- | ->[Wailord][2] |
 #Numel
  | 
 --- | ---
 | Type: Fire/Ground
 Number: 322| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Numel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NumelS.png]]
+![][3]![][4]
 ##Description
 Numel is a Fire/Ground Pokemob. 
-Numel evolves into [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt) at Level 33. 
+Numel evolves into [Camerupt][5] at Level 33. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,14 +44,35 @@ Numel evolves into [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep)| [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy)| 
-| [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos)| [Girafarig](https://github.com/Thutmose/Pokecube/wiki/Girafarig)| [Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler)| [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel)| 
-| [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt)| [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas)| [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon)| [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling)| 
-| [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck)| 
+| [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 
+| [Ampharos][10]| [Girafarig][11]| [Stantler][12]| [Numel][13]| 
+| [Camerupt][14]| [Hippopotas][15]| [Hippowdon][16]| [Deerling][17]| 
+| [Sawsbuck][18]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Hell| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][19]-------[Home][20]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[2]: https://github.com/Thutmose/Pokecube/wiki/Wailord
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Numel.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NumelS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[8]: https://github.com/Thutmose/Pokecube/wiki/Mareep
+[9]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[10]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
+[11]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
+[12]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[13]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[14]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[15]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[16]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[17]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[18]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[19]: pokemobList
+[20]: Home

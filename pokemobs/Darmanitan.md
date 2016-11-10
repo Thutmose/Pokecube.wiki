@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Darumaka](https://github.com/Thutmose/Pokecube/wiki/Darumaka)<- | ->[Maractus](https://github.com/Thutmose/Pokecube/wiki/Maractus) |
+| <- | ->[Darumaka][2] |
 #Darmanitan
  | 
 --- | ---
 | Type: Fire/Psychic
 Number: 555| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarmanitanS.png]]
+![][3]![][4]
 ##Description
 Darmanitan is a Fire/Psychic Pokemob. 
-Darmanitan evolves from [Darumaka](https://github.com/Thutmose/Pokecube/wiki/Darumaka).
+Darmanitan evolves from [Darumaka][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -52,7 +52,7 @@ Darmanitan evolves from [Darumaka](https://github.com/Thutmose/Pokecube/wiki/Dar
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darumaka](https://github.com/Thutmose/Pokecube/wiki/Darumaka)| [Darmanitan](https://github.com/Thutmose/Pokecube/wiki/Darmanitan)| 
+| [Darumaka][6]| [Darmanitan][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,6 +63,18 @@ Darmanitan evolves from [Darumaka](https://github.com/Thutmose/Pokecube/wiki/Dar
 | |
 | --- |
 | Type: Fire/Psychic |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan Zen.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan ZenS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][8]![][9]
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Maractus
+[2]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarmanitanS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
+[6]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
+[7]: https://github.com/Thutmose/Pokecube/wiki/Darmanitan
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan%20Zen.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan%20ZenS.png
+[10]: pokemobList
+[11]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)<- | ->[Wailmer](https://github.com/Thutmose/Pokecube/wiki/Wailmer) |
+| <- | ->[Carvanha][2] |
 #Sharpedo
  | 
 --- | ---
 | Type: Water/Dark
 Number: 319| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sharpedo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SharpedoS.png]]
+![][3]![][4]
 ##Description
 Sharpedo is a Water/Dark Pokemob. 
-Sharpedo evolves from [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha).
+Sharpedo evolves from [Carvanha][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -51,11 +51,11 @@ Sharpedo evolves from [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carva
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen](https://github.com/Thutmose/Pokecube/wiki/Goldeen)| [Seaking](https://github.com/Thutmose/Pokecube/wiki/Seaking)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| [Chinchou](https://github.com/Thutmose/Pokecube/wiki/Chinchou)| 
-| [Lanturn](https://github.com/Thutmose/Pokecube/wiki/Lanturn)| [Qwilfish](https://github.com/Thutmose/Pokecube/wiki/Qwilfish)| [Remoraid](https://github.com/Thutmose/Pokecube/wiki/Remoraid)| [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carvanha)| 
-| [Sharpedo](https://github.com/Thutmose/Pokecube/wiki/Sharpedo)| [Barboach](https://github.com/Thutmose/Pokecube/wiki/Barboach)| [Whiscash](https://github.com/Thutmose/Pokecube/wiki/Whiscash)| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| 
-| [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail)| [Gorebyss](https://github.com/Thutmose/Pokecube/wiki/Gorebyss)| [Relicanth](https://github.com/Thutmose/Pokecube/wiki/Relicanth)| [Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola)| 
-| [Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk)| 
+| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
+| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
+| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
+| [Huntail][18]| [Gorebyss][19]| [Relicanth][20]| [Alomomola][21]| 
+| [Stunfisk][22]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -65,6 +65,33 @@ Sharpedo evolves from [Carvanha](https://github.com/Thutmose/Pokecube/wiki/Carva
 | |
 | --- |
 | Type: Water/Dark |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sharpedo Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sharpedo MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][23]![][24]
 
+[List of Pokemobs][25]-------[Home][26]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
+[2]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sharpedo.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SharpedoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
+[6]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
+[7]: https://github.com/Thutmose/Pokecube/wiki/Seaking
+[8]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
+[9]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
+[10]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
+[11]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
+[12]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
+[13]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
+[14]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
+[15]: https://github.com/Thutmose/Pokecube/wiki/Barboach
+[16]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
+[17]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[18]: https://github.com/Thutmose/Pokecube/wiki/Huntail
+[19]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
+[20]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
+[21]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
+[22]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
+[23]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sharpedo%20Mega.png
+[24]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sharpedo%20MegaS.png
+[25]: pokemobList
+[26]: Home

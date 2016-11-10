@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)<- | ->[Plusle](https://github.com/Thutmose/Pokecube/wiki/Plusle) |
+| <- | ->[Electrike][2] |
 #Manectric
  | 
 --- | ---
 | Type: Electric
 Number: 310| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManectricS.png]]
+![][3]![][4]
 ##Description
 Manectric is a Electric Pokemob. 
-Manectric evolves from [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike).
+Manectric evolves from [Electrike][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,8 +45,8 @@ Manectric evolves from [Electrike](https://github.com/Thutmose/Pokecube/wiki/Ele
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
-| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
+| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
+| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,6 +57,24 @@ Manectric evolves from [Electrike](https://github.com/Thutmose/Pokecube/wiki/Ele
 | |
 | --- |
 | Type: Electric |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][14]![][15]
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Plusle
+[2]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManectricS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
+[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric%20Mega.png
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric%20MegaS.png
+[16]: pokemobList
+[17]: Home

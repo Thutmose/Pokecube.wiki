@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Litwick](https://github.com/Thutmose/Pokecube/wiki/Litwick)<- | ->[Chandelure](https://github.com/Thutmose/Pokecube/wiki/Chandelure) |
+| <- | ->[Litwick][2] |
 #Lampent
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 608| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lampent.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LampentS.png]]
+![][3]![][4]
 ##Description
 Lampent is a Ghost/Fire Pokemob. 
-Lampent evolves into [Chandelure](https://github.com/Thutmose/Pokecube/wiki/Chandelure) when given a Dusk Stone. Lampent evolves from [Litwick](https://github.com/Thutmose/Pokecube/wiki/Litwick).
+Lampent evolves into [Chandelure][5] when given a Dusk Stone. Lampent evolves from [Litwick][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,10 +46,22 @@ Lampent evolves into [Chandelure](https://github.com/Thutmose/Pokecube/wiki/Chan
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick](https://github.com/Thutmose/Pokecube/wiki/Litwick)| [Lampent](https://github.com/Thutmose/Pokecube/wiki/Lampent)| [Chandelure](https://github.com/Thutmose/Pokecube/wiki/Chandelure)| 
+| [Litwick][7]| [Lampent][8]| [Chandelure][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Hell| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
+[2]: https://github.com/Thutmose/Pokecube/wiki/Litwick
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lampent.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LampentS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
+[6]: https://github.com/Thutmose/Pokecube/wiki/Litwick
+[7]: https://github.com/Thutmose/Pokecube/wiki/Litwick
+[8]: https://github.com/Thutmose/Pokecube/wiki/Lampent
+[9]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
+[10]: pokemobList
+[11]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Forretress](https://github.com/Thutmose/Pokecube/wiki/Forretress)<- | ->[Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar) |
+| <- | ->[Forretress][2] |
 #Dunsparce
  | 
 --- | ---
 | Type: Normal
 Number: 206| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dunsparce.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DunsparceS.png]]
+![][3]![][4]
 ##Description
 Dunsparce is a Normal Pokemob. 
 
@@ -46,8 +46,8 @@ Dunsparce is a Normal Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)| 
-| [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine)| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)| 
+| [Ekans][5]| [Arbok][6]| [Dunsparce][7]| [Snivy][8]| 
+| [Servine][9]| [Serperior][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,5 +58,18 @@ Dunsparce is a Normal Pokemob.
 | Ice Mountains| Birch Forest Hills M| JungleEdge M| TaigaHills| 
 | Cold Taiga Hills| DesertHills| Extreme Hills+ M| Jungle M| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Gligar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Forretress
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dunsparce.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DunsparceS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Ekans
+[6]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[7]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
+[8]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[9]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[10]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[11]: pokemobList
+[12]: Home

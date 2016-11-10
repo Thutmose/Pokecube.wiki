@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk)<- | ->[Mantyke](https://github.com/Thutmose/Pokecube/wiki/Mantyke) |
+| <- | ->[Croagunk][2] |
 #Toxicroak
  | 
 --- | ---
 | Type: Poison/Fighting
 Number: 454| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Toxicroak.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ToxicroakS.png]]
+![][3]![][4]
 ##Description
 Toxicroak is a Poison/Fighting Pokemob. 
-Toxicroak evolves from [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk).
+Toxicroak evolves from [Croagunk][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -51,13 +51,30 @@ Toxicroak evolves from [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croa
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur)| [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur)| [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur)| [Politoed](https://github.com/Thutmose/Pokecube/wiki/Politoed)| 
-| [Croagunk](https://github.com/Thutmose/Pokecube/wiki/Croagunk)| [Toxicroak](https://github.com/Thutmose/Pokecube/wiki/Toxicroak)| [Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie)| [Frogadier](https://github.com/Thutmose/Pokecube/wiki/Frogadier)| 
-| [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja)| 
+| [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 
+| [Croagunk][10]| [Toxicroak][11]| [Froakie][12]| [Frogadier][13]| 
+| [Greninja][14]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| JungleHills| Jungle| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Mantyke
+[2]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Toxicroak.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ToxicroakS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
+[6]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
+[8]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
+[9]: https://github.com/Thutmose/Pokecube/wiki/Politoed
+[10]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
+[11]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
+[12]: https://github.com/Thutmose/Pokecube/wiki/Froakie
+[13]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
+[14]: https://github.com/Thutmose/Pokecube/wiki/Greninja
+[15]: pokemobList
+[16]: Home

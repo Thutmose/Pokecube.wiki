@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Rapidash](https://github.com/Thutmose/Pokecube/wiki/Rapidash)<- | ->[Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro) |
+| <- | ->[Rapidash][2] |
 #Slowpoke
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 079| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowpoke.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowpokeS.png]]
+![][3]![][4]
 ##Description
 Slowpoke is a Water/Psychic Pokemob. 
-Slowpoke evolves into [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro) at Level 37. Slowpoke evolves into [Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking) when given a King's Rock. 
+Slowpoke evolves into [Slowbro][5] at Level 37. Slowpoke evolves into [Slowking][6] when given a King's Rock. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,11 +44,11 @@ Slowpoke evolves into [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbr
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander)| [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon)| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| 
-| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep)| [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy)| [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos)| 
-| [Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking)| [Girafarig](https://github.com/Thutmose/Pokecube/wiki/Girafarig)| [Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler)| [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko)| 
-| [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle)| [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile)| [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel)| [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt)| 
-| [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas)| [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon)| [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling)| [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck)| 
+| [Charmander][7]| [Charmeleon][8]| [Charizard][9]| [Slowpoke][10]| 
+| [Slowbro][11]| [Mareep][12]| [Flaaffy][13]| [Ampharos][14]| 
+| [Slowking][15]| [Girafarig][16]| [Stantler][17]| [Treecko][18]| 
+| [Grovyle][19]| [Sceptile][20]| [Numel][21]| [Camerupt][22]| 
+| [Hippopotas][23]| [Hippowdon][24]| [Deerling][25]| [Sawsbuck][26]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,5 +68,34 @@ Slowpoke evolves into [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbr
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][27]-------[Home][28]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[2]: https://github.com/Thutmose/Pokecube/wiki/Rapidash
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowpoke.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowpokeS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[7]: https://github.com/Thutmose/Pokecube/wiki/Charmander
+[8]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
+[9]: https://github.com/Thutmose/Pokecube/wiki/Charizard
+[10]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[11]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[12]: https://github.com/Thutmose/Pokecube/wiki/Mareep
+[13]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[14]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
+[15]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[16]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
+[17]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[18]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[19]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[21]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[22]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[23]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[24]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[25]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[26]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[27]: pokemobList
+[28]: Home

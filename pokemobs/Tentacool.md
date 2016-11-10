@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Victreebel](https://github.com/Thutmose/Pokecube/wiki/Victreebel)<- | ->[Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel) |
+| <- | ->[Victreebel][2] |
 #Tentacool
  | 
 --- | ---
 | Type: Water/Poison
 Number: 072| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tentacool.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TentacoolS.png]]
+![][3]![][4]
 ##Description
 Tentacool is a Water/Poison Pokemob. 
-Tentacool evolves into [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel) at Level 30. 
+Tentacool evolves into [Tentacruel][5] at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,10 +44,20 @@ Tentacool evolves into [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Te
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tentacool](https://github.com/Thutmose/Pokecube/wiki/Tentacool)| [Tentacruel](https://github.com/Thutmose/Pokecube/wiki/Tentacruel)| 
+| [Tentacool][6]| [Tentacruel][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Tentacruel
+[2]: https://github.com/Thutmose/Pokecube/wiki/Victreebel
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tentacool.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TentacoolS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Tentacruel
+[6]: https://github.com/Thutmose/Pokecube/wiki/Tentacool
+[7]: https://github.com/Thutmose/Pokecube/wiki/Tentacruel
+[8]: pokemobList
+[9]: Home

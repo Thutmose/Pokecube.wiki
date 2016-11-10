@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Uxie](https://github.com/Thutmose/Pokecube/wiki/Uxie)<- | ->[Azelf](https://github.com/Thutmose/Pokecube/wiki/Azelf) |
+| <- | ->[Uxie][2] |
 #Mesprit
  | 
 --- | ---
 | Type: Psychic
 Number: 481| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mesprit.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MespritS.png]]
+![][3]![][4]
 ##Description
 Mesprit is a Psychic Pokemob. 
 
@@ -34,10 +34,18 @@ Mesprit is a Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mesprit](https://github.com/Thutmose/Pokecube/wiki/Mesprit)| 
+| [Mesprit][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Azelf
+[2]: https://github.com/Thutmose/Pokecube/wiki/Uxie
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mesprit.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MespritS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Mesprit
+[6]: pokemobList
+[7]: Home

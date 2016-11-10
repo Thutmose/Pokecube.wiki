@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Slugma](https://github.com/Thutmose/Pokecube/wiki/Slugma)<- | ->[Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub) |
+| <- | ->[Slugma][2] |
 #Magcargo
  | 
 --- | ---
 | Type: Fire/Rock
 Number: 219| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magcargo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagcargoS.png]]
+![][3]![][4]
 ##Description
 Magcargo is a Fire/Rock Pokemob. 
-Magcargo evolves from [Slugma](https://github.com/Thutmose/Pokecube/wiki/Slugma).
+Magcargo evolves from [Slugma][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -51,10 +51,20 @@ Magcargo evolves from [Slugma](https://github.com/Thutmose/Pokecube/wiki/Slugma)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slugma](https://github.com/Thutmose/Pokecube/wiki/Slugma)| [Magcargo](https://github.com/Thutmose/Pokecube/wiki/Magcargo)| 
+| [Slugma][6]| [Magcargo][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[2]: https://github.com/Thutmose/Pokecube/wiki/Slugma
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magcargo.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagcargoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Slugma
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slugma
+[7]: https://github.com/Thutmose/Pokecube/wiki/Magcargo
+[8]: pokemobList
+[9]: Home

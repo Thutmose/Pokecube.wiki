@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Flygon](https://github.com/Thutmose/Pokecube/wiki/Flygon)<- | ->[Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne) |
+| <- | ->[Flygon][2] |
 #Cacnea
  | 
 --- | ---
 | Type: Grass
 Number: 331| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacnea.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacneaS.png]]
+![][3]![][4]
 ##Description
 Cacnea is a Grass Pokemob. 
-Cacnea evolves into [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne) at Level 32. 
+Cacnea evolves into [Cacturne][5] at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,11 +44,22 @@ Cacnea evolves into [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturn
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea](https://github.com/Thutmose/Pokecube/wiki/Cacnea)| [Cacturne](https://github.com/Thutmose/Pokecube/wiki/Cacturne)| [Maractus](https://github.com/Thutmose/Pokecube/wiki/Maractus)| 
+| [Cacnea][6]| [Cacturne][7]| [Maractus][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| DesertHills| Mesa| 
 | Mesa Plateau F| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
+[2]: https://github.com/Thutmose/Pokecube/wiki/Flygon
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cacnea.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CacneaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
+[6]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
+[7]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
+[8]: https://github.com/Thutmose/Pokecube/wiki/Maractus
+[9]: pokemobList
+[10]: Home

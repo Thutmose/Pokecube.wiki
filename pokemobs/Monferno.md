@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)<- | ->[Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape) |
+| <- | ->[Chimchar][2] |
 #Monferno
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 391| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Monferno.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MonfernoS.png]]
+![][3]![][4]
 ##Description
 Monferno is a Fire/Fighting Pokemob. 
-Monferno evolves into [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape) at Level 36. Monferno evolves from [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar).
+Monferno evolves into [Infernape][5] at Level 36. Monferno evolves from [Chimchar][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,8 +46,8 @@ Monferno evolves into [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infe
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom)| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)| 
-| [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno)| [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape)| [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom)| 
+| [Mankey][7]| [Primeape][8]| [Aipom][9]| [Chimchar][10]| 
+| [Monferno][11]| [Infernape][12]| [Ambipom][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,5 +57,21 @@ Monferno evolves into [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infe
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[2]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Monferno.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MonfernoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[6]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[7]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[8]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[9]: https://github.com/Thutmose/Pokecube/wiki/Aipom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[11]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[12]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[13]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[14]: pokemobList
+[15]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong)<- | ->[Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.) |
+| <- | ->[Bronzong][2] |
 #Bonsly
  | 
 --- | ---
 | Type: Rock
 Number: 438| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bonsly.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BonslyS.png]]
+![][3]![][4]
 ##Description
 Bonsly is a Rock Pokemob. 
-Bonsly evolves into [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowoodo) when leveled up and knows Mimic.
+Bonsly evolves into [Sudowoodo][5] when leveled up and knows Mimic.
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,7 +36,7 @@ Bonsly evolves into [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowoodo)| [Bonsly](https://github.com/Thutmose/Pokecube/wiki/Bonsly)| 
+| [Sudowoodo][6]| [Bonsly][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -45,5 +45,15 @@ Bonsly evolves into [Sudowoodo](https://github.com/Thutmose/Pokecube/wiki/Sudowo
 | Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[2]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bonsly.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BonslyS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Sudowoodo
+[6]: https://github.com/Thutmose/Pokecube/wiki/Sudowoodo
+[7]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
+[8]: pokemobList
+[9]: Home

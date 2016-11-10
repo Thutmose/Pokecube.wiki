@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus)<- | ->[Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic) |
+| <- | ->[Haxorus][2] |
 #Cubchoo
  | 
 --- | ---
 | Type: Ice
 Number: 613| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubchoo.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CubchooS.png]]
+![][3]![][4]
 ##Description
 Cubchoo is a Ice Pokemob. 
-Cubchoo evolves into [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic) at Level 37. 
+Cubchoo evolves into [Beartic][5] at Level 37. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,12 +41,24 @@ Cubchoo evolves into [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa)| [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring)| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)| [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic)| 
+| [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Beartic
+[2]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubchoo.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CubchooS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Beartic
+[6]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
+[8]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
+[9]: https://github.com/Thutmose/Pokecube/wiki/Beartic
+[10]: pokemobList
+[11]: Home

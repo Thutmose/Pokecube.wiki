@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Scizor](https://github.com/Thutmose/Pokecube/wiki/Scizor)<- | ->[Heracross](https://github.com/Thutmose/Pokecube/wiki/Heracross) |
+| <- | ->[Scizor][2] |
 #Shuckle
  | 
 --- | ---
 | Type: Bug/Rock
 Number: 213| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuckle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuckleS.png]]
+![][3]![][4]
 ##Description
 Shuckle is a Bug/Rock Pokemob. 
 
@@ -46,7 +46,7 @@ Shuckle is a Bug/Rock Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)| [Shuckle](https://github.com/Thutmose/Pokecube/wiki/Shuckle)| 
+| [Geodude][5]| [Graveler][6]| [Golem][7]| [Shuckle][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,5 +66,16 @@ Shuckle is a Bug/Rock Pokemob.
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Heracross
+[2]: https://github.com/Thutmose/Pokecube/wiki/Scizor
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuckle.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuckleS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Geodude
+[6]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[7]: https://github.com/Thutmose/Pokecube/wiki/Golem
+[8]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
+[9]: pokemobList
+[10]: Home

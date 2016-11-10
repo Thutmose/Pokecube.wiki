@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)<- | ->[Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott) |
+| <- | ->[Pignite][2] |
 #Emboar
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 500| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emboar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmboarS.png]]
+![][3]![][4]
 ##Description
 Emboar is a Fire/Fighting Pokemob. 
-Emboar evolves from [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite).
+Emboar evolves from [Pignite][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,9 +50,9 @@ Emboar evolves from [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| 
-| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| 
-| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
+| [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 
+| [Spoink][10]| [Grumpig][11]| [Mamoswine][12]| [Tepig][13]| 
+| [Pignite][14]| [Emboar][15]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,5 +62,23 @@ Emboar evolves from [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emboar.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmboarS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[8]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[9]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
+[10]: https://github.com/Thutmose/Pokecube/wiki/Spoink
+[11]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
+[12]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
+[13]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[14]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[15]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[16]: pokemobList
+[17]: Home

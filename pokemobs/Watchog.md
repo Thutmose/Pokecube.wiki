@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat)<- | ->[Munna](https://github.com/Thutmose/Pokecube/wiki/Munna) |
+| <- | ->[Patrat][2] |
 #Watchog
  | 
 --- | ---
 | Type: Normal
 Number: 505| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Watchog.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WatchogS.png]]
+![][3]![][4]
 ##Description
 Watchog is a Normal Pokemob. 
-Watchog evolves from [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat).
+Watchog evolves from [Patrat][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,14 +44,36 @@ Watchog evolves from [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava](https://github.com/Thutmose/Pokecube/wiki/Quilava)| [Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typhlosion)| [Furret](https://github.com/Thutmose/Pokecube/wiki/Furret)| [Sneasel](https://github.com/Thutmose/Pokecube/wiki/Sneasel)| 
-| [Zigzagoon](https://github.com/Thutmose/Pokecube/wiki/Zigzagoon)| [Linoone](https://github.com/Thutmose/Pokecube/wiki/Linoone)| [Buizel](https://github.com/Thutmose/Pokecube/wiki/Buizel)| [Floatzel](https://github.com/Thutmose/Pokecube/wiki/Floatzel)| 
-| [Weavile](https://github.com/Thutmose/Pokecube/wiki/Weavile)| [Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott)| [Dewott](https://github.com/Thutmose/Pokecube/wiki/Dewott)| [Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurott)| 
-| [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat)| [Watchog](https://github.com/Thutmose/Pokecube/wiki/Watchog)| 
+| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
+| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
+| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
+| [Patrat][18]| [Watchog][19]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][20]-------[Home][21]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Munna
+[2]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Watchog.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WatchogS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[6]: https://github.com/Thutmose/Pokecube/wiki/Quilava
+[7]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
+[8]: https://github.com/Thutmose/Pokecube/wiki/Furret
+[9]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
+[10]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Linoone
+[12]: https://github.com/Thutmose/Pokecube/wiki/Buizel
+[13]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
+[14]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[15]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[16]: https://github.com/Thutmose/Pokecube/wiki/Dewott
+[17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[20]: pokemobList
+[21]: Home

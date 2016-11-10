@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)<- | ->[Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena) |
+| <- | ->[Swampert][2] |
 #Poochyena
  | 
 --- | ---
 | Type: Dark
 Number: 261| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poochyena.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoochyenaS.png]]
+![][3]![][4]
 ##Description
 Poochyena is a Dark Pokemob. 
-Poochyena evolves into [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena) at Level 18. 
+Poochyena evolves into [Mightyena][5] at Level 18. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,8 +39,8 @@ Poochyena evolves into [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mig
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe](https://github.com/Thutmose/Pokecube/wiki/Growlithe)| [Arcanine](https://github.com/Thutmose/Pokecube/wiki/Arcanine)| [Houndour](https://github.com/Thutmose/Pokecube/wiki/Houndour)| [Houndoom](https://github.com/Thutmose/Pokecube/wiki/Houndoom)| 
-| [Poochyena](https://github.com/Thutmose/Pokecube/wiki/Poochyena)| [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mightyena)| [Electrike](https://github.com/Thutmose/Pokecube/wiki/Electrike)| [Manectric](https://github.com/Thutmose/Pokecube/wiki/Manectric)| 
+| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
+| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -48,5 +48,21 @@ Poochyena evolves into [Mightyena](https://github.com/Thutmose/Pokecube/wiki/Mig
 | Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
 | Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
 | Birch Forest| JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[2]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poochyena.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoochyenaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
+[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
+[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
+[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[14]: pokemobList
+[15]: Home

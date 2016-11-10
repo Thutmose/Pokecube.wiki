@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Greninja](https://github.com/Thutmose/Pokecube/wiki/Greninja)<- | ->[Diggersby](https://github.com/Thutmose/Pokecube/wiki/Diggersby) |
+| <- | ->[Greninja][2] |
 #Bunnelby
  | 
 --- | ---
 | Type: Normal
 Number: 659| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bunnelby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BunnelbyS.png]]
+![][3]![][4]
 ##Description
 Bunnelby is a Normal Pokemob. 
-Bunnelby evolves into [Diggersby](https://github.com/Thutmose/Pokecube/wiki/Diggersby) at Level 20. 
+Bunnelby evolves into [Diggersby][5] at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,13 +42,26 @@ Bunnelby evolves into [Diggersby](https://github.com/Thutmose/Pokecube/wiki/Digg
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pikachu](https://github.com/Thutmose/Pokecube/wiki/Pikachu)| [Raichu](https://github.com/Thutmose/Pokecube/wiki/Raichu)| [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu)| [Bunnelby](https://github.com/Thutmose/Pokecube/wiki/Bunnelby)| 
-| [Diggersby](https://github.com/Thutmose/Pokecube/wiki/Diggersby)| 
+| [Pikachu][6]| [Raichu][7]| [Pichu][8]| [Bunnelby][9]| 
+| [Diggersby][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
+[2]: https://github.com/Thutmose/Pokecube/wiki/Greninja
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bunnelby.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BunnelbyS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
+[6]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
+[7]: https://github.com/Thutmose/Pokecube/wiki/Raichu
+[8]: https://github.com/Thutmose/Pokecube/wiki/Pichu
+[9]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
+[10]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
+[11]: pokemobList
+[12]: Home

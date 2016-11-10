@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Happiny](https://github.com/Thutmose/Pokecube/wiki/Happiny)<- | ->[Gible](https://github.com/Thutmose/Pokecube/wiki/Gible) |
+| <- | ->[Happiny][2] |
 #Spiritomb
  | 
 --- | ---
 | Type: Ghost/Dark
 Number: 442| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spiritomb.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpiritombS.png]]
+![][3]![][4]
 ##Description
 Spiritomb is a Ghost/Dark Pokemob. 
 
@@ -39,11 +39,26 @@ Spiritomb is a Ghost/Dark Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly)| [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)| [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar)| [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull)| 
-| [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops)| [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius)| [Spiritomb](https://github.com/Thutmose/Pokecube/wiki/Spiritomb)| [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir)| 
+| [Gastly][5]| [Haunter][6]| [Gengar][7]| [Duskull][8]| 
+| [Dusclops][9]| [Mismagius][10]| [Spiritomb][11]| [Dusknoir][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[2]: https://github.com/Thutmose/Pokecube/wiki/Happiny
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spiritomb.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpiritombS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Gastly
+[6]: https://github.com/Thutmose/Pokecube/wiki/Haunter
+[7]: https://github.com/Thutmose/Pokecube/wiki/Gengar
+[8]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[9]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
+[10]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
+[11]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
+[12]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[13]: pokemobList
+[14]: Home

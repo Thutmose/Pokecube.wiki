@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)<- | ->[Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp) |
+| <- | ->[Blaziken][2] |
 #Mudkip
  | 
 --- | ---
 | Type: Water
 Number: 258| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mudkip.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MudkipS.png]]
+![][3]![][4]
 ##Description
 Mudkip is a Water Pokemob. 
-Mudkip evolves into [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp) at Level 16. 
+Mudkip evolves into [Marshtomp][5] at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,11 +40,24 @@ Mudkip evolves into [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marsht
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
-| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
+| [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 
+| [Swampert][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
+[2]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mudkip.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MudkipS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
+[6]: https://github.com/Thutmose/Pokecube/wiki/Wooper
+[7]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
+[8]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
+[9]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
+[10]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[11]: pokemobList
+[12]: Home

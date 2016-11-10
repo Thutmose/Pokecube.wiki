@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen)<- | ->[Froakie](https://github.com/Thutmose/Pokecube/wiki/Froakie) |
+| <- | ->[Braixen][2] |
 #Delphox
  | 
 --- | ---
 | Type: Fire/Psychic
 Number: 655| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delphox.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelphoxS.png]]
+![][3]![][4]
 ##Description
 Delphox is a Fire/Psychic Pokemob. 
-Delphox evolves from [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen).
+Delphox evolves from [Braixen][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,10 +46,10 @@ Delphox evolves from [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix)| [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales)| [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee)| [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon)| 
-| [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon)| [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon)| [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon)| [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon)| 
-| [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon)| [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon)| [Zorua](https://github.com/Thutmose/Pokecube/wiki/Zorua)| [Zoroark](https://github.com/Thutmose/Pokecube/wiki/Zoroark)| 
-| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon)| 
+| [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 
+| [Jolteon][10]| [Flareon][11]| [Espeon][12]| [Umbreon][13]| 
+| [Leafeon][14]| [Glaceon][15]| [Zorua][16]| [Zoroark][17]| 
+| [Fennekin][18]| [Braixen][19]| [Delphox][20]| [Sylveon][21]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,5 +59,29 @@ Delphox evolves from [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][22]-------[Home][23]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Froakie
+[2]: https://github.com/Thutmose/Pokecube/wiki/Braixen
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Delphox.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DelphoxS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Braixen
+[6]: https://github.com/Thutmose/Pokecube/wiki/Vulpix
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
+[8]: https://github.com/Thutmose/Pokecube/wiki/Eevee
+[9]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Jolteon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Flareon
+[12]: https://github.com/Thutmose/Pokecube/wiki/Espeon
+[13]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
+[14]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
+[15]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
+[16]: https://github.com/Thutmose/Pokecube/wiki/Zorua
+[17]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
+[18]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
+[19]: https://github.com/Thutmose/Pokecube/wiki/Braixen
+[20]: https://github.com/Thutmose/Pokecube/wiki/Delphox
+[21]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
+[22]: pokemobList
+[23]: Home

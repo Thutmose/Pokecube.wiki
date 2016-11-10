@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Suicune](https://github.com/Thutmose/Pokecube/wiki/Suicune)<- | ->[Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar) |
+| <- | ->[Suicune][2] |
 #Larvitar
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 246| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Larvitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LarvitarS.png]]
+![][3]![][4]
 ##Description
 Larvitar is a Rock/Ground Pokemob. 
-Larvitar evolves into [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar) at Level 30. 
+Larvitar evolves into [Pupitar][5] at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,11 +43,22 @@ Larvitar evolves into [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupita
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar)| [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar)| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)| 
+| [Larvitar][6]| [Pupitar][7]| [Tyranitar][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Suicune
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Larvitar.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LarvitarS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[7]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[8]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[9]: pokemobList
+[10]: Home

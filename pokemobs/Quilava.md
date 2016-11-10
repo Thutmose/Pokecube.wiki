@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Cyndaquil](https://github.com/Thutmose/Pokecube/wiki/Cyndaquil)<- | ->[Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typhlosion) |
+| <- | ->[Cyndaquil][2] |
 #Quilava
  | 
 --- | ---
 | Type: Fire
 Number: 156| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quilava.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuilavaS.png]]
+![][3]![][4]
 ##Description
 Quilava is a Fire Pokemob. 
-Quilava evolves into [Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typhlosion) at Level 36. Quilava evolves from [Cyndaquil](https://github.com/Thutmose/Pokecube/wiki/Cyndaquil).
+Quilava evolves into [Typhlosion][5] at Level 36. Quilava evolves from [Cyndaquil][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,10 +45,10 @@ Quilava evolves into [Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typh
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cyndaquil](https://github.com/Thutmose/Pokecube/wiki/Cyndaquil)| [Quilava](https://github.com/Thutmose/Pokecube/wiki/Quilava)| [Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typhlosion)| [Furret](https://github.com/Thutmose/Pokecube/wiki/Furret)| 
-| [Sneasel](https://github.com/Thutmose/Pokecube/wiki/Sneasel)| [Zigzagoon](https://github.com/Thutmose/Pokecube/wiki/Zigzagoon)| [Linoone](https://github.com/Thutmose/Pokecube/wiki/Linoone)| [Buizel](https://github.com/Thutmose/Pokecube/wiki/Buizel)| 
-| [Floatzel](https://github.com/Thutmose/Pokecube/wiki/Floatzel)| [Weavile](https://github.com/Thutmose/Pokecube/wiki/Weavile)| [Oshawott](https://github.com/Thutmose/Pokecube/wiki/Oshawott)| [Dewott](https://github.com/Thutmose/Pokecube/wiki/Dewott)| 
-| [Samurott](https://github.com/Thutmose/Pokecube/wiki/Samurott)| [Patrat](https://github.com/Thutmose/Pokecube/wiki/Patrat)| [Watchog](https://github.com/Thutmose/Pokecube/wiki/Watchog)| 
+| [Cyndaquil][7]| [Quilava][8]| [Typhlosion][9]| [Furret][10]| 
+| [Sneasel][11]| [Zigzagoon][12]| [Linoone][13]| [Buizel][14]| 
+| [Floatzel][15]| [Weavile][16]| [Oshawott][17]| [Dewott][18]| 
+| [Samurott][19]| [Patrat][20]| [Watchog][21]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,5 +58,29 @@ Quilava evolves into [Typhlosion](https://github.com/Thutmose/Pokecube/wiki/Typh
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][22]-------[Home][23]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
+[2]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quilava.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuilavaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
+[6]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
+[7]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
+[8]: https://github.com/Thutmose/Pokecube/wiki/Quilava
+[9]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
+[10]: https://github.com/Thutmose/Pokecube/wiki/Furret
+[11]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
+[12]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
+[13]: https://github.com/Thutmose/Pokecube/wiki/Linoone
+[14]: https://github.com/Thutmose/Pokecube/wiki/Buizel
+[15]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
+[16]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[17]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[18]: https://github.com/Thutmose/Pokecube/wiki/Dewott
+[19]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[20]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[21]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[22]: pokemobList
+[23]: Home

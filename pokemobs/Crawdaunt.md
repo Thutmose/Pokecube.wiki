@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)<- | ->[Baltoy](https://github.com/Thutmose/Pokecube/wiki/Baltoy) |
+| <- | ->[Corphish][2] |
 #Crawdaunt
  | 
 --- | ---
 | Type: Water/Dark
 Number: 342| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png]]
+![][3]![][4]
 ##Description
 Crawdaunt is a Water/Dark Pokemob. 
-Crawdaunt evolves from [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish).
+Crawdaunt evolves from [Corphish][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,8 +50,8 @@ Crawdaunt evolves from [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corp
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)| [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler)| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)| 
-| [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
+| [Slowbro][6]| [Krabby][7]| [Kingler][8]| [Corphish][9]| 
+| [Crawdaunt][10]| [Dwebble][11]| [Crustle][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,5 +68,20 @@ Crawdaunt evolves from [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corp
 | Birch Forest| MushroomIsland| Hell| Savanna| 
 | Mesa Plateau F| Beach| Jungle M| JungleEdge| 
 | Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
+[2]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[7]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[8]: https://github.com/Thutmose/Pokecube/wiki/Kingler
+[9]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[10]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[12]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[13]: pokemobList
+[14]: Home

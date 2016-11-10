@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Ditto](https://github.com/Thutmose/Pokecube/wiki/Ditto)<- | ->[Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon) |
+| <- | ->[Ditto][2] |
 #Eevee
  | 
 --- | ---
 | Type: Normal
 Number: 133| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eevee.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EeveeS.png]]
+![][3]![][4]
 ##Description
 Eevee is a Normal Pokemob. 
-Eevee evolves into [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon) when given a Water Stone. Eevee evolves into [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon) when given a Thunder Stone. Eevee evolves into [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon) when given a Fire Stone. Eevee evolves into [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon) when leveled up when Happy. Eevee evolves into [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon) when leveled up when Happy. Eevee evolves into [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon) when given a Moss Stone. Eevee evolves into [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon) when given a Packed Ice. Eevee evolves into [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon) when given a Enigma Berry. 
+Eevee evolves into [Vaporeon][5] when given a Water Stone. Eevee evolves into [Jolteon][6] when given a Thunder Stone. Eevee evolves into [Flareon][7] when given a Fire Stone. Eevee evolves into [Espeon][8] when leveled up when Happy. Eevee evolves into [Umbreon][9] when leveled up when Happy. Eevee evolves into [Leafeon][10] when given a Moss Stone. Eevee evolves into [Glaceon][11] when given a Packed Ice. Eevee evolves into [Sylveon][12] when given a Enigma Berry. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,13 +40,44 @@ Eevee evolves into [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix)| [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales)| [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee)| [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon)| 
-| [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon)| [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon)| [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon)| [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon)| 
-| [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon)| [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon)| [Zorua](https://github.com/Thutmose/Pokecube/wiki/Zorua)| [Zoroark](https://github.com/Thutmose/Pokecube/wiki/Zoroark)| 
-| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon)| 
+| [Vulpix][13]| [Ninetales][14]| [Eevee][15]| [Vaporeon][16]| 
+| [Jolteon][17]| [Flareon][18]| [Espeon][19]| [Umbreon][20]| 
+| [Leafeon][21]| [Glaceon][22]| [Zorua][23]| [Zoroark][24]| 
+| [Fennekin][25]| [Braixen][26]| [Delphox][27]| [Sylveon][28]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][29]-------[Home][30]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
+[2]: https://github.com/Thutmose/Pokecube/wiki/Ditto
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eevee.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EeveeS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
+[6]: https://github.com/Thutmose/Pokecube/wiki/Jolteon
+[7]: https://github.com/Thutmose/Pokecube/wiki/Flareon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Espeon
+[9]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
+[12]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
+[13]: https://github.com/Thutmose/Pokecube/wiki/Vulpix
+[14]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
+[15]: https://github.com/Thutmose/Pokecube/wiki/Eevee
+[16]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
+[17]: https://github.com/Thutmose/Pokecube/wiki/Jolteon
+[18]: https://github.com/Thutmose/Pokecube/wiki/Flareon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Espeon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
+[21]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
+[22]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
+[23]: https://github.com/Thutmose/Pokecube/wiki/Zorua
+[24]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
+[25]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
+[26]: https://github.com/Thutmose/Pokecube/wiki/Braixen
+[27]: https://github.com/Thutmose/Pokecube/wiki/Delphox
+[28]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
+[29]: pokemobList
+[30]: Home

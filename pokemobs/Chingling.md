@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow)<- | ->[Bronzor](https://github.com/Thutmose/Pokecube/wiki/Bronzor) |
+| <- | ->[Honchkrow][2] |
 #Chingling
  | 
 --- | ---
 | Type: Psychic
 Number: 433| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chingling.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChinglingS.png]]
+![][3]![][4]
 ##Description
 Chingling is a Psychic Pokemob. 
-Chingling evolves into [Chimecho](https://github.com/Thutmose/Pokecube/wiki/Chimecho) when leveled up when Happy. 
+Chingling evolves into [Chimecho][5] when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,6 +35,18 @@ Chingling evolves into [Chimecho](https://github.com/Thutmose/Pokecube/wiki/Chim
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chimecho](https://github.com/Thutmose/Pokecube/wiki/Chimecho)| [Chingling](https://github.com/Thutmose/Pokecube/wiki/Chingling)| [Bronzong](https://github.com/Thutmose/Pokecube/wiki/Bronzong)| [Bronzor](https://github.com/Thutmose/Pokecube/wiki/Bronzor)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Chimecho][6]| [Chingling][7]| [Bronzong][8]| [Bronzor][9]| 
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
+[2]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chingling.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChinglingS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
+[6]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
+[7]: https://github.com/Thutmose/Pokecube/wiki/Chingling
+[8]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
+[9]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
+[10]: pokemobList
+[11]: Home

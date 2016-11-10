@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Ho-Oh](https://github.com/Thutmose/Pokecube/wiki/Ho-Oh)<- | ->[Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko) |
+| <- | ->[Ho-Oh][2] |
 #Celebi
  | 
 --- | ---
 | Type: Psychic/Grass
 Number: 251| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Celebi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CelebiS.png]]
+![][3]![][4]
 ##Description
 Celebi is a Psychic/Grass Pokemob. 
 
@@ -36,7 +36,7 @@ Celebi is a Psychic/Grass Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Celebi](https://github.com/Thutmose/Pokecube/wiki/Celebi)| 
+| [Celebi][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -44,5 +44,13 @@ Celebi is a Psychic/Grass Pokemob.
 | Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[2]: https://github.com/Thutmose/Pokecube/wiki/Ho-Oh
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Celebi.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CelebiS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Celebi
+[6]: pokemobList
+[7]: Home

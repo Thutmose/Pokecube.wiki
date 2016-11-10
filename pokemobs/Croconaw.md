@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile)<- | ->[Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr) |
+| <- | ->[Totodile][2] |
 #Croconaw
  | 
 --- | ---
 | Type: Water
 Number: 159| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croconaw.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroconawS.png]]
+![][3]![][4]
 ##Description
 Croconaw is a Water Pokemob. 
-Croconaw evolves into [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr) at Level 30. Croconaw evolves from [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile).
+Croconaw evolves into [Feraligatr][5] at Level 30. Croconaw evolves from [Totodile][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -48,11 +48,26 @@ Croconaw evolves into [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Fer
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile)| [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw)| [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr)| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)| 
-| [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok)| [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile)| 
+| [Totodile][7]| [Croconaw][8]| [Feraligatr][9]| [Sandile][10]| 
+| [Krokorok][11]| [Krookodile][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
+[2]: https://github.com/Thutmose/Pokecube/wiki/Totodile
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croconaw.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroconawS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
+[6]: https://github.com/Thutmose/Pokecube/wiki/Totodile
+[7]: https://github.com/Thutmose/Pokecube/wiki/Totodile
+[8]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
+[9]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
+[10]: https://github.com/Thutmose/Pokecube/wiki/Sandile
+[11]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
+[12]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
+[13]: pokemobList
+[14]: Home

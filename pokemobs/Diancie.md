@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Zygarde](https://github.com/Thutmose/Pokecube/wiki/Zygarde)<- | -> |
+| <- | ->[Zygarde][1] |
 #Diancie
  | 
 --- | ---
 | Type: Rock/Fairy
 Number: 719| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diancie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiancieS.png]]
+![][2]![][3]
 ##Description
 Diancie is a Rock/Fairy Pokemob. 
 
@@ -38,7 +38,7 @@ Diancie is a Rock/Fairy Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diancie](https://github.com/Thutmose/Pokecube/wiki/Diancie)| 
+| [Diancie][4]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -48,6 +48,15 @@ Diancie is a Rock/Fairy Pokemob.
 | |
 | --- |
 | Type: Rock/Fairy |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diancie Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diancie MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][5]![][6]
 
+[List of Pokemobs][7]-------[Home][8]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Zygarde
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diancie.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiancieS.png
+[4]: https://github.com/Thutmose/Pokecube/wiki/Diancie
+[5]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diancie%20Mega.png
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diancie%20MegaS.png
+[7]: pokemobList
+[8]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Elekid](https://github.com/Thutmose/Pokecube/wiki/Elekid)<- | ->[Miltank](https://github.com/Thutmose/Pokecube/wiki/Miltank) |
+| <- | ->[Elekid][2] |
 #Magby
  | 
 --- | ---
 | Type: Fire
 Number: 240| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magby.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagbyS.png]]
+![][3]![][4]
 ##Description
 Magby is a Fire Pokemob. 
-Magby evolves into [Magmar](https://github.com/Thutmose/Pokecube/wiki/Magmar) at Level 30. 
+Magby evolves into [Magmar][5] at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,6 +42,16 @@ Magby evolves into [Magmar](https://github.com/Thutmose/Pokecube/wiki/Magmar) at
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magmar](https://github.com/Thutmose/Pokecube/wiki/Magmar)| [Magby](https://github.com/Thutmose/Pokecube/wiki/Magby)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Magmar][6]| [Magby][7]| 
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Miltank
+[2]: https://github.com/Thutmose/Pokecube/wiki/Elekid
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magby.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagbyS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Magmar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Magmar
+[7]: https://github.com/Thutmose/Pokecube/wiki/Magby
+[8]: pokemobList
+[9]: Home

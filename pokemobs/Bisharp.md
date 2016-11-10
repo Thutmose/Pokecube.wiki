@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard)<- | ->[Durant](https://github.com/Thutmose/Pokecube/wiki/Durant) |
+| <- | ->[Pawniard][2] |
 #Bisharp
  | 
 --- | ---
 | Type: Dark/Steel
 Number: 625| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bisharp.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BisharpS.png]]
+![][3]![][4]
 ##Description
 Bisharp is a Dark/Steel Pokemob. 
-Bisharp evolves from [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard).
+Bisharp evolves from [Pawniard][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,7 +50,7 @@ Bisharp evolves from [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawnia
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawniard)| [Bisharp](https://github.com/Thutmose/Pokecube/wiki/Bisharp)| 
+| [Pawniard][6]| [Bisharp][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,5 +60,15 @@ Bisharp evolves from [Pawniard](https://github.com/Thutmose/Pokecube/wiki/Pawnia
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Durant
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pawniard
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bisharp.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BisharpS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Pawniard
+[6]: https://github.com/Thutmose/Pokecube/wiki/Pawniard
+[7]: https://github.com/Thutmose/Pokecube/wiki/Bisharp
+[8]: pokemobList
+[9]: Home

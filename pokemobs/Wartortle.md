@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle)<- | ->[Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise) |
+| <- | ->[Squirtle][2] |
 #Wartortle
  | 
 --- | ---
 | Type: Water
 Number: 008| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wartortle.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WartortleS.png]]
+![][3]![][4]
 ##Description
 Wartortle is a Water Pokemob. 
-Wartortle evolves into [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise) at Level 36. Wartortle evolves from [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle).
+Wartortle evolves into [Blastoise][5] at Level 36. Wartortle evolves from [Squirtle][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,11 +45,27 @@ Wartortle evolves into [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Bla
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle)| [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle)| [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise)| [Torkoal](https://github.com/Thutmose/Pokecube/wiki/Torkoal)| 
-| [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig)| [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)| [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra)| 
+| [Squirtle][7]| [Wartortle][8]| [Blastoise][9]| [Torkoal][10]| 
+| [Turtwig][11]| [Grotle][12]| [Torterra][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
+[2]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wartortle.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WartortleS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
+[6]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
+[7]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
+[8]: https://github.com/Thutmose/Pokecube/wiki/Wartortle
+[9]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
+[10]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
+[11]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
+[12]: https://github.com/Thutmose/Pokecube/wiki/Grotle
+[13]: https://github.com/Thutmose/Pokecube/wiki/Torterra
+[14]: pokemobList
+[15]: Home

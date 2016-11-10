@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Nidoking](https://github.com/Thutmose/Pokecube/wiki/Nidoking)<- | ->[Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable) |
+| <- | ->[Nidoking][2] |
 #Clefairy
  | 
 --- | ---
 | Type: Fairy
 Number: 035| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefairy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefairyS.png]]
+![][3]![][4]
 ##Description
 Clefairy is a Fairy Pokemob. 
-Clefairy evolves into [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable) when given a Moon Stone. Clefairy evolves from [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa).
+Clefairy evolves into [Clefable][5] when given a Moon Stone. Clefairy evolves from [Cleffa][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,11 +47,25 @@ Clefairy evolves into [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefa
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
-| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| 
+| [Clefairy][7]| [Clefable][8]| [Snubbull][9]| [Granbull][10]| 
+| [Cleffa][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Clefable
+[2]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clefairy.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClefairyS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Clefable
+[6]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
+[7]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
+[8]: https://github.com/Thutmose/Pokecube/wiki/Clefable
+[9]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[10]: https://github.com/Thutmose/Pokecube/wiki/Granbull
+[11]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
+[12]: pokemobList
+[13]: Home

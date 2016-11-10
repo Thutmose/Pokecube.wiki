@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Tynamo](https://github.com/Thutmose/Pokecube/wiki/Tynamo)<- | ->[Eelektross](https://github.com/Thutmose/Pokecube/wiki/Eelektross) |
+| <- | ->[Tynamo][2] |
 #Eelektrik
  | 
 --- | ---
 | Type: Electric
 Number: 603| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektrik.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrikS.png]]
+![][3]![][4]
 ##Description
 Eelektrik is a Electric Pokemob. 
-Eelektrik evolves into [Eelektross](https://github.com/Thutmose/Pokecube/wiki/Eelektross) when given a Thunder Stone. Eelektrik evolves from [Tynamo](https://github.com/Thutmose/Pokecube/wiki/Tynamo).
+Eelektrik evolves into [Eelektross][5] when given a Thunder Stone. Eelektrik evolves from [Tynamo][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -40,10 +40,22 @@ Eelektrik evolves into [Eelektross](https://github.com/Thutmose/Pokecube/wiki/Ee
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tynamo](https://github.com/Thutmose/Pokecube/wiki/Tynamo)| [Eelektrik](https://github.com/Thutmose/Pokecube/wiki/Eelektrik)| [Eelektross](https://github.com/Thutmose/Pokecube/wiki/Eelektross)| 
+| [Tynamo][7]| [Eelektrik][8]| [Eelektross][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
+[2]: https://github.com/Thutmose/Pokecube/wiki/Tynamo
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektrik.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrikS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
+[6]: https://github.com/Thutmose/Pokecube/wiki/Tynamo
+[7]: https://github.com/Thutmose/Pokecube/wiki/Tynamo
+[8]: https://github.com/Thutmose/Pokecube/wiki/Eelektrik
+[9]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
+[10]: pokemobList
+[11]: Home

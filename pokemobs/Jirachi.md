@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Rayquaza](https://github.com/Thutmose/Pokecube/wiki/Rayquaza)<- | ->[Deoxys](https://github.com/Thutmose/Pokecube/wiki/Deoxys) |
+| <- | ->[Rayquaza][2] |
 #Jirachi
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 385| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jirachi.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JirachiS.png]]
+![][3]![][4]
 ##Description
 Jirachi is a Steel/Psychic Pokemob. 
 
@@ -40,10 +40,18 @@ Jirachi is a Steel/Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jirachi](https://github.com/Thutmose/Pokecube/wiki/Jirachi)| 
+| [Jirachi][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Deoxys
+[2]: https://github.com/Thutmose/Pokecube/wiki/Rayquaza
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jirachi.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JirachiS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Jirachi
+[6]: pokemobList
+[7]: Home

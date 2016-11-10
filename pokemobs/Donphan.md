@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy)<- | ->[Porygon2](https://github.com/Thutmose/Pokecube/wiki/Porygon2) |
+| <- | ->[Phanpy][2] |
 #Donphan
  | 
 --- | ---
 | Type: Ground
 Number: 232| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Donphan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DonphanS.png]]
+![][3]![][4]
 ##Description
 Donphan is a Ground Pokemob. 
-Donphan evolves from [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy).
+Donphan evolves from [Phanpy][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,11 +46,22 @@ Donphan evolves from [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Phanpy](https://github.com/Thutmose/Pokecube/wiki/Phanpy)| [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan)| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)| 
+| [Phanpy][6]| [Donphan][7]| [Tyranitar][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Porygon2
+[2]: https://github.com/Thutmose/Pokecube/wiki/Phanpy
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Donphan.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DonphanS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Phanpy
+[6]: https://github.com/Thutmose/Pokecube/wiki/Phanpy
+[7]: https://github.com/Thutmose/Pokecube/wiki/Donphan
+[8]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[9]: pokemobList
+[10]: Home

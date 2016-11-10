@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Zekrom](https://github.com/Thutmose/Pokecube/wiki/Zekrom)<- | ->[Keldeo](https://github.com/Thutmose/Pokecube/wiki/Keldeo) |
+| <- | ->[Zekrom][2] |
 #Kyurem
  | 
 --- | ---
 | Type: Dragon/Ice
 Number: 646| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyuremS.png]]
+![][3]![][4]
 ##Description
 Kyurem is a Dragon/Ice Pokemob. 
 
@@ -42,17 +42,29 @@ Kyurem is a Dragon/Ice Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kyurem](https://github.com/Thutmose/Pokecube/wiki/Kyurem)| 
+| [Kyurem][5]| 
 ##Alternate Formes
 ##pkmn.Kyurem Black.name
 | |
 | --- |
 | Type: Dragon/Ice |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem Black.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem BlackS.png]]
+![][6]![][7]
 ##pkmn.Kyurem White.name
 | |
 | --- |
 | Type: Dragon/Ice |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem White.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem WhiteS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][8]![][9]
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Keldeo
+[2]: https://github.com/Thutmose/Pokecube/wiki/Zekrom
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyuremS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Kyurem
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem%20Black.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem%20BlackS.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem%20White.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem%20WhiteS.png
+[10]: pokemobList
+[11]: Home

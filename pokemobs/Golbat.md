@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat)<- | ->[Oddish](https://github.com/Thutmose/Pokecube/wiki/Oddish) |
+| <- | ->[Zubat][2] |
 #Golbat
  | 
 --- | ---
 | Type: Poison/Flying
 Number: 042| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golbat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolbatS.png]]
+![][3]![][4]
 ##Description
 Golbat is a Poison/Flying Pokemob. 
-Golbat evolves into [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat) when leveled up when Happy. Golbat evolves from [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat).
+Golbat evolves into [Crobat][5] when leveled up when Happy. Golbat evolves from [Zubat][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,11 +47,27 @@ Golbat evolves into [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat) w
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat](https://github.com/Thutmose/Pokecube/wiki/Zubat)| [Golbat](https://github.com/Thutmose/Pokecube/wiki/Golbat)| [Crobat](https://github.com/Thutmose/Pokecube/wiki/Crobat)| [Woobat](https://github.com/Thutmose/Pokecube/wiki/Woobat)| 
-| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)| [Noibat](https://github.com/Thutmose/Pokecube/wiki/Noibat)| [Noivern](https://github.com/Thutmose/Pokecube/wiki/Noivern)| 
+| [Zubat][7]| [Golbat][8]| [Crobat][9]| [Woobat][10]| 
+| [Swoobat][11]| [Noibat][12]| [Noivern][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][14]-------[Home][15]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Oddish
+[2]: https://github.com/Thutmose/Pokecube/wiki/Zubat
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golbat.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolbatS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Crobat
+[6]: https://github.com/Thutmose/Pokecube/wiki/Zubat
+[7]: https://github.com/Thutmose/Pokecube/wiki/Zubat
+[8]: https://github.com/Thutmose/Pokecube/wiki/Golbat
+[9]: https://github.com/Thutmose/Pokecube/wiki/Crobat
+[10]: https://github.com/Thutmose/Pokecube/wiki/Woobat
+[11]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
+[12]: https://github.com/Thutmose/Pokecube/wiki/Noibat
+[13]: https://github.com/Thutmose/Pokecube/wiki/Noivern
+[14]: pokemobList
+[15]: Home

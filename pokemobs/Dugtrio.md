@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett)<- | ->[Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth) |
+| <- | ->[Diglett][2] |
 #Dugtrio
  | 
 --- | ---
 | Type: Ground
 Number: 051| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png]]
+![][3]![][4]
 ##Description
 Dugtrio is a Ground Pokemob. 
-Dugtrio evolves from [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett).
+Dugtrio evolves from [Diglett][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -48,7 +48,7 @@ Dugtrio evolves from [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett)| [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio)| 
+| [Diglett][6]| [Dugtrio][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,5 +68,15 @@ Dugtrio evolves from [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[2]: https://github.com/Thutmose/Pokecube/wiki/Diglett
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Diglett
+[6]: https://github.com/Thutmose/Pokecube/wiki/Diglett
+[7]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
+[8]: pokemobList
+[9]: Home

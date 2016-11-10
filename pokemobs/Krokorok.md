@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)<- | ->[Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile) |
+| <- | ->[Sandile][2] |
 #Krokorok
  | 
 --- | ---
 | Type: Ground/Dark
 Number: 552| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png]]
+![][3]![][4]
 ##Description
 Krokorok is a Ground/Dark Pokemob. 
-Krokorok evolves into [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile) at Level 40. Krokorok evolves from [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile).
+Krokorok evolves into [Krookodile][5] at Level 40. Krokorok evolves from [Sandile][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -48,12 +48,27 @@ Krokorok evolves into [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Kro
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile](https://github.com/Thutmose/Pokecube/wiki/Totodile)| [Croconaw](https://github.com/Thutmose/Pokecube/wiki/Croconaw)| [Feraligatr](https://github.com/Thutmose/Pokecube/wiki/Feraligatr)| [Sandile](https://github.com/Thutmose/Pokecube/wiki/Sandile)| 
-| [Krokorok](https://github.com/Thutmose/Pokecube/wiki/Krokorok)| [Krookodile](https://github.com/Thutmose/Pokecube/wiki/Krookodile)| 
+| [Totodile][7]| [Croconaw][8]| [Feraligatr][9]| [Sandile][10]| 
+| [Krokorok][11]| [Krookodile][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| DesertHills| Mesa| 
 | Mesa Plateau F| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
+[2]: https://github.com/Thutmose/Pokecube/wiki/Sandile
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
+[6]: https://github.com/Thutmose/Pokecube/wiki/Sandile
+[7]: https://github.com/Thutmose/Pokecube/wiki/Totodile
+[8]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
+[9]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
+[10]: https://github.com/Thutmose/Pokecube/wiki/Sandile
+[11]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
+[12]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
+[13]: pokemobList
+[14]: Home

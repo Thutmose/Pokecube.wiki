@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)<- | ->[Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef) |
+| <- | ->[Mew][2] |
 #Chikorita
  | 
 --- | ---
 | Type: Grass
 Number: 152| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chikorita.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChikoritaS.png]]
+![][3]![][4]
 ##Description
 Chikorita is a Grass Pokemob. 
-Chikorita evolves into [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef) at Level 16. 
+Chikorita evolves into [Bayleef][5] at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,7 +35,7 @@ Chikorita evolves into [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayle
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chikorita](https://github.com/Thutmose/Pokecube/wiki/Chikorita)| [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef)| [Meganium](https://github.com/Thutmose/Pokecube/wiki/Meganium)| 
+| [Chikorita][6]| [Bayleef][7]| [Meganium][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -45,5 +45,16 @@ Chikorita evolves into [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayle
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
+[2]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chikorita.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChikoritaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
+[6]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
+[7]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
+[8]: https://github.com/Thutmose/Pokecube/wiki/Meganium
+[9]: pokemobList
+[10]: Home

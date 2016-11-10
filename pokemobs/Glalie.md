@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt)<- | ->[Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal) |
+| <- | ->[Snorunt][2] |
 #Glalie
  | 
 --- | ---
 | Type: Ice
 Number: 362| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GlalieS.png]]
+![][3]![][4]
 ##Description
 Glalie is a Ice Pokemob. 
-Glalie evolves from [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt).
+Glalie evolves from [Snorunt][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,8 +44,8 @@ Glalie evolves from [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt)| [Glalie](https://github.com/Thutmose/Pokecube/wiki/Glalie)| [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass)| [Vanillite](https://github.com/Thutmose/Pokecube/wiki/Vanillite)| 
-| [Vanillish](https://github.com/Thutmose/Pokecube/wiki/Vanillish)| [Vanilluxe](https://github.com/Thutmose/Pokecube/wiki/Vanilluxe)| [Bergmite](https://github.com/Thutmose/Pokecube/wiki/Bergmite)| [Avalugg](https://github.com/Thutmose/Pokecube/wiki/Avalugg)| 
+| [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 
+| [Vanillish][10]| [Vanilluxe][11]| [Bergmite][12]| [Avalugg][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,6 +57,24 @@ Glalie evolves from [Snorunt](https://github.com/Thutmose/Pokecube/wiki/Snorunt)
 | |
 | --- |
 | Type: Ice |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][14]![][15]
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Spheal
+[2]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GlalieS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
+[6]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
+[7]: https://github.com/Thutmose/Pokecube/wiki/Glalie
+[8]: https://github.com/Thutmose/Pokecube/wiki/Froslass
+[9]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
+[10]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
+[11]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
+[12]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
+[13]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
+[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie%20Mega.png
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Glalie%20MegaS.png
+[16]: pokemobList
+[17]: Home

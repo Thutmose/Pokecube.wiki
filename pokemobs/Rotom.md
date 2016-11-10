@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Froslass](https://github.com/Thutmose/Pokecube/wiki/Froslass)<- | ->[Uxie](https://github.com/Thutmose/Pokecube/wiki/Uxie) |
+| <- | ->[Froslass][2] |
 #Rotom
  | 
 --- | ---
 | Type: Electric/Ghost
 Number: 479| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RotomS.png]]
+![][3]![][4]
 ##Description
 Rotom is a Electric/Ghost Pokemob. 
 
@@ -40,7 +40,7 @@ Rotom is a Electric/Ghost Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rotom](https://github.com/Thutmose/Pokecube/wiki/Rotom)| 
+| [Rotom][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -50,26 +50,44 @@ Rotom is a Electric/Ghost Pokemob.
 | |
 | --- |
 | Type: Electric/Ice |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Frost.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom FrostS.png]]
+![][6]![][7]
 ##pkmn.Rotom Wash.name
 | |
 | --- |
 | Type: Electric/Water |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Wash.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom WashS.png]]
+![][8]![][9]
 ##pkmn.Rotom Fan.name
 | |
 | --- |
 | Type: Electric/Flying |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Fan.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom FanS.png]]
+![][10]![][11]
 ##pkmn.Rotom Mow.name
 | |
 | --- |
 | Type: Electric/Grass |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Mow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom MowS.png]]
+![][12]![][13]
 ##pkmn.Rotom Heat.name
 | |
 | --- |
 | Type: Electric/Fire |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom Heat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom HeatS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][14]![][15]
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Uxie
+[2]: https://github.com/Thutmose/Pokecube/wiki/Froslass
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RotomS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Rotom
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Frost.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20FrostS.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Wash.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20WashS.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Fan.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20FanS.png
+[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Mow.png
+[13]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20MowS.png
+[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Heat.png
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20HeatS.png
+[16]: pokemobList
+[17]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)<- | ->[Lapras](https://github.com/Thutmose/Pokecube/wiki/Lapras) |
+| <- | ->[Magikarp][2] |
 #Gyarados
  | 
 --- | ---
 | Type: Water/Flying
 Number: 130| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GyaradosS.png]]
+![][3]![][4]
 ##Description
 Gyarados is a Water/Flying Pokemob. 
-Gyarados evolves from [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp).
+Gyarados evolves from [Magikarp][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -42,13 +42,13 @@ Gyarados evolves from [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magik
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Horsea](https://github.com/Thutmose/Pokecube/wiki/Horsea)| [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra)| [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magikarp)| 
-| [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados)| [Dratini](https://github.com/Thutmose/Pokecube/wiki/Dratini)| [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair)| [Dragonite](https://github.com/Thutmose/Pokecube/wiki/Dragonite)| 
-| [Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra)| [Flygon](https://github.com/Thutmose/Pokecube/wiki/Flygon)| [Altaria](https://github.com/Thutmose/Pokecube/wiki/Altaria)| [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic)| 
-| [Bagon](https://github.com/Thutmose/Pokecube/wiki/Bagon)| [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon)| [Salamence](https://github.com/Thutmose/Pokecube/wiki/Salamence)| [Gible](https://github.com/Thutmose/Pokecube/wiki/Gible)| 
-| [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite)| [Garchomp](https://github.com/Thutmose/Pokecube/wiki/Garchomp)| [Axew](https://github.com/Thutmose/Pokecube/wiki/Axew)| [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure)| 
-| [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus)| [Deino](https://github.com/Thutmose/Pokecube/wiki/Deino)| [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous)| [Hydreigon](https://github.com/Thutmose/Pokecube/wiki/Hydreigon)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra)| 
+| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Magikarp][9]| 
+| [Gyarados][10]| [Dratini][11]| [Dragonair][12]| [Dragonite][13]| 
+| [Kingdra][14]| [Flygon][15]| [Altaria][16]| [Milotic][17]| 
+| [Bagon][18]| [Shelgon][19]| [Salamence][20]| [Gible][21]| 
+| [Gabite][22]| [Garchomp][23]| [Axew][24]| [Fraxure][25]| 
+| [Haxorus][26]| [Deino][27]| [Zweilous][28]| [Hydreigon][29]| 
+| [Sliggoo][30]| [Goodra][31]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -73,6 +73,42 @@ Gyarados evolves from [Magikarp](https://github.com/Thutmose/Pokecube/wiki/Magik
 | |
 | --- |
 | Type: Water/Dark |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][32]![][33]
 
+[List of Pokemobs][34]-------[Home][35]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Lapras
+[2]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GyaradosS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
+[6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
+[7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
+[8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
+[9]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
+[10]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dratini
+[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
+[13]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
+[14]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
+[15]: https://github.com/Thutmose/Pokecube/wiki/Flygon
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[21]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[23]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[24]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[25]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[26]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[27]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[28]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[29]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[30]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[31]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados%20Mega.png
+[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gyarados%20MegaS.png
+[34]: pokemobList
+[35]: Home

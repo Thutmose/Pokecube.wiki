@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pichu](https://github.com/Thutmose/Pokecube/wiki/Pichu)<- | ->[Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff) |
+| <- | ->[Pichu][2] |
 #Cleffa
  | 
 --- | ---
 | Type: Fairy
 Number: 173| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cleffa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CleffaS.png]]
+![][3]![][4]
 ##Description
 Cleffa is a Fairy Pokemob. 
-Cleffa evolves into [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy) when leveled up when Happy. 
+Cleffa evolves into [Clefairy][5] when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,7 +35,21 @@ Cleffa evolves into [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefair
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Staryu](https://github.com/Thutmose/Pokecube/wiki/Staryu)| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| 
-| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Clefairy][6]| [Clefable][7]| [Staryu][8]| [Cleffa][9]| 
+| [Snubbull][10]| [Granbull][11]| 
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pichu
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cleffa.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CleffaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
+[6]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
+[7]: https://github.com/Thutmose/Pokecube/wiki/Clefable
+[8]: https://github.com/Thutmose/Pokecube/wiki/Staryu
+[9]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
+[10]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[11]: https://github.com/Thutmose/Pokecube/wiki/Granbull
+[12]: pokemobList
+[13]: Home

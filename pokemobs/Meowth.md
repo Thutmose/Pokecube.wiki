@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio)<- | ->[Persian](https://github.com/Thutmose/Pokecube/wiki/Persian) |
+| <- | ->[Dugtrio][2] |
 #Meowth
  | 
 --- | ---
 | Type: Normal
 Number: 052| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meowth.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeowthS.png]]
+![][3]![][4]
 ##Description
 Meowth is a Normal Pokemob. 
-Meowth evolves into [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian) at Level 28. 
+Meowth evolves into [Persian][5] at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,9 +43,9 @@ Meowth evolves into [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
-| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
+| [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 
+| [Skitty][10]| [Delcatty][11]| [Absol][12]| [Shinx][13]| 
+| [Luxio][14]| [Luxray][15]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -65,5 +65,23 @@ Meowth evolves into [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[2]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meowth.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeowthS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[7]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[8]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[9]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[10]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[11]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[12]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[13]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[14]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[15]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[16]: pokemobList
+[17]: Home

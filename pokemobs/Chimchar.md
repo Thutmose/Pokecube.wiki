@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra)<- | ->[Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno) |
+| <- | ->[Torterra][2] |
 #Chimchar
  | 
 --- | ---
 | Type: Fire
 Number: 390| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chimchar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChimcharS.png]]
+![][3]![][4]
 ##Description
 Chimchar is a Fire Pokemob. 
-Chimchar evolves into [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno) at Level 14. 
+Chimchar evolves into [Monferno][5] at Level 14. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Chimchar evolves into [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monfe
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom)| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)| 
-| [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno)| [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape)| [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom)| 
+| [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 
+| [Monferno][10]| [Infernape][11]| [Ambipom][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -52,5 +52,20 @@ Chimchar evolves into [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monfe
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[2]: https://github.com/Thutmose/Pokecube/wiki/Torterra
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chimchar.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChimcharS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[8]: https://github.com/Thutmose/Pokecube/wiki/Aipom
+[9]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[10]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[11]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[12]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[13]: pokemobList
+[14]: Home

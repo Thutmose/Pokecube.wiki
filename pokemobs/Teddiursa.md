@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Sneasel](https://github.com/Thutmose/Pokecube/wiki/Sneasel)<- | ->[Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring) |
+| <- | ->[Sneasel][2] |
 #Teddiursa
  | 
 --- | ---
 | Type: Normal
 Number: 216| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Teddiursa.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TeddiursaS.png]]
+![][3]![][4]
 ##Description
 Teddiursa is a Normal Pokemob. 
-Teddiursa evolves into [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring) at Level 30. 
+Teddiursa evolves into [Ursaring][5] at Level 30. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,11 +45,23 @@ Teddiursa evolves into [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursa
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa)| [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring)| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)| [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic)| 
+| [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Cold Taiga M| Mega Taiga Hills| TaigaHills| Cold Taiga Hills| 
 | Cold Taiga| Mega Taiga| Taiga| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
+[2]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Teddiursa.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TeddiursaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
+[6]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
+[8]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
+[9]: https://github.com/Thutmose/Pokecube/wiki/Beartic
+[10]: pokemobList
+[11]: Home

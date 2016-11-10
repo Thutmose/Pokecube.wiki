@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)<- | ->[Trapinch](https://github.com/Thutmose/Pokecube/wiki/Trapinch) |
+| <- | ->[Grumpig][2] |
 #Spinda
  | 
 --- | ---
 | Type: Normal
 Number: 327| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spinda.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpindaS.png]]
+![][3]![][4]
 ##Description
 Spinda is a Normal Pokemob. 
 
@@ -40,11 +40,19 @@ Spinda is a Normal Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Spinda](https://github.com/Thutmose/Pokecube/wiki/Spinda)| 
+| [Spinda][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Hell| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
+[2]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Spinda.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SpindaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Spinda
+[6]: pokemobList
+[7]: Home

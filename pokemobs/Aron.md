@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Mawile](https://github.com/Thutmose/Pokecube/wiki/Mawile)<- | ->[Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon) |
+| <- | ->[Mawile][2] |
 #Aron
  | 
 --- | ---
 | Type: Steel/Rock
 Number: 304| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aron.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AronS.png]]
+![][3]![][4]
 ##Description
 Aron is a Steel/Rock Pokemob. 
-Aron evolves into [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon) at Level 32. 
+Aron evolves into [Lairon][5] at Level 32. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Aron evolves into [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon) at 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron)| [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon)| [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron)| 
+| [Aron][6]| [Lairon][7]| [Aggron][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,5 +54,16 @@ Aron evolves into [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon) at 
 | Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
 | TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
 | Jungle M| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[2]: https://github.com/Thutmose/Pokecube/wiki/Mawile
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aron.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AronS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[6]: https://github.com/Thutmose/Pokecube/wiki/Aron
+[7]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[9]: pokemobList
+[10]: Home

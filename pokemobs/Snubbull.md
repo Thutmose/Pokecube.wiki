@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Steelix](https://github.com/Thutmose/Pokecube/wiki/Steelix)<- | ->[Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull) |
+| <- | ->[Steelix][2] |
 #Snubbull
  | 
 --- | ---
 | Type: Fairy
 Number: 209| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snubbull.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnubbullS.png]]
+![][3]![][4]
 ##Description
 Snubbull is a Fairy Pokemob. 
-Snubbull evolves into [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull) at Level 23. 
+Snubbull evolves into [Granbull][5] at Level 23. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,11 +47,24 @@ Snubbull evolves into [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granb
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy](https://github.com/Thutmose/Pokecube/wiki/Clefairy)| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)| [Cleffa](https://github.com/Thutmose/Pokecube/wiki/Cleffa)| [Snubbull](https://github.com/Thutmose/Pokecube/wiki/Snubbull)| 
-| [Granbull](https://github.com/Thutmose/Pokecube/wiki/Granbull)| 
+| [Clefairy][6]| [Clefable][7]| [Cleffa][8]| [Snubbull][9]| 
+| [Granbull][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Granbull
+[2]: https://github.com/Thutmose/Pokecube/wiki/Steelix
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snubbull.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnubbullS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Granbull
+[6]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
+[7]: https://github.com/Thutmose/Pokecube/wiki/Clefable
+[8]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
+[9]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[10]: https://github.com/Thutmose/Pokecube/wiki/Granbull
+[11]: pokemobList
+[12]: Home

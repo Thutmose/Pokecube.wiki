@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)<- | ->[Ho-Oh](https://github.com/Thutmose/Pokecube/wiki/Ho-Oh) |
+| <- | ->[Tyranitar][2] |
 #Lugia
  | 
 --- | ---
 | Type: Psychic/Flying
 Number: 249| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lugia.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LugiaS.png]]
+![][3]![][4]
 ##Description
 Lugia is a Psychic/Flying Pokemob. 
 
@@ -44,10 +44,18 @@ Lugia is a Psychic/Flying Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lugia](https://github.com/Thutmose/Pokecube/wiki/Lugia)| 
+| [Lugia][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Ho-Oh
+[2]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lugia.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LugiaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Lugia
+[6]: pokemobList
+[7]: Home

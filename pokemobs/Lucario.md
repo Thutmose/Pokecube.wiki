@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu)<- | ->[Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas) |
+| <- | ->[Riolu][2] |
 #Lucario
  | 
 --- | ---
 | Type: Fighting/Steel
 Number: 448| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LucarioS.png]]
+![][3]![][4]
 ##Description
 Lucario is a Fighting/Steel Pokemob. 
-Lucario evolves from [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu).
+Lucario evolves from [Riolu][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -52,7 +52,7 @@ Lucario evolves from [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu)| [Lucario](https://github.com/Thutmose/Pokecube/wiki/Lucario)| 
+| [Riolu][6]| [Lucario][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,6 +62,18 @@ Lucario evolves from [Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu).
 | |
 | --- |
 | Type: Fighting/Steel |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][8]![][9]
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[2]: https://github.com/Thutmose/Pokecube/wiki/Riolu
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LucarioS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Riolu
+[6]: https://github.com/Thutmose/Pokecube/wiki/Riolu
+[7]: https://github.com/Thutmose/Pokecube/wiki/Lucario
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario%20Mega.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lucario%20MegaS.png
+[10]: pokemobList
+[11]: Home

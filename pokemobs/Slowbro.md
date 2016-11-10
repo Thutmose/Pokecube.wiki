@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)<- | ->[Magnemite](https://github.com/Thutmose/Pokecube/wiki/Magnemite) |
+| <- | ->[Slowpoke][2] |
 #Slowbro
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 080| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowbroS.png]]
+![][3]![][4]
 ##Description
 Slowbro is a Water/Psychic Pokemob. 
-Slowbro evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke).
+Slowbro evolves from [Slowpoke][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,13 +50,13 @@ Slowbro evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander)| [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon)| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| 
-| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Krabby](https://github.com/Thutmose/Pokecube/wiki/Krabby)| [Kingler](https://github.com/Thutmose/Pokecube/wiki/Kingler)| [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep)| 
-| [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy)| [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos)| [Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking)| [Girafarig](https://github.com/Thutmose/Pokecube/wiki/Girafarig)| 
-| [Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler)| [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko)| [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle)| [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile)| 
-| [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel)| [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt)| [Corphish](https://github.com/Thutmose/Pokecube/wiki/Corphish)| [Crawdaunt](https://github.com/Thutmose/Pokecube/wiki/Crawdaunt)| 
-| [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas)| [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon)| [Dwebble](https://github.com/Thutmose/Pokecube/wiki/Dwebble)| [Crustle](https://github.com/Thutmose/Pokecube/wiki/Crustle)| 
-| [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling)| [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck)| 
+| [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 
+| [Slowbro][10]| [Krabby][11]| [Kingler][12]| [Mareep][13]| 
+| [Flaaffy][14]| [Ampharos][15]| [Slowking][16]| [Girafarig][17]| 
+| [Stantler][18]| [Treecko][19]| [Grovyle][20]| [Sceptile][21]| 
+| [Numel][22]| [Camerupt][23]| [Corphish][24]| [Crawdaunt][25]| 
+| [Hippopotas][26]| [Hippowdon][27]| [Dwebble][28]| [Crustle][29]| 
+| [Deerling][30]| [Sawsbuck][31]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -81,6 +81,42 @@ Slowbro evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpo
 | |
 | --- |
 | Type: Water/Psychic |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][32]![][33]
 
+[List of Pokemobs][34]-------[Home][35]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Magnemite
+[2]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowbroS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[6]: https://github.com/Thutmose/Pokecube/wiki/Charmander
+[7]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Charizard
+[9]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[10]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[11]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[12]: https://github.com/Thutmose/Pokecube/wiki/Kingler
+[13]: https://github.com/Thutmose/Pokecube/wiki/Mareep
+[14]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[15]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
+[16]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[17]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
+[18]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[19]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[20]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[21]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[22]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[23]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[24]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[25]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
+[26]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[27]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[28]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[29]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[30]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[31]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro%20Mega.png
+[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro%20MegaS.png
+[34]: pokemobList
+[35]: Home

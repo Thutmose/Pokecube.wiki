@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Magby](https://github.com/Thutmose/Pokecube/wiki/Magby)<- | ->[Blissey](https://github.com/Thutmose/Pokecube/wiki/Blissey) |
+| <- | ->[Magby][2] |
 #Miltank
  | 
 --- | ---
 | Type: Normal
 Number: 241| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Miltank.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MiltankS.png]]
+![][3]![][4]
 ##Description
 Miltank is a Normal Pokemob. 
 
@@ -43,11 +43,19 @@ Miltank is a Normal Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Miltank](https://github.com/Thutmose/Pokecube/wiki/Miltank)| 
+| [Miltank][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Blissey
+[2]: https://github.com/Thutmose/Pokecube/wiki/Magby
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Miltank.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MiltankS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Miltank
+[6]: pokemobList
+[7]: Home

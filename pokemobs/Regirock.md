@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross)<- | ->[Regice](https://github.com/Thutmose/Pokecube/wiki/Regice) |
+| <- | ->[Metagross][2] |
 #Regirock
  | 
 --- | ---
 | Type: Rock
 Number: 377| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regirock.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegirockS.png]]
+![][3]![][4]
 ##Description
 Regirock is a Rock Pokemob. 
 
@@ -43,10 +43,18 @@ Regirock is a Rock Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regirock](https://github.com/Thutmose/Pokecube/wiki/Regirock)| 
+| [Regirock][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Regice
+[2]: https://github.com/Thutmose/Pokecube/wiki/Metagross
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regirock.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegirockS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Regirock
+[6]: pokemobList
+[7]: Home

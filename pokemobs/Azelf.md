@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Mesprit](https://github.com/Thutmose/Pokecube/wiki/Mesprit)<- | ->[Dialga](https://github.com/Thutmose/Pokecube/wiki/Dialga) |
+| <- | ->[Mesprit][2] |
 #Azelf
  | 
 --- | ---
 | Type: Psychic
 Number: 482| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Azelf.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AzelfS.png]]
+![][3]![][4]
 ##Description
 Azelf is a Psychic Pokemob. 
 
@@ -39,10 +39,18 @@ Azelf is a Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Azelf](https://github.com/Thutmose/Pokecube/wiki/Azelf)| 
+| [Azelf][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Dialga
+[2]: https://github.com/Thutmose/Pokecube/wiki/Mesprit
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Azelf.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AzelfS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Azelf
+[6]: pokemobList
+[7]: Home

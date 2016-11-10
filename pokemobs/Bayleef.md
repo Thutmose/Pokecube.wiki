@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Chikorita](https://github.com/Thutmose/Pokecube/wiki/Chikorita)<- | ->[Meganium](https://github.com/Thutmose/Pokecube/wiki/Meganium) |
+| <- | ->[Chikorita][2] |
 #Bayleef
  | 
 --- | ---
 | Type: Grass
 Number: 153| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bayleef.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BayleefS.png]]
+![][3]![][4]
 ##Description
 Bayleef is a Grass Pokemob. 
-Bayleef evolves into [Meganium](https://github.com/Thutmose/Pokecube/wiki/Meganium) at Level 32. Bayleef evolves from [Chikorita](https://github.com/Thutmose/Pokecube/wiki/Chikorita).
+Bayleef evolves into [Meganium][5] at Level 32. Bayleef evolves from [Chikorita][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -38,7 +38,7 @@ Bayleef evolves into [Meganium](https://github.com/Thutmose/Pokecube/wiki/Megani
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chikorita](https://github.com/Thutmose/Pokecube/wiki/Chikorita)| [Bayleef](https://github.com/Thutmose/Pokecube/wiki/Bayleef)| [Meganium](https://github.com/Thutmose/Pokecube/wiki/Meganium)| 
+| [Chikorita][7]| [Bayleef][8]| [Meganium][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -48,5 +48,17 @@ Bayleef evolves into [Meganium](https://github.com/Thutmose/Pokecube/wiki/Megani
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Meganium
+[2]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bayleef.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BayleefS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Meganium
+[6]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
+[7]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
+[8]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
+[9]: https://github.com/Thutmose/Pokecube/wiki/Meganium
+[10]: pokemobList
+[11]: Home

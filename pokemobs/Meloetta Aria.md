@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Keldeo](https://github.com/Thutmose/Pokecube/wiki/Keldeo)<- | ->[Genesect](https://github.com/Thutmose/Pokecube/wiki/Genesect) |
+| <- | ->[Keldeo][2] |
 #Meloetta
  | 
 --- | ---
 | Type: Normal/Psychic
 Number: 648| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta Aria.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta AriaS.png]]
+![][3]![][4]
 ##Description
 Meloetta is a Normal/Psychic Pokemob. 
 
@@ -47,12 +47,22 @@ Meloetta is a Normal/Psychic Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meloetta](https://github.com/Thutmose/Pokecube/wiki/Meloetta Aria)| 
+| [Meloetta][5]| 
 ##Alternate Formes
 ##Meloetta
 | |
 | --- |
 | Type: Normal/Fighting |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta Pirouette.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta PirouetteS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][6]![][7]
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Genesect
+[2]: https://github.com/Thutmose/Pokecube/wiki/Keldeo
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta%20Aria.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta%20AriaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Meloetta%20Aria
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta%20Pirouette.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meloetta%20PirouetteS.png
+[8]: pokemobList
+[9]: Home

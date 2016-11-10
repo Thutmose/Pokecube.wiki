@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum)<- | ->[Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross) |
+| <- | ->[Beldum][2] |
 #Metang
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 375| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metang.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetangS.png]]
+![][3]![][4]
 ##Description
 Metang is a Steel/Psychic Pokemob. 
-Metang evolves into [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross) at Level 45. Metang evolves from [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum).
+Metang evolves into [Metagross][5] at Level 45. Metang evolves from [Beldum][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,7 +44,7 @@ Metang evolves into [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagr
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum)| [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang)| [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross)| 
+| [Beldum][7]| [Metang][8]| [Metagross][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,5 +54,17 @@ Metang evolves into [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagr
 | Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
 | TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
 | Jungle M| Meteor Area| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Metagross
+[2]: https://github.com/Thutmose/Pokecube/wiki/Beldum
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metang.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetangS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Metagross
+[6]: https://github.com/Thutmose/Pokecube/wiki/Beldum
+[7]: https://github.com/Thutmose/Pokecube/wiki/Beldum
+[8]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[9]: https://github.com/Thutmose/Pokecube/wiki/Metagross
+[10]: pokemobList
+[11]: Home

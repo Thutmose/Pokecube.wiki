@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein)<- | ->[Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail) |
+| <- | ->[Walrein][2] |
 #Clamperl
  | 
 --- | ---
 | Type: Water
 Number: 366| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clamperl.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClamperlS.png]]
+![][3]![][4]
 ##Description
 Clamperl is a Water Pokemob. 
-Clamperl evolves into [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail) after being traded. Clamperl evolves into [Gorebyss](https://github.com/Thutmose/Pokecube/wiki/Gorebyss) after being traded. 
+Clamperl evolves into [Huntail][5] after being traded. Clamperl evolves into [Gorebyss][6] after being traded. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -32,11 +32,25 @@ Clamperl evolves into [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntai
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder)| [Cloyster](https://github.com/Thutmose/Pokecube/wiki/Cloyster)| [Clamperl](https://github.com/Thutmose/Pokecube/wiki/Clamperl)| [Huntail](https://github.com/Thutmose/Pokecube/wiki/Huntail)| 
-| [Gorebyss](https://github.com/Thutmose/Pokecube/wiki/Gorebyss)| 
+| [Shellder][7]| [Cloyster][8]| [Clamperl][9]| [Huntail][10]| 
+| [Gorebyss][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Huntail
+[2]: https://github.com/Thutmose/Pokecube/wiki/Walrein
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clamperl.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClamperlS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Huntail
+[6]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
+[7]: https://github.com/Thutmose/Pokecube/wiki/Shellder
+[8]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
+[9]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
+[10]: https://github.com/Thutmose/Pokecube/wiki/Huntail
+[11]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
+[12]: pokemobList
+[13]: Home

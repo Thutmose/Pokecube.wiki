@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy)<- | ->[Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom) |
+| <- | ->[Flaaffy][2] |
 #Ampharos
  | 
 --- | ---
 | Type: Electric
 Number: 181| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmpharosS.png]]
+![][3]![][4]
 ##Description
 Ampharos is a Electric Pokemob. 
-Ampharos evolves from [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy).
+Ampharos evolves from [Flaaffy][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,10 +50,10 @@ Ampharos evolves from [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaff
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Mareep](https://github.com/Thutmose/Pokecube/wiki/Mareep)| [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaffy)| 
-| [Ampharos](https://github.com/Thutmose/Pokecube/wiki/Ampharos)| [Girafarig](https://github.com/Thutmose/Pokecube/wiki/Girafarig)| [Stantler](https://github.com/Thutmose/Pokecube/wiki/Stantler)| [Numel](https://github.com/Thutmose/Pokecube/wiki/Numel)| 
-| [Camerupt](https://github.com/Thutmose/Pokecube/wiki/Camerupt)| [Hippopotas](https://github.com/Thutmose/Pokecube/wiki/Hippopotas)| [Hippowdon](https://github.com/Thutmose/Pokecube/wiki/Hippowdon)| [Deerling](https://github.com/Thutmose/Pokecube/wiki/Deerling)| 
-| [Sawsbuck](https://github.com/Thutmose/Pokecube/wiki/Sawsbuck)| 
+| [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 
+| [Ampharos][10]| [Girafarig][11]| [Stantler][12]| [Numel][13]| 
+| [Camerupt][14]| [Hippopotas][15]| [Hippowdon][16]| [Deerling][17]| 
+| [Sawsbuck][18]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,6 +64,29 @@ Ampharos evolves from [Flaaffy](https://github.com/Thutmose/Pokecube/wiki/Flaaff
 | |
 | --- |
 | Type: Electric/Dragon |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][19]![][20]
 
+[List of Pokemobs][21]-------[Home][22]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
+[2]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmpharosS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[8]: https://github.com/Thutmose/Pokecube/wiki/Mareep
+[9]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[10]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
+[11]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
+[12]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[13]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[14]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[15]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[16]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[17]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[18]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[19]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos%20Mega.png
+[20]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ampharos%20MegaS.png
+[21]: pokemobList
+[22]: Home

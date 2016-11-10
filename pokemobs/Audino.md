@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Swoobat](https://github.com/Thutmose/Pokecube/wiki/Swoobat)<- | ->[Tympole](https://github.com/Thutmose/Pokecube/wiki/Tympole) |
+| <- | ->[Swoobat][2] |
 #Audino
  | 
 --- | ---
 | Type: Normal
 Number: 531| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AudinoS.png]]
+![][3]![][4]
 ##Description
 Audino is a Normal Pokemob. 
 
@@ -44,7 +44,7 @@ Audino is a Normal Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Audino](https://github.com/Thutmose/Pokecube/wiki/Audino)| 
+| [Audino][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,6 +59,16 @@ Audino is a Normal Pokemob.
 | |
 | --- |
 | Type: Normal |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][6]![][7]
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Tympole
+[2]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AudinoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Audino
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino%20Mega.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino%20MegaS.png
+[8]: pokemobList
+[9]: Home

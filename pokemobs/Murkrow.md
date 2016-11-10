@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon)<- | ->[Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking) |
+| <- | ->[Umbreon][2] |
 #Murkrow
  | 
 --- | ---
 | Type: Dark/Flying
 Number: 198| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Murkrow.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MurkrowS.png]]
+![][3]![][4]
 ##Description
 Murkrow is a Dark/Flying Pokemob. 
-Murkrow evolves into [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow) when given a Dusk Stone. 
+Murkrow evolves into [Honchkrow][5] when given a Dusk Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,7 +38,7 @@ Murkrow evolves into [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honch
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Murkrow](https://github.com/Thutmose/Pokecube/wiki/Murkrow)| [Sableye](https://github.com/Thutmose/Pokecube/wiki/Sableye)| [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honchkrow)| 
+| [Murkrow][6]| [Sableye][7]| [Honchkrow][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -46,5 +46,16 @@ Murkrow evolves into [Honchkrow](https://github.com/Thutmose/Pokecube/wiki/Honch
 | Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
 | Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
 | Birch Forest| JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[2]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Murkrow.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MurkrowS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[6]: https://github.com/Thutmose/Pokecube/wiki/Murkrow
+[7]: https://github.com/Thutmose/Pokecube/wiki/Sableye
+[8]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[9]: pokemobList
+[10]: Home

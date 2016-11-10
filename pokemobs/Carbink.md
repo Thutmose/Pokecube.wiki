@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Dedenne](https://github.com/Thutmose/Pokecube/wiki/Dedenne)<- | ->[Goomy](https://github.com/Thutmose/Pokecube/wiki/Goomy) |
+| <- | ->[Dedenne][2] |
 #Carbink
  | 
 --- | ---
 | Type: Rock/Fairy
 Number: 703| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Carbink.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CarbinkS.png]]
+![][3]![][4]
 ##Description
 Carbink is a Rock/Fairy Pokemob. 
 
@@ -37,10 +37,18 @@ Carbink is a Rock/Fairy Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Carbink](https://github.com/Thutmose/Pokecube/wiki/Carbink)| 
+| [Carbink][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Goomy
+[2]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Carbink.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CarbinkS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Carbink
+[6]: pokemobList
+[7]: Home

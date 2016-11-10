@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Weezing](https://github.com/Thutmose/Pokecube/wiki/Weezing)<- | ->[Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon) |
+| <- | ->[Weezing][2] |
 #Rhyhorn
  | 
 --- | ---
 | Type: Ground/Rock
 Number: 111| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png]]
+![][3]![][4]
 ##Description
 Rhyhorn is a Ground/Rock Pokemob. 
-Rhyhorn evolves into [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon) at Level 42. 
+Rhyhorn evolves into [Rhydon][5] at Level 42. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,11 +47,22 @@ Rhyhorn evolves into [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rhyhorn](https://github.com/Thutmose/Pokecube/wiki/Rhyhorn)| [Rhydon](https://github.com/Thutmose/Pokecube/wiki/Rhydon)| [Rhyperior](https://github.com/Thutmose/Pokecube/wiki/Rhyperior)| 
+| [Rhyhorn][6]| [Rhydon][7]| [Rhyperior][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
+[2]: https://github.com/Thutmose/Pokecube/wiki/Weezing
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
+[6]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
+[7]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Rhyperior
+[9]: pokemobList
+[10]: Home

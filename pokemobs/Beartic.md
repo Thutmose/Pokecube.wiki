@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)<- | ->[Stunfisk](https://github.com/Thutmose/Pokecube/wiki/Stunfisk) |
+| <- | ->[Cubchoo][2] |
 #Beartic
  | 
 --- | ---
 | Type: Ice
 Number: 614| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beartic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BearticS.png]]
+![][3]![][4]
 ##Description
 Beartic is a Ice Pokemob. 
-Beartic evolves from [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo).
+Beartic evolves from [Cubchoo][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -50,12 +50,24 @@ Beartic evolves from [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa](https://github.com/Thutmose/Pokecube/wiki/Teddiursa)| [Ursaring](https://github.com/Thutmose/Pokecube/wiki/Ursaring)| [Cubchoo](https://github.com/Thutmose/Pokecube/wiki/Cubchoo)| [Beartic](https://github.com/Thutmose/Pokecube/wiki/Beartic)| 
+| [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
+[2]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beartic.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BearticS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
+[6]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
+[8]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
+[9]: https://github.com/Thutmose/Pokecube/wiki/Beartic
+[10]: pokemobList
+[11]: Home

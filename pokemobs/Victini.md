@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Arceus](https://github.com/Thutmose/Pokecube/wiki/Arceus)<- | ->[Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy) |
+| <- | ->[Arceus][2] |
 #Victini
  | 
 --- | ---
 | Type: Psychic/Fire
 Number: 494| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Victini.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VictiniS.png]]
+![][3]![][4]
 ##Description
 Victini is a Psychic/Fire Pokemob. 
 
@@ -43,6 +43,14 @@ Victini is a Psychic/Fire Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Victini](https://github.com/Thutmose/Pokecube/wiki/Victini)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Victini][5]| 
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[2]: https://github.com/Thutmose/Pokecube/wiki/Arceus
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Victini.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VictiniS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Victini
+[6]: pokemobList
+[7]: Home

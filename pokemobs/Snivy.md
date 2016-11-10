@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Victini](https://github.com/Thutmose/Pokecube/wiki/Victini)<- | ->[Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) |
+| <- | ->[Victini][2] |
 #Snivy
  | 
 --- | ---
 | Type: Grass
 Number: 495| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snivy.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnivyS.png]]
+![][3]![][4]
 ##Description
 Snivy is a Grass Pokemob. 
-Snivy evolves into [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) at Level 17. 
+Snivy evolves into [Servine][5] at Level 17. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,8 +40,8 @@ Snivy evolves into [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)| 
-| [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine)| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)| 
+| [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 
+| [Servine][10]| [Serperior][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -51,5 +51,19 @@ Snivy evolves into [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine) 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[2]: https://github.com/Thutmose/Pokecube/wiki/Victini
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snivy.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnivyS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[6]: https://github.com/Thutmose/Pokecube/wiki/Ekans
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[8]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
+[9]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[10]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[11]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[12]: pokemobList
+[13]: Home

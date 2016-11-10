@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)<- | ->[Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray) |
+| <- | ->[Shinx][2] |
 #Luxio
  | 
 --- | ---
 | Type: Electric
 Number: 404| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Luxio.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LuxioS.png]]
+![][3]![][4]
 ##Description
 Luxio is a Electric Pokemob. 
-Luxio evolves into [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray) at Level 30. Luxio evolves from [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx).
+Luxio evolves into [Luxray][5] at Level 30. Luxio evolves from [Shinx][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -42,9 +42,9 @@ Luxio evolves into [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray) at
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth](https://github.com/Thutmose/Pokecube/wiki/Meowth)| [Persian](https://github.com/Thutmose/Pokecube/wiki/Persian)| [Abra](https://github.com/Thutmose/Pokecube/wiki/Abra)| [Mew](https://github.com/Thutmose/Pokecube/wiki/Mew)| 
-| [Skitty](https://github.com/Thutmose/Pokecube/wiki/Skitty)| [Delcatty](https://github.com/Thutmose/Pokecube/wiki/Delcatty)| [Absol](https://github.com/Thutmose/Pokecube/wiki/Absol)| [Shinx](https://github.com/Thutmose/Pokecube/wiki/Shinx)| 
-| [Luxio](https://github.com/Thutmose/Pokecube/wiki/Luxio)| [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray)| 
+| [Meowth][7]| [Persian][8]| [Abra][9]| [Mew][10]| 
+| [Skitty][11]| [Delcatty][12]| [Absol][13]| [Shinx][14]| 
+| [Luxio][15]| [Luxray][16]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,5 +61,24 @@ Luxio evolves into [Luxray](https://github.com/Thutmose/Pokecube/wiki/Luxray) at
 | Birch Forest| MushroomIsland| Hell| Savanna| 
 | Mesa Plateau F| Beach| Jungle M| JungleEdge| 
 | Industrial Area| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][17]-------[Home][18]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[2]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Luxio.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LuxioS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[6]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[7]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[8]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[9]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[10]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[11]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[12]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[13]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[14]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[15]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[16]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[17]: pokemobList
+[18]: Home

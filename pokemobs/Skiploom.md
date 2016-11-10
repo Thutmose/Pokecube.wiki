@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip)<- | ->[Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff) |
+| <- | ->[Hoppip][2] |
 #Skiploom
  | 
 --- | ---
 | Type: Grass/Flying
 Number: 188| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skiploom.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkiploomS.png]]
+![][3]![][4]
 ##Description
 Skiploom is a Grass/Flying Pokemob. 
-Skiploom evolves into [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff) at Level 27. Skiploom evolves from [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip).
+Skiploom evolves into [Jumpluff][5] at Level 27. Skiploom evolves from [Hoppip][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,12 +46,26 @@ Skiploom evolves into [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpl
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip)| [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom)| [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff)| [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee)| 
-| [Whimsicott](https://github.com/Thutmose/Pokecube/wiki/Whimsicott)| 
+| [Hoppip][7]| [Skiploom][8]| [Jumpluff][9]| [Cottonee][10]| 
+| [Whimsicott][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
+[2]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skiploom.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkiploomS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
+[6]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
+[7]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
+[8]: https://github.com/Thutmose/Pokecube/wiki/Skiploom
+[9]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
+[10]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
+[11]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
+[12]: pokemobList
+[13]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder)<- | ->[Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly) |
+| <- | ->[Shellder][2] |
 #Cloyster
  | 
 --- | ---
 | Type: Water/Ice
 Number: 091| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cloyster.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CloysterS.png]]
+![][3]![][4]
 ##Description
 Cloyster is a Water/Ice Pokemob. 
-Cloyster evolves from [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder).
+Cloyster evolves from [Shellder][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -39,11 +39,22 @@ Cloyster evolves from [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shell
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Shellder](https://github.com/Thutmose/Pokecube/wiki/Shellder)| [Cloyster](https://github.com/Thutmose/Pokecube/wiki/Cloyster)| [Clamperl](https://github.com/Thutmose/Pokecube/wiki/Clamperl)| 
+| [Shellder][6]| [Cloyster][7]| [Clamperl][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Gastly
+[2]: https://github.com/Thutmose/Pokecube/wiki/Shellder
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cloyster.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CloysterS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Shellder
+[6]: https://github.com/Thutmose/Pokecube/wiki/Shellder
+[7]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
+[8]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
+[9]: pokemobList
+[10]: Home

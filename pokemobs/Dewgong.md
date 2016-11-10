@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel)<- | ->[Grimer](https://github.com/Thutmose/Pokecube/wiki/Grimer) |
+| <- | ->[Seel][2] |
 #Dewgong
  | 
 --- | ---
 | Type: Water/Ice
 Number: 087| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewgong.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewgongS.png]]
+![][3]![][4]
 ##Description
 Dewgong is a Water/Ice Pokemob. 
-Dewgong evolves from [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel).
+Dewgong evolves from [Seel][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,12 +45,25 @@ Dewgong evolves from [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel)| [Dewgong](https://github.com/Thutmose/Pokecube/wiki/Dewgong)| [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal)| [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo)| 
-| [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein)| 
+| [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 
+| [Walrein][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Grimer
+[2]: https://github.com/Thutmose/Pokecube/wiki/Seel
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dewgong.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DewgongS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Seel
+[6]: https://github.com/Thutmose/Pokecube/wiki/Seel
+[7]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
+[8]: https://github.com/Thutmose/Pokecube/wiki/Spheal
+[9]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
+[10]: https://github.com/Thutmose/Pokecube/wiki/Walrein
+[11]: pokemobList
+[12]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee)<- | ->[Petilil](https://github.com/Thutmose/Pokecube/wiki/Petilil) |
+| <- | ->[Cottonee][2] |
 #Whimsicott
  | 
 --- | ---
 | Type: Grass/Fairy
 Number: 547| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whimsicott.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhimsicottS.png]]
+![][3]![][4]
 ##Description
 Whimsicott is a Grass/Fairy Pokemob. 
-Whimsicott evolves from [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee).
+Whimsicott evolves from [Cottonee][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -36,8 +36,8 @@ Whimsicott evolves from [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cot
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip](https://github.com/Thutmose/Pokecube/wiki/Hoppip)| [Skiploom](https://github.com/Thutmose/Pokecube/wiki/Skiploom)| [Jumpluff](https://github.com/Thutmose/Pokecube/wiki/Jumpluff)| [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cottonee)| 
-| [Whimsicott](https://github.com/Thutmose/Pokecube/wiki/Whimsicott)| 
+| [Hoppip][6]| [Skiploom][7]| [Jumpluff][8]| [Cottonee][9]| 
+| [Whimsicott][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -45,5 +45,18 @@ Whimsicott evolves from [Cottonee](https://github.com/Thutmose/Pokecube/wiki/Cot
 | Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[2]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whimsicott.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhimsicottS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
+[6]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
+[7]: https://github.com/Thutmose/Pokecube/wiki/Skiploom
+[8]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
+[9]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
+[10]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
+[11]: pokemobList
+[12]: Home

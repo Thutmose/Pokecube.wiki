@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Golduck](https://github.com/Thutmose/Pokecube/wiki/Golduck)<- | ->[Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape) |
+| <- | ->[Golduck][2] |
 #Mankey
  | 
 --- | ---
 | Type: Fighting
 Number: 056| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mankey.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MankeyS.png]]
+![][3]![][4]
 ##Description
 Mankey is a Fighting Pokemob. 
-Mankey evolves into [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape) at Level 28. 
+Mankey evolves into [Primeape][5] at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,10 +45,10 @@ Mankey evolves into [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeap
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Aipom](https://github.com/Thutmose/Pokecube/wiki/Aipom)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| 
-| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar)| 
-| [Monferno](https://github.com/Thutmose/Pokecube/wiki/Monferno)| [Infernape](https://github.com/Thutmose/Pokecube/wiki/Infernape)| [Ambipom](https://github.com/Thutmose/Pokecube/wiki/Ambipom)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| 
-| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
+| [Mankey][6]| [Primeape][7]| [Aipom][8]| [Swinub][9]| 
+| [Piloswine][10]| [Spoink][11]| [Grumpig][12]| [Chimchar][13]| 
+| [Monferno][14]| [Infernape][15]| [Ambipom][16]| [Mamoswine][17]| 
+| [Tepig][18]| [Pignite][19]| [Emboar][20]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -56,5 +56,28 @@ Mankey evolves into [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeap
 | Birch Forest M| Taiga M| ForestHills| Birch Forest Hills M| 
 | Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][21]-------[Home][22]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[2]: https://github.com/Thutmose/Pokecube/wiki/Golduck
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mankey.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MankeyS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[8]: https://github.com/Thutmose/Pokecube/wiki/Aipom
+[9]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[10]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
+[11]: https://github.com/Thutmose/Pokecube/wiki/Spoink
+[12]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
+[13]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[14]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[15]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[16]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[17]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
+[18]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[19]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[20]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[21]: pokemobList
+[22]: Home

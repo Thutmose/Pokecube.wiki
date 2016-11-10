@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)<- | ->[Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke) |
+| <- | ->[Alakazam][2] |
 #Machop
  | 
 --- | ---
 | Type: Fighting
 Number: 066| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machop.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachopS.png]]
+![][3]![][4]
 ##Description
 Machop is a Fighting Pokemob. 
-Machop evolves into [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke) at Level 28. 
+Machop evolves into [Machoke][5] at Level 28. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,15 +47,40 @@ Machop evolves into [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| 
-| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Hitmonlee](https://github.com/Thutmose/Pokecube/wiki/Hitmonlee)| [Hitmonchan](https://github.com/Thutmose/Pokecube/wiki/Hitmonchan)| [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime)| 
-| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)| [Blaziken](https://github.com/Thutmose/Pokecube/wiki/Blaziken)| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| 
-| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| [Tyrogue](https://github.com/Thutmose/Pokecube/wiki/Tyrogue)| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)| 
-| [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.)| 
+| [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 
+| [Machamp][10]| [Hitmonlee][11]| [Hitmonchan][12]| [Mr. Mime][13]| 
+| [Jynx][14]| [Blaziken][15]| [Ralts][16]| [Kirlia][17]| 
+| [Gardevoir][18]| [Breloom][19]| [Tyrogue][20]| [Smoochum][21]| 
+| [Mime Jr.][22]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
 | Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][23]-------[Home][24]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[2]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machop.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachopS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[6]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[7]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
+[8]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[9]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[11]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
+[12]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[13]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
+[14]: https://github.com/Thutmose/Pokecube/wiki/Jynx
+[15]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[16]: https://github.com/Thutmose/Pokecube/wiki/Ralts
+[17]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[18]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
+[19]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[20]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[21]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
+[22]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[23]: pokemobList
+[24]: Home

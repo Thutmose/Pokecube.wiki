@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)<- | ->[Chimchar](https://github.com/Thutmose/Pokecube/wiki/Chimchar) |
+| <- | ->[Grotle][2] |
 #Torterra
  | 
 --- | ---
 | Type: Grass/Ground
 Number: 389| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torterra.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorterraS.png]]
+![][3]![][4]
 ##Description
 Torterra is a Grass/Ground Pokemob. 
-Torterra evolves from [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle).
+Torterra evolves from [Grotle][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,8 +47,8 @@ Torterra evolves from [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle](https://github.com/Thutmose/Pokecube/wiki/Squirtle)| [Wartortle](https://github.com/Thutmose/Pokecube/wiki/Wartortle)| [Blastoise](https://github.com/Thutmose/Pokecube/wiki/Blastoise)| [Torkoal](https://github.com/Thutmose/Pokecube/wiki/Torkoal)| 
-| [Turtwig](https://github.com/Thutmose/Pokecube/wiki/Turtwig)| [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)| [Torterra](https://github.com/Thutmose/Pokecube/wiki/Torterra)| 
+| [Squirtle][6]| [Wartortle][7]| [Blastoise][8]| [Torkoal][9]| 
+| [Turtwig][10]| [Grotle][11]| [Torterra][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,5 +58,20 @@ Torterra evolves from [Grotle](https://github.com/Thutmose/Pokecube/wiki/Grotle)
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Grotle
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torterra.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorterraS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Grotle
+[6]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
+[7]: https://github.com/Thutmose/Pokecube/wiki/Wartortle
+[8]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
+[9]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
+[10]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
+[11]: https://github.com/Thutmose/Pokecube/wiki/Grotle
+[12]: https://github.com/Thutmose/Pokecube/wiki/Torterra
+[13]: pokemobList
+[14]: Home

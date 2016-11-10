@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)<- | ->[Ponyta](https://github.com/Thutmose/Pokecube/wiki/Ponyta) |
+| <- | ->[Graveler][2] |
 #Golem
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 076| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png]]
+![][3]![][4]
 ##Description
 Golem is a Rock/Ground Pokemob. 
-Golem evolves from [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler).
+Golem evolves from [Graveler][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -48,7 +48,7 @@ Golem evolves from [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude](https://github.com/Thutmose/Pokecube/wiki/Geodude)| [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler)| [Golem](https://github.com/Thutmose/Pokecube/wiki/Golem)| [Shuckle](https://github.com/Thutmose/Pokecube/wiki/Shuckle)| 
+| [Geodude][6]| [Graveler][7]| [Golem][8]| [Shuckle][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,5 +68,17 @@ Golem evolves from [Graveler](https://github.com/Thutmose/Pokecube/wiki/Graveler
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Ponyta
+[2]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
+[7]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[8]: https://github.com/Thutmose/Pokecube/wiki/Golem
+[9]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
+[10]: pokemobList
+[11]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)<- | ->[Onix](https://github.com/Thutmose/Pokecube/wiki/Onix) |
+| <- | ->[Haunter][2] |
 #Gengar
  | 
 --- | ---
 | Type: Ghost/Poison
 Number: 094| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GengarS.png]]
+![][3]![][4]
 ##Description
 Gengar is a Ghost/Poison Pokemob. 
-Gengar evolves from [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter).
+Gengar evolves from [Haunter][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,8 +44,8 @@ Gengar evolves from [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly](https://github.com/Thutmose/Pokecube/wiki/Gastly)| [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)| [Gengar](https://github.com/Thutmose/Pokecube/wiki/Gengar)| [Duskull](https://github.com/Thutmose/Pokecube/wiki/Duskull)| 
-| [Dusclops](https://github.com/Thutmose/Pokecube/wiki/Dusclops)| [Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius)| [Spiritomb](https://github.com/Thutmose/Pokecube/wiki/Spiritomb)| [Dusknoir](https://github.com/Thutmose/Pokecube/wiki/Dusknoir)| 
+| [Gastly][6]| [Haunter][7]| [Gengar][8]| [Duskull][9]| 
+| [Dusclops][10]| [Mismagius][11]| [Spiritomb][12]| [Dusknoir][13]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,6 +55,24 @@ Gengar evolves from [Haunter](https://github.com/Thutmose/Pokecube/wiki/Haunter)
 | |
 | --- |
 | Type: Ghost/Poison |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][14]![][15]
 
+[List of Pokemobs][16]-------[Home][17]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Onix
+[2]: https://github.com/Thutmose/Pokecube/wiki/Haunter
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GengarS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Haunter
+[6]: https://github.com/Thutmose/Pokecube/wiki/Gastly
+[7]: https://github.com/Thutmose/Pokecube/wiki/Haunter
+[8]: https://github.com/Thutmose/Pokecube/wiki/Gengar
+[9]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[10]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
+[12]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
+[13]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar%20Mega.png
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar%20MegaS.png
+[16]: pokemobList
+[17]: Home

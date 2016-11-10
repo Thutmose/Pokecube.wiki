@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Seismitoad](https://github.com/Thutmose/Pokecube/wiki/Seismitoad)<- | ->[Whirlipede](https://github.com/Thutmose/Pokecube/wiki/Whirlipede) |
+| <- | ->[Seismitoad][2] |
 #Venipede
  | 
 --- | ---
 | Type: Bug/Poison
 Number: 543| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venipede.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenipedeS.png]]
+![][3]![][4]
 ##Description
 Venipede is a Bug/Poison Pokemob. 
-Venipede evolves into [Whirlipede](https://github.com/Thutmose/Pokecube/wiki/Whirlipede) at Level 22. 
+Venipede evolves into [Whirlipede][5] at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,7 +40,7 @@ Venipede evolves into [Whirlipede](https://github.com/Thutmose/Pokecube/wiki/Whi
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Venipede](https://github.com/Thutmose/Pokecube/wiki/Venipede)| [Whirlipede](https://github.com/Thutmose/Pokecube/wiki/Whirlipede)| [Scolipede](https://github.com/Thutmose/Pokecube/wiki/Scolipede)| 
+| [Venipede][6]| [Whirlipede][7]| [Scolipede][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -48,5 +48,16 @@ Venipede evolves into [Whirlipede](https://github.com/Thutmose/Pokecube/wiki/Whi
 | Redwood Taiga Hills M| Birch Forest M| JungleHills| Taiga M| 
 | ForestHills| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| 
 | Jungle| Birch Forest| Jungle M| JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
+[2]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venipede.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenipedeS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
+[6]: https://github.com/Thutmose/Pokecube/wiki/Venipede
+[7]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
+[8]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
+[9]: pokemobList
+[10]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Fearow](https://github.com/Thutmose/Pokecube/wiki/Fearow)<- | ->[Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok) |
+| <- | ->[Fearow][2] |
 #Ekans
  | 
 --- | ---
 | Type: Poison
 Number: 023| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ekans.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EkansS.png]]
+![][3]![][4]
 ##Description
 Ekans is a Poison Pokemob. 
-Ekans evolves into [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok) at Level 22. 
+Ekans evolves into [Arbok][5] at Level 22. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Ekans evolves into [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok) at L
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)| 
-| [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine)| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)| 
+| [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 
+| [Servine][10]| [Serperior][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -52,5 +52,19 @@ Ekans evolves into [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok) at L
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[2]: https://github.com/Thutmose/Pokecube/wiki/Fearow
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ekans.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EkansS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[6]: https://github.com/Thutmose/Pokecube/wiki/Ekans
+[7]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[8]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
+[9]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[10]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[11]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[12]: pokemobList
+[13]: Home

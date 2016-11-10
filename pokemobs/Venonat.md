@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)<- | ->[Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth) |
+| <- | ->[Parasect][2] |
 #Venonat
  | 
 --- | ---
 | Type: Bug/Poison
 Number: 048| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venonat.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenonatS.png]]
+![][3]![][4]
 ##Description
 Venonat is a Bug/Poison Pokemob. 
-Venonat evolves into [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth) at Level 31. 
+Venonat evolves into [Venomoth][5] at Level 31. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -38,9 +38,9 @@ Venonat evolves into [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomo
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Venonat](https://github.com/Thutmose/Pokecube/wiki/Venonat)| [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth)| 
-| [Spinarak](https://github.com/Thutmose/Pokecube/wiki/Spinarak)| [Ariados](https://github.com/Thutmose/Pokecube/wiki/Ariados)| [Gligar](https://github.com/Thutmose/Pokecube/wiki/Gligar)| [Skorupi](https://github.com/Thutmose/Pokecube/wiki/Skorupi)| 
-| [Drapion](https://github.com/Thutmose/Pokecube/wiki/Drapion)| [Gliscor](https://github.com/Thutmose/Pokecube/wiki/Gliscor)| [Joltik](https://github.com/Thutmose/Pokecube/wiki/Joltik)| [Galvantula](https://github.com/Thutmose/Pokecube/wiki/Galvantula)| 
+| [Paras][6]| [Parasect][7]| [Venonat][8]| [Venomoth][9]| 
+| [Spinarak][10]| [Ariados][11]| [Gligar][12]| [Skorupi][13]| 
+| [Drapion][14]| [Gliscor][15]| [Joltik][16]| [Galvantula][17]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -50,5 +50,25 @@ Venonat evolves into [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomo
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][18]-------[Home][19]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
+[2]: https://github.com/Thutmose/Pokecube/wiki/Parasect
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Venonat.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VenonatS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
+[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
+[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
+[8]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[9]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
+[10]: https://github.com/Thutmose/Pokecube/wiki/Spinarak
+[11]: https://github.com/Thutmose/Pokecube/wiki/Ariados
+[12]: https://github.com/Thutmose/Pokecube/wiki/Gligar
+[13]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
+[14]: https://github.com/Thutmose/Pokecube/wiki/Drapion
+[15]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
+[16]: https://github.com/Thutmose/Pokecube/wiki/Joltik
+[17]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
+[18]: pokemobList
+[19]: Home

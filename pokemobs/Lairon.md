@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron)<- | ->[Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron) |
+| <- | ->[Aron][2] |
 #Lairon
  | 
 --- | ---
 | Type: Steel/Rock
 Number: 305| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lairon.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaironS.png]]
+![][3]![][4]
 ##Description
 Lairon is a Steel/Rock Pokemob. 
-Lairon evolves into [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron) at Level 42. Lairon evolves from [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron).
+Lairon evolves into [Aggron][5] at Level 42. Lairon evolves from [Aron][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,7 +47,7 @@ Lairon evolves into [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron) a
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Aron](https://github.com/Thutmose/Pokecube/wiki/Aron)| [Lairon](https://github.com/Thutmose/Pokecube/wiki/Lairon)| [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron)| 
+| [Aron][7]| [Lairon][8]| [Aggron][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,5 +57,17 @@ Lairon evolves into [Aggron](https://github.com/Thutmose/Pokecube/wiki/Aggron) a
 | Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
 | TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
 | Jungle M| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][10]-------[Home][11]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[2]: https://github.com/Thutmose/Pokecube/wiki/Aron
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lairon.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaironS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[6]: https://github.com/Thutmose/Pokecube/wiki/Aron
+[7]: https://github.com/Thutmose/Pokecube/wiki/Aron
+[8]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[9]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[10]: pokemobList
+[11]: Home

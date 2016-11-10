@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay)<- | ->[Tyrunt](https://github.com/Thutmose/Pokecube/wiki/Tyrunt) |
+| <- | ->[Inkay][2] |
 #Malamar
  | 
 --- | ---
 | Type: Dark/Psychic
 Number: 687| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Malamar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MalamarS.png]]
+![][3]![][4]
 ##Description
 Malamar is a Dark/Psychic Pokemob. 
-Malamar evolves from [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay).
+Malamar evolves from [Inkay][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -43,11 +43,22 @@ Malamar evolves from [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Octillery](https://github.com/Thutmose/Pokecube/wiki/Octillery)| [Inkay](https://github.com/Thutmose/Pokecube/wiki/Inkay)| [Malamar](https://github.com/Thutmose/Pokecube/wiki/Malamar)| 
+| [Octillery][6]| [Inkay][7]| [Malamar][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
+[2]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Malamar.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MalamarS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[6]: https://github.com/Thutmose/Pokecube/wiki/Octillery
+[7]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[8]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[9]: pokemobList
+[10]: Home

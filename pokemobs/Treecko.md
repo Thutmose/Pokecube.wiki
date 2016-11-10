@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Celebi](https://github.com/Thutmose/Pokecube/wiki/Celebi)<- | ->[Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle) |
+| <- | ->[Celebi][2] |
 #Treecko
  | 
 --- | ---
 | Type: Grass
 Number: 252| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Treecko.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TreeckoS.png]]
+![][3]![][4]
 ##Description
 Treecko is a Grass Pokemob. 
-Treecko evolves into [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle) at Level 16. 
+Treecko evolves into [Grovyle][5] at Level 16. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,18 +41,18 @@ Treecko evolves into [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur](https://github.com/Thutmose/Pokecube/wiki/Bulbasaur)| [Ivysaur](https://github.com/Thutmose/Pokecube/wiki/Ivysaur)| [Venusaur](https://github.com/Thutmose/Pokecube/wiki/Venusaur)| [Charmander](https://github.com/Thutmose/Pokecube/wiki/Charmander)| 
-| [Charmeleon](https://github.com/Thutmose/Pokecube/wiki/Charmeleon)| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Vileplume](https://github.com/Thutmose/Pokecube/wiki/Vileplume)| [Bellsprout](https://github.com/Thutmose/Pokecube/wiki/Bellsprout)| 
-| [Weepinbell](https://github.com/Thutmose/Pokecube/wiki/Weepinbell)| [Victreebel](https://github.com/Thutmose/Pokecube/wiki/Victreebel)| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| 
-| [Exeggcute](https://github.com/Thutmose/Pokecube/wiki/Exeggcute)| [Exeggutor](https://github.com/Thutmose/Pokecube/wiki/Exeggutor)| [Tangela](https://github.com/Thutmose/Pokecube/wiki/Tangela)| [Bellossom](https://github.com/Thutmose/Pokecube/wiki/Bellossom)| 
-| [Sunkern](https://github.com/Thutmose/Pokecube/wiki/Sunkern)| [Sunflora](https://github.com/Thutmose/Pokecube/wiki/Sunflora)| [Pineco](https://github.com/Thutmose/Pokecube/wiki/Pineco)| [Forretress](https://github.com/Thutmose/Pokecube/wiki/Forretress)| 
-| [Treecko](https://github.com/Thutmose/Pokecube/wiki/Treecko)| [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle)| [Sceptile](https://github.com/Thutmose/Pokecube/wiki/Sceptile)| [Lotad](https://github.com/Thutmose/Pokecube/wiki/Lotad)| 
-| [Lombre](https://github.com/Thutmose/Pokecube/wiki/Lombre)| [Ludicolo](https://github.com/Thutmose/Pokecube/wiki/Ludicolo)| [Seedot](https://github.com/Thutmose/Pokecube/wiki/Seedot)| [Nuzleaf](https://github.com/Thutmose/Pokecube/wiki/Nuzleaf)| 
-| [Shiftry](https://github.com/Thutmose/Pokecube/wiki/Shiftry)| [Roselia](https://github.com/Thutmose/Pokecube/wiki/Roselia)| [Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius)| [Budew](https://github.com/Thutmose/Pokecube/wiki/Budew)| 
-| [Roserade](https://github.com/Thutmose/Pokecube/wiki/Roserade)| [Cherubi](https://github.com/Thutmose/Pokecube/wiki/Cherubi)| [Cherrim](https://github.com/Thutmose/Pokecube/wiki/Cherrim)| [Snover](https://github.com/Thutmose/Pokecube/wiki/Snover)| 
-| [Abomasnow](https://github.com/Thutmose/Pokecube/wiki/Abomasnow)| [Petilil](https://github.com/Thutmose/Pokecube/wiki/Petilil)| [Lilligant](https://github.com/Thutmose/Pokecube/wiki/Lilligant)| [Ferroseed](https://github.com/Thutmose/Pokecube/wiki/Ferroseed)| 
-| [Ferrothorn](https://github.com/Thutmose/Pokecube/wiki/Ferrothorn)| [Chespin](https://github.com/Thutmose/Pokecube/wiki/Chespin)| [Quilladin](https://github.com/Thutmose/Pokecube/wiki/Quilladin)| [Chesnaught](https://github.com/Thutmose/Pokecube/wiki/Chesnaught)| 
-| [Phantump](https://github.com/Thutmose/Pokecube/wiki/Phantump)| [Trevenant](https://github.com/Thutmose/Pokecube/wiki/Trevenant)| 
+| [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Charmander][9]| 
+| [Charmeleon][10]| [Charizard][11]| [Vileplume][12]| [Bellsprout][13]| 
+| [Weepinbell][14]| [Victreebel][15]| [Slowpoke][16]| [Slowbro][17]| 
+| [Exeggcute][18]| [Exeggutor][19]| [Tangela][20]| [Bellossom][21]| 
+| [Sunkern][22]| [Sunflora][23]| [Pineco][24]| [Forretress][25]| 
+| [Treecko][26]| [Grovyle][27]| [Sceptile][28]| [Lotad][29]| 
+| [Lombre][30]| [Ludicolo][31]| [Seedot][32]| [Nuzleaf][33]| 
+| [Shiftry][34]| [Roselia][35]| [Tropius][36]| [Budew][37]| 
+| [Roserade][38]| [Cherubi][39]| [Cherrim][40]| [Snover][41]| 
+| [Abomasnow][42]| [Petilil][43]| [Lilligant][44]| [Ferroseed][45]| 
+| [Ferrothorn][46]| [Chespin][47]| [Quilladin][48]| [Chesnaught][49]| 
+| [Phantump][50]| [Trevenant][51]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,5 +62,59 @@ Treecko evolves into [Grovyle](https://github.com/Thutmose/Pokecube/wiki/Grovyle
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][52]-------[Home][53]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[2]: https://github.com/Thutmose/Pokecube/wiki/Celebi
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Treecko.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TreeckoS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[6]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
+[8]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
+[9]: https://github.com/Thutmose/Pokecube/wiki/Charmander
+[10]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Charizard
+[12]: https://github.com/Thutmose/Pokecube/wiki/Vileplume
+[13]: https://github.com/Thutmose/Pokecube/wiki/Bellsprout
+[14]: https://github.com/Thutmose/Pokecube/wiki/Weepinbell
+[15]: https://github.com/Thutmose/Pokecube/wiki/Victreebel
+[16]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[17]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[18]: https://github.com/Thutmose/Pokecube/wiki/Exeggcute
+[19]: https://github.com/Thutmose/Pokecube/wiki/Exeggutor
+[20]: https://github.com/Thutmose/Pokecube/wiki/Tangela
+[21]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
+[22]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
+[23]: https://github.com/Thutmose/Pokecube/wiki/Sunflora
+[24]: https://github.com/Thutmose/Pokecube/wiki/Pineco
+[25]: https://github.com/Thutmose/Pokecube/wiki/Forretress
+[26]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[27]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[28]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[29]: https://github.com/Thutmose/Pokecube/wiki/Lotad
+[30]: https://github.com/Thutmose/Pokecube/wiki/Lombre
+[31]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
+[32]: https://github.com/Thutmose/Pokecube/wiki/Seedot
+[33]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
+[34]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
+[35]: https://github.com/Thutmose/Pokecube/wiki/Roselia
+[36]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[37]: https://github.com/Thutmose/Pokecube/wiki/Budew
+[38]: https://github.com/Thutmose/Pokecube/wiki/Roserade
+[39]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
+[40]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[41]: https://github.com/Thutmose/Pokecube/wiki/Snover
+[42]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
+[43]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[44]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
+[45]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[46]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
+[47]: https://github.com/Thutmose/Pokecube/wiki/Chespin
+[48]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
+[49]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
+[50]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[51]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
+[52]: pokemobList
+[53]: Home

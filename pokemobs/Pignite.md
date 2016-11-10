@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)<- | ->[Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar) |
+| <- | ->[Tepig][2] |
 #Pignite
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 499| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pignite.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PigniteS.png]]
+![][3]![][4]
 ##Description
 Pignite is a Fire/Fighting Pokemob. 
-Pignite evolves into [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar) at Level 36. Pignite evolves from [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig).
+Pignite evolves into [Emboar][5] at Level 36. Pignite evolves from [Tepig][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -47,9 +47,9 @@ Pignite evolves into [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar) 
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey](https://github.com/Thutmose/Pokecube/wiki/Mankey)| [Primeape](https://github.com/Thutmose/Pokecube/wiki/Primeape)| [Swinub](https://github.com/Thutmose/Pokecube/wiki/Swinub)| [Piloswine](https://github.com/Thutmose/Pokecube/wiki/Piloswine)| 
-| [Spoink](https://github.com/Thutmose/Pokecube/wiki/Spoink)| [Grumpig](https://github.com/Thutmose/Pokecube/wiki/Grumpig)| [Mamoswine](https://github.com/Thutmose/Pokecube/wiki/Mamoswine)| [Tepig](https://github.com/Thutmose/Pokecube/wiki/Tepig)| 
-| [Pignite](https://github.com/Thutmose/Pokecube/wiki/Pignite)| [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar)| 
+| [Mankey][7]| [Primeape][8]| [Swinub][9]| [Piloswine][10]| 
+| [Spoink][11]| [Grumpig][12]| [Mamoswine][13]| [Tepig][14]| 
+| [Pignite][15]| [Emboar][16]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,5 +59,24 @@ Pignite evolves into [Emboar](https://github.com/Thutmose/Pokecube/wiki/Emboar) 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][17]-------[Home][18]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[2]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pignite.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PigniteS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[7]: https://github.com/Thutmose/Pokecube/wiki/Mankey
+[8]: https://github.com/Thutmose/Pokecube/wiki/Primeape
+[9]: https://github.com/Thutmose/Pokecube/wiki/Swinub
+[10]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
+[11]: https://github.com/Thutmose/Pokecube/wiki/Spoink
+[12]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
+[13]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
+[14]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[15]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[16]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[17]: pokemobList
+[18]: Home

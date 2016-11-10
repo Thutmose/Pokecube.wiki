@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang)<- | ->[Regirock](https://github.com/Thutmose/Pokecube/wiki/Regirock) |
+| <- | ->[Metang][2] |
 #Metagross
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 376| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetagrossS.png]]
+![][3]![][4]
 ##Description
 Metagross is a Steel/Psychic Pokemob. 
-Metagross evolves from [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang).
+Metagross evolves from [Metang][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,7 +45,7 @@ Metagross evolves from [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Beldum](https://github.com/Thutmose/Pokecube/wiki/Beldum)| [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang)| [Metagross](https://github.com/Thutmose/Pokecube/wiki/Metagross)| 
+| [Beldum][6]| [Metang][7]| [Metagross][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,6 +60,19 @@ Metagross evolves from [Metang](https://github.com/Thutmose/Pokecube/wiki/Metang
 | |
 | --- |
 | Type: Steel/Psychic |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][9]![][10]
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Regirock
+[2]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetagrossS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[6]: https://github.com/Thutmose/Pokecube/wiki/Beldum
+[7]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[8]: https://github.com/Thutmose/Pokecube/wiki/Metagross
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross%20Mega.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metagross%20MegaS.png
+[11]: pokemobList
+[12]: Home

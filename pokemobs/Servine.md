@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)<- | ->[Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior) |
+| <- | ->[Snivy][2] |
 #Servine
  | 
 --- | ---
 | Type: Grass
 Number: 496| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png]]
+![][3]![][4]
 ##Description
 Servine is a Grass Pokemob. 
-Servine evolves into [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior) at Level 36. Servine evolves from [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy).
+Servine evolves into [Serperior][5] at Level 36. Servine evolves from [Snivy][6].
 
 ##Natural Moves List
 | Level | Move | 
@@ -44,8 +44,8 @@ Servine evolves into [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serpe
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans](https://github.com/Thutmose/Pokecube/wiki/Ekans)| [Arbok](https://github.com/Thutmose/Pokecube/wiki/Arbok)| [Dunsparce](https://github.com/Thutmose/Pokecube/wiki/Dunsparce)| [Snivy](https://github.com/Thutmose/Pokecube/wiki/Snivy)| 
-| [Servine](https://github.com/Thutmose/Pokecube/wiki/Servine)| [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serperior)| 
+| [Ekans][7]| [Arbok][8]| [Dunsparce][9]| [Snivy][10]| 
+| [Servine][11]| [Serperior][12]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,5 +55,20 @@ Servine evolves into [Serperior](https://github.com/Thutmose/Pokecube/wiki/Serpe
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[2]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[6]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ekans
+[8]: https://github.com/Thutmose/Pokecube/wiki/Arbok
+[9]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
+[10]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[11]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[12]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[13]: pokemobList
+[14]: Home

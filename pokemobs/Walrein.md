@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo)<- | ->[Clamperl](https://github.com/Thutmose/Pokecube/wiki/Clamperl) |
+| <- | ->[Sealeo][2] |
 #Walrein
  | 
 --- | ---
 | Type: Ice/Water
 Number: 365| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Walrein.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WalreinS.png]]
+![][3]![][4]
 ##Description
 Walrein is a Ice/Water Pokemob. 
-Walrein evolves from [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo).
+Walrein evolves from [Sealeo][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,12 +45,25 @@ Walrein evolves from [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel](https://github.com/Thutmose/Pokecube/wiki/Seel)| [Dewgong](https://github.com/Thutmose/Pokecube/wiki/Dewgong)| [Spheal](https://github.com/Thutmose/Pokecube/wiki/Spheal)| [Sealeo](https://github.com/Thutmose/Pokecube/wiki/Sealeo)| 
-| [Walrein](https://github.com/Thutmose/Pokecube/wiki/Walrein)| 
+| [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 
+| [Walrein][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
+[2]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Walrein.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WalreinS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
+[6]: https://github.com/Thutmose/Pokecube/wiki/Seel
+[7]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
+[8]: https://github.com/Thutmose/Pokecube/wiki/Spheal
+[9]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
+[10]: https://github.com/Thutmose/Pokecube/wiki/Walrein
+[11]: pokemobList
+[12]: Home

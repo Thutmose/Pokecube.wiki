@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Venomoth](https://github.com/Thutmose/Pokecube/wiki/Venomoth)<- | ->[Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio) |
+| <- | ->[Venomoth][2] |
 #Diglett
  | 
 --- | ---
 | Type: Ground
 Number: 050| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiglettS.png]]
+![][3]![][4]
 ##Description
 Diglett is a Ground Pokemob. 
-Diglett evolves into [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio) at Level 26. 
+Diglett evolves into [Dugtrio][5] at Level 26. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,7 +42,7 @@ Diglett evolves into [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diglett](https://github.com/Thutmose/Pokecube/wiki/Diglett)| [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio)| 
+| [Diglett][6]| [Dugtrio][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,5 +62,15 @@ Diglett evolves into [Dugtrio](https://github.com/Thutmose/Pokecube/wiki/Dugtrio
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
+[2]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiglettS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
+[6]: https://github.com/Thutmose/Pokecube/wiki/Diglett
+[7]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
+[8]: pokemobList
+[9]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)<- | ->[Alomomola](https://github.com/Thutmose/Pokecube/wiki/Alomomola) |
+| <- | ->[Foongus][2] |
 #Amoonguss
  | 
 --- | ---
 | Type: Grass/Poison
 Number: 591| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amoonguss.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmoongussS.png]]
+![][3]![][4]
 ##Description
 Amoonguss is a Grass/Poison Pokemob. 
-Amoonguss evolves from [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus).
+Amoonguss evolves from [Foongus][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -43,12 +43,26 @@ Amoonguss evolves from [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foong
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras](https://github.com/Thutmose/Pokecube/wiki/Paras)| [Parasect](https://github.com/Thutmose/Pokecube/wiki/Parasect)| [Shroomish](https://github.com/Thutmose/Pokecube/wiki/Shroomish)| [Breloom](https://github.com/Thutmose/Pokecube/wiki/Breloom)| 
-| [Foongus](https://github.com/Thutmose/Pokecube/wiki/Foongus)| [Amoonguss](https://github.com/Thutmose/Pokecube/wiki/Amoonguss)| 
+| [Paras][6]| [Parasect][7]| [Shroomish][8]| [Breloom][9]| 
+| [Foongus][10]| [Amoonguss][11]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| MushroomIslandShore| 
 | MushroomIsland| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
+[2]: https://github.com/Thutmose/Pokecube/wiki/Foongus
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amoonguss.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmoongussS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Foongus
+[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
+[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
+[8]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[9]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[10]: https://github.com/Thutmose/Pokecube/wiki/Foongus
+[11]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss
+[12]: pokemobList
+[13]: Home

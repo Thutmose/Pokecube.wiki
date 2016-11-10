@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Murkrow](https://github.com/Thutmose/Pokecube/wiki/Murkrow)<- | ->[Misdreavus](https://github.com/Thutmose/Pokecube/wiki/Misdreavus) |
+| <- | ->[Murkrow][2] |
 #Slowking
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 199| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowking.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowkingS.png]]
+![][3]![][4]
 ##Description
 Slowking is a Water/Psychic Pokemob. 
-Slowking evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke).
+Slowking evolves from [Slowpoke][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -49,7 +49,7 @@ Slowking evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowp
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowpoke)| [Slowbro](https://github.com/Thutmose/Pokecube/wiki/Slowbro)| [Slowking](https://github.com/Thutmose/Pokecube/wiki/Slowking)| 
+| [Slowpoke][6]| [Slowbro][7]| [Slowking][8]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -69,5 +69,16 @@ Slowking evolves from [Slowpoke](https://github.com/Thutmose/Pokecube/wiki/Slowp
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][9]-------[Home][10]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Misdreavus
+[2]: https://github.com/Thutmose/Pokecube/wiki/Murkrow
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowking.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowkingS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[8]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[9]: pokemobList
+[10]: Home

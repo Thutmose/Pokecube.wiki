@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum)<- | ->[Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus) |
+| <- | ->[Tyrantrum][2] |
 #Amaura
  | 
 --- | ---
 | Type: Rock/Ice
 Number: 698| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amaura.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmauraS.png]]
+![][3]![][4]
 ##Description
 Amaura is a Rock/Ice Pokemob. 
-Amaura evolves into [Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus) at Level 39. 
+Amaura evolves into [Aurorus][5] at Level 39. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,8 +42,25 @@ Amaura evolves into [Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus)
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius](https://github.com/Thutmose/Pokecube/wiki/Tropius)| [Cranidos](https://github.com/Thutmose/Pokecube/wiki/Cranidos)| [Rampardos](https://github.com/Thutmose/Pokecube/wiki/Rampardos)| [Shieldon](https://github.com/Thutmose/Pokecube/wiki/Shieldon)| 
-| [Bastiodon](https://github.com/Thutmose/Pokecube/wiki/Bastiodon)| [Tyrunt](https://github.com/Thutmose/Pokecube/wiki/Tyrunt)| [Tyrantrum](https://github.com/Thutmose/Pokecube/wiki/Tyrantrum)| [Amaura](https://github.com/Thutmose/Pokecube/wiki/Amaura)| 
-| [Aurorus](https://github.com/Thutmose/Pokecube/wiki/Aurorus)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
+| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
+| [Aurorus][14]| 
 
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
+[2]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Amaura.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AmauraS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
+[6]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[7]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
+[8]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
+[9]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
+[12]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
+[13]: https://github.com/Thutmose/Pokecube/wiki/Amaura
+[14]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
+[15]: pokemobList
+[16]: Home

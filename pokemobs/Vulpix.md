@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Clefable](https://github.com/Thutmose/Pokecube/wiki/Clefable)<- | ->[Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales) |
+| <- | ->[Clefable][2] |
 #Vulpix
  | 
 --- | ---
 | Type: Fire
 Number: 037| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vulpix.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VulpixS.png]]
+![][3]![][4]
 ##Description
 Vulpix is a Fire Pokemob. 
-Vulpix evolves into [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales) when given a Fire Stone. 
+Vulpix evolves into [Ninetales][5] when given a Fire Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,14 +43,38 @@ Vulpix evolves into [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Nineta
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Vulpix](https://github.com/Thutmose/Pokecube/wiki/Vulpix)| [Ninetales](https://github.com/Thutmose/Pokecube/wiki/Ninetales)| [Eevee](https://github.com/Thutmose/Pokecube/wiki/Eevee)| [Vaporeon](https://github.com/Thutmose/Pokecube/wiki/Vaporeon)| 
-| [Jolteon](https://github.com/Thutmose/Pokecube/wiki/Jolteon)| [Flareon](https://github.com/Thutmose/Pokecube/wiki/Flareon)| [Espeon](https://github.com/Thutmose/Pokecube/wiki/Espeon)| [Umbreon](https://github.com/Thutmose/Pokecube/wiki/Umbreon)| 
-| [Leafeon](https://github.com/Thutmose/Pokecube/wiki/Leafeon)| [Glaceon](https://github.com/Thutmose/Pokecube/wiki/Glaceon)| [Zorua](https://github.com/Thutmose/Pokecube/wiki/Zorua)| [Zoroark](https://github.com/Thutmose/Pokecube/wiki/Zoroark)| 
-| [Fennekin](https://github.com/Thutmose/Pokecube/wiki/Fennekin)| [Braixen](https://github.com/Thutmose/Pokecube/wiki/Braixen)| [Delphox](https://github.com/Thutmose/Pokecube/wiki/Delphox)| [Sylveon](https://github.com/Thutmose/Pokecube/wiki/Sylveon)| 
+| [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 
+| [Jolteon][10]| [Flareon][11]| [Espeon][12]| [Umbreon][13]| 
+| [Leafeon][14]| [Glaceon][15]| [Zorua][16]| [Zoroark][17]| 
+| [Fennekin][18]| [Braixen][19]| [Delphox][20]| [Sylveon][21]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | The Void| Plains| Sunflower Plains| Savanna Plateau| 
 | Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][22]-------[Home][23]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
+[2]: https://github.com/Thutmose/Pokecube/wiki/Clefable
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vulpix.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VulpixS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
+[6]: https://github.com/Thutmose/Pokecube/wiki/Vulpix
+[7]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
+[8]: https://github.com/Thutmose/Pokecube/wiki/Eevee
+[9]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Jolteon
+[11]: https://github.com/Thutmose/Pokecube/wiki/Flareon
+[12]: https://github.com/Thutmose/Pokecube/wiki/Espeon
+[13]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
+[14]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
+[15]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
+[16]: https://github.com/Thutmose/Pokecube/wiki/Zorua
+[17]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
+[18]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
+[19]: https://github.com/Thutmose/Pokecube/wiki/Braixen
+[20]: https://github.com/Thutmose/Pokecube/wiki/Delphox
+[21]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
+[22]: pokemobList
+[23]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pelipper](https://github.com/Thutmose/Pokecube/wiki/Pelipper)<- | ->[Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia) |
+| <- | ->[Pelipper][2] |
 #Ralts
  | 
 --- | ---
 | Type: Psychic/Fairy
 Number: 280| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ralts.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaltsS.png]]
+![][3]![][4]
 ##Description
 Ralts is a Psychic/Fairy Pokemob. 
-Ralts evolves into [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia) at Level 20. 
+Ralts evolves into [Kirlia][5] at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,13 +42,34 @@ Ralts evolves into [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia) at
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra](https://github.com/Thutmose/Pokecube/wiki/Kadabra)| [Alakazam](https://github.com/Thutmose/Pokecube/wiki/Alakazam)| [Machop](https://github.com/Thutmose/Pokecube/wiki/Machop)| [Machoke](https://github.com/Thutmose/Pokecube/wiki/Machoke)| 
-| [Machamp](https://github.com/Thutmose/Pokecube/wiki/Machamp)| [Mr. Mime](https://github.com/Thutmose/Pokecube/wiki/Mr. Mime)| [Jynx](https://github.com/Thutmose/Pokecube/wiki/Jynx)| [Smoochum](https://github.com/Thutmose/Pokecube/wiki/Smoochum)| 
-| [Ralts](https://github.com/Thutmose/Pokecube/wiki/Ralts)| [Kirlia](https://github.com/Thutmose/Pokecube/wiki/Kirlia)| [Gardevoir](https://github.com/Thutmose/Pokecube/wiki/Gardevoir)| [Gallade](https://github.com/Thutmose/Pokecube/wiki/Gallade)| 
-| [Mime Jr.](https://github.com/Thutmose/Pokecube/wiki/Mime Jr.)| 
+| [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 
+| [Machamp][10]| [Mr. Mime][11]| [Jynx][12]| [Smoochum][13]| 
+| [Ralts][14]| [Kirlia][15]| [Gardevoir][16]| [Gallade][17]| 
+| [Mime Jr.][18]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][19]-------[Home][20]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ralts.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaltsS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[6]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[7]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
+[8]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[9]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
+[12]: https://github.com/Thutmose/Pokecube/wiki/Jynx
+[13]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
+[14]: https://github.com/Thutmose/Pokecube/wiki/Ralts
+[15]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[16]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
+[17]: https://github.com/Thutmose/Pokecube/wiki/Gallade
+[18]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[19]: pokemobList
+[20]: Home

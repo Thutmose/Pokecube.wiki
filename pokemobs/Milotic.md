@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)<- | ->[Shuppet](https://github.com/Thutmose/Pokecube/wiki/Shuppet) |
+| <- | ->[Feebas][2] |
 #Milotic
  | 
 --- | ---
 | Type: Water
 Number: 350| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Milotic.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MiloticS.png]]
+![][3]![][4]
 ##Description
 Milotic is a Water Pokemob. 
-Milotic evolves from [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas).
+Milotic evolves from [Feebas][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -43,16 +43,50 @@ Milotic evolves from [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas).
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard](https://github.com/Thutmose/Pokecube/wiki/Charizard)| [Horsea](https://github.com/Thutmose/Pokecube/wiki/Horsea)| [Seadra](https://github.com/Thutmose/Pokecube/wiki/Seadra)| [Gyarados](https://github.com/Thutmose/Pokecube/wiki/Gyarados)| 
-| [Dratini](https://github.com/Thutmose/Pokecube/wiki/Dratini)| [Dragonair](https://github.com/Thutmose/Pokecube/wiki/Dragonair)| [Dragonite](https://github.com/Thutmose/Pokecube/wiki/Dragonite)| [Kingdra](https://github.com/Thutmose/Pokecube/wiki/Kingdra)| 
-| [Flygon](https://github.com/Thutmose/Pokecube/wiki/Flygon)| [Altaria](https://github.com/Thutmose/Pokecube/wiki/Altaria)| [Feebas](https://github.com/Thutmose/Pokecube/wiki/Feebas)| [Milotic](https://github.com/Thutmose/Pokecube/wiki/Milotic)| 
-| [Bagon](https://github.com/Thutmose/Pokecube/wiki/Bagon)| [Shelgon](https://github.com/Thutmose/Pokecube/wiki/Shelgon)| [Salamence](https://github.com/Thutmose/Pokecube/wiki/Salamence)| [Gible](https://github.com/Thutmose/Pokecube/wiki/Gible)| 
-| [Gabite](https://github.com/Thutmose/Pokecube/wiki/Gabite)| [Garchomp](https://github.com/Thutmose/Pokecube/wiki/Garchomp)| [Axew](https://github.com/Thutmose/Pokecube/wiki/Axew)| [Fraxure](https://github.com/Thutmose/Pokecube/wiki/Fraxure)| 
-| [Haxorus](https://github.com/Thutmose/Pokecube/wiki/Haxorus)| [Deino](https://github.com/Thutmose/Pokecube/wiki/Deino)| [Zweilous](https://github.com/Thutmose/Pokecube/wiki/Zweilous)| [Hydreigon](https://github.com/Thutmose/Pokecube/wiki/Hydreigon)| 
-| [Sliggoo](https://github.com/Thutmose/Pokecube/wiki/Sliggoo)| [Goodra](https://github.com/Thutmose/Pokecube/wiki/Goodra)| 
+| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
+| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
+| [Flygon][14]| [Altaria][15]| [Feebas][16]| [Milotic][17]| 
+| [Bagon][18]| [Shelgon][19]| [Salamence][20]| [Gible][21]| 
+| [Gabite][22]| [Garchomp][23]| [Axew][24]| [Fraxure][25]| 
+| [Haxorus][26]| [Deino][27]| [Zweilous][28]| [Hydreigon][29]| 
+| [Sliggoo][30]| [Goodra][31]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| Cave Lake| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][32]-------[Home][33]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
+[2]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Milotic.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MiloticS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
+[7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
+[8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[10]: https://github.com/Thutmose/Pokecube/wiki/Dratini
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
+[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
+[13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
+[14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
+[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[16]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[21]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[23]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[24]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[25]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[26]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[27]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[28]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[29]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[30]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[31]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[32]: pokemobList
+[33]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Watchog](https://github.com/Thutmose/Pokecube/wiki/Watchog)<- | ->[Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna) |
+| <- | ->[Watchog][2] |
 #Munna
  | 
 --- | ---
 | Type: Psychic
 Number: 517| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munna.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunnaS.png]]
+![][3]![][4]
 ##Description
 Munna is a Psychic Pokemob. 
-Munna evolves into [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna) when given a Moon Stone. 
+Munna evolves into [Musharna][5] when given a Moon Stone. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -39,7 +39,7 @@ Munna evolves into [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Munna](https://github.com/Thutmose/Pokecube/wiki/Munna)| [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna)| 
+| [Munna][6]| [Musharna][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -47,5 +47,15 @@ Munna evolves into [Musharna](https://github.com/Thutmose/Pokecube/wiki/Musharna
 | Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
 | Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
 | Birch Forest| JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Musharna
+[2]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munna.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunnaS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Musharna
+[6]: https://github.com/Thutmose/Pokecube/wiki/Munna
+[7]: https://github.com/Thutmose/Pokecube/wiki/Musharna
+[8]: pokemobList
+[9]: Home

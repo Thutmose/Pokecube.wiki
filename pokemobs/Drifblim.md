@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon)<- | ->[Mismagius](https://github.com/Thutmose/Pokecube/wiki/Mismagius) |
+| <- | ->[Drifloon][2] |
 #Drifblim
  | 
 --- | ---
 | Type: Ghost/Flying
 Number: 426| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifblim.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifblimS.png]]
+![][3]![][4]
 ##Description
 Drifblim is a Ghost/Flying Pokemob. 
-Drifblim evolves from [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon).
+Drifblim evolves from [Drifloon][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -45,8 +45,8 @@ Drifblim evolves from [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifl
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff](https://github.com/Thutmose/Pokecube/wiki/Jigglypuff)| [Wigglytuff](https://github.com/Thutmose/Pokecube/wiki/Wigglytuff)| [Igglybuff](https://github.com/Thutmose/Pokecube/wiki/Igglybuff)| [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifloon)| 
-| [Drifblim](https://github.com/Thutmose/Pokecube/wiki/Drifblim)| 
+| [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 
+| [Drifblim][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,5 +66,18 @@ Drifblim evolves from [Drifloon](https://github.com/Thutmose/Pokecube/wiki/Drifl
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Village| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
+[2]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifblim.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifblimS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[6]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
+[7]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
+[8]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
+[9]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[10]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
+[11]: pokemobList
+[12]: Home

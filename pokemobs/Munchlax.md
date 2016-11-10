@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Garchomp](https://github.com/Thutmose/Pokecube/wiki/Garchomp)<- | ->[Riolu](https://github.com/Thutmose/Pokecube/wiki/Riolu) |
+| <- | ->[Garchomp][2] |
 #Munchlax
  | 
 --- | ---
 | Type: Normal
 Number: 446| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munchlax.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunchlaxS.png]]
+![][3]![][4]
 ##Description
 Munchlax is a Normal Pokemob. 
-Munchlax evolves into [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorlax) when leveled up when Happy. 
+Munchlax evolves into [Snorlax][5] when leveled up when Happy. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,6 +44,16 @@ Munchlax evolves into [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorla
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorlax)| [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax)| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
+| [Snorlax][6]| [Munchlax][7]| 
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Riolu
+[2]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munchlax.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunchlaxS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Snorlax
+[6]: https://github.com/Thutmose/Pokecube/wiki/Snorlax
+[7]: https://github.com/Thutmose/Pokecube/wiki/Munchlax
+[8]: pokemobList
+[9]: Home

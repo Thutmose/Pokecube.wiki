@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Regice](https://github.com/Thutmose/Pokecube/wiki/Regice)<- | ->[Latias](https://github.com/Thutmose/Pokecube/wiki/Latias) |
+| <- | ->[Regice][2] |
 #Registeel
  | 
 --- | ---
 | Type: Steel
 Number: 379| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Registeel.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegisteelS.png]]
+![][3]![][4]
 ##Description
 Registeel is a Steel Pokemob. 
 
@@ -46,10 +46,18 @@ Registeel is a Steel Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Registeel](https://github.com/Thutmose/Pokecube/wiki/Registeel)| 
+| [Registeel][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills Edge| Extreme Hills+| Extreme Hills| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Latias
+[2]: https://github.com/Thutmose/Pokecube/wiki/Regice
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Registeel.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegisteelS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Registeel
+[6]: pokemobList
+[7]: Home

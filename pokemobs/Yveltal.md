@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [Xerneas](https://github.com/Thutmose/Pokecube/wiki/Xerneas)<- | ->[Zygarde](https://github.com/Thutmose/Pokecube/wiki/Zygarde) |
+| <- | ->[Xerneas][2] |
 #Yveltal
  | 
 --- | ---
 | Type: Dark/Flying
 Number: 717| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yveltal.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YveltalS.png]]
+![][3]![][4]
 ##Description
 Yveltal is a Dark/Flying Pokemob. 
 
@@ -43,7 +43,7 @@ Yveltal is a Dark/Flying Pokemob.
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Yveltal](https://github.com/Thutmose/Pokecube/wiki/Yveltal)| 
+| [Yveltal][5]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,5 +53,13 @@ Yveltal is a Dark/Flying Pokemob.
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][6]-------[Home][7]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Zygarde
+[2]: https://github.com/Thutmose/Pokecube/wiki/Xerneas
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yveltal.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YveltalS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Yveltal
+[6]: pokemobList
+[7]: Home

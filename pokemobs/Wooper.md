@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Yanma](https://github.com/Thutmose/Pokecube/wiki/Yanma)<- | ->[Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire) |
+| <- | ->[Yanma][2] |
 #Wooper
  | 
 --- | ---
 | Type: Water/Ground
 Number: 194| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wooper.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WooperS.png]]
+![][3]![][4]
 ##Description
 Wooper is a Water/Ground Pokemob. 
-Wooper evolves into [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire) at Level 20. 
+Wooper evolves into [Quagsire][5] at Level 20. 
 ##Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,11 +40,24 @@ Wooper evolves into [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsir
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper](https://github.com/Thutmose/Pokecube/wiki/Wooper)| [Quagsire](https://github.com/Thutmose/Pokecube/wiki/Quagsire)| [Mudkip](https://github.com/Thutmose/Pokecube/wiki/Mudkip)| [Marshtomp](https://github.com/Thutmose/Pokecube/wiki/Marshtomp)| 
-| [Swampert](https://github.com/Thutmose/Pokecube/wiki/Swampert)| 
+| [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 
+| [Swampert][10]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][11]-------[Home][12]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
+[2]: https://github.com/Thutmose/Pokecube/wiki/Yanma
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wooper.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WooperS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
+[6]: https://github.com/Thutmose/Pokecube/wiki/Wooper
+[7]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
+[8]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
+[9]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
+[10]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[11]: pokemobList
+[12]: Home

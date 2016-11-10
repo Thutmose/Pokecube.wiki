@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar)<- | ->[Lugia](https://github.com/Thutmose/Pokecube/wiki/Lugia) |
+| <- | ->[Pupitar][2] |
 #Tyranitar
  | 
 --- | ---
 | Type: Rock/Dark
 Number: 248| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png]]
+![][3]![][4]
 ##Description
 Tyranitar is a Rock/Dark Pokemob. 
-Tyranitar evolves from [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar).
+Tyranitar evolves from [Pupitar][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -55,7 +55,7 @@ Tyranitar evolves from [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupit
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Donphan](https://github.com/Thutmose/Pokecube/wiki/Donphan)| [Larvitar](https://github.com/Thutmose/Pokecube/wiki/Larvitar)| [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupitar)| [Tyranitar](https://github.com/Thutmose/Pokecube/wiki/Tyranitar)| 
+| [Donphan][6]| [Larvitar][7]| [Pupitar][8]| [Tyranitar][9]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,6 +66,20 @@ Tyranitar evolves from [Pupitar](https://github.com/Thutmose/Pokecube/wiki/Pupit
 | |
 | --- |
 | Type: Rock/Dark |
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar Mega.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar MegaS.png]]
-[List of Pokemobs](pokemobList)-------[Home](Home)
+![][10]![][11]
 
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Lugia
+[2]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Donphan
+[7]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[8]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[9]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20Mega.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20MegaS.png
+[12]: pokemobList
+[13]: Home

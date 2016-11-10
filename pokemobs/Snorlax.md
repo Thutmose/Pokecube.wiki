@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [Aerodactyl](https://github.com/Thutmose/Pokecube/wiki/Aerodactyl)<- | ->[Articuno](https://github.com/Thutmose/Pokecube/wiki/Articuno) |
+| <- | ->[Aerodactyl][2] |
 #Snorlax
  | 
 --- | ---
 | Type: Normal
 Number: 143| 
 
-[[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorlax.png]][[https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnorlaxS.png]]
+![][3]![][4]
 ##Description
 Snorlax is a Normal Pokemob. 
-Snorlax evolves from [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax).
+Snorlax evolves from [Munchlax][5].
 
 ##Natural Moves List
 | Level | Move | 
@@ -46,7 +46,7 @@ Snorlax evolves from [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchl
 ##Compatable for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorlax](https://github.com/Thutmose/Pokecube/wiki/Snorlax)| [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchlax)| 
+| [Snorlax][6]| [Munchlax][7]| 
 ##Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,5 +66,15 @@ Snorlax evolves from [Munchlax](https://github.com/Thutmose/Pokecube/wiki/Munchl
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-[List of Pokemobs](pokemobList)-------[Home](Home)
 
+[List of Pokemobs][8]-------[Home][9]
+
+[1]: https://github.com/Thutmose/Pokecube/wiki/Articuno
+[2]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorlax.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnorlaxS.png
+[5]: https://github.com/Thutmose/Pokecube/wiki/Munchlax
+[6]: https://github.com/Thutmose/Pokecube/wiki/Snorlax
+[7]: https://github.com/Thutmose/Pokecube/wiki/Munchlax
+[8]: pokemobList
+[9]: Home
