@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Snubbull][2] |
+| [Snubbull][2]<- | ->[Qwilfish][1] |
 #Granbull
  | 
 --- | ---
@@ -48,7 +48,7 @@ Granbull evolves from [Snubbull][5].
 | Confide| Strength| Close Combat| Double-Edge| 
 | Fake Tears| Feint Attack| Focus Punch| Metronome| 
 | Present| Smelling Salts| Snore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Clefairy][6]| [Clefable][7]| [Cleffa][8]| [Snubbull][9]| 

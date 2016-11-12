@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shuckle][2] |
+| [Shuckle][2]<- | ->[Sneasel][1] |
 #Heracross
  | 
 --- | ---
@@ -44,7 +44,7 @@ Heracross is a Bug/Fighting Pokemob.
 | Cut| Strength| Bide| Double-Edge| 
 | Focus Punch| Harden| Pursuit| Revenge| 
 | Rock Blast| Seismic Toss| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 

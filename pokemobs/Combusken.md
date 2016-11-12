@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Torchic][2] |
+| [Torchic][2]<- | ->[Blaziken][1] |
 #Combusken
  | 
 --- | ---
@@ -45,7 +45,7 @@ Combusken evolves into [Blaziken][5] at Level 36. Combusken evolves from [Torchi
 | Strength| Agility| Counter| Crush Claw| 
 | Curse| Feint| Flame Burst| Last Resort| 
 | Low Kick| Night Slash| Smelling Salts| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 

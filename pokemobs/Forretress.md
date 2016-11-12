@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pineco][2] |
+| [Pineco][2]<- | ->[Dunsparce][1] |
 #Forretress
  | 
 --- | ---
@@ -44,7 +44,7 @@ Forretress evolves from [Pineco][5].
 | Rock Smash| Secret Power| Confide| Strength| 
 | Counter| Pin Missile| Power Trick| Revenge| 
 | Sand Tomb| Stealth Rock| Swift| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Caterpie][9]| 

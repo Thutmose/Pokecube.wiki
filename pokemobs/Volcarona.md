@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Larvesta][2] |
+| [Larvesta][2]<- | ->[Reshiram][1] |
 #Volcarona
  | 
 --- | ---
@@ -49,7 +49,7 @@ Volcarona evolves from [Larvesta][5].
 | Giga Impact| Struggle Bug| Poison Jab| Swagger| 
 | U-turn| Substitute| Wild Charge| Secret Power| 
 | Confide| Fly| Harden| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shiftry][2] |
+| [Shiftry][2]<- | ->[Swellow][1] |
 #Taillow
  | 
 --- | ---
@@ -34,7 +34,7 @@ Taillow evolves into [Swellow][5] at Level 22.
 | Confide| Fly| Boomburst| Defog| 
 | Mirror Move| Pursuit| Rage| Sky Attack| 
 | Supersonic| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

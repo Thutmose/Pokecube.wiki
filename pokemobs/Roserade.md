@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Budew][2] |
+| [Budew][2]<- | ->[Cranidos][1] |
 #Roserade
  | 
 --- | ---
@@ -33,7 +33,7 @@ Roserade evolves from [Roselia][5].
 | Confide| Cut| Bullet Seed| Cotton Spore| 
 | Giga Drain| Grass Whistle| Leaf Storm| Pin Missile| 
 | Razor Leaf| Seed Bomb| Sleep Powder| Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

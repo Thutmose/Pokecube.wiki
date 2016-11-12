@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Espeon][2] |
+| [Espeon][2]<- | ->[Murkrow][1] |
 #Umbreon
  | 
 --- | ---
@@ -37,7 +37,7 @@ Umbreon evolves from [Eevee][5].
 | Confide| Cut| Captivate| Charm| 
 | Covet| Curse| Fake Tears| Stored Power| 
 | Synchronoise| Tickle| Wish| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

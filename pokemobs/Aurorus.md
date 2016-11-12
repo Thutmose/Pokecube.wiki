@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Amaura][2] |
+| [Amaura][2]<- | ->[Sylveon][1] |
 #Aurorus
  | 
 --- | ---
@@ -43,7 +43,7 @@ Aurorus evolves from [Amaura][5].
 | Dragon Tail| Dream Eater| Swagger| Substitute| 
 | Flash Cannon| Rock Smash| Secret Power| Dark Pulse| 
 | Confide| Discharge| Mirror Coat| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 

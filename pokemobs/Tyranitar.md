@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pupitar][2] |
+| [Pupitar][2]<- | ->[Lugia][1] |
 #Tyranitar
  | 
 --- | ---
@@ -52,7 +52,7 @@ Tyranitar evolves from [Pupitar][5].
 | Dragon Dance| Focus Energy| Iron Defense| Iron Head| 
 | Iron Tail| Outrage| Pursuit| Stealth Rock| 
 | Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Donphan][6]| [Larvitar][7]| [Pupitar][8]| [Tyranitar][9]| 

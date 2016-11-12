@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Alomomola][2] |
+| [Alomomola][2]<- | ->[Galvantula][1] |
 #Joltik
  | 
 --- | ---
@@ -39,7 +39,7 @@ Joltik evolves into [Galvantula][5] at Level 36.
 | Wild Charge| Secret Power| Confide| Cut| 
 | Cross Poison| Feint Attack| Pin Missile| Poison Sting| 
 | Pursuit| Rock Climb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

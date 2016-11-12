@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Clefairy][2] |
+| [Clefairy][2]<- | ->[Vulpix][1] |
 #Clefable
  | 
 --- | ---
@@ -36,7 +36,7 @@ Clefable evolves from [Clefairy][5].
 | Strength| Amnesia| Belly Drum| Covet| 
 | Fake Tears| Heal Pulse| Present| Splash| 
 | Stored Power| Tickle| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Clefairy][6]| [Clefable][7]| [Snubbull][8]| [Granbull][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dusknoir][2] |
+| [Dusknoir][2]<- | ->[Rotom][1] |
 #Froslass
  | 
 --- | ---
@@ -42,7 +42,7 @@ Froslass evolves from [Snorunt][5].
 | Secret Power| Confide| Avalanche| Bide| 
 | Fake Tears| Hex| Rollout| Spikes| 
 | Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 

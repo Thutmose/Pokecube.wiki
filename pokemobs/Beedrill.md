@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kakuna][2] |
+| [Kakuna][2]<- | ->[Pidgey][1] |
 #Beedrill
  | 
 --- | ---
@@ -38,7 +38,7 @@ Beedrill evolves from [Kakuna][5].
 | Flash| Swords Dance| Struggle Bug| X-Scissor| 
 | Infestation| Swagger| U-turn| Substitute| 
 | Rock Smash| Secret Power| Confide| Cut| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

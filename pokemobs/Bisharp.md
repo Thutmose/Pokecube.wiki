@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pawniard][2] |
+| [Pawniard][2]<- | ->[Durant][1] |
 #Bisharp
  | 
 --- | ---
@@ -47,7 +47,7 @@ Bisharp evolves from [Pawniard][5].
 | Secret Power| Snarl| Dark Pulse| Power-Up Punch| 
 | Confide| Cut| Headbutt| Psycho Cut| 
 | Pursuit| Revenge| Stealth Rock| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pawniard][6]| [Bisharp][7]| 

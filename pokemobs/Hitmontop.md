@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tyrogue][2] |
+| [Tyrogue][2]<- | ->[Smoochum][1] |
 #Hitmontop
  | 
 --- | ---
@@ -39,7 +39,7 @@ Hitmontop evolves from [Tyrogue][5].
 | Rock Slide| Swagger| Substitute| Rock Smash| 
 | Secret Power| Confide| Strength| Bullet Punch| 
 | High Jump Kick| Mach Punch| Vacuum Wave| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Hitmonlee][6]| [Hitmonchan][7]| [Tyrogue][8]| [Hitmontop][9]| 

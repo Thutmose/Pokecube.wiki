@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Blissey][2] |
+| [Blissey][2]<- | ->[Entei][1] |
 #Raikou
  | 
 --- | ---
@@ -39,7 +39,7 @@ Raikou is a Electric Pokemob.
 | Thunder Wave| Bulldoze| Swagger| Substitute| 
 | Wild Charge| Rock Smash| Secret Power| Snarl| 
 | Confide| Cut| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Raikou][5]| 

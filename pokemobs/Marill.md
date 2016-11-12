@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bellossom][2] |
+| [Bellossom][2]<- | ->[Azumarill][1] |
 #Marill
  | 
 --- | ---
@@ -41,7 +41,7 @@ Marill evolves into [Azumarill][5] at Level 18. Marill evolves from [Azurill][6]
 | Amnesia| Aqua Jet| Belly Drum| Body Slam| 
 | Future Sight| Muddy Water| Perish Song| Present| 
 | Supersonic| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][7]| [Raticate][8]| [Pikachu][9]| [Raichu][10]| 

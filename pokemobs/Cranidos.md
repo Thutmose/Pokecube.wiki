@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Roserade][2] |
+| [Roserade][2]<- | ->[Rampardos][1] |
 #Cranidos
  | 
 --- | ---
@@ -41,7 +41,7 @@ Cranidos evolves into [Rampardos][5] at Level 30.
 | Crunch| Curse| Double-Edge| Hammer Arm| 
 | Iron Head| Iron Tail| Slam| Stomp| 
 | Thrash| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 

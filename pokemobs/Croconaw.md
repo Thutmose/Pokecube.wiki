@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Totodile][2] |
+| [Totodile][2]<- | ->[Feraligatr][1] |
 #Croconaw
  | 
 --- | ---
@@ -45,7 +45,7 @@ Croconaw evolves into [Feraligatr][5] at Level 30. Croconaw evolves from [Totodi
 | Dive| Ancient Power| Aqua Jet| Dragon Dance| 
 | Fake Tears| Flatter| Ice Punch| Metal Claw| 
 | Mud Sport| Water Pulse| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Totodile][7]| [Croconaw][8]| [Feraligatr][9]| [Sandile][10]| 

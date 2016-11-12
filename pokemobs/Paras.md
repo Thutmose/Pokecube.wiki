@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vileplume][2] |
+| [Vileplume][2]<- | ->[Parasect][1] |
 #Paras
  | 
 --- | ---
@@ -37,7 +37,7 @@ Paras evolves into [Parasect][5] at Level 24.
 | Agility| Bug Bite| Counter| Cross Poison| 
 | Fell Stinger| Leech Seed| Metal Claw| Psybeam| 
 | Pursuit| Screech| Sweet Scent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

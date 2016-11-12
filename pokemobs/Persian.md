@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Meowth][2] |
+| [Meowth][2]<- | ->[Psyduck][1] |
 #Persian
  | 
 --- | ---
@@ -46,7 +46,7 @@ Persian evolves from [Meowth][5].
 | Secret Power| Dark Pulse| Confide| Cut| 
 | Amnesia| Charm| Foul Play| Hypnosis| 
 | Iron Tail| Last Resort| Tail Whip| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 

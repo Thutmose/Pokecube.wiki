@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Turtwig][2] |
+| [Turtwig][2]<- | ->[Torterra][1] |
 #Grotle
  | 
 --- | ---
@@ -38,7 +38,7 @@ Grotle evolves into [Torterra][5] at Level 32. Grotle evolves from [Turtwig][6].
 | Amnesia| Body Slam| Double-Edge| Earth Power| 
 | Growth| Sand Tomb| Seed Bomb| Superpower| 
 | Thrash| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Squirtle][7]| [Wartortle][8]| [Blastoise][9]| [Torkoal][10]| 

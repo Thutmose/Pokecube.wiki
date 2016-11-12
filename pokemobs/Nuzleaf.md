@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Seedot][2] |
+| [Seedot][2]<- | ->[Shiftry][1] |
 #Nuzleaf
  | 
 --- | ---
@@ -39,7 +39,7 @@ Nuzleaf evolves into [Shiftry][5] when given a Leaf Stone. Nuzleaf evolves from 
 | Cut| Strength| Amnesia| Bullet Seed| 
 | Defog| Foul Play| Leech Seed| Nasty Plot| 
 | Quick Attack| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Vileplume][10]| 

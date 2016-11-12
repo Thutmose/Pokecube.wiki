@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Reuniclus][2] |
+| [Reuniclus][2]<- | ->[Vanillish][1] |
 #Vanillite
  | 
 --- | ---
@@ -34,7 +34,7 @@ Vanillite evolves into [Vanillish][5] at Level 35.
 | Explosion| Frost Breath| Swagger| Substitute| 
 | Flash Cannon| Secret Power| Confide| Autotomize| 
 | Ice Shard| Iron Defense| Powder Snow| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 

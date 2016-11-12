@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Klefki][2] |
+| [Klefki][2]<- | ->[Trevenant][1] |
 #Phantump
  | 
 --- | ---
@@ -36,7 +36,7 @@ Phantump evolves into [Trevenant][5] after being traded.
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Dark Pulse| Confide| Cut| Strength| 
 | Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

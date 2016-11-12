@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Steelix][2] |
+| [Steelix][2]<- | ->[Granbull][1] |
 #Snubbull
  | 
 --- | ---
@@ -44,7 +44,7 @@ Snubbull evolves into [Granbull][5] at Level 23.
 | Close Combat| Double-Edge| Fake Tears| Feint Attack| 
 | Focus Punch| Metronome| Present| Smelling Salts| 
 | Snore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Clefairy][6]| [Clefable][7]| [Cleffa][8]| [Snubbull][9]| 

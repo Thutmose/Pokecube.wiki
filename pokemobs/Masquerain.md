@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Surskit][2] |
+| [Surskit][2]<- | ->[Shroomish][1] |
 #Masquerain
  | 
 --- | ---
@@ -47,7 +47,7 @@ Masquerain evolves from [Surskit][5].
 | U-turn| Substitute| Secret Power| Confide| 
 | Aqua Jet| Bug Bite| Fell Stinger| Hydro Pump| 
 | Mud Shot| Power Split| Psybeam| Signal Beam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

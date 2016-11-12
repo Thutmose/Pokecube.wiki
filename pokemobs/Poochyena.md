@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Swampert][2] |
+| [Swampert][2]<- | ->[Mightyena][1] |
 #Poochyena
  | 
 --- | ---
@@ -36,7 +36,7 @@ Poochyena evolves into [Mightyena][5] at Level 18.
 | Confide| Astonish| Covet| Fire Fang| 
 | Ice Fang| Leer| Play Rough| Poison Fang| 
 | Thunder Fang| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

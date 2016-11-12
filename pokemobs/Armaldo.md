@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Anorith][2] |
+| [Anorith][2]<- | ->[Feebas][1] |
 #Armaldo
  | 
 --- | ---
@@ -45,7 +45,7 @@ Armaldo evolves from [Anorith][5].
 | Aqua Jet| Cross Poison| Curse| Iron Defense| 
 | Knock Off| Rapid Spin| Sand Attack| Screech| 
 | Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kabuto][6]| [Kabutops][7]| [Anorith][8]| [Armaldo][9]| 

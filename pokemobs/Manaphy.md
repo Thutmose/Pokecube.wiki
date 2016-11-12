@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Phione][2] |
+| [Phione][2]<- | ->[Darkrai][1] |
 #Manaphy
  | 
 --- | ---
@@ -35,7 +35,7 @@ Manaphy is a Water Pokemob.
 | Flash| Grass Knot| Swagger| U-turn| 
 | Substitute| Secret Power| Dazzling Gleam| Confide| 
 | Surf| Waterfall| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Manaphy][5]| 

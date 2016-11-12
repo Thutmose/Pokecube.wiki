@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Aggron][2] |
+| [Aggron][2]<- | ->[Manectric][1] |
 #Electrike
  | 
 --- | ---
@@ -38,7 +38,7 @@ Electrike evolves into [Manectric][5] at Level 26.
 | Crunch| Curse| Electro Ball| Fire Fang| 
 | Flame Burst| Headbutt| Ice Fang| Shock Wave| 
 | Swift| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

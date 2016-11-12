@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Jirachi][2] |
+| [Jirachi][2]<- | ->[Turtwig][1] |
 #Deoxys
  | 
 --- | ---
@@ -43,7 +43,7 @@ Deoxys is a Psychic Pokemob.
 | Signal Beam| Snore| Stealth Rock| Thunder Punch| 
 | Focus Punch| Water Pulse| Shock Wave| Secret Power| 
 | Avalanche| Swift| Mud-Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Deoxys][5]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hoppip][2] |
+| [Hoppip][2]<- | ->[Jumpluff][1] |
 #Skiploom
  | 
 --- | ---
@@ -43,7 +43,7 @@ Skiploom evolves into [Jumpluff][5] at Level 27. Skiploom evolves from [Hoppip][
 | Substitute| Secret Power| Dazzling Gleam| Confide| 
 | Amnesia| Confusion| Cotton Guard| Double-Edge| 
 | Seed Bomb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Hoppip][7]| [Skiploom][8]| [Jumpluff][9]| [Cottonee][10]| 

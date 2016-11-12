@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Primeape][2] |
+| [Primeape][2]<- | ->[Arcanine][1] |
 #Growlithe
  | 
 --- | ---
@@ -41,7 +41,7 @@ Growlithe evolves into [Arcanine][5] when given a Fire Stone.
 | Body Slam| Close Combat| Covet| Double Kick| 
 | Double-Edge| Fire Spin| Howl| Iron Tail| 
 | Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

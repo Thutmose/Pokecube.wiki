@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Haxorus][2] |
+| [Haxorus][2]<- | ->[Beartic][1] |
 #Cubchoo
  | 
 --- | ---
@@ -38,7 +38,7 @@ Cubchoo evolves into [Beartic][5] at Level 37.
 | Power-Up Punch| Confide| Cut| Surf| 
 | Strength| Assurance| Avalanche| Focus Punch| 
 | Ice Punch| Night Slash| Play Rough| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 

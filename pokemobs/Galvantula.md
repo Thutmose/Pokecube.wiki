@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Joltik][2] |
+| [Joltik][2]<- | ->[Ferroseed][1] |
 #Galvantula
  | 
 --- | ---
@@ -44,7 +44,7 @@ Galvantula evolves from [Joltik][5].
 | Secret Power| Confide| Cut| Cross Poison| 
 | Feint Attack| Pin Missile| Poison Sting| Pursuit| 
 | Rock Climb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

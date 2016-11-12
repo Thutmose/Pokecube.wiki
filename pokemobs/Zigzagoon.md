@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mightyena][2] |
+| [Mightyena][2]<- | ->[Linoone][1] |
 #Zigzagoon
  | 
 --- | ---
@@ -38,7 +38,7 @@ Zigzagoon evolves into [Linoone][5] at Level 20.
 | Secret Power| Confide| Cut| Surf| 
 | Charm| Mud-Slap| Pursuit| Rock Climb| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

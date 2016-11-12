@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Oddish][2] |
+| [Oddish][2]<- | ->[Vileplume][1] |
 #Gloom
  | 
 --- | ---
@@ -38,7 +38,7 @@ Gloom evolves into [Vileplume][5] when given a Leaf Stone. Gloom evolves into [B
 | Substitute| Secret Power| Dazzling Gleam| Confide| 
 | Cut| Charm| Razor Leaf| Teeter Dance| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Oddish][8]| [Gloom][9]| [Vileplume][10]| [Bellossom][11]| 

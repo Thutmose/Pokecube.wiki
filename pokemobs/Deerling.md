@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vanilluxe][2] |
+| [Vanilluxe][2]<- | ->[Sawsbuck][1] |
 #Deerling
  | 
 --- | ---
@@ -35,7 +35,7 @@ Deerling evolves into [Sawsbuck][5] at Level 34.
 | Flash| Thunder Wave| Grass Knot| Swagger| 
 | Substitute| Wild Charge| Secret Power| Confide| 
 | Agility| Fake Tears| Grass Whistle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 

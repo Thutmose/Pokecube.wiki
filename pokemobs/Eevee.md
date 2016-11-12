@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ditto][2] |
+| [Ditto][2]<- | ->[Vaporeon][1] |
 #Eevee
  | 
 --- | ---
@@ -37,7 +37,7 @@ Eevee evolves into [Vaporeon][5] when given a Water Stone. Eevee evolves into [J
 | Confide| Captivate| Curse| Fake Tears| 
 | Stored Power| Synchronoise| Tickle| Wish| 
 | Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][13]| [Ninetales][14]| [Eevee][15]| [Vaporeon][16]| 

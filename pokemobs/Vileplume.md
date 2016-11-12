@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gloom][2] |
+| [Gloom][2]<- | ->[Paras][1] |
 #Vileplume
  | 
 --- | ---
@@ -31,7 +31,7 @@ Vileplume evolves from [Gloom][5].
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| Cut| Charm| 
 | Razor Leaf| Teeter Dance| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Oddish][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Oshawott][2] |
+| [Oshawott][2]<- | ->[Samurott][1] |
 #Dewott
  | 
 --- | ---
@@ -43,7 +43,7 @@ Dewott evolves into [Samurott][5] at Level 36. Dewott evolves from [Oshawott][6]
 | Secret Power| Confide| Cut| Surf| 
 | Waterfall| Dive| Air Slash| Assurance| 
 | Brine| Night Slash| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][7]| [Typhlosion][8]| [Furret][9]| [Sneasel][10]| 

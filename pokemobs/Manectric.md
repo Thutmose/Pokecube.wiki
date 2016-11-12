@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Electrike][2] |
+| [Electrike][2]<- | ->[Plusle][1] |
 #Manectric
  | 
 --- | ---
@@ -42,7 +42,7 @@ Manectric evolves from [Electrike][5].
 | Snarl| Confide| Strength| Crunch| 
 | Curse| Electro Ball| Flame Burst| Headbutt| 
 | Ice Fang| Shock Wave| Swift| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

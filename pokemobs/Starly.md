@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Empoleon][2] |
+| [Empoleon][2]<- | ->[Staravia][1] |
 #Starly
  | 
 --- | ---
@@ -34,7 +34,7 @@ Starly evolves into [Staravia][5] at Level 14.
 | Confide| Fly| Astonish| Double-Edge| 
 | Fury Attack| Mirror Move| Pursuit| Revenge| 
 | Sand Attack| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

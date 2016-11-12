@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dugtrio][2] |
+| [Dugtrio][2]<- | ->[Persian][1] |
 #Meowth
  | 
 --- | ---
@@ -40,7 +40,7 @@ Meowth evolves into [Persian][5] at Level 28.
 | Substitute| Secret Power| Dark Pulse| Confide| 
 | Cut| Amnesia| Charm| Foul Play| 
 | Hypnosis| Iron Tail| Last Resort| Tail Whip| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 

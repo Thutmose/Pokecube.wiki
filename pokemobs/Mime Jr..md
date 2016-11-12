@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bonsly][2] |
+| [Bonsly][2]<- | ->[Happiny][1] |
 #Mime Jr.
  | 
 --- | ---
@@ -33,7 +33,7 @@ Mime Jr. evolves into [Mr. Mime][5] when leveled up and knows Mimic.
 | Secret Power| Confide| Charm| Confuse Ray| 
 | Fake Out| Future Sight| Hypnosis| Icy Wind| 
 | Nasty Plot| Power Split| Teeter Dance| Wake-Up Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

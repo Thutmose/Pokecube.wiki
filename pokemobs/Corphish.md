@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Whiscash][2] |
+| [Whiscash][2]<- | ->[Crawdaunt][1] |
 #Corphish
  | 
 --- | ---
@@ -40,7 +40,7 @@ Corphish evolves into [Crawdaunt][5] at Level 30.
 | Surf| Strength| Waterfall| Ancient Power| 
 | Aqua Jet| Body Slam| Chip Away| Double-Edge| 
 | Dragon Dance| Metal Claw| Mud Sport| Superpower| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowbro][6]| [Krabby][7]| [Kingler][8]| [Corphish][9]| 

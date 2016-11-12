@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zygarde][1] |
+| [Zygarde][1]<- | -> |
 #Diancie
  | 
 --- | ---
@@ -35,7 +35,7 @@ Diancie is a Rock/Fairy Pokemob.
 | Rock Polish| Flash| Gyro Ball| Rock Slide| 
 | Swagger| Substitute| Secret Power| Dazzling Gleam| 
 | Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Diancie][4]| 

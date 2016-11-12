@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Drifblim][2] |
+| [Drifblim][2]<- | ->[Honchkrow][1] |
 #Mismagius
  | 
 --- | ---
@@ -35,7 +35,7 @@ Mismagius evolves from [Misdreavus][5].
 | Secret Power| Dark Pulse| Dazzling Gleam| Confide| 
 | Curse| Memento| Nasty Plot| Ominous Wind| 
 | Screech| Shadow Sneak| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][6]| [Haunter][7]| [Gengar][8]| [Misdreavus][9]| 

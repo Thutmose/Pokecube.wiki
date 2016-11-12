@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Minun][2] |
+| [Minun][2]<- | ->[Gulpin][1] |
 #Roselia
  | 
 --- | ---
@@ -40,7 +40,7 @@ Roselia evolves into [Roserade][5] when given a Shiny Stone. Roselia evolves fro
 | Dazzling Gleam| Confide| Cut| Bullet Seed| 
 | Cotton Spore| Leaf Storm| Pin Missile| Razor Leaf| 
 | Seed Bomb| Sleep Powder| Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Vileplume][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[NidoranF][2] |
+| [NidoranF][2]<- | ->[Nidoqueen][1] |
 #Nidorina
  | 
 --- | ---
@@ -40,7 +40,7 @@ Nidorina evolves into [Nidoqueen][5] when given a Moon Stone. Nidorina evolves f
 | Strength| Charm| Chip Away| Counter| 
 | Focus Energy| Iron Tail| Poison Tail| Pursuit| 
 | Skull Bash| Supersonic| Take Down| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][7]| [Raticate][8]| [Pikachu][9]| [Raichu][10]| 

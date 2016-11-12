@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cofagrigus][2] |
+| [Cofagrigus][2]<- | ->[Zoroark][1] |
 #Zorua
  | 
 --- | ---
@@ -37,7 +37,7 @@ Zorua evolves into [Zoroark][5] at Level 30.
 | Secret Power| Snarl| Dark Pulse| Confide| 
 | Cut| Captivate| Counter| Extrasensory| 
 | Memento| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Togetic][2] |
+| [Togetic][2]<- | ->[Xatu][1] |
 #Natu
  | 
 --- | ---
@@ -36,7 +36,7 @@ Natu evolves into [Xatu][5] at Level 25.
 | Secret Power| Dazzling Gleam| Confide| Drill Peck| 
 | Feint Attack| Quick Attack| Sucker Punch| Synchronoise| 
 | Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

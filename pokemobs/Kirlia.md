@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ralts][2] |
+| [Ralts][2]<- | ->[Gardevoir][1] |
 #Kirlia
  | 
 --- | ---
@@ -43,7 +43,7 @@ Kirlia evolves into [Gardevoir][5] at Level 30. Kirlia evolves into [Gallade][6]
 | Thunder Wave| Grass Knot| Swagger| Substitute| 
 | Secret Power| Dazzling Gleam| Confide| Confuse Ray| 
 | Memento| Shadow Sneak| Synchronoise| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][8]| [Alakazam][9]| [Machop][10]| [Machoke][11]| 

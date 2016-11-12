@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zebstrika][2] |
+| [Zebstrika][2]<- | ->[Swoobat][1] |
 #Woobat
  | 
 --- | ---
@@ -37,7 +37,7 @@ Woobat evolves into [Swoobat][5] when leveled up when Happy.
 | Confide| Fly| Captivate| Charm| 
 | Fake Tears| Flatter| Knock Off| Stored Power| 
 | Supersonic| Synchronoise| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 

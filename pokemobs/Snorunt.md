@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wynaut][2] |
+| [Wynaut][2]<- | ->[Glalie][1] |
 #Snorunt
  | 
 --- | ---
@@ -35,7 +35,7 @@ Snorunt evolves into [Glalie][5] at Level 42. Snorunt evolves into [Froslass][6]
 | Secret Power| Confide| Avalanche| Bide| 
 | Fake Tears| Hex| Rollout| Spikes| 
 | Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][7]| [Glalie][8]| [Froslass][9]| [Vanillite][10]| 

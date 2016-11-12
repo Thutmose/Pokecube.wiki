@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chesnaught][2] |
+| [Chesnaught][2]<- | ->[Braixen][1] |
 #Fennekin
  | 
 --- | ---
@@ -36,7 +36,7 @@ Fennekin evolves into [Braixen][5] at Level 16.
 | Incinerate| Dream Eater| Grass Knot| Swagger| 
 | Substitute| Secret Power| Power-Up Punch| Confide| 
 | Cut| Heat Wave| Hypnosis| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kadabra][2] |
+| [Kadabra][2]<- | ->[Machop][1] |
 #Alakazam
  | 
 --- | ---
@@ -36,7 +36,7 @@ Alakazam evolves from [Kadabra][5].
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| Fire Punch| Guard Split| 
 | Ice Punch| Knock Off| Power Trick| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Abra][6]| [Kadabra][7]| [Alakazam][8]| [Machop][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pignite][2] |
+| [Pignite][2]<- | ->[Oshawott][1] |
 #Emboar
  | 
 --- | ---
@@ -47,7 +47,7 @@ Emboar evolves from [Pignite][5].
 | Confide| Strength| Body Slam| Covet| 
 | Curse| Magnitude| Sucker Punch| Superpower| 
 | Thrash| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Arbok][2] |
+| [Arbok][2]<- | ->[Raichu][1] |
 #Pikachu
  | 
 --- | ---
@@ -43,7 +43,7 @@ Pikachu evolves into [Raichu][5] when given a Thunder Stone. Pikachu evolves fro
 | Bide| Charge| Disarming Voice| Double Slap| 
 | Fake Out| Present| Thunder Punch| Tickle| 
 | Wish| Volt Tackle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][7]| [Raticate][8]| [Pikachu][9]| [Raichu][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Manaphy][2] |
+| [Manaphy][2]<- | ->[Arceus][1] |
 #Darkrai
  | 
 --- | ---
@@ -36,7 +36,7 @@ Darkrai is a Dark Pokemob.
 | X-Scissor| Poison Jab| Swagger| Substitute| 
 | Rock Smash| Secret Power| Snarl| Power-Up Punch| 
 | Confide| Cut| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Darkrai][5]| 

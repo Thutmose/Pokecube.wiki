@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Happiny][2] |
+| [Happiny][2]<- | ->[Gible][1] |
 #Spiritomb
  | 
 --- | ---
@@ -36,7 +36,7 @@ Spiritomb is a Ghost/Dark Pokemob.
 | Retaliate| Giga Impact| Flash| Infestation| 
 | Swagger| Substitute| Secret Power| Snarl| 
 | Confide| Captivate| Foul Play| Smokescreen| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][5]| [Haunter][6]| [Gengar][7]| [Duskull][8]| 

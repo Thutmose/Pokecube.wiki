@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kyogre][2] |
+| [Kyogre][2]<- | ->[Rayquaza][1] |
 #Groudon
  | 
 --- | ---
@@ -40,7 +40,7 @@ Groudon is a Ground Pokemob.
 | Bulldoze| Rock Slide| Dragon Tail| Swagger| 
 | Substitute| Rock Smash| Secret Power| Power-Up Punch| 
 | Confide| Cut| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Groudon][5]| 

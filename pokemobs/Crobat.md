@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ariados][2] |
+| [Ariados][2]<- | ->[Chinchou][1] |
 #Crobat
  | 
 --- | ---
@@ -45,7 +45,7 @@ Crobat evolves from [Golbat][5].
 | Defog| Feint Attack| Giga Drain| Gust| 
 | Hypnosis| Nasty Plot| Pursuit| Quick Attack| 
 | Venom Drench| Whirlwind| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 

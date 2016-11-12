@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Salamence][2] |
+| [Salamence][2]<- | ->[Metang][1] |
 #Beldum
  | 
 --- | ---
@@ -19,7 +19,7 @@ Beldum evolves into [Metang][5] at Level 20.
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Iron Defense| Iron Head| Zen Headbutt| Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Beldum][6]| [Metang][7]| [Metagross][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Piplup][2] |
+| [Piplup][2]<- | ->[Empoleon][1] |
 #Prinplup
  | 
 --- | ---
@@ -42,7 +42,7 @@ Prinplup evolves into [Empoleon][5] at Level 36. Prinplup evolves from [Piplup][
 | Waterfall| Dive| Agility| Double Hit| 
 | Icy Wind| Mud Sport| Mud-Slap| Snore| 
 | Supersonic| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 

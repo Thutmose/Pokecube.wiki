@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Nidorino][2] |
+| [Nidorino][2]<- | ->[Clefairy][1] |
 #Nidoking
  | 
 --- | ---
@@ -42,7 +42,7 @@ Nidoking evolves from [Nidorino][5].
 | Amnesia| Confusion| Counter| Head Smash| 
 | Iron Tail| Poison Tail| Sucker Punch| Supersonic| 
 | Take Down| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

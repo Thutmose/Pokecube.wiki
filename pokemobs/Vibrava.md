@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Trapinch][2] |
+| [Trapinch][2]<- | ->[Flygon][1] |
 #Vibrava
  | 
 --- | ---
@@ -44,7 +44,7 @@ Vibrava evolves into [Flygon][5] at Level 45. Vibrava evolves from [Trapinch][6]
 | Fly| Strength| Bug Bite| Focus Energy| 
 | Fury Cutter| Gust| Mud Shot| Quick Attack| 
 | Signal Beam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 

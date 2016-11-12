@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Omanyte][2] |
+| [Omanyte][2]<- | ->[Kabuto][1] |
 #Omastar
  | 
 --- | ---
@@ -45,7 +45,7 @@ Omastar evolves from [Omanyte][5].
 | Bubble Beam| Knock Off| Muddy Water| Slam| 
 | Spikes| Supersonic| Toxic Spikes| Water Pulse| 
 | Whirlpool| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Omanyte][6]| [Omastar][7]| 

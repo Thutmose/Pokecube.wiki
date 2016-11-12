@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sunkern][2] |
+| [Sunkern][2]<- | ->[Yanma][1] |
 #Sunflora
  | 
 --- | ---
@@ -39,7 +39,7 @@ Sunflora evolves from [Sunkern][5].
 | Swords Dance| Grass Knot| Swagger| Substitute| 
 | Secret Power| Confide| Cut| Bide| 
 | Curse| Sweet Scent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

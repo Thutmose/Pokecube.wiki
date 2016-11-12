@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tangela][2] |
+| [Tangela][2]<- | ->[Horsea][1] |
 #Kangaskhan
  | 
 --- | ---
@@ -43,7 +43,7 @@ Kangaskhan is a Normal Pokemob.
 | Cut| Surf| Strength| Circle Throw| 
 | Counter| Crush Claw| Double-Edge| Focus Energy| 
 | Focus Punch| Hammer Arm| Stomp| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kangaskhan][5]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Scizor][2] |
+| [Scizor][2]<- | ->[Heracross][1] |
 #Shuckle
  | 
 --- | ---
@@ -43,7 +43,7 @@ Shuckle is a Bug/Rock Pokemob.
 | Confide| Strength| Acid| Acupressure| 
 | Knock Off| Mud-Slap| Rock Blast| Sand Tomb| 
 | Sweet Scent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Geodude][5]| [Graveler][6]| [Golem][7]| [Shuckle][8]| 

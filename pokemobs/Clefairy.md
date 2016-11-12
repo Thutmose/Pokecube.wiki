@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Nidoking][2] |
+| [Nidoking][2]<- | ->[Clefable][1] |
 #Clefairy
  | 
 --- | ---
@@ -44,7 +44,7 @@ Clefairy evolves into [Clefable][5] when given a Moon Stone. Clefairy evolves fr
 | Confide| Strength| Amnesia| Belly Drum| 
 | Covet| Fake Tears| Heal Pulse| Present| 
 | Splash| Tickle| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Clefairy][7]| [Clefable][8]| [Snubbull][9]| [Granbull][10]| 

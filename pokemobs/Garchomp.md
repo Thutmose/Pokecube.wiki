@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gabite][2] |
+| [Gabite][2]<- | ->[Munchlax][1] |
 #Garchomp
  | 
 --- | ---
@@ -46,7 +46,7 @@ Garchomp evolves from [Gabite][5].
 | Body Slam| Double-Edge| Dragon Breath| Iron Head| 
 | Iron Tail| Metal Claw| Mud Shot| Outrage| 
 | Rock Climb| Scary Face| Thrash| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

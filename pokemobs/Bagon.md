@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Relicanth][2] |
+| [Relicanth][2]<- | ->[Shelgon][1] |
 #Bagon
  | 
 --- | ---
@@ -39,7 +39,7 @@ Bagon evolves into [Shelgon][5] at Level 30.
 | Strength| Defense Curl| Dragon Dance| Dragon Pulse| 
 | Dragon Rage| Dragon Rush| Fire Fang| Hydro Pump| 
 | Thrash| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

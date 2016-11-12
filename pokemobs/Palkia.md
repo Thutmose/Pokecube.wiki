@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dialga][2] |
+| [Dialga][2]<- | ->[Regigigas][1] |
 #Palkia
  | 
 --- | ---
@@ -41,7 +41,7 @@ Palkia is a Water/Dragon Pokemob.
 | Rock Slide| Dragon Tail| Swagger| Substitute| 
 | Rock Smash| Secret Power| Confide| Cut| 
 | Surf| Strength| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Palkia][5]| 

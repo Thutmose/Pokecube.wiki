@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Machop][2] |
+| [Machop][2]<- | ->[Machamp][1] |
 #Machoke
  | 
 --- | ---
@@ -47,7 +47,7 @@ Machoke evolves into [Machamp][5] after being traded. Machoke evolves from [Mach
 | Close Combat| Counter| Fire Punch| Ice Punch| 
 | Meditate| Power Trick| Rolling Kick| Smelling Salts| 
 | Thunder Punch| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][7]| [Alakazam][8]| [Machop][9]| [Machoke][10]| 

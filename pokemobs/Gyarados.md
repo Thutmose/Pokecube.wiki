@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Magikarp][2] |
+| [Magikarp][2]<- | ->[Lapras][1] |
 #Gyarados
  | 
 --- | ---
@@ -39,7 +39,7 @@ Gyarados evolves from [Magikarp][5].
 | Dragon Tail| Swagger| Substitute| Rock Smash| 
 | Secret Power| Dark Pulse| Confide| Surf| 
 | Strength| Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Magikarp][9]| 

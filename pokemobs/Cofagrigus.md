@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Yamask][2] |
+| [Yamask][2]<- | ->[Zorua][1] |
 #Cofagrigus
  | 
 --- | ---
@@ -35,7 +35,7 @@ Cofagrigus evolves from [Yamask][5].
 | Infestation| Dream Eater| Grass Knot| Swagger| 
 | Substitute| Secret Power| Dark Pulse| Confide| 
 | Fake Tears| Memento| Nasty Plot| Toxic Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Yamask][6]| [Cofagrigus][7]| 

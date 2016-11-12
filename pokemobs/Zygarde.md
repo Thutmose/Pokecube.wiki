@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Yveltal][2] |
+| [Yveltal][2]<- | ->[Diancie][1] |
 #Zygarde
  | 
 --- | ---
@@ -38,7 +38,7 @@ Zygarde is a Dragon/Ground Pokemob.
 | Stone Edge| Rock Slide| Dragon Tail| Grass Knot| 
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Confide| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zygarde][5]| 

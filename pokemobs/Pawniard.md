@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Stunfisk][2] |
+| [Stunfisk][2]<- | ->[Bisharp][1] |
 #Pawniard
  | 
 --- | ---
@@ -41,7 +41,7 @@ Pawniard evolves into [Bisharp][5] at Level 52.
 | Secret Power| Snarl| Dark Pulse| Power-Up Punch| 
 | Confide| Cut| Headbutt| Psycho Cut| 
 | Pursuit| Revenge| Stealth Rock| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pawniard][6]| [Bisharp][7]| 

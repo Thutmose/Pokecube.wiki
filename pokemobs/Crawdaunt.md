@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Corphish][2] |
+| [Corphish][2]<- | ->[Baltoy][1] |
 #Crawdaunt
  | 
 --- | ---
@@ -47,7 +47,7 @@ Crawdaunt evolves from [Corphish][5].
 | Waterfall| Dive| Ancient Power| Aqua Jet| 
 | Body Slam| Chip Away| Double-Edge| Dragon Dance| 
 | Metal Claw| Mud Sport| Superpower| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowbro][6]| [Krabby][7]| [Kingler][8]| [Corphish][9]| 

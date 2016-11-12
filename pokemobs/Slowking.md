@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Murkrow][2] |
+| [Murkrow][2]<- | ->[Misdreavus][1] |
 #Slowking
  | 
 --- | ---
@@ -46,7 +46,7 @@ Slowking evolves from [Slowpoke][5].
 | Surf| Strength| Dive| Belch| 
 | Belly Drum| Future Sight| Mud Sport| Snore| 
 | Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Slowking][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Grotle][2] |
+| [Grotle][2]<- | ->[Chimchar][1] |
 #Torterra
  | 
 --- | ---
@@ -44,7 +44,7 @@ Torterra evolves from [Grotle][5].
 | Strength| Amnesia| Body Slam| Double-Edge| 
 | Earth Power| Growth| Sand Tomb| Seed Bomb| 
 | Superpower| Thrash| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Squirtle][6]| [Wartortle][7]| [Blastoise][8]| [Torkoal][9]| 

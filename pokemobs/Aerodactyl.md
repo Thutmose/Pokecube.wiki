@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kabutops][2] |
+| [Kabutops][2]<- | ->[Snorlax][1] |
 #Aerodactyl
  | 
 --- | ---
@@ -45,7 +45,7 @@ Aerodactyl is a Rock/Flying Pokemob.
 | Rock Smash| Secret Power| Confide| Fly| 
 | Strength| Assurance| Curse| Dragon Breath| 
 | Pursuit| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 

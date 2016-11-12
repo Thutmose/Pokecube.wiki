@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hitmontop][2] |
+| [Hitmontop][2]<- | ->[Elekid][1] |
 #Smoochum
  | 
 --- | ---
@@ -37,7 +37,7 @@ Smoochum evolves into [Jynx][5] at Level 30.
 | Swagger| Substitute| Secret Power| Confide| 
 | Captivate| Fake Out| Ice Punch| Meditate| 
 | Nasty Plot| Wake-Up Slap| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hoothoot][2] |
+| [Hoothoot][2]<- | ->[Ledyba][1] |
 #Noctowl
  | 
 --- | ---
@@ -43,7 +43,7 @@ Noctowl evolves from [Hoothoot][5].
 | Fly| Agility| Defog| Feint Attack| 
 | Mirror Move| Night Shade| Supersonic| Whirlwind| 
 | Wing Attack| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lucario][2] |
+| [Lucario][2]<- | ->[Hippowdon][1] |
 #Hippopotas
  | 
 --- | ---
@@ -34,7 +34,7 @@ Hippopotas evolves into [Hippowdon][5] at Level 34.
 | Rock Slide| Swagger| Substitute| Rock Smash| 
 | Secret Power| Confide| Strength| Body Slam| 
 | Curse| Revenge| Slack Off| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 

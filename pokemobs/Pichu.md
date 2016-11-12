@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lanturn][2] |
+| [Lanturn][2]<- | ->[Cleffa][1] |
 #Pichu
  | 
 --- | ---
@@ -31,7 +31,7 @@ Pichu evolves into [Pikachu][5] when leveled up when Happy.
 | Bide| Charge| Disarming Voice| Double Slap| 
 | Fake Out| Present| Thunder Punch| Tickle| 
 | Wish| Volt Tackle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

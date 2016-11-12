@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bisharp][2] |
+| [Bisharp][2]<- | ->[Deino][1] |
 #Durant
  | 
 --- | ---
@@ -42,7 +42,7 @@ Durant is a Bug/Steel Pokemob.
 | Swagger| Substitute| Flash Cannon| Rock Smash| 
 | Secret Power| Confide| Cut| Strength| 
 | Feint Attack| Rock Climb| Screech| Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 

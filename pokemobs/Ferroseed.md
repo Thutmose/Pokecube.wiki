@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Galvantula][2] |
+| [Galvantula][2]<- | ->[Ferrothorn][1] |
 #Ferroseed
  | 
 --- | ---
@@ -38,7 +38,7 @@ Ferroseed evolves into [Ferrothorn][5] at Level 40.
 | Substitute| Rock Smash| Secret Power| Confide| 
 | Acid Spray| Bullet Seed| Leech Seed| Rock Climb| 
 | Seed Bomb| Spikes| Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lotad][2] |
+| [Lotad][2]<- | ->[Ludicolo][1] |
 #Lombre
  | 
 --- | ---
@@ -40,7 +40,7 @@ Lombre evolves into [Ludicolo][5] when given a Water Stone. Lombre evolves from 
 | Surf| Strength| Waterfall| Dive| 
 | Counter| Giga Drain| Leech Seed| Razor Leaf| 
 | Sweet Scent| Teeter Dance| Tickle| Water Gun| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Vileplume][10]| 

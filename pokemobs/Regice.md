@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Regirock][2] |
+| [Regirock][2]<- | ->[Registeel][1] |
 #Regice
  | 
 --- | ---
@@ -40,7 +40,7 @@ Regice is a Ice Pokemob.
 | Rock Polish| Thunder Wave| Frost Breath| Rock Slide| 
 | Swagger| Substitute| Flash Cannon| Rock Smash| 
 | Secret Power| Power-Up Punch| Confide| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Regice][5]| 

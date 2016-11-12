@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Golbat][2] |
+| [Golbat][2]<- | ->[Gloom][1] |
 #Oddish
  | 
 --- | ---
@@ -35,7 +35,7 @@ Oddish evolves into [Gloom][5] at Level 21.
 | Substitute| Secret Power| Dazzling Gleam| Confide| 
 | Cut| Charm| Razor Leaf| Teeter Dance| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Oddish][6]| [Gloom][7]| [Vileplume][8]| [Bellossom][9]| 

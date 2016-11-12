@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zoroark][2] |
+| [Zoroark][2]<- | ->[Duosion][1] |
 #Solosis
  | 
 --- | ---
@@ -32,7 +32,7 @@ Solosis evolves into [Duosion][5] at Level 32.
 | Rock Slide| Infestation| Dream Eater| Swagger| 
 | Substitute| Flash Cannon| Secret Power| Confide| 
 | Acid Armor| Astonish| Confuse Ray| Night Shade| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 

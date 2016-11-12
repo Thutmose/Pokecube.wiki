@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Feebas][2] |
+| [Feebas][2]<- | ->[Shuppet][1] |
 #Milotic
  | 
 --- | ---
@@ -40,7 +40,7 @@ Milotic evolves from [Feebas][5].
 | Brine| Confuse Ray| Dragon Breath| Dragon Pulse| 
 | Hypnosis| Iron Tail| Mirror Coat| Mud Sport| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

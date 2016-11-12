@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tyrantrum][2] |
+| [Tyrantrum][2]<- | ->[Aurorus][1] |
 #Amaura
  | 
 --- | ---
@@ -39,7 +39,7 @@ Amaura evolves into [Aurorus][5] at Level 39.
 | Dragon Tail| Dream Eater| Swagger| Substitute| 
 | Flash Cannon| Rock Smash| Secret Power| Dark Pulse| 
 | Confide| Discharge| Mirror Coat| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 

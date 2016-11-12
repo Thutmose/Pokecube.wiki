@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Raichu][2] |
+| [Raichu][2]<- | ->[Sandslash][1] |
 #Sandshrew
  | 
 --- | ---
@@ -42,7 +42,7 @@ Sandshrew evolves into [Sandslash][5] at Level 22.
 | Rock Smash| Secret Power| Confide| Cut| 
 | Strength| Chip Away| Counter| Crush Claw| 
 | Metal Claw| Mud Shot| Night Slash| Rock Climb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Manectric][2] |
+| [Manectric][2]<- | ->[Minun][1] |
 #Plusle
  | 
 --- | ---
@@ -38,7 +38,7 @@ Plusle is a Electric Pokemob.
 | Volt Switch| Grass Knot| Swagger| Substitute| 
 | Wild Charge| Secret Power| Confide| Sing| 
 | Sweet Kiss| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][5]| [Raticate][6]| [Pikachu][7]| [Raichu][8]| 

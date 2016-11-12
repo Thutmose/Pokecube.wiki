@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Rapidash][2] |
+| [Rapidash][2]<- | ->[Slowbro][1] |
 #Slowpoke
  | 
 --- | ---
@@ -41,7 +41,7 @@ Slowpoke evolves into [Slowbro][5] at Level 37. Slowpoke evolves into [Slowking]
 | Secret Power| Confide| Surf| Strength| 
 | Dive| Belch| Belly Drum| Future Sight| 
 | Mud Sport| Snore| Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charmander][7]| [Charmeleon][8]| [Charizard][9]| [Slowpoke][10]| 

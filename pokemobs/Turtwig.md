@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Deoxys][2] |
+| [Deoxys][2]<- | ->[Grotle][1] |
 #Turtwig
  | 
 --- | ---
@@ -36,7 +36,7 @@ Turtwig evolves into [Grotle][5] at Level 18.
 | Amnesia| Body Slam| Double-Edge| Earth Power| 
 | Growth| Sand Tomb| Seed Bomb| Superpower| 
 | Thrash| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Squirtle][6]| [Wartortle][7]| [Blastoise][8]| [Torkoal][9]| 

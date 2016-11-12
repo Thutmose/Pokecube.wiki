@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Litwick][2] |
+| [Litwick][2]<- | ->[Chandelure][1] |
 #Lampent
  | 
 --- | ---
@@ -43,7 +43,7 @@ Lampent evolves into [Chandelure][5] when given a Dusk Stone. Lampent evolves fr
 | Swagger| Substitute| Secret Power| Dark Pulse| 
 | Confide| Acid| Acid Armor| Captivate| 
 | Clear Smog| Heat Wave| Power Split| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Litwick][7]| [Lampent][8]| [Chandelure][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cottonee][2] |
+| [Cottonee][2]<- | ->[Petilil][1] |
 #Whimsicott
  | 
 --- | ---
@@ -33,7 +33,7 @@ Whimsicott evolves from [Cottonee][5].
 | Substitute| Secret Power| Dazzling Gleam| Confide| 
 | Captivate| Fake Tears| Grass Whistle| Memento| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Hoppip][6]| [Skiploom][7]| [Jumpluff][8]| [Cottonee][9]| 

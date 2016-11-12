@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Beartic][2] |
+| [Beartic][2]<- | ->[Pawniard][1] |
 #Stunfisk
  | 
 --- | ---
@@ -41,7 +41,7 @@ Stunfisk is a Ground/Electric Pokemob.
 | Substitute| Secret Power| Confide| Surf| 
 | Astonish| Curse| Earth Power| Shock Wave| 
 | Spark| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 

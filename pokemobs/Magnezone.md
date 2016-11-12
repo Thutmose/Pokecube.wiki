@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Weavile][2] |
+| [Weavile][2]<- | ->[Lickilicky][1] |
 #Magnezone
  | 
 --- | ---
@@ -44,7 +44,7 @@ Magnezone evolves from [Magneton][5].
 | Explosion| Giga Impact| Flash| Volt Switch| 
 | Swagger| Substitute| Wild Charge| Secret Power| 
 | Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Magnemite][6]| [Magneton][7]| [Magnezone][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Eevee][2] |
+| [Eevee][2]<- | ->[Jolteon][1] |
 #Vaporeon
  | 
 --- | ---
@@ -39,7 +39,7 @@ Vaporeon evolves from [Eevee][5].
 | Dive| Captivate| Charm| Covet| 
 | Curse| Fake Tears| Stored Power| Synchronoise| 
 | Tickle| Wish| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

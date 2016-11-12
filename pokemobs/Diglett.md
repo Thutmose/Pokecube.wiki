@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Venomoth][2] |
+| [Venomoth][2]<- | ->[Dugtrio][1] |
 #Diglett
  | 
 --- | ---
@@ -39,7 +39,7 @@ Diglett evolves into [Dugtrio][5] at Level 26.
 | Secret Power| Confide| Cut| Ancient Power| 
 | Feint Attack| Headbutt| Memento| Pursuit| 
 | Screech| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Diglett][6]| [Dugtrio][7]| 

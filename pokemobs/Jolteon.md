@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vaporeon][2] |
+| [Vaporeon][2]<- | ->[Flareon][1] |
 #Jolteon
  | 
 --- | ---
@@ -41,7 +41,7 @@ Jolteon evolves from [Eevee][5].
 | Charm| Covet| Curse| Fake Tears| 
 | Stored Power| Synchronoise| Tickle| Wish| 
 | Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

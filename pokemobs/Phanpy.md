@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kingdra][2] |
+| [Kingdra][2]<- | ->[Donphan][1] |
 #Phanpy
  | 
 --- | ---
@@ -34,7 +34,7 @@ Phanpy evolves into [Donphan][5] at Level 25.
 | Strength| Ancient Power| Body Slam| Counter| 
 | Fissure| Focus Energy| Head Smash| Ice Shard| 
 | Mud-Slap| Play Rough| Snore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Phanpy][6]| [Donphan][7]| 

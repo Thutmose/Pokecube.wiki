@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cacturne][2] |
+| [Cacturne][2]<- | ->[Altaria][1] |
 #Swablu
  | 
 --- | ---
@@ -37,7 +37,7 @@ Swablu evolves into [Altaria][5] at Level 35.
 | Swagger| Substitute| Secret Power| Dazzling Gleam| 
 | Confide| Fly| Agility| Dragon Rush| 
 | Hyper Voice| Pursuit| Rage| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

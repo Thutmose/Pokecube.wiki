@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Scatterbug][2] |
+| [Scatterbug][2]<- | ->[Vivillon][1] |
 #Spewpa
  | 
 --- | ---
@@ -20,7 +20,7 @@ Spewpa evolves into [Vivillon][5] at Level 12. Spewpa evolves into [Vivillon][6]
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Poison Powder| Stun Spore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][18]| [Metapod][19]| [Butterfree][20]| [Weedle][21]| 

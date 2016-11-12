@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chespin][2] |
+| [Chespin][2]<- | ->[Chesnaught][1] |
 #Quilladin
  | 
 --- | ---
@@ -43,7 +43,7 @@ Quilladin evolves into [Chesnaught][5] at Level 36. Quilladin evolves from [Ches
 | Rock Smash| Secret Power| Power-Up Punch| Confide| 
 | Cut| Strength| Belly Drum| Curse| 
 | Defense Curl| Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Vileplume][10]| 

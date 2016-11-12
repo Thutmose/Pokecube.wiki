@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bergmite][2] |
+| [Bergmite][2]<- | ->[Noibat][1] |
 #Avalugg
  | 
 --- | ---
@@ -46,7 +46,7 @@ Avalugg evolves from [Bergmite][5].
 | Frost Breath| Rock Slide| Swagger| Substitute| 
 | Flash Cannon| Rock Smash| Secret Power| Confide| 
 | Surf| Strength| Mirror Coat| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 

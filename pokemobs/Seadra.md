@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Horsea][2] |
+| [Horsea][2]<- | ->[Goldeen][1] |
 #Seadra
  | 
 --- | ---
@@ -43,7 +43,7 @@ Seadra evolves into [Kingdra][5] when given a Emerald. Seadra evolves from [Hors
 | Dragon Breath| Dragon Rage| Muddy Water| Octazooka| 
 | Outrage| Razor Wind| Signal Beam| Splash| 
 | Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][7]| [Horsea][8]| [Seadra][9]| [Gyarados][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Riolu][2] |
+| [Riolu][2]<- | ->[Hippopotas][1] |
 #Lucario
  | 
 --- | ---
@@ -49,7 +49,7 @@ Lucario evolves from [Riolu][5].
 | Bullet Punch| Circle Throw| Cross Chop| Crunch| 
 | High Jump Kick| Iron Defense| Low Kick| Sky Uppercut| 
 | Vacuum Wave| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Riolu][6]| [Lucario][7]| 

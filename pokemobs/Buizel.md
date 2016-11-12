@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pachirisu][2] |
+| [Pachirisu][2]<- | ->[Floatzel][1] |
 #Buizel
  | 
 --- | ---
@@ -40,7 +40,7 @@ Buizel evolves into [Floatzel][5] at Level 26.
 | Strength| Waterfall| Dive| Double Slap| 
 | Fury Cutter| Fury Swipes| Headbutt| Mud-Slap| 
 | Slash| Tail Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

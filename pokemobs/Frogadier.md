@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Froakie][2] |
+| [Froakie][2]<- | ->[Greninja][1] |
 #Frogadier
  | 
 --- | ---
@@ -39,7 +39,7 @@ Frogadier evolves into [Greninja][5] at Level 36. Frogadier evolves from [Froaki
 | Secret Power| Dark Pulse| Power-Up Punch| Confide| 
 | Cut| Surf| Strength| Waterfall| 
 | Dive| Mud Sport| Toxic Spikes| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Politoed][10]| 

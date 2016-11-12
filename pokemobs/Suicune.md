@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Entei][2] |
+| [Entei][2]<- | ->[Larvitar][1] |
 #Suicune
  | 
 --- | ---
@@ -38,7 +38,7 @@ Suicune is a Water Pokemob.
 | Bulldoze| Swagger| Substitute| Rock Smash| 
 | Secret Power| Snarl| Confide| Cut| 
 | Surf| Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Suicune][5]| 

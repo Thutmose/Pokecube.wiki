@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chimecho][2] |
+| [Chimecho][2]<- | ->[Wynaut][1] |
 #Absol
  | 
 --- | ---
@@ -50,7 +50,7 @@ Absol is a Dark Pokemob.
 | Confide| Cut| Strength| Assurance| 
 | Curse| Double-Edge| Feint Attack| Hex| 
 | Megahorn| Play Rough| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][5]| [Persian][6]| [Abra][7]| [Mew][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Palpitoad][2] |
+| [Palpitoad][2]<- | ->[Venipede][1] |
 #Seismitoad
  | 
 --- | ---
@@ -44,7 +44,7 @@ Seismitoad evolves from [Palpitoad][5].
 | Power-Up Punch| Confide| Surf| Strength| 
 | Earth Power| Mud Bomb| Mud Sport| Snore| 
 | Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Poliwag][6]| [Poliwhirl][7]| [Poliwrath][8]| [Tympole][9]| 

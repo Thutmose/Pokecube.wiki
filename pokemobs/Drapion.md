@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Skorupi][2] |
+| [Skorupi][2]<- | ->[Croagunk][1] |
 #Drapion
  | 
 --- | ---
@@ -52,7 +52,7 @@ Drapion evolves from [Skorupi][5].
 | Agility| Confuse Ray| Feint Attack| Iron Tail| 
 | Poison Tail| Sand Attack| Screech| Slash| 
 | Twineedle| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

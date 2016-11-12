@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Croconaw][2] |
+| [Croconaw][2]<- | ->[Sentret][1] |
 #Feraligatr
  | 
 --- | ---
@@ -49,7 +49,7 @@ Feraligatr evolves from [Croconaw][5].
 | Aqua Jet| Dragon Dance| Fake Tears| Flatter| 
 | Ice Punch| Metal Claw| Mud Sport| Water Pulse| 
 | Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 

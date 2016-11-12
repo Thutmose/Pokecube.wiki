@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Luxio][2] |
+| [Luxio][2]<- | ->[Budew][1] |
 #Luxray
  | 
 --- | ---
@@ -41,7 +41,7 @@ Luxray evolves from [Luxio][5].
 | Fire Fang| Howl| Ice Fang| Night Slash| 
 | Quick Attack| Shock Wave| Signal Beam| Swift| 
 | Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 

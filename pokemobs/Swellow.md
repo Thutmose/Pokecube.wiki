@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Taillow][2] |
+| [Taillow][2]<- | ->[Wingull][1] |
 #Swellow
  | 
 --- | ---
@@ -40,7 +40,7 @@ Swellow evolves from [Taillow][5].
 | Substitute| Secret Power| Confide| Fly| 
 | Boomburst| Defog| Mirror Move| Pursuit| 
 | Rage| Sky Attack| Supersonic| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

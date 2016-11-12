@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Noctowl][2] |
+| [Noctowl][2]<- | ->[Ledian][1] |
 #Ledyba
  | 
 --- | ---
@@ -35,7 +35,7 @@ Ledyba evolves into [Ledian][5] at Level 18.
 | Confide| Bide| Bug Bite| Dizzy Punch| 
 | Drain Punch| Focus Punch| Knock Off| Psybeam| 
 | Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

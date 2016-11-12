@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Beedrill][2] |
+| [Beedrill][2]<- | ->[Pidgeotto][1] |
 #Pidgey
  | 
 --- | ---
@@ -35,7 +35,7 @@ Pidgey evolves into [Pidgeotto][5] at Level 18.
 | Swagger| U-turn| Substitute| Secret Power| 
 | Confide| Fly| Air Cutter| Brave Bird| 
 | Defog| Feint Attack| Pursuit| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

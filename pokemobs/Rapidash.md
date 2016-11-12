@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ponyta][2] |
+| [Ponyta][2]<- | ->[Slowpoke][1] |
 #Rapidash
  | 
 --- | ---
@@ -45,7 +45,7 @@ Rapidash evolves from [Ponyta][5].
 | Confide| Strength| Captivate| Charm| 
 | Double Kick| Double-Edge| Horn Drill| Hypnosis| 
 | Low Kick| Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ponyta][6]| [Rapidash][7]| 

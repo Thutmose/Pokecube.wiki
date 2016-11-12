@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Whirlipede][2] |
+| [Whirlipede][2]<- | ->[Cottonee][1] |
 #Scolipede
  | 
 --- | ---
@@ -45,7 +45,7 @@ Scolipede evolves from [Whirlipede][5].
 | Substitute| Rock Smash| Secret Power| Confide| 
 | Cut| Strength| Pin Missile| Spikes| 
 | Take Down| Toxic Spikes| Twineedle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Venipede][6]| [Whirlipede][7]| [Scolipede][8]| 

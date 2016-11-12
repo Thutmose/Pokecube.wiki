@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Burmy][2] |
+| [Burmy][2]<- | ->[Mothim][1] |
 #Wormadam
  | 
 --- | ---
@@ -26,7 +26,7 @@ Wormadam evolves from [Burmy][5].
 | 41| Attract| 
 | 44| Psychic| 
 | 47| Leaf Storm| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

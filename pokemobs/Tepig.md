@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Serperior][2] |
+| [Serperior][2]<- | ->[Pignite][1] |
 #Tepig
  | 
 --- | ---
@@ -38,7 +38,7 @@ Tepig evolves into [Pignite][5] at Level 17.
 | Rock Smash| Secret Power| Confide| Strength| 
 | Body Slam| Covet| Curse| Magnitude| 
 | Sucker Punch| Superpower| Thrash| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 

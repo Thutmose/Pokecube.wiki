@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Honchkrow][2] |
+| [Honchkrow][2]<- | ->[Bronzor][1] |
 #Chingling
  | 
 --- | ---
@@ -32,7 +32,7 @@ Chingling evolves into [Chimecho][5] when leveled up when Happy.
 | Substitute| Secret Power| Dazzling Gleam| Confide| 
 | Cosmic Power| Curse| Future Sight| Hypnosis| 
 | Recover| Stored Power| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chimecho][6]| [Chingling][7]| [Bronzong][8]| [Bronzor][9]| 

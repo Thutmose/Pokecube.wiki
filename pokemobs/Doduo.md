@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Farfetch'd][2] |
+| [Farfetch'd][2]<- | ->[Dodrio][1] |
 #Doduo
  | 
 --- | ---
@@ -36,7 +36,7 @@ Doduo evolves into [Dodrio][5] at Level 31.
 | Steel Wing| Swagger| Substitute| Secret Power| 
 | Confide| Fly| Assurance| Brave Bird| 
 | Feint Attack| Mirror Move| Supersonic| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

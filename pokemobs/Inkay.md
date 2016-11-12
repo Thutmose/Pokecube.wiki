@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pangoro][2] |
+| [Pangoro][2]<- | ->[Malamar][1] |
 #Inkay
  | 
 --- | ---
@@ -38,7 +38,7 @@ Inkay evolves into [Malamar][5] at Level 30.
 | Flash| Rock Slide| Substitute| Secret Power| 
 | Dark Pulse| Confide| Cut| Flatter| 
 | Power Split| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Octillery][6]| [Inkay][7]| [Malamar][8]| 

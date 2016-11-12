@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Milotic][2] |
+| [Milotic][2]<- | ->[Banette][1] |
 #Shuppet
  | 
 --- | ---
@@ -36,7 +36,7 @@ Shuppet evolves into [Banette][5] at Level 37.
 | Substitute| Secret Power| Dark Pulse| Dazzling Gleam| 
 | Confide| Astonish| Confuse Ray| Gunk Shot| 
 | Ominous Wind| Pursuit| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Baltoy][6]| [Claydol][7]| [Shuppet][8]| [Banette][9]| 

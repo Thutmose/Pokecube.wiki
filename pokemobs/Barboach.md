@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Solrock][2] |
+| [Solrock][2]<- | ->[Whiscash][1] |
 #Barboach
  | 
 --- | ---
@@ -40,7 +40,7 @@ Barboach evolves into [Whiscash][5] at Level 30.
 | Dive| Dragon Dance| Earth Power| Hydro Pump| 
 | Mud Shot| Spark| Take Down| Thrash| 
 | Whirlpool| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

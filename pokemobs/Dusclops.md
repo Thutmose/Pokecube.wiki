@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Duskull][2] |
+| [Duskull][2]<- | ->[Tropius][1] |
 #Dusclops
  | 
 --- | ---
@@ -46,7 +46,7 @@ Dusclops evolves into [Dusknoir][5] when given a Reaper cloth. Dusclops evolves 
 | Dream Eater| Swagger| Substitute| Rock Smash| 
 | Secret Power| Dark Pulse| Power-Up Punch| Confide| 
 | Strength| Feint Attack| Memento| Ominous Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][7]| [Haunter][8]| [Gengar][9]| [Duskull][10]| 

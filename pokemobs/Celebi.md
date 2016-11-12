@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ho-Oh][2] |
+| [Ho-Oh][2]<- | ->[Treecko][1] |
 #Celebi
  | 
 --- | ---
@@ -33,7 +33,7 @@ Celebi is a Psychic/Grass Pokemob.
 | Thunder Wave| Swords Dance| Dream Eater| Grass Knot| 
 | Swagger| U-turn| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| Cut| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Celebi][5]| 

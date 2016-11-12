@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hitmonlee][2] |
+| [Hitmonlee][2]<- | ->[Lickitung][1] |
 #Hitmonchan
  | 
 --- | ---
@@ -45,7 +45,7 @@ Hitmonchan evolves from [Tyrogue][5].
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Power-Up Punch| Confide| Strength| High Jump Kick| 
 | Rapid Spin| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Machop][6]| [Machoke][7]| [Machamp][8]| [Hitmonlee][9]| 

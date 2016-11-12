@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Klang][2] |
+| [Klang][2]<- | ->[Tynamo][1] |
 #Klinklang
  | 
 --- | ---
@@ -41,7 +41,7 @@ Klinklang evolves from [Klang][5].
 | Round| Giga Impact| Rock Polish| Volt Switch| 
 | Thunder Wave| Swagger| Substitute| Flash Cannon| 
 | Wild Charge| Rock Smash| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Klink][6]| [Klang][7]| [Klinklang][8]| 

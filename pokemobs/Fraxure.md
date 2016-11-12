@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Axew][2] |
+| [Axew][2]<- | ->[Haxorus][1] |
 #Fraxure
  | 
 --- | ---
@@ -45,7 +45,7 @@ Fraxure evolves into [Haxorus][5] at Level 48. Fraxure evolves from [Axew][6].
 | Confide| Cut| Strength| Counter| 
 | Focus Energy| Harden| Iron Tail| Night Slash| 
 | Razor Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][7]| [Horsea][8]| [Seadra][9]| [Gyarados][10]| 

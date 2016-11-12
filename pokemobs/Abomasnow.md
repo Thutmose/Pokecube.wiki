@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Snover][2] |
+| [Snover][2]<- | ->[Weavile][1] |
 #Abomasnow
  | 
 --- | ---
@@ -40,7 +40,7 @@ Abomasnow evolves from [Snover][5].
 | Confide| Strength| Avalanche| Bullet Seed| 
 | Double-Edge| Growth| Leech Seed| Magical Leaf| 
 | Seed Bomb| Skull Bash| Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Greninja][2] |
+| [Greninja][2]<- | ->[Diggersby][1] |
 #Bunnelby
  | 
 --- | ---
@@ -39,7 +39,7 @@ Bunnelby evolves into [Diggersby][5] at Level 20.
 | Substitute| Wild Charge| Rock Smash| Secret Power| 
 | Power-Up Punch| Confide| Cut| Surf| 
 | Strength| Defense Curl| Rollout| Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pikachu][6]| [Raichu][7]| [Pichu][8]| [Bunnelby][9]| 

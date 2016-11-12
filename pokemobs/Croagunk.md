@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Drapion][2] |
+| [Drapion][2]<- | ->[Toxicroak][1] |
 #Croagunk
  | 
 --- | ---
@@ -43,7 +43,7 @@ Croagunk evolves into [Toxicroak][5] at Level 37.
 | Bullet Punch| Counter| Cross Chop| Drain Punch| 
 | Dynamic Punch| Fake Out| Feint| Headbutt| 
 | Meditate| Smelling Salts| Vacuum Wave| Wake-Up Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 

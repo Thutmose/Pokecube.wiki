@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Electrode][2] |
+| [Electrode][2]<- | ->[Exeggutor][1] |
 #Exeggcute
  | 
 --- | ---
@@ -35,7 +35,7 @@ Exeggcute evolves into [Exeggutor][5] when given a Leaf Stone.
 | Dream Eater| Grass Knot| Swagger| Substitute| 
 | Secret Power| Confide| Strength| Ancient Power| 
 | Curse| Giga Drain| Leaf Storm| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

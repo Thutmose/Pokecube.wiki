@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Delibird][2] |
+| [Delibird][2]<- | ->[Skarmory][1] |
 #Mantine
  | 
 --- | ---
@@ -45,7 +45,7 @@ Mantine evolves from [Mantyke][5].
 | Surf| Waterfall| Dive| Amnesia| 
 | Mirror Coat| Mud Sport| Slam| Splash| 
 | Twister| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mantine][6]| [Mantyke][7]| 

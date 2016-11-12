@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Elekid][2] |
+| [Elekid][2]<- | ->[Miltank][1] |
 #Magby
  | 
 --- | ---
@@ -39,7 +39,7 @@ Magby evolves into [Magmar][5] at Level 30.
 | Belch| Belly Drum| Cross Chop| Dynamic Punch| 
 | Flare Blitz| Focus Energy| Iron Tail| Karate Chop| 
 | Mach Punch| Mega Punch| Screech| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Magmar][6]| [Magby][7]| 

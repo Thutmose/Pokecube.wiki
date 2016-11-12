@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Noibat][2] |
+| [Noibat][2]<- | ->[Xerneas][1] |
 #Noivern
  | 
 --- | ---
@@ -47,7 +47,7 @@ Noivern evolves from [Noibat][5].
 | X-Scissor| Dream Eater| Swagger| U-turn| 
 | Substitute| Wild Charge| Secret Power| Dark Pulse| 
 | Confide| Cut| Fly| Outrage| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Starly][2] |
+| [Starly][2]<- | ->[Staraptor][1] |
 #Staravia
  | 
 --- | ---
@@ -36,7 +36,7 @@ Staravia evolves into [Staraptor][5] at Level 34. Staravia evolves from [Starly]
 | Secret Power| Confide| Fly| Astonish| 
 | Double-Edge| Fury Attack| Mirror Move| Pursuit| 
 | Revenge| Sand Attack| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 

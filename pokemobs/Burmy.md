@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bastiodon][2] |
+| [Bastiodon][2]<- | ->[Wormadam][1] |
 #Burmy
  | 
 --- | ---
@@ -17,7 +17,7 @@ Burmy evolves into [Wormadam][5] at Level 20. Burmy evolves into [Mothim][6] at 
 | 10| Tackle| 
 | 15| Bug Bite| 
 | 20| Hidden Power| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 

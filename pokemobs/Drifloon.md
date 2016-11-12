@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ambipom][2] |
+| [Ambipom][2]<- | ->[Drifblim][1] |
 #Drifloon
  | 
 --- | ---
@@ -36,7 +36,7 @@ Drifloon evolves into [Drifblim][5] at Level 28.
 | Dream Eater| Swagger| Substitute| Secret Power| 
 | Confide| Cut| Body Slam| Clear Smog| 
 | Defog| Hypnosis| Memento| Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 

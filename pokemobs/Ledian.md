@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ledyba][2] |
+| [Ledyba][2]<- | ->[Spinarak][1] |
 #Ledian
  | 
 --- | ---
@@ -39,7 +39,7 @@ Ledian evolves from [Ledyba][5].
 | Confide| Strength| Bide| Bug Bite| 
 | Dizzy Punch| Drain Punch| Focus Punch| Knock Off| 
 | Psybeam| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

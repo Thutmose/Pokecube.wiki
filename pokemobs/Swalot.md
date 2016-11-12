@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gulpin][2] |
+| [Gulpin][2]<- | ->[Carvanha][1] |
 #Swalot
  | 
 --- | ---
@@ -41,7 +41,7 @@ Swalot evolves from [Gulpin][5].
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Power-Up Punch| Confide| Strength| Acid Armor| 
 | Curse| Mud-Slap| Smog| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 

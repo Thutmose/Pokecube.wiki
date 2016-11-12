@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Crawdaunt][2] |
+| [Crawdaunt][2]<- | ->[Claydol][1] |
 #Baltoy
  | 
 --- | ---
@@ -41,7 +41,7 @@ Baltoy evolves into [Claydol][5] at Level 36.
 | Gyro Ball| Bulldoze| Rock Slide| Dream Eater| 
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Baltoy][6]| [Claydol][7]| [Shuppet][8]| [Banette][9]| 

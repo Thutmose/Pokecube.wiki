@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shieldon][2] |
+| [Shieldon][2]<- | ->[Burmy][1] |
 #Bastiodon
  | 
 --- | ---
@@ -38,7 +38,7 @@ Bastiodon evolves from [Shieldon][5].
 | Curse| Double-Edge| Fissure| Focus Energy| 
 | Guard Split| Headbutt| Rock Blast| Scary Face| 
 | Screech| Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mudkip][2] |
+| [Mudkip][2]<- | ->[Swampert][1] |
 #Marshtomp
  | 
 --- | ---
@@ -42,7 +42,7 @@ Marshtomp evolves into [Swampert][5] at Level 36. Marshtomp evolves from [Mudkip
 | Curse| Double-Edge| Ice Ball| Mirror Coat| 
 | Sludge| Stomp| Uproar| Whirlpool| 
 | Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wooper][7]| [Quagsire][8]| [Mudkip][9]| [Marshtomp][10]| 

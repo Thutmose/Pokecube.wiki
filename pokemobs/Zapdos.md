@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Articuno][2] |
+| [Articuno][2]<- | ->[Moltres][1] |
 #Zapdos
  | 
 --- | ---
@@ -40,7 +40,7 @@ Zapdos is a Electric/Flying Pokemob.
 | Flash| Volt Switch| Swagger| U-turn| 
 | Substitute| Wild Charge| Rock Smash| Secret Power| 
 | Confide| Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Electabuzz][5]| [Zapdos][6]| [Elekid][7]| 

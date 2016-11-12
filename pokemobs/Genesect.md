@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Meloetta][2] |
+| [Meloetta][2]<- | ->[Chespin][1] |
 #Genesect
  | 
 --- | ---
@@ -43,7 +43,7 @@ Genesect is a Bug/Steel Pokemob.
 | Infestation| Swagger| U-turn| Substitute| 
 | Flash Cannon| Secret Power| Dark Pulse| Confide| 
 | Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 

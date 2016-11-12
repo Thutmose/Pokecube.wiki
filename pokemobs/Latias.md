@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Registeel][2] |
+| [Registeel][2]<- | ->[Latios][1] |
 #Latias
  | 
 --- | ---
@@ -41,7 +41,7 @@ Latias is a Dragon/Psychic Pokemob.
 | Bulldoze| Dream Eater| Grass Knot| Swagger| 
 | Substitute| Secret Power| Confide| Cut| 
 | Fly| Surf| Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Latias][5]| [Latios][6]| 

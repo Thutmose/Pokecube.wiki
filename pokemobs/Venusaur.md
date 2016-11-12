@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ivysaur][2] |
+| [Ivysaur][2]<- | ->[Charmander][1] |
 #Venusaur
  | 
 --- | ---
@@ -45,7 +45,7 @@ Venusaur evolves from [Ivysaur][5].
 | Charm| Curse| Giga Drain| Grass Whistle| 
 | Leaf Storm| Magical Leaf| Power Whip| Skull Bash| 
 | Sludge| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

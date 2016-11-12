@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Marill][2] |
+| [Marill][2]<- | ->[Sudowoodo][1] |
 #Azumarill
  | 
 --- | ---
@@ -44,7 +44,7 @@ Azumarill evolves from [Marill][5].
 | Amnesia| Aqua Jet| Belly Drum| Body Slam| 
 | Future Sight| Muddy Water| Perish Song| Present| 
 | Supersonic| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

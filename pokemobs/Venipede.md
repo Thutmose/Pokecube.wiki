@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Seismitoad][2] |
+| [Seismitoad][2]<- | ->[Whirlipede][1] |
 #Venipede
  | 
 --- | ---
@@ -37,7 +37,7 @@ Venipede evolves into [Whirlipede][5] at Level 22.
 | Infestation| Poison Jab| Swagger| Substitute| 
 | Rock Smash| Secret Power| Confide| Pin Missile| 
 | Spikes| Take Down| Toxic Spikes| Twineedle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Venipede][6]| [Whirlipede][7]| [Scolipede][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Remoraid][2] |
+| [Remoraid][2]<- | ->[Delibird][1] |
 #Octillery
  | 
 --- | ---
@@ -45,7 +45,7 @@ Octillery evolves from [Remoraid][5].
 | Confide| Surf| Waterfall| Dive| 
 | Acid Spray| Mud Shot| Screech| Snore| 
 | Supersonic| Swift| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Remoraid][6]| [Octillery][7]| [Inkay][8]| [Malamar][9]| 

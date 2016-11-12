@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Latios][2] |
+| [Latios][2]<- | ->[Groudon][1] |
 #Kyogre
  | 
 --- | ---
@@ -36,7 +36,7 @@ Kyogre is a Water Pokemob.
 | Rock Slide| Swagger| Substitute| Rock Smash| 
 | Secret Power| Confide| Surf| Strength| 
 | Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wailmer][5]| [Wailord][6]| [Kyogre][7]| 

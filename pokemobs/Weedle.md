@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Butterfree][2] |
+| [Butterfree][2]<- | ->[Kakuna][1] |
 #Weedle
  | 
 --- | ---
@@ -21,7 +21,7 @@ Weedle evolves into [Kakuna][5] at Level 7.
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Electroweb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

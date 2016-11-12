@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Slowpoke][2] |
+| [Slowpoke][2]<- | ->[Magnemite][1] |
 #Slowbro
  | 
 --- | ---
@@ -47,7 +47,7 @@ Slowbro evolves from [Slowpoke][5].
 | Surf| Strength| Dive| Belch| 
 | Belly Drum| Future Sight| Mud Sport| Snore| 
 | Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 

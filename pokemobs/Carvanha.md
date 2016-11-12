@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Swalot][2] |
+| [Swalot][2]<- | ->[Sharpedo][1] |
 #Carvanha
  | 
 --- | ---
@@ -39,7 +39,7 @@ Carvanha evolves into [Sharpedo][5] at Level 30.
 | Surf| Waterfall| Dive| Ancient Power| 
 | Brine| Double-Edge| Hydro Pump| Swift| 
 | Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

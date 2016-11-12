@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hypno][2] |
+| [Hypno][2]<- | ->[Kingler][1] |
 #Krabby
  | 
 --- | ---
@@ -40,7 +40,7 @@ Krabby evolves into [Kingler][5] at Level 29.
 | Strength| Dive| Agility| Amnesia| 
 | Ancient Power| Bide| Chip Away| Knock Off| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowbro][6]| [Krabby][7]| [Kingler][8]| [Corphish][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Squirtle][2] |
+| [Squirtle][2]<- | ->[Blastoise][1] |
 #Wartortle
  | 
 --- | ---
@@ -42,7 +42,7 @@ Wartortle evolves into [Blastoise][5] at Level 36. Wartortle evolves from [Squir
 | Dive| Aqua Jet| Aura Sphere| Brine| 
 | Dragon Pulse| Fake Out| Mirror Coat| Mud Sport| 
 | Muddy Water| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Squirtle][7]| [Wartortle][8]| [Blastoise][9]| [Torkoal][10]| 

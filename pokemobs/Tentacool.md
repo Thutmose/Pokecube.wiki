@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Victreebel][2] |
+| [Victreebel][2]<- | ->[Tentacruel][1] |
 #Tentacool
  | 
 --- | ---
@@ -41,7 +41,7 @@ Tentacool evolves into [Tentacruel][5] at Level 30.
 | Surf| Waterfall| Dive| Acupressure| 
 | Aurora Beam| Bubble| Confuse Ray| Knock Off| 
 | Mirror Coat| Muddy Water| Rapid Spin| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tentacool][6]| [Tentacruel][7]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sunflora][2] |
+| [Sunflora][2]<- | ->[Wooper][1] |
 #Yanma
  | 
 --- | ---
@@ -38,7 +38,7 @@ Yanma evolves into [Yanmega][5] when leveled up and knows Ancient Power.
 | Swagger| Substitute| Secret Power| Confide| 
 | Double-Edge| Feint| Feint Attack| Leech Life| 
 | Signal Beam| Silver Wind| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

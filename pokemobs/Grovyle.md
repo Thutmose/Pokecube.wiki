@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Treecko][2] |
+| [Treecko][2]<- | ->[Sceptile][1] |
 #Grovyle
  | 
 --- | ---
@@ -44,7 +44,7 @@ Grovyle evolves into [Sceptile][5] at Level 36. Grovyle evolves from [Treecko][6
 | Bullet Seed| Crunch| Crush Claw| Double Kick| 
 | Dragon Breath| Grass Whistle| Leech Seed| Magical Leaf| 
 | Mud Sport| Razor Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Charmander][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Porygon2][2] |
+| [Porygon2][2]<- | ->[Smeargle][1] |
 #Stantler
  | 
 --- | ---
@@ -39,7 +39,7 @@ Stantler is a Normal Pokemob.
 | Wild Charge| Secret Power| Confide| Bite| 
 | Double Kick| Extrasensory| Megahorn| Mud Sport| 
 | Rage| Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][5]| [Slowbro][6]| [Mareep][7]| [Flaaffy][8]| 

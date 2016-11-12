@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lileep][2] |
+| [Lileep][2]<- | ->[Anorith][1] |
 #Cradily
  | 
 --- | ---
@@ -38,7 +38,7 @@ Cradily evolves from [Lileep][5].
 | Secret Power| Confide| Strength| Curse| 
 | Mega Drain| Mirror Coat| Recover| Stealth Rock| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lileep][6]| [Cradily][7]| 

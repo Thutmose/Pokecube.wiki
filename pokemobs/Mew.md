@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mewtwo][2] |
+| [Mewtwo][2]<- | ->[Chikorita][1] |
 #Mew
  | 
 --- | ---
@@ -49,7 +49,7 @@ Mew is a Psychic Pokemob.
 | Snarl| Dark Pulse| Power-Up Punch| Dazzling Gleam| 
 | Confide| Cut| Fly| Surf| 
 | Strength| Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][5]| [Persian][6]| [Abra][7]| [Mew][8]| 

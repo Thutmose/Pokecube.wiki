@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Umbreon][2] |
+| [Umbreon][2]<- | ->[Slowking][1] |
 #Murkrow
  | 
 --- | ---
@@ -35,7 +35,7 @@ Murkrow evolves into [Honchkrow][5] when given a Dusk Stone.
 | Dark Pulse| Confide| Fly| Brave Bird| 
 | Confuse Ray| Drill Peck| Flatter| Mirror Move| 
 | Perish Song| Screech| Sky Attack| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Murkrow][6]| [Sableye][7]| [Honchkrow][8]| 

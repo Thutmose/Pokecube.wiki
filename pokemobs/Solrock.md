@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lunatone][2] |
+| [Lunatone][2]<- | ->[Barboach][1] |
 #Solrock
  | 
 --- | ---
@@ -38,7 +38,7 @@ Solrock is a Rock/Psychic Pokemob.
 | Will-O-Wisp| Acrobatics| Giga Impact| Flash| 
 | Gyro Ball| Bulldoze| Dream Eater| Grass Knot| 
 | Swagger| Substitute| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lunatone][5]| [Solrock][6]| 

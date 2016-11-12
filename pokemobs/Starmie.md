@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Staryu][2] |
+| [Staryu][2]<- | ->[Mr. Mime][1] |
 #Starmie
  | 
 --- | ---
@@ -32,7 +32,7 @@ Starmie evolves from [Staryu][5].
 | Dream Eater| Grass Knot| Swagger| Substitute| 
 | Flash Cannon| Secret Power| Dazzling Gleam| Confide| 
 | Surf| Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Staryu][6]| [Starmie][7]| 

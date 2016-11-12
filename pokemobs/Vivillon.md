@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Spewpa][2] |
+| [Spewpa][2]<- | ->[Pancham][1] |
 #Vivillon
  | 
 --- | ---
@@ -36,7 +36,7 @@ Vivillon evolves from [Spewpa][5].
 | Energy Ball| Acrobatics| Giga Impact| Flash| 
 | Infestation| Dream Eater| Swagger| U-turn| 
 | Substitute| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

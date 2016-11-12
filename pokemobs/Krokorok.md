@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sandile][2] |
+| [Sandile][2]<- | ->[Krookodile][1] |
 #Krokorok
  | 
 --- | ---
@@ -45,7 +45,7 @@ Krokorok evolves into [Krookodile][5] at Level 40. Krokorok evolves from [Sandil
 | Confide| Cut| Strength| Counter| 
 | Double-Edge| Fire Fang| Focus Energy| Pursuit| 
 | Rock Climb| Thunder Fang| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Totodile][7]| [Croconaw][8]| [Feraligatr][9]| [Sandile][10]| 

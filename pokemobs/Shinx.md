@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bibarel][2] |
+| [Bibarel][2]<- | ->[Luxio][1] |
 #Shinx
  | 
 --- | ---
@@ -38,7 +38,7 @@ Shinx evolves into [Luxio][5] at Level 15.
 | Double Kick| Fake Tears| Fire Fang| Howl| 
 | Ice Fang| Night Slash| Quick Attack| Shock Wave| 
 | Signal Beam| Swift| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 

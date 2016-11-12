@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bronzor][2] |
+| [Bronzor][2]<- | ->[Bonsly][1] |
 #Bronzong
  | 
 --- | ---
@@ -41,7 +41,7 @@ Bronzong evolves from [Bronzor][5].
 | Bulldoze| Rock Slide| Dream Eater| Grass Knot| 
 | Swagger| Substitute| Flash Cannon| Rock Smash| 
 | Secret Power| Confide| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chimecho][6]| [Chingling][7]| [Bronzor][8]| [Bronzong][9]| 

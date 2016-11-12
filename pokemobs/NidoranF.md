@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sandslash][2] |
+| [Sandslash][2]<- | ->[Nidorina][1] |
 #NidoranF
  | 
 --- | ---
@@ -39,7 +39,7 @@ NidoranF evolves into [Nidorina][5] at Level 16.
 | Strength| Charm| Chip Away| Counter| 
 | Focus Energy| Iron Tail| Poison Tail| Pursuit| 
 | Skull Bash| Supersonic| Take Down| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

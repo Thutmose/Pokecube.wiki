@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ninjask][2] |
+| [Ninjask][2]<- | ->[Whismur][1] |
 #Shedinja
  | 
 --- | ---
@@ -35,7 +35,7 @@ Shedinja is a Bug/Ghost Pokemob.
 | Secret Power| Confide| Cut| Bug Bite| 
 | Bug Buzz| Feint Attack| Gust| Night Slash| 
 | Silver Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 

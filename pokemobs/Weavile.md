@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Abomasnow][2] |
+| [Abomasnow][2]<- | ->[Magnezone][1] |
 #Weavile
  | 
 --- | ---
@@ -46,7 +46,7 @@ Weavile evolves from [Sneasel][5].
 | Avalanche| Bite| Counter| Crush Claw| 
 | Double Hit| Fake Out| Feint| Ice Punch| 
 | Ice Shard| Icicle Crash| Pursuit| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Amoonguss][2] |
+| [Amoonguss][2]<- | ->[Joltik][1] |
 #Alomomola
  | 
 --- | ---
@@ -34,7 +34,7 @@ Alomomola is a Water Pokemob.
 | Attract| Round| Scald| Swagger| 
 | Substitute| Secret Power| Confide| Surf| 
 | Waterfall| Dive| Mirror Coat| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 

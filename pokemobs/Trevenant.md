@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Phantump][2] |
+| [Phantump][2]<- | ->[Bergmite][1] |
 #Trevenant
  | 
 --- | ---
@@ -40,7 +40,7 @@ Trevenant evolves from [Phantump][5].
 | Dream Eater| Grass Knot| Swagger| Substitute| 
 | Rock Smash| Secret Power| Dark Pulse| Power-Up Punch| 
 | Confide| Cut| Strength| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

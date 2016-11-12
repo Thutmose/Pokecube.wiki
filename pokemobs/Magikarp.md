@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tauros][2] |
+| [Tauros][2]<- | ->[Gyarados][1] |
 #Magikarp
  | 
 --- | ---
@@ -16,7 +16,7 @@ Magikarp evolves into [Gyarados][5] at Level 20.
 | --- | --- | 
 | -| Splash| 
 | 15| Tackle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Gyarados][9]| 

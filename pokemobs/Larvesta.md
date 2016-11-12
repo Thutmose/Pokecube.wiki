@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hydreigon][2] |
+| [Hydreigon][2]<- | ->[Volcarona][1] |
 #Larvesta
  | 
 --- | ---
@@ -36,7 +36,7 @@ Larvesta evolves into [Volcarona][5] at Level 59.
 | Struggle Bug| Swagger| U-turn| Substitute| 
 | Wild Charge| Secret Power| Confide| Harden| 
 | Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

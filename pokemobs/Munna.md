@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Watchog][2] |
+| [Watchog][2]<- | ->[Musharna][1] |
 #Munna
  | 
 --- | ---
@@ -36,7 +36,7 @@ Munna evolves into [Musharna][5] when given a Moon Stone.
 | Rock Slide| Swagger| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| Curse| Sonic Boom| 
 | Swift| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Munna][6]| [Musharna][7]| 

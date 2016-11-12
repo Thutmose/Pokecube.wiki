@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Volcarona][2] |
+| [Volcarona][2]<- | ->[Zekrom][1] |
 #Reshiram
  | 
 --- | ---
@@ -40,7 +40,7 @@ Reshiram is a Dragon/Fire Pokemob.
 | Giga Impact| Stone Edge| Rock Slide| Dragon Tail| 
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Confide| Cut| Fly| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Reshiram][5]| 

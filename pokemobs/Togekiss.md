@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lickilicky][2] |
+| [Lickilicky][2]<- | ->[Yanmega][1] |
 #Togekiss
  | 
 --- | ---
@@ -33,7 +33,7 @@ Togekiss evolves from [Togetic][5].
 | Dazzling Gleam| Confide| Fly| Extrasensory| 
 | Future Sight| Mirror Move| Nasty Plot| Peck| 
 | Present| Stored Power| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Togepi][6]| [Togetic][7]| [Togekiss][8]| 

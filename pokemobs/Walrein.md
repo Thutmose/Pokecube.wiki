@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sealeo][2] |
+| [Sealeo][2]<- | ->[Clamperl][1] |
 #Walrein
  | 
 --- | ---
@@ -42,7 +42,7 @@ Walrein evolves from [Sealeo][5].
 | Confide| Surf| Strength| Waterfall| 
 | Dive| Belly Drum| Curse| Fissure| 
 | Signal Beam| Water Pulse| Water Sport| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 

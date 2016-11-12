@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shedinja][2] |
+| [Shedinja][2]<- | ->[Loudred][1] |
 #Whismur
  | 
 --- | ---
@@ -37,7 +37,7 @@ Whismur evolves into [Loudred][5] at Level 20.
 | Circle Throw| Disarming Voice| Extrasensory| Fake Tears| 
 | Hammer Arm| Smelling Salts| Smokescreen| Snore| 
 | Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Qwilfish][2] |
+| [Qwilfish][2]<- | ->[Shuckle][1] |
 #Scizor
  | 
 --- | ---
@@ -46,7 +46,7 @@ Scizor evolves from [Scyther][5].
 | Rock Smash| Secret Power| Confide| Cut| 
 | Strength| Bug Buzz| Counter| Defog| 
 | Silver Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

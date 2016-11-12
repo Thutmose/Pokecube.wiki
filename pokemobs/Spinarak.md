@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ledian][2] |
+| [Ledian][2]<- | ->[Ariados][1] |
 #Spinarak
  | 
 --- | ---
@@ -40,7 +40,7 @@ Spinarak evolves into [Ariados][5] at Level 22.
 | Secret Power| Confide| Electroweb| Megahorn| 
 | Night Slash| Psybeam| Pursuit| Signal Beam| 
 | Sonic Boom| Toxic Spikes| Twineedle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

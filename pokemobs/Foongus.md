@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Emolga][2] |
+| [Emolga][2]<- | ->[Amoonguss][1] |
 #Foongus
  | 
 --- | ---
@@ -35,7 +35,7 @@ Foongus evolves into [Amoonguss][5] at Level 39.
 | Flash| Grass Knot| Swagger| Substitute| 
 | Secret Power| Confide| Body Slam| Defense Curl| 
 | Poison Powder| Rollout| Stun Spore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Shroomish][8]| [Breloom][9]| 

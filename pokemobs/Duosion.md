@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Solosis][2] |
+| [Solosis][2]<- | ->[Reuniclus][1] |
 #Duosion
  | 
 --- | ---
@@ -34,7 +34,7 @@ Duosion evolves into [Reuniclus][5] at Level 41. Duosion evolves from [Solosis][
 | Rock Slide| Infestation| Dream Eater| Swagger| 
 | Substitute| Flash Cannon| Secret Power| Confide| 
 | Acid Armor| Astonish| Confuse Ray| Night Shade| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Grimer][7]| [Muk][8]| [Gulpin][9]| [Swalot][10]| 

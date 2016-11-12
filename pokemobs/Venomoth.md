@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Venonat][2] |
+| [Venonat][2]<- | ->[Diglett][1] |
 #Venomoth
  | 
 --- | ---
@@ -45,7 +45,7 @@ Venomoth evolves from [Venonat][5].
 | Infestation| Swagger| U-turn| Substitute| 
 | Secret Power| Confide| Agility| Bug Bite| 
 | Giga Drain| Screech| Toxic Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

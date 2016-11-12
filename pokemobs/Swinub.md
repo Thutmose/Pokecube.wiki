@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Magcargo][2] |
+| [Magcargo][2]<- | ->[Piloswine][1] |
 #Swinub
  | 
 --- | ---
@@ -37,7 +37,7 @@ Swinub evolves into [Piloswine][5] at Level 33.
 | Bite| Body Slam| Curse| Double-Edge| 
 | Fissure| Freeze-Dry| Icicle Crash| Icicle Spear| 
 | Mud Shot| Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 

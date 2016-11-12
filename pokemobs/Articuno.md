@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Snorlax][2] |
+| [Snorlax][2]<- | ->[Zapdos][1] |
 #Articuno
  | 
 --- | ---
@@ -36,7 +36,7 @@ Articuno is a Ice/Flying Pokemob.
 | Steel Wing| Sky Drop| Giga Impact| Frost Breath| 
 | Swagger| U-turn| Substitute| Rock Smash| 
 | Secret Power| Confide| Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Articuno][5]| 

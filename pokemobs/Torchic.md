@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sceptile][2] |
+| [Sceptile][2]<- | ->[Combusken][1] |
 #Torchic
  | 
 --- | ---
@@ -39,7 +39,7 @@ Torchic evolves into [Combusken][5] at Level 16.
 | Agility| Counter| Crush Claw| Curse| 
 | Feint| Last Resort| Low Kick| Night Slash| 
 | Smelling Salts| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

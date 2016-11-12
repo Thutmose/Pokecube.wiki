@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Aerodactyl][2] |
+| [Aerodactyl][2]<- | ->[Articuno][1] |
 #Snorlax
  | 
 --- | ---
@@ -43,7 +43,7 @@ Snorlax evolves from [Munchlax][5].
 | Strength| Belch| Charm| Counter| 
 | Curse| Double-Edge| Fissure| Pursuit| 
 | Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorlax][6]| [Munchlax][7]| 

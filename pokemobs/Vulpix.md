@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Clefable][2] |
+| [Clefable][2]<- | ->[Ninetales][1] |
 #Vulpix
  | 
 --- | ---
@@ -40,7 +40,7 @@ Vulpix evolves into [Ninetales][5] when given a Fire Stone.
 | Incinerate| Swagger| Substitute| Secret Power| 
 | Dark Pulse| Confide| Flare Blitz| Heat Wave| 
 | Howl| Hypnosis| Tail Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

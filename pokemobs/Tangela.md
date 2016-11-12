@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chansey][2] |
+| [Chansey][2]<- | ->[Kangaskhan][1] |
 #Tangela
  | 
 --- | ---
@@ -39,7 +39,7 @@ Tangela is a Grass Pokemob.
 | Infestation| Grass Knot| Swagger| Substitute| 
 | Rock Smash| Secret Power| Confide| Cut| 
 | Amnesia| Confusion| Leaf Storm| Leech Seed| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][5]| [Ivysaur][6]| [Venusaur][7]| [Vileplume][8]| 

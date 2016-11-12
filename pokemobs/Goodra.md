@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sliggoo][2] |
+| [Sliggoo][2]<- | ->[Klefki][1] |
 #Goodra
  | 
 --- | ---
@@ -42,7 +42,7 @@ Goodra evolves from [Sliggoo][5].
 | Rock Smash| Secret Power| Confide| Strength| 
 | Acid Armor| Counter| Curse| Iron Tail| 
 | Poison Tail| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

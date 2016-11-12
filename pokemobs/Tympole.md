@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Audino][2] |
+| [Audino][2]<- | ->[Palpitoad][1] |
 #Tympole
  | 
 --- | ---
@@ -35,7 +35,7 @@ Tympole evolves into [Palpitoad][5] at Level 25.
 | Substitute| Secret Power| Confide| Surf| 
 | Earth Power| Mud Bomb| Mud Sport| Snore| 
 | Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Poliwag][6]| [Poliwhirl][7]| [Poliwrath][8]| [Tympole][9]| 

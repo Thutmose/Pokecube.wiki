@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wailmer][2] |
+| [Wailmer][2]<- | ->[Numel][1] |
 #Wailord
  | 
 --- | ---
@@ -43,7 +43,7 @@ Wailord evolves from [Wailmer][5].
 | Strength| Waterfall| Body Slam| Clear Smog| 
 | Curse| Defense Curl| Double-Edge| Fissure| 
 | Snore| Thrash| Tickle| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wailmer][6]| [Wailord][7]| [Kyogre][8]| 

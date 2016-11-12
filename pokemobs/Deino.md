@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Durant][2] |
+| [Durant][2]<- | ->[Zweilous][1] |
 #Deino
  | 
 --- | ---
@@ -41,7 +41,7 @@ Deino evolves into [Zweilous][5] at Level 50.
 | Assurance| Astonish| Double Hit| Earth Power| 
 | Fire Fang| Head Smash| Ice Fang| Screech| 
 | Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tranquill][2] |
+| [Tranquill][2]<- | ->[Blitzle][1] |
 #Unfezant
  | 
 --- | ---
@@ -38,7 +38,7 @@ Unfezant evolves from [Tranquill][5].
 | Giga Impact| U-turn| Substitute| Secret Power| 
 | Confide| Fly| Hypnosis| Night Slash| 
 | Uproar| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vivillon][2] |
+| [Vivillon][2]<- | ->[Pangoro][1] |
 #Pancham
  | 
 --- | ---
@@ -39,7 +39,7 @@ Pancham evolves into [Pangoro][5] when given a Dusk Stone.
 | Substitute| Rock Smash| Secret Power| Dark Pulse| 
 | Power-Up Punch| Confide| Cut| Surf| 
 | Strength| Foul Play| Storm Throw| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pancham][6]| [Pangoro][7]| 

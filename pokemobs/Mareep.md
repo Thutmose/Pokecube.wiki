@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Xatu][2] |
+| [Xatu][2]<- | ->[Flaaffy][1] |
 #Mareep
  | 
 --- | ---
@@ -37,7 +37,7 @@ Mareep evolves into [Flaaffy][5] at Level 15.
 | Swagger| Substitute| Wild Charge| Secret Power| 
 | Confide| Agility| Body Slam| Flatter| 
 | Iron Tail| Sand Attack| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 

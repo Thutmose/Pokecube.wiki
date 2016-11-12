@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Krabby][2] |
+| [Krabby][2]<- | ->[Voltorb][1] |
 #Kingler
  | 
 --- | ---
@@ -43,7 +43,7 @@ Kingler evolves from [Krabby][5].
 | Cut| Surf| Strength| Dive| 
 | Agility| Amnesia| Ancient Power| Bide| 
 | Chip Away| Knock Off| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowbro][6]| [Krabby][7]| [Kingler][8]| [Corphish][9]| 

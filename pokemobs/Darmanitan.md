@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Darumaka][2] |
+| [Darumaka][2]<- | ->[Maractus][1] |
 #Darmanitan
  | 
 --- | ---
@@ -49,7 +49,7 @@ Darmanitan evolves from [Darumaka][5].
 | Flame Wheel| Focus Energy| Focus Punch| Take Down| 
 | Yawn| Uproar| Heat Wave| Snore| 
 | Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Darumaka][6]| [Darmanitan][7]| 

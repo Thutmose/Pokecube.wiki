@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sawsbuck][2] |
+| [Sawsbuck][2]<- | ->[Foongus][1] |
 #Emolga
  | 
 --- | ---
@@ -38,7 +38,7 @@ Emolga is a Electric/Flying Pokemob.
 | Substitute| Wild Charge| Secret Power| Confide| 
 | Cut| Air Slash| Astonish| Charm| 
 | Covet| Iron Tail| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][5]| [Raticate][6]| [Pikachu][7]| [Raichu][8]| 

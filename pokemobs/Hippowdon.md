@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hippopotas][2] |
+| [Hippopotas][2]<- | ->[Skorupi][1] |
 #Hippowdon
  | 
 --- | ---
@@ -41,7 +41,7 @@ Hippowdon evolves from [Hippopotas][5].
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Confide| Strength| Body Slam| Curse| 
 | Revenge| Slack Off| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 

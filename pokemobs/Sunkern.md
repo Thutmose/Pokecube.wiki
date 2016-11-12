@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Aipom][2] |
+| [Aipom][2]<- | ->[Sunflora][1] |
 #Sunkern
  | 
 --- | ---
@@ -33,7 +33,7 @@ Sunkern evolves into [Sunflora][5] when given a Sun Stone.
 | Energy Ball| Flash| Swords Dance| Grass Knot| 
 | Swagger| Substitute| Secret Power| Confide| 
 | Cut| Bide| Curse| Sweet Scent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

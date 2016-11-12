@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Combusken][2] |
+| [Combusken][2]<- | ->[Mudkip][1] |
 #Blaziken
  | 
 --- | ---
@@ -51,7 +51,7 @@ Blaziken evolves from [Combusken][5].
 | Strength| Agility| Counter| Crush Claw| 
 | Curse| Feint| Flame Burst| Last Resort| 
 | Low Kick| Night Slash| Smelling Salts| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

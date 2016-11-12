@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Roselia][2] |
+| [Roselia][2]<- | ->[Swalot][1] |
 #Gulpin
  | 
 --- | ---
@@ -34,7 +34,7 @@ Gulpin evolves into [Swalot][5] at Level 26.
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Power-Up Punch| Confide| Strength| Acid Armor| 
 | Curse| Mud-Slap| Smog| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 

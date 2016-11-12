@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Toxicroak][2] |
+| [Toxicroak][2]<- | ->[Snover][1] |
 #Mantyke
  | 
 --- | ---
@@ -38,7 +38,7 @@ Mantyke is a Water/Flying Pokemob.
 | Confide| Surf| Waterfall| Dive| 
 | Amnesia| Mirror Coat| Mud Sport| Signal Beam| 
 | Slam| Splash| Twister| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mantine][6]| [Mantyke][7]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Aurorus][2] |
+| [Aurorus][2]<- | ->[Dedenne][1] |
 #Sylveon
  | 
 --- | ---
@@ -37,7 +37,7 @@ Sylveon evolves from [Eevee][5].
 | Captivate| Charm| Covet| Curse| 
 | Fake Tears| Stored Power| Synchronoise| Tickle| 
 | Wish| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

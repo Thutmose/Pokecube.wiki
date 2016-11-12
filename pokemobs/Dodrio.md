@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Doduo][2] |
+| [Doduo][2]<- | ->[Seel][1] |
 #Dodrio
  | 
 --- | ---
@@ -40,7 +40,7 @@ Dodrio evolves from [Doduo][5].
 | Swagger| Substitute| Secret Power| Confide| 
 | Fly| Assurance| Brave Bird| Feint Attack| 
 | Mirror Move| Supersonic| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shroomish][2] |
+| [Shroomish][2]<- | ->[Nincada][1] |
 #Breloom
  | 
 --- | ---
@@ -43,7 +43,7 @@ Breloom evolves from [Shroomish][5].
 | Rock Smash| Secret Power| Power-Up Punch| Confide| 
 | Cut| Strength| Bullet Seed| Charm| 
 | Drain Punch| Fake Tears| Focus Punch| Wake-Up Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Machop][8]| [Machoke][9]| 

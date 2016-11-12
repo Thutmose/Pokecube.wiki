@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mew][2] |
+| [Mew][2]<- | ->[Bayleef][1] |
 #Chikorita
  | 
 --- | ---
@@ -32,7 +32,7 @@ Chikorita evolves into [Bayleef][5] at Level 16.
 | Confide| Cut| Ancient Power| Counter| 
 | Grass Whistle| Heal Pulse| Leaf Storm| Leech Seed| 
 | Vine Whip| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chikorita][6]| [Bayleef][7]| [Meganium][8]| 

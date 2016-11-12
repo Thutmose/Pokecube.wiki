@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Krookodile][2] |
+| [Krookodile][2]<- | ->[Darmanitan][1] |
 #Darumaka
  | 
 --- | ---
@@ -41,7 +41,7 @@ Darumaka evolves into [Darmanitan][5] at Level 35.
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Flame Wheel| Focus Energy| Focus Punch| Hammer Arm| 
 | Take Down| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Darumaka][6]| [Darmanitan][7]| 

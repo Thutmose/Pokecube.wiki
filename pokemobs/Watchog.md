@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Patrat][2] |
+| [Patrat][2]<- | ->[Munna][1] |
 #Watchog
  | 
 --- | ---
@@ -41,7 +41,7 @@ Watchog evolves from [Patrat][5].
 | Substitute| Rock Smash| Secret Power| Power-Up Punch| 
 | Confide| Cut| Strength| Assurance| 
 | Iron Tail| Pursuit| Revenge| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

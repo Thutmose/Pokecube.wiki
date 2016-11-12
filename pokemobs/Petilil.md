@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Whimsicott][2] |
+| [Whimsicott][2]<- | ->[Lilligant][1] |
 #Petilil
  | 
 --- | ---
@@ -33,7 +33,7 @@ Petilil evolves into [Lilligant][5] when given a Sun Stone.
 | Flash| Dream Eater| Grass Knot| Swagger| 
 | Substitute| Secret Power| Confide| Cut| 
 | Bide| Charm| Grass Whistle| Sweet Scent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Crobat][2] |
+| [Crobat][2]<- | ->[Lanturn][1] |
 #Chinchou
  | 
 --- | ---
@@ -39,7 +39,7 @@ Chinchou evolves into [Lanturn][5] at Level 27.
 | Waterfall| Dive| Agility| Amnesia| 
 | Brine| Psybeam| Screech| Shock Wave| 
 | Water Pulse| Whirlpool| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

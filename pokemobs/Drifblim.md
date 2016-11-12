@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Drifloon][2] |
+| [Drifloon][2]<- | ->[Mismagius][1] |
 #Drifblim
  | 
 --- | ---
@@ -42,7 +42,7 @@ Drifblim evolves from [Drifloon][5].
 | Substitute| Secret Power| Confide| Cut| 
 | Fly| Body Slam| Clear Smog| Defog| 
 | Hypnosis| Memento| Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 

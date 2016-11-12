@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cherrim][2] |
+| [Cherrim][2]<- | ->[Drifloon][1] |
 #Ambipom
  | 
 --- | ---
@@ -44,7 +44,7 @@ Ambipom evolves from [Aipom][5].
 | Strength| Bounce| Counter| Covet| 
 | Double Slap| Fake Out| Pursuit| Revenge| 
 | Slam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 

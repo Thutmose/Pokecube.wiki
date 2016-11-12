@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wartortle][2] |
+| [Wartortle][2]<- | ->[Caterpie][1] |
 #Blastoise
  | 
 --- | ---
@@ -46,7 +46,7 @@ Blastoise evolves from [Wartortle][5].
 | Strength| Waterfall| Dive| Aqua Jet| 
 | Aura Sphere| Brine| Dragon Pulse| Fake Out| 
 | Mirror Coat| Mud Sport| Muddy Water| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Squirtle][6]| [Wartortle][7]| [Blastoise][8]| [Torkoal][9]| 

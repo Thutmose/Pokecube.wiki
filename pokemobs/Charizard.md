@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Charmeleon][2] |
+| [Charmeleon][2]<- | ->[Squirtle][1] |
 #Charizard
  | 
 --- | ---
@@ -54,7 +54,7 @@ Charizard evolves from [Charmeleon][5].
 | Bite| Counter| Crunch| Dragon Dance| 
 | Dragon Pulse| Dragon Rush| Focus Punch| Metal Claw| 
 | Outrage| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ninetales][2] |
+| [Ninetales][2]<- | ->[Wigglytuff][1] |
 #Jigglypuff
  | 
 --- | ---
@@ -43,7 +43,7 @@ Jigglypuff evolves into [Wigglytuff][5] when given a Moon Stone. Jigglypuff evol
 | Confide| Strength| Captivate| Covet| 
 | Fake Tears| Feint Attack| Heal Pulse| Last Resort| 
 | Perish Song| Present| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Jigglypuff][7]| [Wigglytuff][8]| [Igglybuff][9]| [Drifloon][10]| 

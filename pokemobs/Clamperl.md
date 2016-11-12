@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Walrein][2] |
+| [Walrein][2]<- | ->[Huntail][1] |
 #Clamperl
  | 
 --- | ---
@@ -29,7 +29,7 @@ Clamperl evolves into [Huntail][5] after being traded. Clamperl evolves into [Go
 | Surf| Waterfall| Dive| Body Slam| 
 | Brine| Confuse Ray| Mud Sport| Muddy Water| 
 | Supersonic| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Shellder][7]| [Cloyster][8]| [Clamperl][9]| [Huntail][10]| 

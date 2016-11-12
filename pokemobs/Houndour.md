@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Skarmory][2] |
+| [Skarmory][2]<- | ->[Houndoom][1] |
 #Houndour
  | 
 --- | ---
@@ -39,7 +39,7 @@ Houndour evolves into [Houndoom][5] at Level 24.
 | Snarl| Dark Pulse| Confide| Counter| 
 | Feint| Fire Spin| Pursuit| Rage| 
 | Sucker Punch| Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

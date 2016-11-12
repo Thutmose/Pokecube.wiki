@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wobbuffet][2] |
+| [Wobbuffet][2]<- | ->[Pineco][1] |
 #Girafarig
  | 
 --- | ---
@@ -40,7 +40,7 @@ Girafarig is a Normal/Psychic Pokemob.
 | Secret Power| Dazzling Gleam| Confide| Strength| 
 | Amnesia| Double Kick| Future Sight| Mirror Coat| 
 | Razor Wind| Take Down| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][5]| [Slowbro][6]| [Mareep][7]| [Flaaffy][8]| 

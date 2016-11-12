@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Crustle][2] |
+| [Crustle][2]<- | ->[Yamask][1] |
 #Sigilyph
  | 
 --- | ---
@@ -38,7 +38,7 @@ Sigilyph is a Psychic/Flying Pokemob.
 | Swagger| Substitute| Flash Cannon| Secret Power| 
 | Dark Pulse| Dazzling Gleam| Confide| Fly| 
 | Ancient Power| Future Sight| Stored Power| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 

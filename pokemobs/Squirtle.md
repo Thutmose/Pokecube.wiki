@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Charizard][2] |
+| [Charizard][2]<- | ->[Wartortle][1] |
 #Squirtle
  | 
 --- | ---
@@ -39,7 +39,7 @@ Squirtle evolves into [Wartortle][5] at Level 16.
 | Dive| Aqua Jet| Aura Sphere| Brine| 
 | Dragon Pulse| Fake Out| Mirror Coat| Mud Sport| 
 | Muddy Water| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Squirtle][6]| [Wartortle][7]| [Blastoise][8]| [Torkoal][9]| 

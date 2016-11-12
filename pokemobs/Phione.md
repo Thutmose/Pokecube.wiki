@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cresselia][2] |
+| [Cresselia][2]<- | ->[Manaphy][1] |
 #Phione
  | 
 --- | ---
@@ -32,7 +32,7 @@ Phione is a Water Pokemob.
 | Round| Scald| Grass Knot| Swagger| 
 | U-turn| Substitute| Secret Power| Dazzling Gleam| 
 | Confide| Surf| Waterfall| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Phione][5]| 

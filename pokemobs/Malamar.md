@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Inkay][2] |
+| [Inkay][2]<- | ->[Tyrunt][1] |
 #Malamar
  | 
 --- | ---
@@ -40,7 +40,7 @@ Malamar evolves from [Inkay][5].
 | Round| Retaliate| Giga Impact| Flash| 
 | Rock Slide| Substitute| Secret Power| Dark Pulse| 
 | Confide| Cut| Flatter| Power Split| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Octillery][6]| [Inkay][7]| [Malamar][8]| 

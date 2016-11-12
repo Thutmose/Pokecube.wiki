@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Eelektrik][2] |
+| [Eelektrik][2]<- | ->[Litwick][1] |
 #Eelektross
  | 
 --- | ---
@@ -36,7 +36,7 @@ Eelektross evolves from [Eelektrik][5].
 | Substitute| Flash Cannon| Wild Charge| Rock Smash| 
 | Secret Power| Power-Up Punch| Confide| Cut| 
 | Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tynamo][6]| [Eelektrik][7]| [Eelektross][8]| 

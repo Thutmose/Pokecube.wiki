@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Exploud][2] |
+| [Exploud][2]<- | ->[Skitty][1] |
 #Azurill
  | 
 --- | ---
@@ -32,7 +32,7 @@ Azurill evolves into [Marill][5] when leveled up when Happy.
 | Swagger| Substitute| Secret Power| Confide| 
 | Surf| Waterfall| Body Slam| Fake Tears| 
 | Muddy Water| Sing| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

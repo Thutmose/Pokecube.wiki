@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Golem][2] |
+| [Golem][2]<- | ->[Rapidash][1] |
 #Ponyta
  | 
 --- | ---
@@ -38,7 +38,7 @@ Ponyta evolves into [Rapidash][5] at Level 40.
 | Wild Charge| Secret Power| Confide| Strength| 
 | Captivate| Charm| Double Kick| Double-Edge| 
 | Horn Drill| Hypnosis| Low Kick| Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ponyta][6]| [Rapidash][7]| 

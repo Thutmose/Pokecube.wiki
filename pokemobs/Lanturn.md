@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chinchou][2] |
+| [Chinchou][2]<- | ->[Pichu][1] |
 #Lanturn
  | 
 --- | ---
@@ -42,7 +42,7 @@ Lanturn evolves from [Chinchou][5].
 | Confide| Surf| Waterfall| Dive| 
 | Agility| Amnesia| Brine| Psybeam| 
 | Screech| Shock Wave| Water Pulse| Whirlpool| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

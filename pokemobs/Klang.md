@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Klink][2] |
+| [Klink][2]<- | ->[Klinklang][1] |
 #Klang
  | 
 --- | ---
@@ -40,7 +40,7 @@ Klang evolves into [Klinklang][5] at Level 49. Klang evolves from [Klink][6].
 | Rock Polish| Volt Switch| Thunder Wave| Swagger| 
 | Substitute| Flash Cannon| Wild Charge| Rock Smash| 
 | Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Klink][7]| [Klang][8]| [Klinklang][9]| 

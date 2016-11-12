@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Girafarig][2] |
+| [Girafarig][2]<- | ->[Forretress][1] |
 #Pineco
  | 
 --- | ---
@@ -37,7 +37,7 @@ Pineco evolves into [Forretress][5] at Level 31.
 | Secret Power| Confide| Strength| Counter| 
 | Pin Missile| Power Trick| Revenge| Sand Tomb| 
 | Stealth Rock| Swift| Toxic Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Caterpie][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Nuzleaf][2] |
+| [Nuzleaf][2]<- | ->[Taillow][1] |
 #Shiftry
  | 
 --- | ---
@@ -37,7 +37,7 @@ Shiftry evolves from [Nuzleaf][5].
 | Confide| Cut| Strength| Amnesia| 
 | Bullet Seed| Defog| Foul Play| Leech Seed| 
 | Quick Attack| Razor Wind| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

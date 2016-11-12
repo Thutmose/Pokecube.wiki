@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pidove][2] |
+| [Pidove][2]<- | ->[Unfezant][1] |
 #Tranquill
  | 
 --- | ---
@@ -37,7 +37,7 @@ Tranquill evolves into [Unfezant][5] at Level 32. Tranquill evolves from [Pidove
 | Round| Echoed Voice| Steel Wing| U-turn| 
 | Substitute| Secret Power| Confide| Fly| 
 | Hypnosis| Night Slash| Uproar| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 

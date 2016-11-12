@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Skitty][2] |
+| [Skitty][2]<- | ->[Sableye][1] |
 #Delcatty
  | 
 --- | ---
@@ -33,7 +33,7 @@ Delcatty evolves from [Skitty][5].
 | Strength| Captivate| Cosmic Power| Fake Tears| 
 | Last Resort| Mud Bomb| Sucker Punch| Tickle| 
 | Uproar| Wish| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 

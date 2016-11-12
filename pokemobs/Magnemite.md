@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Slowbro][2] |
+| [Slowbro][2]<- | ->[Magneton][1] |
 #Magnemite
  | 
 --- | ---
@@ -37,7 +37,7 @@ Magnemite evolves into [Magneton][5] at Level 30.
 | Rest| Round| Charge Beam| Explosion| 
 | Flash| Volt Switch| Swagger| Substitute| 
 | Wild Charge| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Magnemite][6]| [Magneton][7]| [Magnezone][8]| 

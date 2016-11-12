@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Breloom][2] |
+| [Breloom][2]<- | ->[Ninjask][1] |
 #Nincada
  | 
 --- | ---
@@ -34,7 +34,7 @@ Nincada evolves into [Ninjask][5] at Level 20.
 | Substitute| Secret Power| Confide| Cut| 
 | Bug Bite| Bug Buzz| Feint Attack| Gust| 
 | Night Slash| Silver Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

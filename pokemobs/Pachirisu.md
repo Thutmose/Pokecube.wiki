@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vespiquen][2] |
+| [Vespiquen][2]<- | ->[Buizel][1] |
 #Pachirisu
  | 
 --- | ---
@@ -39,7 +39,7 @@ Pachirisu is a Electric Pokemob.
 | Confide| Cut| Bite| Charge| 
 | Covet| Defense Curl| Fake Tears| Flatter| 
 | Iron Tail| Rollout| Tail Whip| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][5]| [Raticate][6]| [Pikachu][7]| [Raichu][8]| 

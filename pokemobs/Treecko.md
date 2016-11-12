@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Celebi][2] |
+| [Celebi][2]<- | ->[Grovyle][1] |
 #Treecko
  | 
 --- | ---
@@ -38,7 +38,7 @@ Treecko evolves into [Grovyle][5] at Level 16.
 | Crush Claw| Double Kick| Dragon Breath| Grass Whistle| 
 | Leaf Storm| Leech Seed| Magical Leaf| Mud Sport| 
 | Razor Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Charmander][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Baltoy][2] |
+| [Baltoy][2]<- | ->[Lileep][1] |
 #Claydol
  | 
 --- | ---
@@ -46,7 +46,7 @@ Claydol evolves from [Baltoy][5].
 | Rock Slide| Dream Eater| Grass Knot| Swagger| 
 | Substitute| Rock Smash| Secret Power| Dazzling Gleam| 
 | Confide| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Baltoy][6]| [Claydol][7]| [Shuppet][8]| [Banette][9]| 

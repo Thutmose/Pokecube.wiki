@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mr. Mime][2] |
+| [Mr. Mime][2]<- | ->[Jynx][1] |
 #Scyther
  | 
 --- | ---
@@ -42,7 +42,7 @@ Scyther evolves into [Scizor][5] when given a MetalCoat.
 | Swagger| U-turn| Substitute| Rock Smash| 
 | Secret Power| Confide| Cut| Bug Buzz| 
 | Counter| Defog| Silver Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

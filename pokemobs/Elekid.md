@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Smoochum][2] |
+| [Smoochum][2]<- | ->[Magby][1] |
 #Elekid
  | 
 --- | ---
@@ -38,7 +38,7 @@ Elekid evolves into [Electabuzz][5] at Level 30.
 | Confide| Cross Chop| Dynamic Punch| Feint| 
 | Fire Punch| Focus Punch| Hammer Arm| Ice Punch| 
 | Karate Chop| Meditate| Rolling Kick| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Electabuzz][6]| [Zapdos][7]| [Elekid][8]| 

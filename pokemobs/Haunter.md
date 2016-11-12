@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gastly][2] |
+| [Gastly][2]<- | ->[Gengar][1] |
 #Haunter
  | 
 --- | ---
@@ -39,7 +39,7 @@ Haunter evolves into [Gengar][5] after being traded. Haunter evolves from [Gastl
 | Confide| Astonish| Clear Smog| Fire Punch| 
 | Ice Punch| Perish Song| Psywave| Scary Face| 
 | Smog| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][7]| [Haunter][8]| [Gengar][9]| [Duskull][10]| 

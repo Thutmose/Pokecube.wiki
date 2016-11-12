@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Carbink][2] |
+| [Carbink][2]<- | ->[Sliggoo][1] |
 #Goomy
  | 
 --- | ---
@@ -32,7 +32,7 @@ Goomy evolves into [Sliggoo][5] at Level 40.
 | Infestation| Swagger| Substitute| Secret Power| 
 | Confide| Acid Armor| Counter| Curse| 
 | Iron Tail| Poison Tail| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 

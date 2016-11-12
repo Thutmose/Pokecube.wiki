@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wingull][2] |
+| [Wingull][2]<- | ->[Ralts][1] |
 #Pelipper
  | 
 --- | ---
@@ -40,7 +40,7 @@ Pelipper evolves from [Wingull][5].
 | U-turn| Substitute| Secret Power| Confide| 
 | Fly| Surf| Agility| Gust| 
 | Knock Off| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

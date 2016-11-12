@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Diglett][2] |
+| [Diglett][2]<- | ->[Meowth][1] |
 #Dugtrio
  | 
 --- | ---
@@ -45,7 +45,7 @@ Dugtrio evolves from [Diglett][5].
 | Secret Power| Confide| Cut| Ancient Power| 
 | Feint Attack| Headbutt| Memento| Pursuit| 
 | Screech| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Diglett][6]| [Dugtrio][7]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Slowking][2] |
+| [Slowking][2]<- | ->[Unown][1] |
 #Misdreavus
  | 
 --- | ---
@@ -36,7 +36,7 @@ Misdreavus evolves into [Mismagius][5] when given a Dusk Stone.
 | Dark Pulse| Dazzling Gleam| Confide| Curse| 
 | Memento| Nasty Plot| Ominous Wind| Screech| 
 | Shadow Sneak| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Misdreavus][6]| [Mismagius][7]| 

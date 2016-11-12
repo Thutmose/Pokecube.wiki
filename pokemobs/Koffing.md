@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lickitung][2] |
+| [Lickitung][2]<- | ->[Weezing][1] |
 #Koffing
  | 
 --- | ---
@@ -38,7 +38,7 @@ Koffing evolves into [Weezing][5] at Level 35.
 | Infestation| Swagger| Substitute| Secret Power| 
 | Dark Pulse| Confide| Curse| Psybeam| 
 | Psywave| Screech| Toxic Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Koffing][6]| [Weezing][7]| 

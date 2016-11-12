@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Floatzel][2] |
+| [Floatzel][2]<- | ->[Cherrim][1] |
 #Cherubi
  | 
 --- | ---
@@ -32,7 +32,7 @@ Cherubi evolves into [Cherrim][5] at Level 25.
 | Defense Curl| Grass Whistle| Heal Pulse| Razor Leaf| 
 | Rollout| Seed Bomb| Sweet Scent| Tickle| 
 | Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

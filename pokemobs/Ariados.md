@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Spinarak][2] |
+| [Spinarak][2]<- | ->[Crobat][1] |
 #Ariados
  | 
 --- | ---
@@ -47,7 +47,7 @@ Ariados evolves from [Spinarak][5].
 | Electroweb| Megahorn| Night Slash| Psybeam| 
 | Pursuit| Signal Beam| Sonic Boom| Toxic Spikes| 
 | Twineedle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

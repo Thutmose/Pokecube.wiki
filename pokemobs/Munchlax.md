@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Garchomp][2] |
+| [Garchomp][2]<- | ->[Riolu][1] |
 #Munchlax
  | 
 --- | ---
@@ -41,7 +41,7 @@ Munchlax evolves into [Snorlax][5] when leveled up when Happy.
 | Surf| Strength| Belch| Charm| 
 | Counter| Curse| Double-Edge| Pursuit| 
 | Self-Destruct| Whirlwind| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorlax][6]| [Munchlax][7]| 

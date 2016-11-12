@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Machoke][2] |
+| [Machoke][2]<- | ->[Bellsprout][1] |
 #Machamp
  | 
 --- | ---
@@ -48,7 +48,7 @@ Machamp evolves from [Machoke][5].
 | Counter| Fire Punch| Ice Punch| Meditate| 
 | Power Trick| Rolling Kick| Smelling Salts| Thunder Punch| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Arceus][2] |
+| [Arceus][2]<- | ->[Snivy][1] |
 #Victini
  | 
 --- | ---
@@ -40,7 +40,7 @@ Victini is a Psychic/Fire Pokemob.
 | Grass Knot| Swagger| U-turn| Substitute| 
 | Wild Charge| Rock Smash| Secret Power| Power-Up Punch| 
 | Dazzling Gleam| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Victini][5]| 

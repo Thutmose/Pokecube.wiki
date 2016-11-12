@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Haunter][2] |
+| [Haunter][2]<- | ->[Onix][1] |
 #Gengar
  | 
 --- | ---
@@ -41,7 +41,7 @@ Gengar evolves from [Haunter][5].
 | Strength| Astonish| Clear Smog| Fire Punch| 
 | Ice Punch| Perish Song| Psywave| Scary Face| 
 | Smog| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][6]| [Haunter][7]| [Gengar][8]| [Duskull][9]| 

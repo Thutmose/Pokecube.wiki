@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bunnelby][2] |
+| [Bunnelby][2]<- | ->[Fletchling][1] |
 #Diggersby
  | 
 --- | ---
@@ -44,7 +44,7 @@ Diggersby evolves from [Bunnelby][5].
 | Secret Power| Power-Up Punch| Confide| Cut| 
 | Surf| Strength| Defense Curl| Rollout| 
 | Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pikachu][6]| [Raichu][7]| [Pichu][8]| [Bunnelby][9]| 

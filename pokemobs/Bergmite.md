@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Trevenant][2] |
+| [Trevenant][2]<- | ->[Avalugg][1] |
 #Bergmite
  | 
 --- | ---
@@ -39,7 +39,7 @@ Bergmite evolves into [Avalugg][5] at Level 37.
 | Rock Slide| Swagger| Substitute| Flash Cannon| 
 | Rock Smash| Secret Power| Confide| Surf| 
 | Strength| Mirror Coat| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 

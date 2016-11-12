@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Diggersby][2] |
+| [Diggersby][2]<- | ->[Fletchinder][1] |
 #Fletchling
  | 
 --- | ---
@@ -32,7 +32,7 @@ Fletchling evolves into [Fletchinder][5] at Level 17.
 | Thief| Round| Overheat| Swords Dance| 
 | Swagger| U-turn| Substitute| Secret Power| 
 | Confide| Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

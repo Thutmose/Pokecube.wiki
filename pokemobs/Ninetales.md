@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vulpix][2] |
+| [Vulpix][2]<- | ->[Jigglypuff][1] |
 #Ninetales
  | 
 --- | ---
@@ -32,7 +32,7 @@ Ninetales evolves from [Vulpix][5].
 | Captivate| Extrasensory| Feint Attack| Flare Blitz| 
 | Heat Wave| Hex| Howl| Hypnosis| 
 | Tail Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Monferno][2] |
+| [Monferno][2]<- | ->[Piplup][1] |
 #Infernape
  | 
 --- | ---
@@ -46,7 +46,7 @@ Infernape evolves from [Monferno][5].
 | Blaze Kick| Counter| Double Kick| Fake Out| 
 | Fire Punch| Focus Energy| Focus Punch| Heat Wave| 
 | Submission| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 

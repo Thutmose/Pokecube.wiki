@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Staraptor][2] |
+| [Staraptor][2]<- | ->[Bibarel][1] |
 #Bidoof
  | 
 --- | ---
@@ -38,7 +38,7 @@ Bidoof evolves into [Bibarel][5] at Level 15.
 | Secret Power| Confide| Cut| Aqua Tail| 
 | Double-Edge| Fury Swipes| Quick Attack| Rock Climb| 
 | Skull Bash| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

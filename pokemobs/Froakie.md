@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Delphox][2] |
+| [Delphox][2]<- | ->[Frogadier][1] |
 #Froakie
  | 
 --- | ---
@@ -38,7 +38,7 @@ Froakie evolves into [Frogadier][5] at Level 16.
 | Secret Power| Power-Up Punch| Confide| Cut| 
 | Surf| Strength| Waterfall| Dive| 
 | Mud Sport| Toxic Spikes| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 

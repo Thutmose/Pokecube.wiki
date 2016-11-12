@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Koffing][2] |
+| [Koffing][2]<- | ->[Rhyhorn][1] |
 #Weezing
  | 
 --- | ---
@@ -42,7 +42,7 @@ Weezing evolves from [Koffing][5].
 | Swagger| Substitute| Secret Power| Dark Pulse| 
 | Confide| Curse| Psybeam| Psywave| 
 | Screech| Toxic Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Koffing][6]| [Weezing][7]| 

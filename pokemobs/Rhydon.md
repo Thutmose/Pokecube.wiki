@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Rhyhorn][2] |
+| [Rhyhorn][2]<- | ->[Chansey][1] |
 #Rhydon
  | 
 --- | ---
@@ -51,7 +51,7 @@ Rhydon evolves from [Rhyhorn][5].
 | Curse| Dragon Rush| Fire Fang| Guard Split| 
 | Ice Fang| Iron Tail| Magnitude| Rock Climb| 
 | Skull Bash| Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Nidoqueen][6]| [Nidoking][7]| [Rhyhorn][8]| [Rhydon][9]| 

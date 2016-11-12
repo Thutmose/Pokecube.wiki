@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mantine][2] |
+| [Mantine][2]<- | ->[Houndour][1] |
 #Skarmory
  | 
 --- | ---
@@ -43,7 +43,7 @@ Skarmory is a Steel/Flying Pokemob.
 | Fly| Assurance| Brave Bird| Curse| 
 | Drill Peck| Pursuit| Sky Attack| Stealth Rock| 
 | Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 

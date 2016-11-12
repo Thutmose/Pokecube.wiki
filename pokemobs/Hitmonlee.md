@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Marowak][2] |
+| [Marowak][2]<- | ->[Hitmonchan][1] |
 #Hitmonlee
  | 
 --- | ---
@@ -41,7 +41,7 @@ Hitmonlee evolves from [Tyrogue][5].
 | Power-Up Punch| Confide| Strength| Bullet Punch| 
 | Counter| Mach Punch| Pursuit| Rapid Spin| 
 | Vacuum Wave| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Machop][6]| [Machoke][7]| [Machamp][8]| [Hitmonlee][9]| 

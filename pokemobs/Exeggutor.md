@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Exeggcute][2] |
+| [Exeggcute][2]<- | ->[Cubone][1] |
 #Exeggutor
  | 
 --- | ---
@@ -35,7 +35,7 @@ Exeggutor evolves from [Exeggcute][5].
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Confide| Strength| Ancient Power| Curse| 
 | Giga Drain| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

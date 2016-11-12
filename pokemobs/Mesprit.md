@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Uxie][2] |
+| [Uxie][2]<- | ->[Azelf][1] |
 #Mesprit
  | 
 --- | ---
@@ -31,7 +31,7 @@ Mesprit is a Psychic Pokemob.
 | Giga Impact| Flash| Thunder Wave| Dream Eater| 
 | Grass Knot| Swagger| U-turn| Substitute| 
 | Secret Power| Power-Up Punch| Dazzling Gleam| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mesprit][5]| 

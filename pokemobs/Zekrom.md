@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Reshiram][2] |
+| [Reshiram][2]<- | ->[Kyurem][1] |
 #Zekrom
  | 
 --- | ---
@@ -40,7 +40,7 @@ Zekrom is a Dragon/Electric Pokemob.
 | Rock Slide| Dragon Tail| Swagger| Substitute| 
 | Flash Cannon| Wild Charge| Rock Smash| Secret Power| 
 | Confide| Cut| Fly| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zekrom][5]| 

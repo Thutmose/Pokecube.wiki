@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Muk][2] |
+| [Muk][2]<- | ->[Cloyster][1] |
 #Shellder
  | 
 --- | ---
@@ -39,7 +39,7 @@ Shellder evolves into [Cloyster][5] when given a Water Stone.
 | Surf| Dive| Avalanche| Bubble Beam| 
 | Mud Shot| Rapid Spin| Rock Blast| Screech| 
 | Take Down| Twineedle| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Shellder][6]| [Cloyster][7]| [Clamperl][8]| 

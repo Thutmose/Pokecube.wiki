@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Giratina][2] |
+| [Giratina][2]<- | ->[Phione][1] |
 #Cresselia
  | 
 --- | ---
@@ -33,7 +33,7 @@ Cresselia is a Psychic Pokemob.
 | Giga Impact| Flash| Thunder Wave| Dream Eater| 
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Cresselia][5]| 

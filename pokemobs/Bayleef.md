@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chikorita][2] |
+| [Chikorita][2]<- | ->[Meganium][1] |
 #Bayleef
  | 
 --- | ---
@@ -35,7 +35,7 @@ Bayleef evolves into [Meganium][5] at Level 32. Bayleef evolves from [Chikorita]
 | Secret Power| Confide| Cut| Strength| 
 | Ancient Power| Counter| Grass Whistle| Heal Pulse| 
 | Leaf Storm| Leech Seed| Vine Whip| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chikorita][7]| [Bayleef][8]| [Meganium][9]| 

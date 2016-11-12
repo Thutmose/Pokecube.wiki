@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mamoswine][2] |
+| [Mamoswine][2]<- | ->[Gallade][1] |
 #Porygon-Z
  | 
 --- | ---
@@ -36,7 +36,7 @@ Porygon-Z evolves from [Porygon2][5].
 | Thief| Round| Charge Beam| Giga Impact| 
 | Flash| Thunder Wave| Dream Eater| Swagger| 
 | Substitute| Secret Power| Dark Pulse| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Porygon][6]| [Porygon2][7]| [Porygon-Z][8]| 

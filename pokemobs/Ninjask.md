@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Nincada][2] |
+| [Nincada][2]<- | ->[Shedinja][1] |
 #Ninjask
  | 
 --- | ---
@@ -41,7 +41,7 @@ Ninjask evolves from [Nincada][5].
 | Swagger| U-turn| Substitute| Secret Power| 
 | Confide| Cut| Bug Buzz| Feint Attack| 
 | Gust| Night Slash| Silver Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

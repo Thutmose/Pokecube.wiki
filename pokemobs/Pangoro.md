@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pancham][2] |
+| [Pancham][2]<- | ->[Inkay][1] |
 #Pangoro
  | 
 --- | ---
@@ -46,7 +46,7 @@ Pangoro evolves from [Pancham][5].
 | Snarl| Dark Pulse| Power-Up Punch| Confide| 
 | Cut| Surf| Strength| Foul Play| 
 | Storm Throw| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pancham][6]| [Pangoro][7]| 

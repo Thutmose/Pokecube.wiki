@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Fennekin][2] |
+| [Fennekin][2]<- | ->[Delphox][1] |
 #Braixen
  | 
 --- | ---
@@ -37,7 +37,7 @@ Braixen evolves into [Delphox][5] at Level 36. Braixen evolves from [Fennekin][6
 | Incinerate| Dream Eater| Grass Knot| Swagger| 
 | Substitute| Secret Power| Power-Up Punch| Confide| 
 | Cut| Heat Wave| Hypnosis| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][7]| [Ninetales][8]| [Eevee][9]| [Vaporeon][10]| 

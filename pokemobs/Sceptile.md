@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Grovyle][2] |
+| [Grovyle][2]<- | ->[Torchic][1] |
 #Sceptile
  | 
 --- | ---
@@ -49,7 +49,7 @@ Sceptile evolves from [Grovyle][5].
 | Bullet Seed| Crunch| Crush Claw| Double Kick| 
 | Dragon Breath| Grass Whistle| Leech Seed| Magical Leaf| 
 | Mud Sport| Razor Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Charmander][9]| 

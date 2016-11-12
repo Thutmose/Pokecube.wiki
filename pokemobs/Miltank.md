@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Magby][2] |
+| [Magby][2]<- | ->[Blissey][1] |
 #Miltank
  | 
 --- | ---
@@ -40,7 +40,7 @@ Miltank is a Normal Pokemob.
 | Confide| Surf| Strength| Belch| 
 | Curse| Dizzy Punch| Double-Edge| Hammer Arm| 
 | Heart Stamp| Present| Seismic Toss| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Miltank][5]| 

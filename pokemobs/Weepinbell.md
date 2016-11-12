@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bellsprout][2] |
+| [Bellsprout][2]<- | ->[Victreebel][1] |
 #Weepinbell
  | 
 --- | ---
@@ -39,7 +39,7 @@ Weepinbell evolves into [Victreebel][5] when given a Leaf Stone. Weepinbell evol
 | Confide| Cut| Acid Spray| Belch| 
 | Bullet Seed| Clear Smog| Giga Drain| Leech Life| 
 | Magical Leaf| Power Whip| Tickle| Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Vileplume][10]| 

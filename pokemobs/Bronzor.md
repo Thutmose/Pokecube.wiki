@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chingling][2] |
+| [Chingling][2]<- | ->[Bronzong][1] |
 #Bronzor
  | 
 --- | ---
@@ -36,7 +36,7 @@ Bronzor evolves into [Bronzong][5] at Level 33.
 | Charge Beam| Rock Polish| Flash| Bulldoze| 
 | Rock Slide| Dream Eater| Grass Knot| Swagger| 
 | Substitute| Flash Cannon| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chingling][6]| [Bronzor][7]| [Bronzong][8]| 

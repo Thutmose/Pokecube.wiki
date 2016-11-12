@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Weedle][2] |
+| [Weedle][2]<- | ->[Beedrill][1] |
 #Kakuna
  | 
 --- | ---
@@ -21,7 +21,7 @@ Kakuna evolves into [Beedrill][5] at Level 10. Kakuna evolves from [Weedle][6].
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Poison Sting| String Shot| Bug Bite| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 

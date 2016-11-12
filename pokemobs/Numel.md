@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wailord][2] |
+| [Wailord][2]<- | ->[Camerupt][1] |
 #Numel
  | 
 --- | ---
@@ -41,7 +41,7 @@ Numel evolves into [Camerupt][5] at Level 33.
 | Strength| Ancient Power| Body Slam| Defense Curl| 
 | Growth| Heat Wave| Howl| Iron Head| 
 | Mud Bomb| Rollout| Scary Face| Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 

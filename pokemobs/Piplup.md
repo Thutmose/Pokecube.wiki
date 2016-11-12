@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Infernape][2] |
+| [Infernape][2]<- | ->[Prinplup][1] |
 #Piplup
  | 
 --- | ---
@@ -38,7 +38,7 @@ Piplup evolves into [Prinplup][5] at Level 16.
 | Waterfall| Dive| Agility| Double Hit| 
 | Icy Wind| Mud Sport| Mud-Slap| Snore| 
 | Supersonic| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

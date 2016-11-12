@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vibrava][2] |
+| [Vibrava][2]<- | ->[Cacnea][1] |
 #Flygon
  | 
 --- | ---
@@ -47,7 +47,7 @@ Flygon evolves from [Vibrava][5].
 | Fly| Strength| Bug Bite| Focus Energy| 
 | Fury Cutter| Gust| Mud Shot| Quick Attack| 
 | Signal Beam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

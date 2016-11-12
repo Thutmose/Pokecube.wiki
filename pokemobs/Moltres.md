@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zapdos][2] |
+| [Zapdos][2]<- | ->[Dratini][1] |
 #Moltres
  | 
 --- | ---
@@ -41,7 +41,7 @@ Moltres is a Fire/Flying Pokemob.
 | Incinerate| Will-O-Wisp| Giga Impact| Swagger| 
 | U-turn| Substitute| Rock Smash| Secret Power| 
 | Confide| Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Moltres][5]| 

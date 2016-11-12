@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Abra][2] |
+| [Abra][2]<- | ->[Alakazam][1] |
 #Kadabra
  | 
 --- | ---
@@ -35,7 +35,7 @@ Kadabra evolves into [Alakazam][5] after being traded. Kadabra evolves from [Abr
 | Substitute| Secret Power| Dazzling Gleam| Confide| 
 | Fire Punch| Guard Split| Ice Punch| Knock Off| 
 | Power Trick| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Abra][7]| [Kadabra][8]| [Alakazam][9]| [Machop][10]| 

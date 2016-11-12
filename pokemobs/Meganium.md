@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bayleef][2] |
+| [Bayleef][2]<- | ->[Cyndaquil][1] |
 #Meganium
  | 
 --- | ---
@@ -39,7 +39,7 @@ Meganium evolves from [Bayleef][5].
 | Rock Smash| Secret Power| Confide| Cut| 
 | Strength| Ancient Power| Counter| Grass Whistle| 
 | Heal Pulse| Leaf Storm| Leech Seed| Vine Whip| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chikorita][6]| [Bayleef][7]| [Meganium][8]| 

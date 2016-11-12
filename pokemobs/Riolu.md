@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Munchlax][2] |
+| [Munchlax][2]<- | ->[Lucario][1] |
 #Riolu
  | 
 --- | ---
@@ -34,7 +34,7 @@ Riolu evolves into [Lucario][5] when leveled up when Happy.
 | Bite| Blaze Kick| Bullet Punch| Circle Throw| 
 | Cross Chop| Crunch| High Jump Kick| Iron Defense| 
 | Low Kick| Sky Uppercut| Vacuum Wave| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Riolu][6]| [Lucario][7]| 

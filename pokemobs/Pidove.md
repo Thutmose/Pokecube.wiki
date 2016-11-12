@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Musharna][2] |
+| [Musharna][2]<- | ->[Tranquill][1] |
 #Pidove
  | 
 --- | ---
@@ -33,7 +33,7 @@ Pidove evolves into [Tranquill][5] at Level 21.
 | Round| Echoed Voice| Steel Wing| U-turn| 
 | Substitute| Secret Power| Confide| Fly| 
 | Hypnosis| Night Slash| Uproar| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

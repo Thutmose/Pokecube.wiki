@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Jynx][2] |
+| [Jynx][2]<- | ->[Magmar][1] |
 #Electabuzz
  | 
 --- | ---
@@ -41,7 +41,7 @@ Electabuzz evolves from [Elekid][5].
 | Confide| Strength| Cross Chop| Dynamic Punch| 
 | Feint| Fire Punch| Focus Punch| Hammer Arm| 
 | Ice Punch| Karate Chop| Meditate| Rolling Kick| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Electabuzz][6]| [Zapdos][7]| [Elekid][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Glalie][2] |
+| [Glalie][2]<- | ->[Sealeo][1] |
 #Spheal
  | 
 --- | ---
@@ -38,7 +38,7 @@ Spheal evolves into [Sealeo][5] at Level 32.
 | Strength| Waterfall| Dive| Belly Drum| 
 | Curse| Fissure| Signal Beam| Water Pulse| 
 | Water Sport| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 

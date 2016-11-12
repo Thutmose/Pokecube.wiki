@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Fletchinder][2] |
+| [Fletchinder][2]<- | ->[Scatterbug][1] |
 #Talonflame
  | 
 --- | ---
@@ -39,7 +39,7 @@ Talonflame evolves from [Fletchinder][5].
 | Overheat| Incinerate| Will-O-Wisp| Giga Impact| 
 | Swords Dance| Swagger| U-turn| Substitute| 
 | Secret Power| Confide| Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

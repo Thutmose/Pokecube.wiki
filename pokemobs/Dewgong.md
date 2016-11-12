@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Seel][2] |
+| [Seel][2]<- | ->[Grimer][1] |
 #Dewgong
  | 
 --- | ---
@@ -42,7 +42,7 @@ Dewgong evolves from [Seel][5].
 | Confide| Surf| Waterfall| Belch| 
 | Fake Out| Horn Drill| Icicle Spear| Iron Tail| 
 | Lick| Perish Song| Slam| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 

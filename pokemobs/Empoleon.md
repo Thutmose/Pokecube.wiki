@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Prinplup][2] |
+| [Prinplup][2]<- | ->[Starly][1] |
 #Empoleon
  | 
 --- | ---
@@ -46,7 +46,7 @@ Empoleon evolves from [Prinplup][5].
 | Dive| Agility| Bide| Double Hit| 
 | Icy Wind| Mud Sport| Mud-Slap| Snore| 
 | Supersonic| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

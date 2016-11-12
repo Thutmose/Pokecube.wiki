@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bagon][2] |
+| [Bagon][2]<- | ->[Salamence][1] |
 #Shelgon
  | 
 --- | ---
@@ -43,7 +43,7 @@ Shelgon evolves into [Salamence][5] at Level 50. Shelgon evolves from [Bagon][6]
 | Strength| Defense Curl| Dragon Dance| Dragon Pulse| 
 | Dragon Rage| Dragon Rush| Fire Fang| Hydro Pump| 
 | Thrash| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][7]| [Horsea][8]| [Seadra][9]| [Gyarados][10]| 

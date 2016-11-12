@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Goldeen][2] |
+| [Goldeen][2]<- | ->[Staryu][1] |
 #Seaking
  | 
 --- | ---
@@ -40,7 +40,7 @@ Seaking evolves from [Goldeen][5].
 | Aqua Tail| Body Slam| Hydro Pump| Mud Shot| 
 | Mud Sport| Mud-Slap| Psybeam| Signal Beam| 
 | Skull Bash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

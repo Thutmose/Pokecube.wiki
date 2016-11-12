@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tynamo][2] |
+| [Tynamo][2]<- | ->[Eelektross][1] |
 #Eelektrik
  | 
 --- | ---
@@ -37,7 +37,7 @@ Eelektrik evolves into [Eelektross][5] when given a Thunder Stone. Eelektrik evo
 | Round| Acrobatics| Flash| Volt Switch| 
 | Swagger| U-turn| Substitute| Flash Cannon| 
 | Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tynamo][7]| [Eelektrik][8]| [Eelektross][9]| 

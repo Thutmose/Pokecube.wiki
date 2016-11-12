@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Azelf][2] |
+| [Azelf][2]<- | ->[Palkia][1] |
 #Dialga
  | 
 --- | ---
@@ -40,7 +40,7 @@ Dialga is a Steel/Dragon Pokemob.
 | Rock Slide| Dragon Tail| Swagger| Substitute| 
 | Rock Smash| Secret Power| Confide| Cut| 
 | Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Dialga][5]| 

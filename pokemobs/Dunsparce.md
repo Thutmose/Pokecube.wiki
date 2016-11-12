@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Forretress][2] |
+| [Forretress][2]<- | ->[Gligar][1] |
 #Dunsparce
  | 
 --- | ---
@@ -43,7 +43,7 @@ Dunsparce is a Normal Pokemob.
 | Strength| Agility| Astonish| Bide| 
 | Bite| Curse| Headbutt| Hex| 
 | Snore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ekans][5]| [Arbok][6]| [Dunsparce][7]| [Snivy][8]| 

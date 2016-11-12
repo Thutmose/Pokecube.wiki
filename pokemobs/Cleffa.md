@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pichu][2] |
+| [Pichu][2]<- | ->[Igglybuff][1] |
 #Cleffa
  | 
 --- | ---
@@ -32,7 +32,7 @@ Cleffa evolves into [Clefairy][5] when leveled up when Happy.
 | Covet| Fake Tears| Heal Pulse| Metronome| 
 | Present| Splash| Stored Power| Tickle| 
 | Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Clefairy][6]| [Clefable][7]| [Staryu][8]| [Cleffa][9]| 

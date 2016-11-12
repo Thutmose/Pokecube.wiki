@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Drowzee][2] |
+| [Drowzee][2]<- | ->[Krabby][1] |
 #Hypno
  | 
 --- | ---
@@ -44,7 +44,7 @@ Hypno evolves from [Drowzee][5].
 | Grass Knot| Substitute| Secret Power| Power-Up Punch| 
 | Dazzling Gleam| Confide| Fire Punch| Flatter| 
 | Ice Punch| Psycho Cut| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Drowzee][6]| [Hypno][7]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mareep][2] |
+| [Mareep][2]<- | ->[Ampharos][1] |
 #Flaaffy
  | 
 --- | ---
@@ -41,7 +41,7 @@ Flaaffy evolves into [Ampharos][5] at Level 30. Flaaffy evolves from [Mareep][6]
 | Wild Charge| Rock Smash| Secret Power| Power-Up Punch| 
 | Confide| Strength| Agility| Body Slam| 
 | Flatter| Iron Tail| Sand Attack| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][7]| [Slowbro][8]| [Mareep][9]| [Flaaffy][10]| 

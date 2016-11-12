@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Palkia][2] |
+| [Palkia][2]<- | ->[Giratina][1] |
 #Regigigas
  | 
 --- | ---
@@ -35,7 +35,7 @@ Regigigas is a Normal Pokemob.
 | Bulldoze| Rock Slide| Swagger| Substitute| 
 | Rock Smash| Secret Power| Power-Up Punch| Confide| 
 | Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Regigigas][5]| 

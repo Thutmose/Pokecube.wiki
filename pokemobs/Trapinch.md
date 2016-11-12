@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Spinda][2] |
+| [Spinda][2]<- | ->[Vibrava][1] |
 #Trapinch
  | 
 --- | ---
@@ -40,7 +40,7 @@ Trapinch evolves into [Vibrava][5] at Level 35.
 | Substitute| Rock Smash| Secret Power| Confide| 
 | Strength| Bug Bite| Focus Energy| Fury Cutter| 
 | Gust| Mud Shot| Quick Attack| Signal Beam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

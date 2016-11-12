@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Glaceon][2] |
+| [Glaceon][2]<- | ->[Mamoswine][1] |
 #Gliscor
  | 
 --- | ---
@@ -53,7 +53,7 @@ Gliscor evolves from [Gligar][5].
 | Cross Poison| Double-Edge| Feint| Metal Claw| 
 | Poison Tail| Power Trick| Razor Wind| Rock Climb| 
 | Sand Tomb| Wing Attack| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

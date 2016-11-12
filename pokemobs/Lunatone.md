@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Altaria][2] |
+| [Altaria][2]<- | ->[Solrock][1] |
 #Lunatone
  | 
 --- | ---
@@ -39,7 +39,7 @@ Lunatone is a Rock/Psychic Pokemob.
 | Flash| Gyro Ball| Bulldoze| Dream Eater| 
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lunatone][5]| [Solrock][6]| 

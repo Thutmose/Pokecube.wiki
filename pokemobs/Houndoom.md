@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Houndour][2] |
+| [Houndour][2]<- | ->[Kingdra][1] |
 #Houndoom
  | 
 --- | ---
@@ -45,7 +45,7 @@ Houndoom evolves from [Houndour][5].
 | Rock Smash| Secret Power| Snarl| Dark Pulse| 
 | Confide| Strength| Counter| Feint| 
 | Fire Spin| Pursuit| Rage| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

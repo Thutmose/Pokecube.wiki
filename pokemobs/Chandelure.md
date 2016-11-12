@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lampent][2] |
+| [Lampent][2]<- | ->[Axew][1] |
 #Chandelure
  | 
 --- | ---
@@ -31,7 +31,7 @@ Chandelure evolves from [Lampent][5].
 | Dream Eater| Swagger| Substitute| Secret Power| 
 | Dark Pulse| Confide| Acid| Acid Armor| 
 | Captivate| Clear Smog| Heat Wave| Power Split| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Litwick][6]| [Lampent][7]| [Chandelure][8]| 

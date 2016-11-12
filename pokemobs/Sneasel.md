@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Heracross][2] |
+| [Heracross][2]<- | ->[Teddiursa][1] |
 #Sneasel
  | 
 --- | ---
@@ -41,7 +41,7 @@ Sneasel evolves into [Weavile][5] when given a Iron Axe.
 | Surf| Strength| Avalanche| Bite| 
 | Counter| Crush Claw| Double Hit| Fake Out| 
 | Feint| Ice Punch| Icicle Crash| Pursuit| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

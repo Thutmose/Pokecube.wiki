@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Keldeo][2] |
+| [Keldeo][2]<- | ->[Genesect][1] |
 #Meloetta
  | 
 --- | ---
@@ -44,7 +44,7 @@ Meloetta is a Normal/Psychic Pokemob.
 | Fire Punch| Ice Punch| Knock Off| Last Resort| 
 | Low Kick| Signal Beam| Snore| Thunder Punch| 
 | Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meloetta][5]| 

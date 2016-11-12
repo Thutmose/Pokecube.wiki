@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tepig][2] |
+| [Tepig][2]<- | ->[Emboar][1] |
 #Pignite
  | 
 --- | ---
@@ -44,7 +44,7 @@ Pignite evolves into [Emboar][5] at Level 36. Pignite evolves from [Tepig][6].
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Body Slam| Covet| Curse| Magnitude| 
 | Sucker Punch| Superpower| Thrash| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][7]| [Primeape][8]| [Swinub][9]| [Piloswine][10]| 

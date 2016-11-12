@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mothim][2] |
+| [Mothim][2]<- | ->[Vespiquen][1] |
 #Combee
  | 
 --- | ---
@@ -23,7 +23,7 @@ Combee evolves into [Vespiquen][5] at Level 21.
 | --- | --- | --- | --- |
 | Snore| Air Cutter| Ominous Wind| Swift| 
 | Mud-Slap| String Shot| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Regice][2] |
+| [Regice][2]<- | ->[Latias][1] |
 #Registeel
  | 
 --- | ---
@@ -43,7 +43,7 @@ Registeel is a Steel Pokemob.
 | Thunder Wave| Rock Slide| Swagger| Substitute| 
 | Rock Smash| Secret Power| Power-Up Punch| Confide| 
 | Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Registeel][5]| 

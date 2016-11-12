@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Aron][2] |
+| [Aron][2]<- | ->[Aggron][1] |
 #Lairon
  | 
 --- | ---
@@ -44,7 +44,7 @@ Lairon evolves into [Aggron][5] at Level 42. Lairon evolves from [Aron][6].
 | Strength| Body Slam| Curse| Dragon Rush| 
 | Head Smash| Screech| Smelling Salts| Stealth Rock| 
 | Stomp| Superpower| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Aron][7]| [Lairon][8]| [Aggron][9]| 

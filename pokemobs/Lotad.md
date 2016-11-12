@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dustox][2] |
+| [Dustox][2]<- | ->[Lombre][1] |
 #Lotad
  | 
 --- | ---
@@ -35,7 +35,7 @@ Lotad evolves into [Lombre][5] at Level 14.
 | Secret Power| Confide| Surf| Counter| 
 | Leech Seed| Razor Leaf| Sweet Scent| Teeter Dance| 
 | Tickle| Water Gun| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

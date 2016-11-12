@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pelipper][2] |
+| [Pelipper][2]<- | ->[Kirlia][1] |
 #Ralts
  | 
 --- | ---
@@ -39,7 +39,7 @@ Ralts evolves into [Kirlia][5] at Level 20.
 | Thunder Wave| Grass Knot| Swagger| Substitute| 
 | Secret Power| Dazzling Gleam| Confide| Confuse Ray| 
 | Memento| Shadow Sneak| Synchronoise| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

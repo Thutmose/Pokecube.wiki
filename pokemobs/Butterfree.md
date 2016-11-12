@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Metapod][2] |
+| [Metapod][2]<- | ->[Weedle][1] |
 #Butterfree
  | 
 --- | ---
@@ -39,7 +39,7 @@ Butterfree evolves from [Metapod][5].
 | Flash| Struggle Bug| Infestation| Dream Eater| 
 | Swagger| U-turn| Substitute| Secret Power| 
 | Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Donphan][2] |
+| [Donphan][2]<- | ->[Stantler][1] |
 #Porygon2
  | 
 --- | ---
@@ -36,7 +36,7 @@ Porygon2 evolves into [Porygon-Z][5] when given a Dubious disc. Porygon2 evolves
 | Thief| Round| Charge Beam| Giga Impact| 
 | Flash| Thunder Wave| Dream Eater| Swagger| 
 | Substitute| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Porygon][7]| [Porygon2][8]| [Porygon-Z][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Huntail][2] |
+| [Huntail][2]<- | ->[Relicanth][1] |
 #Gorebyss
  | 
 --- | ---
@@ -38,7 +38,7 @@ Gorebyss evolves from [Clamperl][5].
 | Swagger| Substitute| Secret Power| Confide| 
 | Surf| Waterfall| Body Slam| Brine| 
 | Confuse Ray| Mud Sport| Muddy Water| Supersonic| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

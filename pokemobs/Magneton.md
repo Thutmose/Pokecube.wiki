@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Magnemite][2] |
+| [Magnemite][2]<- | ->[Farfetch'd][1] |
 #Magneton
  | 
 --- | ---
@@ -44,7 +44,7 @@ Magneton evolves from [Magnemite][6].
 | Explosion| Giga Impact| Flash| Volt Switch| 
 | Swagger| Substitute| Wild Charge| Secret Power| 
 | Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Magnemite][7]| [Magneton][8]| [Magnezone][9]| 

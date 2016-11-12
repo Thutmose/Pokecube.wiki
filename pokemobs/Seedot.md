@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ludicolo][2] |
+| [Ludicolo][2]<- | ->[Nuzleaf][1] |
 #Seedot
  | 
 --- | ---
@@ -30,7 +30,7 @@ Seedot evolves into [Nuzleaf][5] at Level 14.
 | Confide| Amnesia| Bullet Seed| Defog| 
 | Foul Play| Leech Seed| Nasty Plot| Quick Attack| 
 | Razor Wind| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

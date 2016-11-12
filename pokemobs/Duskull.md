@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Banette][2] |
+| [Banette][2]<- | ->[Dusclops][1] |
 #Duskull
  | 
 --- | ---
@@ -36,7 +36,7 @@ Duskull evolves into [Dusclops][5] at Level 37.
 | Infestation| Dream Eater| Swagger| Substitute| 
 | Secret Power| Dark Pulse| Confide| Feint Attack| 
 | Memento| Ominous Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][6]| [Haunter][7]| [Gengar][8]| [Duskull][9]| 

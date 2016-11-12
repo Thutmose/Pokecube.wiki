@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Spoink][2] |
+| [Spoink][2]<- | ->[Spinda][1] |
 #Grumpig
  | 
 --- | ---
@@ -41,7 +41,7 @@ Grumpig evolves from [Spoink][5].
 | Dream Eater| Grass Knot| Swagger| Substitute| 
 | Secret Power| Power-Up Punch| Confide| Amnesia| 
 | Extrasensory| Future Sight| Mirror Coat| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 

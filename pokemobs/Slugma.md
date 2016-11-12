@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ursaring][2] |
+| [Ursaring][2]<- | ->[Magcargo][1] |
 #Slugma
  | 
 --- | ---
@@ -40,7 +40,7 @@ Slugma evolves into [Magcargo][5] at Level 38.
 | Rock Smash| Secret Power| Confide| Acid Armor| 
 | Curse| Heat Wave| Inferno| Memento| 
 | Rollout| Smokescreen| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slugma][6]| [Magcargo][7]| 

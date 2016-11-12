@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Samurott][2] |
+| [Samurott][2]<- | ->[Watchog][1] |
 #Patrat
  | 
 --- | ---
@@ -35,7 +35,7 @@ Patrat evolves into [Watchog][5] at Level 20.
 | Substitute| Secret Power| Confide| Cut| 
 | Assurance| Iron Tail| Pursuit| Revenge| 
 | Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

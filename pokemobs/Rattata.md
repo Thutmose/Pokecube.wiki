@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pidgeot][2] |
+| [Pidgeot][2]<- | ->[Raticate][1] |
 #Rattata
  | 
 --- | ---
@@ -38,7 +38,7 @@ Rattata evolves into [Raticate][5] at Level 20.
 | Rock Smash| Secret Power| Confide| Cut| 
 | Counter| Flame Wheel| Fury Swipes| Last Resort| 
 | Revenge| Screech| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Furret][2] |
+| [Furret][2]<- | ->[Noctowl][1] |
 #Hoothoot
  | 
 --- | ---
@@ -38,7 +38,7 @@ Hoothoot evolves into [Noctowl][5] at Level 20.
 | Secret Power| Confide| Fly| Agility| 
 | Defog| Feint Attack| Mirror Move| Night Shade| 
 | Sky Attack| Supersonic| Whirlwind| Wing Attack| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

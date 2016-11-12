@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Misdreavus][2] |
+| [Misdreavus][2]<- | ->[Wobbuffet][1] |
 #Unown
  | 
 --- | ---
@@ -15,7 +15,7 @@ Unown is a Psychic Pokemob.
 | Level | Move | 
 | --- | --- | 
 | -| Hidden Power| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Unown][5]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Absol][2] |
+| [Absol][2]<- | ->[Snorunt][1] |
 #Wynaut
  | 
 --- | ---
@@ -18,7 +18,7 @@ Wynaut evolves into [Wobbuffet][5] at Level 15.
 | -| Charm| 
 | 15| Counter| 
 | 15| Mirror Coat| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wobbuffet][6]| [Wynaut][7]| 

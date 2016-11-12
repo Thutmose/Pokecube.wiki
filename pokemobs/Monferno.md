@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chimchar][2] |
+| [Chimchar][2]<- | ->[Infernape][1] |
 #Monferno
  | 
 --- | ---
@@ -43,7 +43,7 @@ Monferno evolves into [Infernape][5] at Level 36. Monferno evolves from [Chimcha
 | Strength| Blaze Kick| Counter| Double Kick| 
 | Fake Out| Fire Punch| Focus Energy| Focus Punch| 
 | Heat Wave| Submission| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][7]| [Primeape][8]| [Aipom][9]| [Chimchar][10]| 

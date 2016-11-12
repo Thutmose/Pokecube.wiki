@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Buizel][2] |
+| [Buizel][2]<- | ->[Cherubi][1] |
 #Floatzel
  | 
 --- | ---
@@ -47,7 +47,7 @@ Floatzel evolves from [Buizel][5].
 | Surf| Strength| Waterfall| Dive| 
 | Double Slap| Fury Cutter| Fury Swipes| Headbutt| 
 | Mud-Slap| Slash| Tail Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

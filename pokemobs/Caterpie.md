@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Blastoise][2] |
+| [Blastoise][2]<- | ->[Metapod][1] |
 #Caterpie
  | 
 --- | ---
@@ -21,7 +21,7 @@ Caterpie evolves into [Metapod][5] at Level 7.
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Electroweb| Snore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

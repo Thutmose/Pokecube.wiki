@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Electabuzz][2] |
+| [Electabuzz][2]<- | ->[Pinsir][1] |
 #Magmar
  | 
 --- | ---
@@ -43,7 +43,7 @@ Magmar evolves from [Magby][5].
 | Dynamic Punch| Flare Blitz| Focus Energy| Iron Tail| 
 | Karate Chop| Mach Punch| Mega Punch| Screech| 
 | Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Magmar][6]| [Magby][7]| 

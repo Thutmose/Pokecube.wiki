@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Venipede][2] |
+| [Venipede][2]<- | ->[Scolipede][1] |
 #Whirlipede
  | 
 --- | ---
@@ -41,7 +41,7 @@ Whirlipede evolves into [Scolipede][5] at Level 30. Whirlipede evolves from [Ven
 | Infestation| Poison Jab| Swagger| Substitute| 
 | Rock Smash| Secret Power| Confide| Pin Missile| 
 | Spikes| Take Down| Toxic Spikes| Twineedle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Venipede][7]| [Whirlipede][8]| [Scolipede][9]| 

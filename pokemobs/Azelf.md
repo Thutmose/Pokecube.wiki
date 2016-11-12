@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mesprit][2] |
+| [Mesprit][2]<- | ->[Dialga][1] |
 #Azelf
  | 
 --- | ---
@@ -36,7 +36,7 @@ Azelf is a Psychic Pokemob.
 | Thunder Wave| Dream Eater| Grass Knot| Swagger| 
 | U-turn| Substitute| Secret Power| Power-Up Punch| 
 | Dazzling Gleam| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Azelf][5]| 

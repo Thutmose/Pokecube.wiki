@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zubat][2] |
+| [Zubat][2]<- | ->[Oddish][1] |
 #Golbat
  | 
 --- | ---
@@ -44,7 +44,7 @@ Golbat evolves into [Crobat][5] when leveled up when Happy. Golbat evolves from 
 | Giga Drain| Gust| Hypnosis| Nasty Plot| 
 | Pursuit| Quick Attack| Venom Drench| Whirlwind| 
 | Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zubat][7]| [Golbat][8]| [Crobat][9]| [Woobat][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Houndoom][2] |
+| [Houndoom][2]<- | ->[Phanpy][1] |
 #Kingdra
  | 
 --- | ---
@@ -44,7 +44,7 @@ Kingdra evolves from [Seadra][5].
 | Dragon Breath| Dragon Rage| Muddy Water| Octazooka| 
 | Outrage| Razor Wind| Signal Beam| Splash| 
 | Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

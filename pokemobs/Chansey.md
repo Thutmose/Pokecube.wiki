@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Rhydon][2] |
+| [Rhydon][2]<- | ->[Tangela][1] |
 #Chansey
  | 
 --- | ---
@@ -44,7 +44,7 @@ Chansey evolves into [Blissey][5] when leveled up when Happy. Chansey evolves fr
 | Secret Power| Power-Up Punch| Dazzling Gleam| Confide| 
 | Strength| Counter| Metronome| Mud Bomb| 
 | Present| Seismic Toss| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chansey][7]| [Blissey][8]| [Happiny][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Grumpig][2] |
+| [Grumpig][2]<- | ->[Trapinch][1] |
 #Spinda
  | 
 --- | ---
@@ -37,7 +37,7 @@ Spinda is a Normal Pokemob.
 | Fake Out| Fake Tears| Guard Split| Icy Wind| 
 | Psycho Cut| Rapid Spin| Smelling Salts| Water Pulse| 
 | Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Spinda][5]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Braixen][2] |
+| [Braixen][2]<- | ->[Froakie][1] |
 #Delphox
  | 
 --- | ---
@@ -43,7 +43,7 @@ Delphox evolves from [Braixen][5].
 | Dream Eater| Grass Knot| Swagger| Substitute| 
 | Secret Power| Power-Up Punch| Dazzling Gleam| Confide| 
 | Cut| Heat Wave| Hypnosis| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

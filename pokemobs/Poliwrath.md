@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Poliwhirl][2] |
+| [Poliwhirl][2]<- | ->[Abra][1] |
 #Poliwrath
  | 
 --- | ---
@@ -36,7 +36,7 @@ Poliwrath evolves from [Poliwhirl][5].
 | Confide| Surf| Strength| Waterfall| 
 | Dive| Ice Ball| Mud Shot| Splash| 
 | Water Pulse| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Poliwag][6]| [Poliwhirl][7]| [Poliwrath][8]| [Politoed][9]| 

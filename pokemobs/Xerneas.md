@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Noivern][2] |
+| [Noivern][2]<- | ->[Yveltal][1] |
 #Xerneas
  | 
 --- | ---
@@ -36,7 +36,7 @@ Xerneas is a Fairy Pokemob.
 | Rock Slide| Grass Knot| Swagger| Substitute| 
 | Flash Cannon| Secret Power| Dazzling Gleam| Confide| 
 | Cut| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Xerneas][5]| 

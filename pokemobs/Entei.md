@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Raikou][2] |
+| [Raikou][2]<- | ->[Suicune][1] |
 #Entei
  | 
 --- | ---
@@ -40,7 +40,7 @@ Entei is a Fire Pokemob.
 | Will-O-Wisp| Giga Impact| Flash| Stone Edge| 
 | Bulldoze| Substitute| Rock Smash| Secret Power| 
 | Snarl| Confide| Cut| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Entei][5]| 

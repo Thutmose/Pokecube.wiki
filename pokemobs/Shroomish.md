@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Masquerain][2] |
+| [Masquerain][2]<- | ->[Breloom][1] |
 #Shroomish
  | 
 --- | ---
@@ -36,7 +36,7 @@ Shroomish evolves into [Breloom][5] at Level 23.
 | Substitute| Secret Power| Confide| Bullet Seed| 
 | Charm| Drain Punch| Fake Tears| Focus Punch| 
 | Wake-Up Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Tyrogue][8]| [Shroomish][9]| 

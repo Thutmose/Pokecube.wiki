@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Petilil][2] |
+| [Petilil][2]<- | ->[Sandile][1] |
 #Lilligant
  | 
 --- | ---
@@ -32,7 +32,7 @@ Lilligant evolves from [Petilil][5].
 | Swagger| Substitute| Secret Power| Confide| 
 | Cut| Bide| Charm| Grass Whistle| 
 | Sweet Scent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

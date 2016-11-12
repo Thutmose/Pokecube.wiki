@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Metang][2] |
+| [Metang][2]<- | ->[Regirock][1] |
 #Metagross
  | 
 --- | ---
@@ -42,7 +42,7 @@ Metagross evolves from [Metang][5].
 | Grass Knot| Swagger| Substitute| Flash Cannon| 
 | Rock Smash| Secret Power| Power-Up Punch| Confide| 
 | Cut| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Beldum][6]| [Metang][7]| [Metagross][8]| 

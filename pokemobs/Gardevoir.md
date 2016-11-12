@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kirlia][2] |
+| [Kirlia][2]<- | ->[Surskit][1] |
 #Gardevoir
  | 
 --- | ---
@@ -48,7 +48,7 @@ Gardevoir evolves from [Kirlia][5].
 | Thunder Wave| Grass Knot| Swagger| Substitute| 
 | Secret Power| Dazzling Gleam| Confide| Confuse Ray| 
 | Memento| Shadow Sneak| Synchronoise| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

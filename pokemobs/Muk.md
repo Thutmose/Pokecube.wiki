@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Grimer][2] |
+| [Grimer][2]<- | ->[Shellder][1] |
 #Muk
  | 
 --- | ---
@@ -46,7 +46,7 @@ Muk evolves from [Grimer][5].
 | Dark Pulse| Power-Up Punch| Confide| Strength| 
 | Acid Spray| Curse| Lick| Scary Face| 
 | Shadow Punch| Shadow Sneak| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 

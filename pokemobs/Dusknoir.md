@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gallade][2] |
+| [Gallade][2]<- | ->[Froslass][1] |
 #Dusknoir
  | 
 --- | ---
@@ -47,7 +47,7 @@ Dusknoir evolves from [Dusclops][5].
 | Rock Smash| Secret Power| Dark Pulse| Power-Up Punch| 
 | Confide| Strength| Feint Attack| Memento| 
 | Ominous Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][6]| [Haunter][7]| [Gengar][8]| [Duskull][9]| 

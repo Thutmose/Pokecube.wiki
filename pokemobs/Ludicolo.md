@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lombre][2] |
+| [Lombre][2]<- | ->[Seedot][1] |
 #Ludicolo
  | 
 --- | ---
@@ -32,7 +32,7 @@ Ludicolo evolves from [Lombre][5].
 | Strength| Waterfall| Dive| Counter| 
 | Giga Drain| Leech Seed| Razor Leaf| Sweet Scent| 
 | Teeter Dance| Tickle| Water Gun| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vanillite][2] |
+| [Vanillite][2]<- | ->[Vanilluxe][1] |
 #Vanillish
  | 
 --- | ---
@@ -38,7 +38,7 @@ Vanillish evolves into [Vanilluxe][5] at Level 47. Vanillish evolves from [Vanil
 | Explosion| Frost Breath| Swagger| Substitute| 
 | Flash Cannon| Secret Power| Confide| Autotomize| 
 | Ice Shard| Iron Defense| Powder Snow| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][7]| [Glalie][8]| [Froslass][9]| [Vanillite][10]| 

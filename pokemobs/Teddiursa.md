@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sneasel][2] |
+| [Sneasel][2]<- | ->[Ursaring][1] |
 #Teddiursa
  | 
 --- | ---
@@ -42,7 +42,7 @@ Teddiursa evolves into [Ursaring][5] at Level 30.
 | Chip Away| Close Combat| Counter| Cross Chop| 
 | Crunch| Double-Edge| Metal Claw| Night Slash| 
 | Play Rough| Seismic Toss| Take Down| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 

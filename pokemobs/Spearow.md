@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Raticate][2] |
+| [Raticate][2]<- | ->[Fearow][1] |
 #Spearow
  | 
 --- | ---
@@ -35,7 +35,7 @@ Spearow evolves into [Fearow][5] at Level 20.
 | Secret Power| Confide| Fly| Astonish| 
 | Feint Attack| Quick Attack| Razor Wind| Scary Face| 
 | Sky Attack| Tri Attack| Uproar| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Jumpluff][2] |
+| [Jumpluff][2]<- | ->[Sunkern][1] |
 #Aipom
  | 
 --- | ---
@@ -40,7 +40,7 @@ Aipom evolves into [Ambipom][5] when leveled up and knows Double Hit.
 | Confide| Cut| Strength| Bounce| 
 | Counter| Covet| Double Slap| Fake Out| 
 | Pursuit| Revenge| Slam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 

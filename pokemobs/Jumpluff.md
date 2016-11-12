@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Skiploom][2] |
+| [Skiploom][2]<- | ->[Aipom][1] |
 #Jumpluff
  | 
 --- | ---
@@ -43,7 +43,7 @@ Jumpluff evolves from [Skiploom][5].
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| Amnesia| Confusion| 
 | Cotton Guard| Double-Edge| Seed Bomb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Hoppip][6]| [Skiploom][7]| [Jumpluff][8]| [Cottonee][9]| 

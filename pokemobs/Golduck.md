@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Psyduck][2] |
+| [Psyduck][2]<- | ->[Mankey][1] |
 #Golduck
  | 
 --- | ---
@@ -44,7 +44,7 @@ Golduck evolves from [Psyduck][5].
 | Strength| Waterfall| Dive| Clear Smog| 
 | Confuse Ray| Cross Chop| Future Sight| Hypnosis| 
 | Mud Bomb| Psybeam| Synchronoise| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

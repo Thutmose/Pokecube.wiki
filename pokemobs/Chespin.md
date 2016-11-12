@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Genesect][2] |
+| [Genesect][2]<- | ->[Quilladin][1] |
 #Chespin
  | 
 --- | ---
@@ -41,7 +41,7 @@ Chespin evolves into [Quilladin][5] at Level 16.
 | Secret Power| Power-Up Punch| Confide| Cut| 
 | Strength| Belly Drum| Curse| Defense Curl| 
 | Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

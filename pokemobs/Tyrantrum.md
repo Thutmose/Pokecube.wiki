@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tyrunt][2] |
+| [Tyrunt][2]<- | ->[Amaura][1] |
 #Tyrantrum
  | 
 --- | ---
@@ -45,7 +45,7 @@ Tyrantrum evolves from [Tyrunt][5].
 | Rock Smash| Secret Power| Dark Pulse| Confide| 
 | Strength| Curse| Dragon Dance| Fire Fang| 
 | Ice Fang| Poison Fang| Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 

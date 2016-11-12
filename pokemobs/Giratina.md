@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Regigigas][2] |
+| [Regigigas][2]<- | ->[Cresselia][1] |
 #Giratina
  | 
 --- | ---
@@ -39,7 +39,7 @@ Giratina is a Ghost/Dragon Pokemob.
 | Dragon Tail| Dream Eater| Swagger| Substitute| 
 | Rock Smash| Secret Power| Dark Pulse| Confide| 
 | Cut| Fly| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Giratina][5]| 

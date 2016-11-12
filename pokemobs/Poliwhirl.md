@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Poliwag][2] |
+| [Poliwag][2]<- | ->[Poliwrath][1] |
 #Poliwhirl
  | 
 --- | ---
@@ -41,7 +41,7 @@ Poliwhirl evolves into [Poliwrath][5] when given a Water Stone. Poliwhirl evolve
 | Secret Power| Power-Up Punch| Confide| Surf| 
 | Strength| Waterfall| Dive| Ice Ball| 
 | Splash| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Poliwag][8]| [Poliwhirl][9]| [Poliwrath][10]| [Politoed][11]| 

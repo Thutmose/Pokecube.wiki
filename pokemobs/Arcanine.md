@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Growlithe][2] |
+| [Growlithe][2]<- | ->[Poliwag][1] |
 #Arcanine
  | 
 --- | ---
@@ -34,7 +34,7 @@ Arcanine evolves from [Growlithe][5].
 | Covet| Crunch| Double Kick| Double-Edge| 
 | Fire Spin| Flare Blitz| Heat Wave| Howl| 
 | Iron Tail| Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Unown][2] |
+| [Unown][2]<- | ->[Girafarig][1] |
 #Wobbuffet
  | 
 --- | ---
@@ -21,7 +21,7 @@ Wobbuffet evolves from [Wynaut][5].
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Splash| Charm| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wobbuffet][6]| [Wynaut][7]| 

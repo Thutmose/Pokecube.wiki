@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cubchoo][2] |
+| [Cubchoo][2]<- | ->[Stunfisk][1] |
 #Beartic
  | 
 --- | ---
@@ -47,7 +47,7 @@ Beartic evolves from [Cubchoo][5].
 | Surf| Strength| Dive| Assurance| 
 | Avalanche| Focus Punch| Ice Punch| Night Slash| 
 | Play Rough| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gible][2] |
+| [Gible][2]<- | ->[Garchomp][1] |
 #Gabite
  | 
 --- | ---
@@ -40,7 +40,7 @@ Gabite evolves into [Garchomp][5] at Level 48. Gabite evolves from [Gible][6].
 | Body Slam| Double-Edge| Dragon Breath| Iron Head| 
 | Iron Tail| Metal Claw| Mud Shot| Outrage| 
 | Rock Climb| Scary Face| Thrash| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][7]| [Horsea][8]| [Seadra][9]| [Gyarados][10]| 

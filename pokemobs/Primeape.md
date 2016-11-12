@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mankey][2] |
+| [Mankey][2]<- | ->[Growlithe][1] |
 #Primeape
  | 
 --- | ---
@@ -44,7 +44,7 @@ Primeape evolves from [Mankey][5].
 | Power-Up Punch| Confide| Strength| Counter| 
 | Focus Punch| Meditate| Night Slash| Revenge| 
 | Smelling Salts| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Aipom][8]| [Swinub][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pidgeotto][2] |
+| [Pidgeotto][2]<- | ->[Rattata][1] |
 #Pidgeot
  | 
 --- | ---
@@ -41,7 +41,7 @@ Pidgeot evolves from [Pidgeotto][5].
 | Substitute| Secret Power| Confide| Fly| 
 | Air Cutter| Brave Bird| Defog| Feint Attack| 
 | Pursuit| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

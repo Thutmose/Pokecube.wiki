@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Piloswine][2] |
+| [Piloswine][2]<- | ->[Remoraid][1] |
 #Corsola
  | 
 --- | ---
@@ -40,7 +40,7 @@ Corsola is a Water/Rock Pokemob.
 | Secret Power| Confide| Surf| Strength| 
 | Amnesia| Bide| Confuse Ray| Curse| 
 | Head Smash| Icicle Spear| Screech| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Corsola][5]| 

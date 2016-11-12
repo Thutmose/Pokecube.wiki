@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Barboach][2] |
+| [Barboach][2]<- | ->[Corphish][1] |
 #Whiscash
  | 
 --- | ---
@@ -47,7 +47,7 @@ Whiscash evolves from [Barboach][5].
 | Strength| Waterfall| Dive| Dragon Dance| 
 | Earth Power| Hydro Pump| Mud Shot| Spark| 
 | Take Down| Thrash| Whirlpool| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

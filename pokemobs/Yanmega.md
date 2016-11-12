@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Togekiss][2] |
+| [Togekiss][2]<- | ->[Leafeon][1] |
 #Yanmega
  | 
 --- | ---
@@ -46,7 +46,7 @@ Yanmega evolves from [Yanma][5].
 | Substitute| Secret Power| Confide| Double-Edge| 
 | Feint Attack| Leech Life| Signal Beam| Silver Wind| 
 | Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dragonite][2] |
+| [Dragonite][2]<- | ->[Mew][1] |
 #Mewtwo
  | 
 --- | ---
@@ -39,7 +39,7 @@ Mewtwo is a Psychic Pokemob.
 | Grass Knot| Swagger| Substitute| Rock Smash| 
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mewtwo][5]| 

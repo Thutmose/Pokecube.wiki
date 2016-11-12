@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Swablu][2] |
+| [Swablu][2]<- | ->[Lunatone][1] |
 #Altaria
  | 
 --- | ---
@@ -47,7 +47,7 @@ Altaria evolves from [Swablu][5].
 | Rock Smash| Secret Power| Dazzling Gleam| Confide| 
 | Fly| Agility| Dragon Rush| Hyper Voice| 
 | Pursuit| Rage| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mantyke][2] |
+| [Mantyke][2]<- | ->[Abomasnow][1] |
 #Snover
  | 
 --- | ---
@@ -34,7 +34,7 @@ Snover evolves into [Abomasnow][5] at Level 40.
 | Avalanche| Bullet Seed| Double-Edge| Growth| 
 | Leech Seed| Magical Leaf| Seed Bomb| Skull Bash| 
 | Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

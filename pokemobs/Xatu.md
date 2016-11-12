@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Natu][2] |
+| [Natu][2]<- | ->[Mareep][1] |
 #Xatu
  | 
 --- | ---
@@ -40,7 +40,7 @@ Xatu evolves from [Natu][5].
 | U-turn| Substitute| Secret Power| Dazzling Gleam| 
 | Confide| Fly| Drill Peck| Feint Attack| 
 | Quick Attack| Sucker Punch| Synchronoise| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

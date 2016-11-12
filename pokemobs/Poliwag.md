@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Arcanine][2] |
+| [Arcanine][2]<- | ->[Poliwhirl][1] |
 #Poliwag
  | 
 --- | ---
@@ -36,7 +36,7 @@ Poliwag evolves into [Poliwhirl][5] at Level 25.
 | Round| Scald| Swagger| Substitute| 
 | Secret Power| Confide| Surf| Waterfall| 
 | Dive| Ice Ball| Splash| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Poliwag][6]| [Poliwhirl][7]| [Poliwrath][8]| [Politoed][9]| 

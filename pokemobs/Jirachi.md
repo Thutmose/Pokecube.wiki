@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Rayquaza][2] |
+| [Rayquaza][2]<- | ->[Deoxys][1] |
 #Jirachi
  | 
 --- | ---
@@ -37,7 +37,7 @@ Jirachi is a Steel/Psychic Pokemob.
 | Dream Eater| Grass Knot| Swagger| U-turn| 
 | Substitute| Flash Cannon| Secret Power| Power-Up Punch| 
 | Dazzling Gleam| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Jirachi][5]| 

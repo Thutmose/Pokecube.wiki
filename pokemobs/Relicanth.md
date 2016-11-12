@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gorebyss][2] |
+| [Gorebyss][2]<- | ->[Bagon][1] |
 #Relicanth
  | 
 --- | ---
@@ -43,7 +43,7 @@ Relicanth is a Water/Rock Pokemob.
 | Amnesia| Aqua Tail| Brine| Magnitude| 
 | Mud Shot| Mud-Slap| Muddy Water| Skull Bash| 
 | Snore| Water Sport| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 

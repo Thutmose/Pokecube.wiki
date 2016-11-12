@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Avalugg][2] |
+| [Avalugg][2]<- | ->[Noivern][1] |
 #Noibat
  | 
 --- | ---
@@ -40,7 +40,7 @@ Noibat evolves into [Noivern][5] at Level 48.
 | Swagger| U-turn| Substitute| Wild Charge| 
 | Secret Power| Dark Pulse| Confide| Cut| 
 | Fly| Outrage| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 

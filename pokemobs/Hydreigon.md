@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zweilous][2] |
+| [Zweilous][2]<- | ->[Larvesta][1] |
 #Hydreigon
  | 
 --- | ---
@@ -51,7 +51,7 @@ Hydreigon evolves from [Zweilous][5].
 | Assurance| Astonish| Double Hit| Earth Power| 
 | Fire Fang| Head Smash| Ice Fang| Screech| 
 | Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

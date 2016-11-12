@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Beautifly][2] |
+| [Beautifly][2]<- | ->[Dustox][1] |
 #Cascoon
  | 
 --- | ---
@@ -22,7 +22,7 @@ Cascoon evolves into [Dustox][5] at Level 10. Cascoon evolves from [Wurmple][6].
 | --- | --- | --- | --- |
 | Tackle| String Shot| Poison Sting| Bug Bite| 
 | Electroweb| Iron Defense| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 

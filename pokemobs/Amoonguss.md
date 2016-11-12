@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Foongus][2] |
+| [Foongus][2]<- | ->[Alomomola][1] |
 #Amoonguss
  | 
 --- | ---
@@ -40,7 +40,7 @@ Amoonguss evolves from [Foongus][5].
 | Swagger| Substitute| Secret Power| Confide| 
 | Body Slam| Defense Curl| Poison Powder| Rollout| 
 | Stun Spore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Shroomish][8]| [Breloom][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Poliwrath][2] |
+| [Poliwrath][2]<- | ->[Kadabra][1] |
 #Abra
  | 
 --- | ---
@@ -26,7 +26,7 @@ Abra evolves into [Kadabra][5] at Level 16.
 | Swagger| Substitute| Secret Power| Dazzling Gleam| 
 | Confide| Fire Punch| Guard Split| Ice Punch| 
 | Knock Off| Power Trick| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][6]| [Persian][7]| [Abra][8]| [Kadabra][9]| 

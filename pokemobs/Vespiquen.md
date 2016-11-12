@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Combee][2] |
+| [Combee][2]<- | ->[Pachirisu][1] |
 #Vespiquen
  | 
 --- | ---
@@ -43,7 +43,7 @@ Vespiquen evolves from [Combee][5].
 | Giga Impact| Flash| Struggle Bug| X-Scissor| 
 | Infestation| U-turn| Substitute| Secret Power| 
 | Confide| Cut| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

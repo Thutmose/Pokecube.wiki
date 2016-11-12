@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shinx][2] |
+| [Shinx][2]<- | ->[Luxray][1] |
 #Luxio
  | 
 --- | ---
@@ -39,7 +39,7 @@ Luxio evolves into [Luxray][5] at Level 30. Luxio evolves from [Shinx][6].
 | Double Kick| Fake Tears| Fire Fang| Howl| 
 | Ice Fang| Night Slash| Quick Attack| Shock Wave| 
 | Signal Beam| Swift| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][7]| [Persian][8]| [Abra][9]| [Mew][10]| 

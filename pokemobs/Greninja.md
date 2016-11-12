@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Frogadier][2] |
+| [Frogadier][2]<- | ->[Bunnelby][1] |
 #Greninja
  | 
 --- | ---
@@ -45,7 +45,7 @@ Greninja evolves from [Frogadier][5].
 | Secret Power| Dark Pulse| Power-Up Punch| Confide| 
 | Cut| Surf| Strength| Waterfall| 
 | Dive| Mud Sport| Toxic Spikes| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 

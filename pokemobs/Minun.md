@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Plusle][2] |
+| [Plusle][2]<- | ->[Roselia][1] |
 #Minun
  | 
 --- | ---
@@ -37,7 +37,7 @@ Minun is a Electric Pokemob.
 | Volt Switch| Grass Knot| Swagger| Substitute| 
 | Wild Charge| Secret Power| Confide| Sing| 
 | Sweet Kiss| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][5]| [Raticate][6]| [Pikachu][7]| [Raichu][8]| 

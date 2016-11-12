@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Weezing][2] |
+| [Weezing][2]<- | ->[Rhydon][1] |
 #Rhyhorn
  | 
 --- | ---
@@ -44,7 +44,7 @@ Rhyhorn evolves into [Rhydon][5] at Level 42.
 | Dragon Rush| Fire Fang| Guard Split| Ice Fang| 
 | Iron Tail| Magnitude| Rock Climb| Skull Bash| 
 | Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rhyhorn][6]| [Rhydon][7]| [Rhyperior][8]| 

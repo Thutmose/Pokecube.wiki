@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Charmander][2] |
+| [Charmander][2]<- | ->[Charizard][1] |
 #Charmeleon
  | 
 --- | ---
@@ -42,7 +42,7 @@ Charmeleon evolves into [Charizard][5] at Level 36. Charmeleon evolves from [Cha
 | Ancient Power| Belly Drum| Bite| Counter| 
 | Crunch| Dragon Dance| Dragon Pulse| Dragon Rush| 
 | Flare Blitz| Focus Punch| Metal Claw| Outrage| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charmander][7]| [Charmeleon][8]| [Charizard][9]| [Slowpoke][10]| 

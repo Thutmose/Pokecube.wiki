@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Luxray][2] |
+| [Luxray][2]<- | ->[Roserade][1] |
 #Budew
  | 
 --- | ---
@@ -31,7 +31,7 @@ Budew evolves into [Roselia][5] when leveled up when Happy.
 | Extrasensory| Giga Drain| Grass Whistle| Leaf Storm| 
 | Pin Missile| Razor Leaf| Seed Bomb| Sleep Powder| 
 | Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

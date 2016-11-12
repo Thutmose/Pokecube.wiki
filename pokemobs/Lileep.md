@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Claydol][2] |
+| [Claydol][2]<- | ->[Cradily][1] |
 #Lileep
  | 
 --- | ---
@@ -34,7 +34,7 @@ Lileep evolves into [Cradily][5] at Level 40.
 | Substitute| Secret Power| Confide| Curse| 
 | Mega Drain| Mirror Coat| Recover| Stealth Rock| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lileep][6]| [Cradily][7]| 

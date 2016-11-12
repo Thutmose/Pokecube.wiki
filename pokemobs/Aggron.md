@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lairon][2] |
+| [Lairon][2]<- | ->[Electrike][1] |
 #Aggron
  | 
 --- | ---
@@ -49,7 +49,7 @@ Aggron evolves from [Lairon][5].
 | Surf| Strength| Body Slam| Curse| 
 | Dragon Rush| Head Smash| Screech| Smelling Salts| 
 | Stealth Rock| Stomp| Superpower| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Aron][6]| [Lairon][7]| [Aggron][8]| 

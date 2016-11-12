@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Voltorb][2] |
+| [Voltorb][2]<- | ->[Exeggcute][1] |
 #Electrode
  | 
 --- | ---
@@ -39,7 +39,7 @@ Electrode evolves from [Voltorb][5].
 | Rest| Thief| Round| Giga Impact| 
 | Flash| Volt Switch| Thunder Wave| Swagger| 
 | Substitute| Wild Charge| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Voltorb][6]| [Electrode][7]| 

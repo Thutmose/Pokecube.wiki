@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Seadra][2] |
+| [Seadra][2]<- | ->[Seaking][1] |
 #Goldeen
  | 
 --- | ---
@@ -35,7 +35,7 @@ Goldeen evolves into [Seaking][5] at Level 33.
 | Confide| Surf| Dive| Aqua Tail| 
 | Body Slam| Hydro Pump| Mud Shot| Mud Sport| 
 | Mud-Slap| Psybeam| Signal Beam| Skull Bash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

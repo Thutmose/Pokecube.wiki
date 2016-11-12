@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sandshrew][2] |
+| [Sandshrew][2]<- | ->[NidoranF][1] |
 #Sandslash
  | 
 --- | ---
@@ -47,7 +47,7 @@ Sandslash evolves from [Sandshrew][5].
 | Rock Smash| Secret Power| Confide| Cut| 
 | Strength| Chip Away| Counter| Metal Claw| 
 | Mud Shot| Night Slash| Rock Climb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kingler][2] |
+| [Kingler][2]<- | ->[Electrode][1] |
 #Voltorb
  | 
 --- | ---
@@ -36,7 +36,7 @@ Voltorb evolves into [Electrode][5] at Level 30.
 | Thief| Round| Flash| Volt Switch| 
 | Thunder Wave| Swagger| Substitute| Wild Charge| 
 | Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Voltorb][6]| [Electrode][7]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Yanma][2] |
+| [Yanma][2]<- | ->[Quagsire][1] |
 #Wooper
  | 
 --- | ---
@@ -37,7 +37,7 @@ Wooper evolves into [Quagsire][5] at Level 20.
 | Waterfall| Dive| Acid Spray| Ancient Power| 
 | Body Slam| Counter| Curse| Double Kick| 
 | Recover| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 

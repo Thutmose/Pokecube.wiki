@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Smeargle][2] |
+| [Smeargle][2]<- | ->[Hitmontop][1] |
 #Tyrogue
  | 
 --- | ---
@@ -27,7 +27,7 @@ Tyrogue evolves into [Hitmonlee][5] at Level 20. Tyrogue evolves into [Hitmoncha
 | Secret Power| Confide| Strength| Bullet Punch| 
 | Counter| Feint| High Jump Kick| Mach Punch| 
 | Pursuit| Rapid Spin| Vacuum Wave| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Machop][8]| [Machoke][9]| [Machamp][10]| [Hitmonlee][11]| 

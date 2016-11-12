@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dedenne][2] |
+| [Dedenne][2]<- | ->[Goomy][1] |
 #Carbink
  | 
 --- | ---
@@ -34,7 +34,7 @@ Carbink is a Rock/Fairy Pokemob.
 | Explosion| Rock Polish| Flash| Gyro Ball| 
 | Rock Slide| Swagger| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Carbink][5]| 

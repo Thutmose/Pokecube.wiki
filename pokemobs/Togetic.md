@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Togepi][2] |
+| [Togepi][2]<- | ->[Natu][1] |
 #Togetic
  | 
 --- | ---
@@ -42,7 +42,7 @@ Togetic evolves into [Togekiss][5] when given a Shiny Stone. Togetic evolves fro
 | Dazzling Gleam| Confide| Fly| Extrasensory| 
 | Future Sight| Mirror Move| Nasty Plot| Peck| 
 | Present| Stored Power| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Togepi][7]| [Togetic][8]| [Blissey][9]| [Togekiss][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Duosion][2] |
+| [Duosion][2]<- | ->[Vanillite][1] |
 #Reuniclus
  | 
 --- | ---
@@ -37,7 +37,7 @@ Reuniclus evolves from [Duosion][5].
 | Substitute| Flash Cannon| Rock Smash| Secret Power| 
 | Power-Up Punch| Confide| Strength| Acid Armor| 
 | Astonish| Confuse Ray| Night Shade| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 

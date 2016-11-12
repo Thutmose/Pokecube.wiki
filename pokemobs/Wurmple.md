@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Linoone][2] |
+| [Linoone][2]<- | ->[Silcoon][1] |
 #Wurmple
  | 
 --- | ---
@@ -22,7 +22,7 @@ Wurmple evolves into [Silcoon][5] at Level 7. Wurmple evolves into [Cascoon][6] 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Electroweb| Snore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lilligant][2] |
+| [Lilligant][2]<- | ->[Krokorok][1] |
 #Sandile
  | 
 --- | ---
@@ -40,7 +40,7 @@ Sandile evolves into [Krokorok][5] at Level 29.
 | Snarl| Dark Pulse| Confide| Cut| 
 | Counter| Double-Edge| Fire Fang| Focus Energy| 
 | Pursuit| Rock Climb| Thunder Fang| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zigzagoon][2] |
+| [Zigzagoon][2]<- | ->[Wurmple][1] |
 #Linoone
  | 
 --- | ---
@@ -43,7 +43,7 @@ Linoone evolves from [Zigzagoon][5].
 | Secret Power| Confide| Cut| Surf| 
 | Strength| Charm| Mud-Slap| Pursuit| 
 | Rock Climb| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

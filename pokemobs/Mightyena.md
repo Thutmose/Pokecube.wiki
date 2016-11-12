@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Poochyena][2] |
+| [Poochyena][2]<- | ->[Zigzagoon][1] |
 #Mightyena
  | 
 --- | ---
@@ -43,7 +43,7 @@ Mightyena evolves from [Poochyena][5].
 | Confide| Strength| Astonish| Covet| 
 | Fire Fang| Ice Fang| Leer| Play Rough| 
 | Poison Fang| Thunder Fang| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 

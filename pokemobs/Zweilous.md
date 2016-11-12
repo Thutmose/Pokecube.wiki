@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Deino][2] |
+| [Deino][2]<- | ->[Hydreigon][1] |
 #Zweilous
  | 
 --- | ---
@@ -43,7 +43,7 @@ Zweilous evolves into [Hydreigon][5] at Level 64. Zweilous evolves from [Deino][
 | Secret Power| Dark Pulse| Confide| Strength| 
 | Assurance| Astonish| Earth Power| Fire Fang| 
 | Head Smash| Ice Fang| Screech| Thunder Fang| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][7]| [Horsea][8]| [Seadra][9]| [Gyarados][10]| 

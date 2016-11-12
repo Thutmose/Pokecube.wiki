@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Scyther][2] |
+| [Scyther][2]<- | ->[Electabuzz][1] |
 #Jynx
  | 
 --- | ---
@@ -43,7 +43,7 @@ Jynx evolves from [Smoochum][5].
 | Dream Eater| Grass Knot| Swagger| Substitute| 
 | Secret Power| Power-Up Punch| Confide| Captivate| 
 | Fake Out| Meditate| Nasty Plot| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

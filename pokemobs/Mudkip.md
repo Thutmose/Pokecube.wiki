@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Blaziken][2] |
+| [Blaziken][2]<- | ->[Marshtomp][1] |
 #Mudkip
  | 
 --- | ---
@@ -37,7 +37,7 @@ Mudkip evolves into [Marshtomp][5] at Level 16.
 | Bite| Counter| Curse| Double-Edge| 
 | Ice Ball| Mirror Coat| Mud Bomb| Sludge| 
 | Stomp| Uproar| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Onix][2] |
+| [Onix][2]<- | ->[Hypno][1] |
 #Drowzee
  | 
 --- | ---
@@ -39,7 +39,7 @@ Drowzee evolves into [Hypno][5] at Level 26.
 | Dream Eater| Grass Knot| Substitute| Secret Power| 
 | Power-Up Punch| Dazzling Gleam| Confide| Fire Punch| 
 | Flatter| Ice Punch| Psycho Cut| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Drowzee][6]| [Hypno][7]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Darmanitan][2] |
+| [Darmanitan][2]<- | ->[Dwebble][1] |
 #Maractus
  | 
 --- | ---
@@ -40,7 +40,7 @@ Maractus is a Grass Pokemob.
 | Substitute| Secret Power| Confide| Bounce| 
 | Bullet Seed| Grass Whistle| Leech Seed| Seed Bomb| 
 | Spikes| Wood Hammer| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Cacnea][5]| [Cacturne][6]| [Maractus][7]| 

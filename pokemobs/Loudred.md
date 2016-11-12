@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Whismur][2] |
+| [Whismur][2]<- | ->[Exploud][1] |
 #Loudred
  | 
 --- | ---
@@ -44,7 +44,7 @@ Loudred evolves into [Exploud][5] at Level 40. Loudred evolves from [Whismur][6]
 | Confide| Strength| Circle Throw| Disarming Voice| 
 | Extrasensory| Fake Tears| Hammer Arm| Smelling Salts| 
 | Smokescreen| Snore| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][7]| [Raticate][8]| [Pikachu][9]| [Raichu][10]| 

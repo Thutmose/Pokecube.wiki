@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Klinklang][2] |
+| [Klinklang][2]<- | ->[Eelektrik][1] |
 #Tynamo
  | 
 --- | ---
@@ -18,7 +18,7 @@ Tynamo evolves into [Eelektrik][5] at Level 39.
 | -| Thunder Wave| 
 | -| Spark| 
 | -| Charge Beam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tynamo][6]| [Eelektrik][7]| [Eelektross][8]| 

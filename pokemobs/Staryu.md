@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Seaking][2] |
+| [Seaking][2]<- | ->[Starmie][1] |
 #Staryu
  | 
 --- | ---
@@ -39,7 +39,7 @@ Staryu evolves into [Starmie][5] when given a Water Stone.
 | Scald| Flash| Thunder Wave| Swagger| 
 | Substitute| Flash Cannon| Secret Power| Dazzling Gleam| 
 | Confide| Surf| Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Staryu][6]| [Starmie][7]| [Cleffa][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pikachu][2] |
+| [Pikachu][2]<- | ->[Sandshrew][1] |
 #Raichu
  | 
 --- | ---
@@ -32,7 +32,7 @@ Raichu evolves from [Pikachu][5].
 | Bide| Charge| Disarming Voice| Double Slap| 
 | Fake Out| Present| Thunder Punch| Tickle| 
 | Wish| Volt Tackle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

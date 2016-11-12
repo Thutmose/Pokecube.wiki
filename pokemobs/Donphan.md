@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Phanpy][2] |
+| [Phanpy][2]<- | ->[Porygon2][1] |
 #Donphan
  | 
 --- | ---
@@ -43,7 +43,7 @@ Donphan evolves from [Phanpy][5].
 | Ancient Power| Body Slam| Counter| Fissure| 
 | Focus Energy| Head Smash| Ice Shard| Mud-Slap| 
 | Play Rough| Snore| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Phanpy][6]| [Donphan][7]| [Tyranitar][8]| 

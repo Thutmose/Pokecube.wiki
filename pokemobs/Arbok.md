@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ekans][2] |
+| [Ekans][2]<- | ->[Pikachu][1] |
 #Arbok
  | 
 --- | ---
@@ -46,7 +46,7 @@ Arbok evolves from [Ekans][5].
 | Confide| Strength| Iron Tail| Poison Fang| 
 | Poison Tail| Pursuit| Scary Face| Slam| 
 | Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Swellow][2] |
+| [Swellow][2]<- | ->[Pelipper][1] |
 #Wingull
  | 
 --- | ---
@@ -37,7 +37,7 @@ Wingull evolves into [Pelipper][5] at Level 25.
 | U-turn| Substitute| Secret Power| Confide| 
 | Fly| Brine| Gust| Knock Off| 
 | Twister| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

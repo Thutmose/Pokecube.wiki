@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Porygon-Z][2] |
+| [Porygon-Z][2]<- | ->[Dusknoir][1] |
 #Gallade
  | 
 --- | ---
@@ -51,7 +51,7 @@ Gallade evolves from [Kirlia][5].
 | Power-Up Punch| Dazzling Gleam| Confide| Cut| 
 | Strength| Confuse Ray| Memento| Shadow Sneak| 
 | Synchronoise| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ralts][6]| [Kirlia][7]| [Gardevoir][8]| [Gallade][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Magmar][2] |
+| [Magmar][2]<- | ->[Tauros][1] |
 #Pinsir
  | 
 --- | ---
@@ -42,7 +42,7 @@ Pinsir is a Bug Pokemob.
 | Substitute| Rock Smash| Secret Power| Confide| 
 | Cut| Strength| Bug Bite| Close Combat| 
 | Feint| Feint Attack| Fury Attack| Quick Attack| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 

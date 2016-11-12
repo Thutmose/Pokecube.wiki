@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sylveon][2] |
+| [Sylveon][2]<- | ->[Carbink][1] |
 #Dedenne
  | 
 --- | ---
@@ -38,7 +38,7 @@ Dedenne is a Electric/Fairy Pokemob.
 | Retaliate| Giga Impact| Flash| Grass Knot| 
 | Swagger| U-turn| Substitute| Wild Charge| 
 | Secret Power| Confide| Cut| Covet| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][5]| [Raticate][6]| [Pikachu][7]| [Raichu][8]| 

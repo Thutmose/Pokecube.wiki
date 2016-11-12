@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Quilladin][2] |
+| [Quilladin][2]<- | ->[Fennekin][1] |
 #Chesnaught
  | 
 --- | ---
@@ -49,7 +49,7 @@ Chesnaught evolves from [Quilladin][5].
 | Rock Smash| Secret Power| Power-Up Punch| Confide| 
 | Cut| Strength| Curse| Defense Curl| 
 | Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

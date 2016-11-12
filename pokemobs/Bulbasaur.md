@@ -38,7 +38,7 @@ Bulbasaur evolves into [Ivysaur][4] at Level 16.
 | Charm| Curse| Giga Drain| Grass Whistle| 
 | Leaf Storm| Magical Leaf| Petal Dance| Power Whip| 
 | Skull Bash| Sludge| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][5]| [Ivysaur][6]| [Venusaur][7]| [Vileplume][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Fletchling][2] |
+| [Fletchling][2]<- | ->[Talonflame][1] |
 #Fletchinder
  | 
 --- | ---
@@ -35,7 +35,7 @@ Fletchinder evolves into [Talonflame][5] at Level 35. Fletchinder evolves from [
 | Overheat| Incinerate| Will-O-Wisp| Swords Dance| 
 | Swagger| U-turn| Substitute| Secret Power| 
 | Confide| Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 

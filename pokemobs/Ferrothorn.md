@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ferroseed][2] |
+| [Ferroseed][2]<- | ->[Klink][1] |
 #Ferrothorn
  | 
 --- | ---
@@ -46,7 +46,7 @@ Ferrothorn evolves from [Ferroseed][5].
 | Confide| Cut| Strength| Acid Spray| 
 | Bullet Seed| Leech Seed| Seed Bomb| Spikes| 
 | Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

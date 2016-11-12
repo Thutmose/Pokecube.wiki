@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Moltres][2] |
+| [Moltres][2]<- | ->[Dragonair][1] |
 #Dratini
  | 
 --- | ---
@@ -38,7 +38,7 @@ Dratini evolves into [Dragonair][5] at Level 30.
 | Confide| Surf| Waterfall| Aqua Jet| 
 | Dragon Breath| Dragon Pulse| Extreme Speed| Iron Tail| 
 | Supersonic| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

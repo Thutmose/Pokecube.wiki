@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bulbasaur][2] |
+| [Bulbasaur][2]<- | ->[Venusaur][1] |
 #Ivysaur
  | 
 --- | ---
@@ -41,7 +41,7 @@ Ivysaur evolves into [Venusaur][5] at Level 32. Ivysaur evolves from [Bulbasaur]
 | Curse| Giga Drain| Grass Whistle| Leaf Storm| 
 | Magical Leaf| Petal Dance| Power Whip| Skull Bash| 
 | Sludge| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Vileplume][10]| 

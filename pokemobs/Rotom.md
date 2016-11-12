@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Froslass][2] |
+| [Froslass][2]<- | ->[Uxie][1] |
 #Rotom
  | 
 --- | ---
@@ -37,7 +37,7 @@ Rotom is a Electric/Ghost Pokemob.
 | Rest| Thief| Round| Charge Beam| 
 | Will-O-Wisp| Flash| Volt Switch| Dream Eater| 
 | Swagger| Secret Power| Dark Pulse| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rotom][5]| 

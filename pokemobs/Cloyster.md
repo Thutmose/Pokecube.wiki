@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shellder][2] |
+| [Shellder][2]<- | ->[Gastly][1] |
 #Cloyster
  | 
 --- | ---
@@ -36,7 +36,7 @@ Cloyster evolves from [Shellder][5].
 | Bubble Beam| Icicle Spear| Mud Shot| Rapid Spin| 
 | Rock Blast| Screech| Take Down| Twineedle| 
 | Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Shellder][6]| [Cloyster][7]| [Clamperl][8]| 

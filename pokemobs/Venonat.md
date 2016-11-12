@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Parasect][2] |
+| [Parasect][2]<- | ->[Venomoth][1] |
 #Venonat
  | 
 --- | ---
@@ -35,7 +35,7 @@ Venonat evolves into [Venomoth][5] at Level 31.
 | Flash| Struggle Bug| Infestation| Swagger| 
 | Substitute| Secret Power| Confide| Agility| 
 | Bug Bite| Giga Drain| Screech| Toxic Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Venomoth][9]| 

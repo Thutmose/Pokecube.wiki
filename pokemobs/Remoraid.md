@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Corsola][2] |
+| [Corsola][2]<- | ->[Octillery][1] |
 #Remoraid
  | 
 --- | ---
@@ -37,7 +37,7 @@ Remoraid evolves into [Octillery][5] at Level 25.
 | Waterfall| Dive| Acid Spray| Mud Shot| 
 | Octazooka| Rock Blast| Screech| Snore| 
 | Supersonic| Swift| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Torkoal][2] |
+| [Torkoal][2]<- | ->[Grumpig][1] |
 #Spoink
  | 
 --- | ---
@@ -36,7 +36,7 @@ Spoink evolves into [Grumpig][5] at Level 32.
 | Swagger| Substitute| Secret Power| Confide| 
 | Amnesia| Extrasensory| Future Sight| Mirror Coat| 
 | Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 

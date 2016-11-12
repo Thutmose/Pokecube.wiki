@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mime Jr.][2] |
+| [Mime Jr.][2]<- | ->[Spiritomb][1] |
 #Happiny
  | 
 --- | ---
@@ -28,7 +28,7 @@ Happiny evolves into [Chansey][5] when given a Oval Stone.
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Confide| Counter| Last Resort| Metronome| 
 | Mud Bomb| Present| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chansey][6]| [Blissey][7]| [Happiny][8]| 

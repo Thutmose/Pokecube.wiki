@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Machamp][2] |
+| [Machamp][2]<- | ->[Weepinbell][1] |
 #Bellsprout
  | 
 --- | ---
@@ -36,7 +36,7 @@ Bellsprout evolves into [Weepinbell][5] at Level 21.
 | Confide| Cut| Acid Spray| Belch| 
 | Bullet Seed| Clear Smog| Giga Drain| Leech Life| 
 | Magical Leaf| Power Whip| Tickle| Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

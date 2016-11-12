@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Exeggutor][2] |
+| [Exeggutor][2]<- | ->[Marowak][1] |
 #Cubone
  | 
 --- | ---
@@ -40,7 +40,7 @@ Cubone evolves into [Marowak][5] at Level 28.
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Ancient Power| Belly Drum| Chip Away| Double Kick| 
 | Iron Head| Perish Song| Screech| Skull Bash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Cubone][6]| [Marowak][7]| 

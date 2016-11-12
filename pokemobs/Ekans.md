@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Fearow][2] |
+| [Fearow][2]<- | ->[Arbok][1] |
 #Ekans
  | 
 --- | ---
@@ -38,7 +38,7 @@ Ekans evolves into [Arbok][5] at Level 22.
 | Dark Pulse| Confide| Strength| Iron Tail| 
 | Poison Fang| Poison Tail| Pursuit| Scary Face| 
 | Slam| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 

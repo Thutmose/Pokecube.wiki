@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cacnea][2] |
+| [Cacnea][2]<- | ->[Swablu][1] |
 #Cacturne
  | 
 --- | ---
@@ -46,7 +46,7 @@ Cacturne evolves from [Cacnea][5].
 | Belch| Counter| Dynamic Punch| Fell Stinger| 
 | Grass Whistle| Low Kick| Magical Leaf| Nasty Plot| 
 | Seed Bomb| Smelling Salts| Teeter Dance| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Cacnea][6]| [Cacturne][7]| [Maractus][8]| 

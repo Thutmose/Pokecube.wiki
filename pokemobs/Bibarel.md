@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bidoof][2] |
+| [Bidoof][2]<- | ->[Shinx][1] |
 #Bibarel
  | 
 --- | ---
@@ -43,7 +43,7 @@ Bibarel evolves from [Bidoof][5].
 | Strength| Waterfall| Dive| Aqua Tail| 
 | Double-Edge| Fury Swipes| Quick Attack| Rock Climb| 
 | Skull Bash| Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

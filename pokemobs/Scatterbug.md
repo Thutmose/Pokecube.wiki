@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Talonflame][2] |
+| [Talonflame][2]<- | ->[Spewpa][1] |
 #Scatterbug
  | 
 --- | ---
@@ -22,7 +22,7 @@ Scatterbug evolves into [Spewpa][5] at Level 9.
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Poison Powder| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

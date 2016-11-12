@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Meganium][2] |
+| [Meganium][2]<- | ->[Quilava][1] |
 #Cyndaquil
  | 
 --- | ---
@@ -39,7 +39,7 @@ Cyndaquil evolves into [Quilava][5] at Level 14.
 | Covet| Crush Claw| Double Kick| Extrasensory| 
 | Flame Burst| Flare Blitz| Fury Swipes| Howl| 
 | Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Swinub][2] |
+| [Swinub][2]<- | ->[Corsola][1] |
 #Piloswine
  | 
 --- | ---
@@ -43,7 +43,7 @@ Piloswine evolves into [Mamoswine][5] when leveled up and knows Ancient Power.Pi
 | Strength| Avalanche| Bite| Body Slam| 
 | Curse| Double-Edge| Fissure| Freeze-Dry| 
 | Icicle Crash| Icicle Spear| Mud Shot| Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][7]| [Primeape][8]| [Swinub][9]| [Piloswine][10]| 

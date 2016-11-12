@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Suicune][2] |
+| [Suicune][2]<- | ->[Pupitar][1] |
 #Larvitar
  | 
 --- | ---
@@ -40,7 +40,7 @@ Larvitar evolves into [Pupitar][5] at Level 30.
 | Assurance| Curse| Dragon Dance| Focus Energy| 
 | Iron Defense| Iron Head| Iron Tail| Outrage| 
 | Pursuit| Stealth Rock| Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Larvitar][6]| [Pupitar][7]| [Tyranitar][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Metagross][2] |
+| [Metagross][2]<- | ->[Regice][1] |
 #Regirock
  | 
 --- | ---
@@ -40,7 +40,7 @@ Regirock is a Rock Pokemob.
 | Giga Impact| Rock Polish| Thunder Wave| Rock Slide| 
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Power-Up Punch| Confide| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Regirock][5]| 

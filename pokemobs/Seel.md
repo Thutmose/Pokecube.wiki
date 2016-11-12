@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dodrio][2] |
+| [Dodrio][2]<- | ->[Dewgong][1] |
 #Seel
  | 
 --- | ---
@@ -38,7 +38,7 @@ Seel evolves into [Dewgong][5] at Level 34.
 | Belch| Fake Out| Horn Drill| Icicle Spear| 
 | Iron Tail| Lick| Perish Song| Signal Beam| 
 | Slam| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 

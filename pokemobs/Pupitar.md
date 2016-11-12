@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Larvitar][2] |
+| [Larvitar][2]<- | ->[Tyranitar][1] |
 #Pupitar
  | 
 --- | ---
@@ -43,7 +43,7 @@ Pupitar evolves into [Tyranitar][5] at Level 55. Pupitar evolves from [Larvitar]
 | Assurance| Curse| Dragon Dance| Focus Energy| 
 | Iron Defense| Iron Head| Iron Tail| Outrage| 
 | Pursuit| Stealth Rock| Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Larvitar][7]| [Pupitar][8]| [Tyranitar][9]| 

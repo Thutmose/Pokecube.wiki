@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Octillery][2] |
+| [Octillery][2]<- | ->[Mantine][1] |
 #Delibird
  | 
 --- | ---
@@ -27,7 +27,7 @@ Delibird is a Ice/Flying Pokemob.
 | Future Sight| Ice Ball| Ice Punch| Ice Shard| 
 | Icy Wind| Quick Attack| Rapid Spin| Spikes| 
 | Splash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 

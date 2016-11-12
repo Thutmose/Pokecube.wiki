@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sigilyph][2] |
+| [Sigilyph][2]<- | ->[Cofagrigus][1] |
 #Yamask
  | 
 --- | ---
@@ -33,7 +33,7 @@ Yamask evolves into [Cofagrigus][5] at Level 34.
 | Swagger| Substitute| Secret Power| Dark Pulse| 
 | Confide| Fake Tears| Memento| Nasty Plot| 
 | Toxic Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Yamask][6]| [Cofagrigus][7]| 

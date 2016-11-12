@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Deerling][2] |
+| [Deerling][2]<- | ->[Emolga][1] |
 #Sawsbuck
  | 
 --- | ---
@@ -41,7 +41,7 @@ Sawsbuck evolves from [Deerling][5].
 | Swords Dance| Grass Knot| Swagger| Substitute| 
 | Wild Charge| Rock Smash| Secret Power| Confide| 
 | Cut| Agility| Fake Tears| Grass Whistle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 

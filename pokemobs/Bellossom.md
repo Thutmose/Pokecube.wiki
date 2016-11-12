@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ampharos][2] |
+| [Ampharos][2]<- | ->[Marill][1] |
 #Bellossom
  | 
 --- | ---
@@ -34,7 +34,7 @@ Bellossom evolves from [Gloom][5].
 | Grass Knot| Swagger| Substitute| Secret Power| 
 | Dazzling Gleam| Confide| Cut| Charm| 
 | Razor Leaf| Teeter Dance| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Oddish][9]| 

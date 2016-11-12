@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cleffa][2] |
+| [Cleffa][2]<- | ->[Togepi][1] |
 #Igglybuff
  | 
 --- | ---
@@ -31,7 +31,7 @@ Igglybuff evolves into [Jigglypuff][5] when leveled up when Happy.
 | Secret Power| Confide| Captivate| Covet| 
 | Fake Tears| Feint Attack| Heal Pulse| Last Resort| 
 | Perish Song| Present| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 

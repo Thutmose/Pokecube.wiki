@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tympole][2] |
+| [Tympole][2]<- | ->[Seismitoad][1] |
 #Palpitoad
  | 
 --- | ---
@@ -38,7 +38,7 @@ Palpitoad evolves into [Seismitoad][5] at Level 36. Palpitoad evolves from [Tymp
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Confide| Surf| Earth Power| Mud Bomb| 
 | Mud Sport| Snore| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Poliwag][7]| [Poliwhirl][8]| [Poliwrath][9]| [Tympole][10]| 

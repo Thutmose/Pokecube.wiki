@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Azumarill][2] |
+| [Azumarill][2]<- | ->[Politoed][1] |
 #Sudowoodo
  | 
 --- | ---
@@ -41,7 +41,7 @@ Sudowoodo evolves from [Bonsly][5].
 | Strength| Curse| Defense Curl| Harden| 
 | Headbutt| Rollout| Sand Tomb| Self-Destruct| 
 | Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Sudowoodo][6]| [Bonsly][7]| 

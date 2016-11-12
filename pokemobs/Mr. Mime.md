@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Starmie][2] |
+| [Starmie][2]<- | ->[Scyther][1] |
 #Mr. Mime
  | 
 --- | ---
@@ -37,7 +37,7 @@ Mr. Mime evolves from [Mime Jr.][5].
 | Dazzling Gleam| Confide| Confuse Ray| Fake Out| 
 | Future Sight| Hypnosis| Icy Wind| Nasty Plot| 
 | Power Split| Teeter Dance| Wake-Up Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

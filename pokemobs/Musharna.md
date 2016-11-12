@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Munna][2] |
+| [Munna][2]<- | ->[Pidove][1] |
 #Musharna
  | 
 --- | ---
@@ -29,7 +29,7 @@ Musharna evolves from [Munna][5].
 | Rock Slide| Dream Eater| Swagger| Substitute| 
 | Secret Power| Dazzling Gleam| Confide| Curse| 
 | Sonic Boom| Swift| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Munna][6]| [Musharna][7]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zekrom][2] |
+| [Zekrom][2]<- | ->[Keldeo][1] |
 #Kyurem
  | 
 --- | ---
@@ -39,7 +39,7 @@ Kyurem is a Dragon/Ice Pokemob.
 | Rock Smash| Confide| Cut| Fly| 
 | Strength| Draco Meteor| Earth Power| Iron Head| 
 | Signal Beam| Snore| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kyurem][5]| 

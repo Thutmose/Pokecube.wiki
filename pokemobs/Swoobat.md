@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Woobat][2] |
+| [Woobat][2]<- | ->[Audino][1] |
 #Swoobat
  | 
 --- | ---
@@ -41,7 +41,7 @@ Swoobat evolves from [Woobat][5].
 | Captivate| Charm| Fake Tears| Flatter| 
 | Knock Off| Stored Power| Supersonic| Synchronoise| 
 | Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gligar][2] |
+| [Gligar][2]<- | ->[Snubbull][1] |
 #Steelix
  | 
 --- | ---
@@ -51,7 +51,7 @@ Steelix evolves from [Onix][5].
 | Rock Smash| Secret Power| Dark Pulse| Confide| 
 | Cut| Strength| Defense Curl| Rock Blast| 
 | Rock Climb| Rollout| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Onix][6]| [Steelix][7]| 

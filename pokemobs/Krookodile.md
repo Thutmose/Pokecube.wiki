@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Krokorok][2] |
+| [Krokorok][2]<- | ->[Darumaka][1] |
 #Krookodile
  | 
 --- | ---
@@ -48,7 +48,7 @@ Krookodile evolves from [Krokorok][5].
 | Confide| Cut| Strength| Counter| 
 | Double-Edge| Fire Fang| Focus Energy| Pursuit| 
 | Rock Climb| Thunder Fang| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 

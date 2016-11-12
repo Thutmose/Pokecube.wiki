@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Igglybuff][2] |
+| [Igglybuff][2]<- | ->[Togetic][1] |
 #Togepi
  | 
 --- | ---
@@ -35,7 +35,7 @@ Togepi evolves into [Togetic][5] when leveled up when Happy.
 | Secret Power| Dazzling Gleam| Confide| Extrasensory| 
 | Future Sight| Mirror Move| Nasty Plot| Peck| 
 | Present| Stored Power| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Togepi][6]| [Togetic][7]| [Togekiss][8]| 

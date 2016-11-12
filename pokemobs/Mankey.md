@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Golduck][2] |
+| [Golduck][2]<- | ->[Primeape][1] |
 #Mankey
  | 
 --- | ---
@@ -42,7 +42,7 @@ Mankey evolves into [Primeape][5] at Level 28.
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Counter| Focus Punch| Meditate| Night Slash| 
 | Revenge| Smelling Salts| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Aipom][8]| [Swinub][9]| 

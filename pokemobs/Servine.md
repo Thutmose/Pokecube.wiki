@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Snivy][2] |
+| [Snivy][2]<- | ->[Serperior][1] |
 #Servine
  | 
 --- | ---
@@ -41,7 +41,7 @@ Servine evolves into [Serperior][5] at Level 36. Servine evolves from [Snivy][6]
 | Substitute| Secret Power| Confide| Cut| 
 | Captivate| Glare| Iron Tail| Magical Leaf| 
 | Mirror Coat| Pursuit| Sweet Scent| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ekans][7]| [Arbok][8]| [Dunsparce][9]| [Snivy][10]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Vanillish][2] |
+| [Vanillish][2]<- | ->[Deerling][1] |
 #Vanilluxe
  | 
 --- | ---
@@ -41,7 +41,7 @@ Vanilluxe evolves from [Vanillish][5].
 | Swagger| Substitute| Flash Cannon| Secret Power| 
 | Confide| Autotomize| Ice Shard| Iron Defense| 
 | Powder Snow| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 

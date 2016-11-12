@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Eelektross][2] |
+| [Eelektross][2]<- | ->[Lampent][1] |
 #Litwick
  | 
 --- | ---
@@ -40,7 +40,7 @@ Litwick evolves into [Lampent][5] at Level 41.
 | Swagger| Substitute| Secret Power| Dark Pulse| 
 | Confide| Acid| Acid Armor| Captivate| 
 | Clear Smog| Heat Wave| Power Split| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Litwick][6]| [Lampent][7]| [Chandelure][8]| 

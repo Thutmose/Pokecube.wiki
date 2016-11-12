@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Darkrai][2] |
+| [Darkrai][2]<- | ->[Victini][1] |
 #Arceus
  | 
 --- | ---
@@ -43,7 +43,7 @@ Arceus is a Normal Pokemob.
 | Flash Cannon| Rock Smash| Secret Power| Snarl| 
 | Dark Pulse| Confide| Cut| Fly| 
 | Surf| Strength| Waterfall| Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Arceus][5]| 
@@ -53,15 +53,15 @@ Arceus is a Normal Pokemob.
 | --- |
 | Type: Ghost |
 ![][6]![][7]
-##pkmn.Arceus Fire.name
-| |
-| --- |
-| Type: Fire |
-![][8]![][9]
 ##pkmn.Arceus Grass.name
 | |
 | --- |
 | Type: Grass |
+![][8]![][9]
+##pkmn.Arceus Fire.name
+| |
+| --- |
+| Type: Fire |
 ![][10]![][11]
 ##pkmn.Arceus Dark.name
 | |
@@ -113,15 +113,15 @@ Arceus is a Normal Pokemob.
 | --- |
 | Type: Ground |
 ![][30]![][31]
-##pkmn.Arceus Flying.name
-| |
-| --- |
-| Type: Flying |
-![][32]![][33]
 ##pkmn.Arceus Water.name
 | |
 | --- |
 | Type: Water |
+![][32]![][33]
+##pkmn.Arceus Flying.name
+| |
+| --- |
+| Type: Flying |
 ![][34]![][35]
 ##pkmn.Arceus Rock.name
 | |
@@ -143,10 +143,10 @@ Arceus is a Normal Pokemob.
 [5]: https://github.com/Thutmose/Pokecube/wiki/Arceus
 [6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Ghost.png
 [7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20GhostS.png
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Fire.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20FireS.png
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Grass.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20GrassS.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Grass.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20GrassS.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Fire.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20FireS.png
 [12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Dark.png
 [13]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20DarkS.png
 [14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Ice.png
@@ -167,10 +167,10 @@ Arceus is a Normal Pokemob.
 [29]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20DragonS.png
 [30]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Ground.png
 [31]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20GroundS.png
-[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Flying.png
-[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20FlyingS.png
-[34]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Water.png
-[35]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20WaterS.png
+[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Water.png
+[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20WaterS.png
+[34]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Flying.png
+[35]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20FlyingS.png
 [36]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Rock.png
 [37]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20RockS.png
 [38]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Arceus%20Bug.png

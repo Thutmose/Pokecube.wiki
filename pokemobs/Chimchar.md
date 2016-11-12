@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Torterra][2] |
+| [Torterra][2]<- | ->[Monferno][1] |
 #Chimchar
  | 
 --- | ---
@@ -38,7 +38,7 @@ Chimchar evolves into [Monferno][5] at Level 14.
 | Cut| Strength| Blaze Kick| Counter| 
 | Double Kick| Fake Out| Fire Punch| Focus Energy| 
 | Focus Punch| Heat Wave| Submission| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 

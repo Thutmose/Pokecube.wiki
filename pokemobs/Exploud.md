@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Loudred][2] |
+| [Loudred][2]<- | ->[Azurill][1] |
 #Exploud
  | 
 --- | ---
@@ -52,7 +52,7 @@ Exploud evolves from [Loudred][5].
 | Strength| Circle Throw| Disarming Voice| Extrasensory| 
 | Fake Tears| Hammer Arm| Smelling Salts| Smokescreen| 
 | Snore| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

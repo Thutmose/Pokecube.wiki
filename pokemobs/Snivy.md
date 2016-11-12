@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Victini][2] |
+| [Victini][2]<- | ->[Servine][1] |
 #Snivy
  | 
 --- | ---
@@ -37,7 +37,7 @@ Snivy evolves into [Servine][5] at Level 17.
 | Substitute| Secret Power| Confide| Cut| 
 | Captivate| Glare| Iron Tail| Magical Leaf| 
 | Mirror Coat| Pursuit| Sweet Scent| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 

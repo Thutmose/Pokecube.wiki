@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lapras][2] |
+| [Lapras][2]<- | ->[Eevee][1] |
 #Ditto
  | 
 --- | ---
@@ -15,7 +15,7 @@ Ditto is a Normal Pokemob.
 | Level | Move | 
 | --- | --- | 
 | -| Transform| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ditto][5]| 

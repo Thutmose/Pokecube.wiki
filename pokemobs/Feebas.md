@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Armaldo][2] |
+| [Armaldo][2]<- | ->[Milotic][1] |
 #Feebas
  | 
 --- | ---
@@ -27,7 +27,7 @@ Feebas evolves into [Milotic][5] when given a Prism Scale.
 | Captivate| Confuse Ray| Dragon Breath| Dragon Pulse| 
 | Hypnosis| Iron Tail| Mirror Coat| Mud Sport| 
 | Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

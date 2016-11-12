@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Magneton][2] |
+| [Magneton][2]<- | ->[Doduo][1] |
 #Farfetch'd
  | 
 --- | ---
@@ -43,7 +43,7 @@ Farfetch'd is a Normal/Flying Pokemob.
 | Confide| Cut| Fly| Covet| 
 | Curse| Gust| Leaf Blade| Mirror Move| 
 | Mud-Slap| Quick Attack| Revenge| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 

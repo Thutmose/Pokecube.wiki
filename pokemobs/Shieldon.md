@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Rampardos][2] |
+| [Rampardos][2]<- | ->[Bastiodon][1] |
 #Shieldon
  | 
 --- | ---
@@ -35,7 +35,7 @@ Shieldon evolves into [Bastiodon][5] at Level 30.
 | Body Slam| Counter| Curse| Double-Edge| 
 | Fissure| Focus Energy| Guard Split| Headbutt| 
 | Rock Blast| Scary Face| Screech| Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 

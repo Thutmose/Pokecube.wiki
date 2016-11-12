@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tyranitar][2] |
+| [Tyranitar][2]<- | ->[Ho-Oh][1] |
 #Lugia
  | 
 --- | ---
@@ -41,7 +41,7 @@ Lugia is a Psychic/Flying Pokemob.
 | Substitute| Rock Smash| Secret Power| Confide| 
 | Fly| Surf| Strength| Waterfall| 
 | Dive| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lugia][5]| 

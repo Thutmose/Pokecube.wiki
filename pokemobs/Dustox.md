@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cascoon][2] |
+| [Cascoon][2]<- | ->[Lotad][1] |
 #Dustox
  | 
 --- | ---
@@ -36,7 +36,7 @@ Dustox evolves from [Cascoon][5].
 | Acrobatics| Giga Impact| Flash| Struggle Bug| 
 | Infestation| Swagger| U-turn| Substitute| 
 | Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Emboar][2] |
+| [Emboar][2]<- | ->[Dewott][1] |
 #Oshawott
  | 
 --- | ---
@@ -39,7 +39,7 @@ Oshawott evolves into [Dewott][5] at Level 17.
 | Secret Power| Confide| Cut| Surf| 
 | Waterfall| Dive| Air Slash| Assurance| 
 | Brine| Night Slash| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Xerneas][2] |
+| [Xerneas][2]<- | ->[Zygarde][1] |
 #Yveltal
  | 
 --- | ---
@@ -40,7 +40,7 @@ Yveltal is a Dark/Flying Pokemob.
 | Giga Impact| Rock Slide| Dream Eater| Swagger| 
 | U-turn| Substitute| Secret Power| Confide| 
 | Cut| Fly| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Yveltal][5]| 

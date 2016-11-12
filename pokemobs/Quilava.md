@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cyndaquil][2] |
+| [Cyndaquil][2]<- | ->[Typhlosion][1] |
 #Quilava
  | 
 --- | ---
@@ -42,7 +42,7 @@ Quilava evolves into [Typhlosion][5] at Level 36. Quilava evolves from [Cyndaqui
 | Covet| Crush Claw| Double Kick| Extrasensory| 
 | Flame Burst| Flare Blitz| Fury Swipes| Howl| 
 | Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Cyndaquil][7]| [Quilava][8]| [Typhlosion][9]| [Furret][10]| 

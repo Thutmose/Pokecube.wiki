@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wurmple][2] |
+| [Wurmple][2]<- | ->[Beautifly][1] |
 #Silcoon
  | 
 --- | ---
@@ -22,7 +22,7 @@ Silcoon evolves into [Beautifly][5] at Level 10. Silcoon evolves from [Wurmple][
 | --- | --- | --- | --- |
 | Tackle| String Shot| Poison Sting| Bug Bite| 
 | Electroweb| Iron Defense| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 

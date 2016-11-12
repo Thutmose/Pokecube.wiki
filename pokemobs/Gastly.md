@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cloyster][2] |
+| [Cloyster][2]<- | ->[Haunter][1] |
 #Gastly
  | 
 --- | ---
@@ -36,7 +36,7 @@ Gastly evolves into [Haunter][5] at Level 25.
 | Secret Power| Dazzling Gleam| Confide| Astonish| 
 | Clear Smog| Fire Punch| Ice Punch| Perish Song| 
 | Psywave| Scary Face| Smog| Thunder Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Gastly][6]| [Haunter][7]| [Gengar][8]| [Duskull][9]| 

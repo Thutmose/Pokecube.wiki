@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Flareon][2] |
+| [Flareon][2]<- | ->[Omanyte][1] |
 #Porygon
  | 
 --- | ---
@@ -33,7 +33,7 @@ Porygon evolves into [Porygon2][5] when given a Up grade.
 | Rest| Thief| Round| Charge Beam| 
 | Giga Impact| Flash| Thunder Wave| Dream Eater| 
 | Swagger| Substitute| Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Porygon][6]| [Porygon2][7]| [Porygon-Z][8]| 

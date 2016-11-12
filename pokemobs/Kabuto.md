@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Omastar][2] |
+| [Omastar][2]<- | ->[Kabutops][1] |
 #Kabuto
  | 
 --- | ---
@@ -36,7 +36,7 @@ Kabuto evolves into [Kabutops][5] at Level 40.
 | Confide| Surf| Waterfall| Aurora Beam| 
 | Bubble Beam| Confuse Ray| Giga Drain| Icy Wind| 
 | Knock Off| Rapid Spin| Screech| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kabuto][6]| [Kabutops][7]| [Anorith][8]| [Armaldo][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Fraxure][2] |
+| [Fraxure][2]<- | ->[Cubchoo][1] |
 #Haxorus
  | 
 --- | ---
@@ -48,7 +48,7 @@ Haxorus evolves from [Fraxure][5].
 | Cut| Surf| Strength| Counter| 
 | Focus Energy| Harden| Iron Tail| Night Slash| 
 | Razor Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

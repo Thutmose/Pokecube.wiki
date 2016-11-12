@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tentacool][2] |
+| [Tentacool][2]<- | ->[Geodude][1] |
 #Tentacruel
  | 
 --- | ---
@@ -46,7 +46,7 @@ Tentacruel evolves from [Tentacool][5].
 | Dive| Acupressure| Aurora Beam| Bubble| 
 | Confuse Ray| Knock Off| Mirror Coat| Muddy Water| 
 | Rapid Spin| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tentacool][6]| [Tentacruel][7]| 

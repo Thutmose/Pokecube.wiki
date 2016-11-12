@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Croagunk][2] |
+| [Croagunk][2]<- | ->[Mantyke][1] |
 #Toxicroak
  | 
 --- | ---
@@ -48,7 +48,7 @@ Toxicroak evolves from [Croagunk][5].
 | Drain Punch| Dynamic Punch| Fake Out| Feint| 
 | Headbutt| Meditate| Smelling Salts| Vacuum Wave| 
 | Wake-Up Slap| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 

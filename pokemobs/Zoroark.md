@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Zorua][2] |
+| [Zorua][2]<- | ->[Solosis][1] |
 #Zoroark
  | 
 --- | ---
@@ -44,7 +44,7 @@ Zoroark evolves from [Zorua][5].
 | Rock Smash| Secret Power| Snarl| Dark Pulse| 
 | Confide| Cut| Captivate| Counter| 
 | Extrasensory| Memento| Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Vulpix][6]| [Ninetales][7]| [Eevee][8]| [Vaporeon][9]| 

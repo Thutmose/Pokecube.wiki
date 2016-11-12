@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Granbull][2] |
+| [Granbull][2]<- | ->[Scizor][1] |
 #Qwilfish
  | 
 --- | ---
@@ -45,7 +45,7 @@ Qwilfish is a Water/Poison Pokemob.
 | Surf| Waterfall| Dive| Acid Spray| 
 | Aqua Jet| Astonish| Bubble Beam| Signal Beam| 
 | Supersonic| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Goomy][2] |
+| [Goomy][2]<- | ->[Goodra][1] |
 #Sliggoo
  | 
 --- | ---
@@ -33,7 +33,7 @@ Sliggoo evolves into [Goodra][5] at Level 50. Sliggoo evolves from [Goomy][6].
 | Round| Rock Slide| Infestation| Swagger| 
 | Substitute| Secret Power| Confide| Acid Armor| 
 | Counter| Curse| Iron Tail| Poison Tail| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][7]| [Grimer][8]| [Muk][9]| [Horsea][10]| 

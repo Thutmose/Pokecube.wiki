@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mismagius][2] |
+| [Mismagius][2]<- | ->[Chingling][1] |
 #Honchkrow
  | 
 --- | ---
@@ -38,7 +38,7 @@ Honchkrow evolves from [Murkrow][5].
 | Assurance| Brave Bird| Confuse Ray| Drill Peck| 
 | Feint Attack| Flatter| Mirror Move| Perish Song| 
 | Screech| Sky Attack| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

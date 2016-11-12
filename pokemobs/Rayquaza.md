@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Groudon][2] |
+| [Groudon][2]<- | ->[Jirachi][1] |
 #Rayquaza
  | 
 --- | ---
@@ -42,7 +42,7 @@ Rayquaza is a Dragon/Flying Pokemob.
 | Rock Slide| Dragon Tail| Swagger| Substitute| 
 | Rock Smash| Secret Power| Confide| Surf| 
 | Strength| Waterfall| Dive| Dragon Ascent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rayquaza][5]| 

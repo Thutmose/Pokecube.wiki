@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sentret][2] |
+| [Sentret][2]<- | ->[Hoothoot][1] |
 #Furret
  | 
 --- | ---
@@ -41,7 +41,7 @@ Furret evolves from [Sentret][5].
 | Strength| Captivate| Charm| Covet| 
 | Double-Edge| Focus Energy| Iron Tail| Last Resort| 
 | Pursuit| Slash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Sentret][8]| [Furret][9]| 

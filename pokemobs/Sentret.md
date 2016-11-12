@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Feraligatr][2] |
+| [Feraligatr][2]<- | ->[Furret][1] |
 #Sentret
  | 
 --- | ---
@@ -36,7 +36,7 @@ Sentret evolves into [Furret][5] at Level 15.
 | Cut| Surf| Captivate| Charm| 
 | Covet| Double-Edge| Focus Energy| Iron Tail| 
 | Last Resort| Pursuit| Slash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

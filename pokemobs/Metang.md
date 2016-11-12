@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Beldum][2] |
+| [Beldum][2]<- | ->[Metagross][1] |
 #Metang
  | 
 --- | ---
@@ -41,7 +41,7 @@ Metang evolves into [Metagross][5] at Level 45. Metang evolves from [Beldum][6].
 | Swagger| Substitute| Flash Cannon| Rock Smash| 
 | Secret Power| Power-Up Punch| Confide| Cut| 
 | Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Beldum][7]| [Metang][8]| [Metagross][9]| 

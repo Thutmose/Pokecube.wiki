@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Magnezone][2] |
+| [Magnezone][2]<- | ->[Togekiss][1] |
 #Lickilicky
  | 
 --- | ---
@@ -45,7 +45,7 @@ Lickilicky evolves from [Lickitung][5].
 | Belch| Belly Drum| Body Slam| Curse| 
 | Hammer Arm| Magnitude| Muddy Water| Smelling Salts| 
 | Snore| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lickitung][6]| [Lickilicky][7]| 

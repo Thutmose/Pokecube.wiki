@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tropius][2] |
+| [Tropius][2]<- | ->[Absol][1] |
 #Chimecho
  | 
 --- | ---
@@ -42,7 +42,7 @@ Chimecho evolves from [Chingling][5].
 | Swagger| Substitute| Secret Power| Dazzling Gleam| 
 | Confide| Cosmic Power| Curse| Future Sight| 
 | Hypnosis| Recover| Stored Power| Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Chimecho][6]| [Chingling][7]| [Bronzong][8]| 

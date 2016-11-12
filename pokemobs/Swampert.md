@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Marshtomp][2] |
+| [Marshtomp][2]<- | ->[Poochyena][1] |
 #Swampert
  | 
 --- | ---
@@ -45,7 +45,7 @@ Swampert evolves from [Marshtomp][5].
 | Counter| Curse| Double-Edge| Ice Ball| 
 | Mirror Coat| Sludge| Stomp| Uproar| 
 | Whirlpool| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 

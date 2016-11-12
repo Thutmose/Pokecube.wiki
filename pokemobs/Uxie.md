@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Rotom][2] |
+| [Rotom][2]<- | ->[Mesprit][1] |
 #Uxie
  | 
 --- | ---
@@ -34,7 +34,7 @@ Uxie is a Psychic Pokemob.
 | Flash| Thunder Wave| Dream Eater| Grass Knot| 
 | Swagger| U-turn| Substitute| Secret Power| 
 | Power-Up Punch| Dazzling Gleam| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Uxie][5]| 

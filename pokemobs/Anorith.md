@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cradily][2] |
+| [Cradily][2]<- | ->[Armaldo][1] |
 #Anorith
  | 
 --- | ---
@@ -40,7 +40,7 @@ Anorith evolves into [Armaldo][5] at Level 40.
 | Cut| Aqua Jet| Cross Poison| Curse| 
 | Iron Defense| Knock Off| Rapid Spin| Sand Attack| 
 | Screech| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kabuto][6]| [Kabutops][7]| [Anorith][8]| [Armaldo][9]| 

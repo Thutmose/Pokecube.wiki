@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Jigglypuff][2] |
+| [Jigglypuff][2]<- | ->[Zubat][1] |
 #Wigglytuff
  | 
 --- | ---
@@ -36,7 +36,7 @@ Wigglytuff evolves from [Jigglypuff][5].
 | Captivate| Covet| Fake Tears| Feint Attack| 
 | Heal Pulse| Last Resort| Perish Song| Present| 
 | Wish| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 

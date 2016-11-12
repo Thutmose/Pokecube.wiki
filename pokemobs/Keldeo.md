@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kyurem][2] |
+| [Kyurem][2]<- | ->[Meloetta][1] |
 #Keldeo
  | 
 --- | ---
@@ -36,7 +36,7 @@ Keldeo is a Water/Fighting Pokemob.
 | Stone Edge| X-Scissor| Poison Jab| Swagger| 
 | Substitute| Rock Smash| Secret Power| Confide| 
 | Cut| Surf| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Keldeo][5]| 

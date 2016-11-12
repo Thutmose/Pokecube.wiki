@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Chandelure][2] |
+| [Chandelure][2]<- | ->[Fraxure][1] |
 #Axew
  | 
 --- | ---
@@ -40,7 +40,7 @@ Axew evolves into [Fraxure][5] at Level 38.
 | Rock Smash| Secret Power| Confide| Cut| 
 | Strength| Counter| Focus Energy| Harden| 
 | Iron Tail| Night Slash| Razor Wind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

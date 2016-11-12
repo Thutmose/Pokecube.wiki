@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Venusaur][2] |
+| [Venusaur][2]<- | ->[Charmeleon][1] |
 #Charmander
  | 
 --- | ---
@@ -40,7 +40,7 @@ Charmander evolves into [Charmeleon][5] at Level 16.
 | Ancient Power| Belly Drum| Bite| Counter| 
 | Crunch| Dragon Dance| Dragon Pulse| Dragon Rush| 
 | Flare Blitz| Focus Punch| Metal Claw| Outrage| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 

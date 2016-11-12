@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Teddiursa][2] |
+| [Teddiursa][2]<- | ->[Slugma][1] |
 #Ursaring
  | 
 --- | ---
@@ -47,7 +47,7 @@ Ursaring evolves from [Teddiursa][5].
 | Cross Chop| Crunch| Double-Edge| Metal Claw| 
 | Night Slash| Play Rough| Seismic Toss| Take Down| 
 | Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 

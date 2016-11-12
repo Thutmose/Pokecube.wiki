@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Snorunt][2] |
+| [Snorunt][2]<- | ->[Spheal][1] |
 #Glalie
  | 
 --- | ---
@@ -41,7 +41,7 @@ Glalie evolves from [Snorunt][5].
 | Dark Pulse| Confide| Avalanche| Bide| 
 | Fake Tears| Hex| Rollout| Spikes| 
 | Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 

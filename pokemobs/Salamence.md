@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Shelgon][2] |
+| [Shelgon][2]<- | ->[Beldum][1] |
 #Salamence
  | 
 --- | ---
@@ -48,7 +48,7 @@ Salamence evolves from [Shelgon][5].
 | Secret Power| Confide| Cut| Strength| 
 | Defense Curl| Dragon Dance| Dragon Pulse| Dragon Rage| 
 | Dragon Rush| Hydro Pump| Thrash| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

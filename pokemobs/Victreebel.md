@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Weepinbell][2] |
+| [Weepinbell][2]<- | ->[Tentacool][1] |
 #Victreebel
  | 
 --- | ---
@@ -34,7 +34,7 @@ Victreebel evolves from [Weepinbell][5].
 | Acid Spray| Belch| Bullet Seed| Clear Smog| 
 | Giga Drain| Leech Life| Magical Leaf| Power Whip| 
 | Tickle| Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

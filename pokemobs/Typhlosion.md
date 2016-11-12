@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Quilava][2] |
+| [Quilava][2]<- | ->[Totodile][1] |
 #Typhlosion
  | 
 --- | ---
@@ -47,7 +47,7 @@ Typhlosion evolves from [Quilava][5].
 | Cut| Strength| Covet| Crush Claw| 
 | Double Kick| Extrasensory| Flame Burst| Flare Blitz| 
 | Fury Swipes| Howl| Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Cyndaquil][6]| [Quilava][7]| [Typhlosion][8]| [Furret][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Swoobat][2] |
+| [Swoobat][2]<- | ->[Tympole][1] |
 #Audino
  | 
 --- | ---
@@ -41,7 +41,7 @@ Audino is a Normal Pokemob.
 | Power-Up Punch| Dazzling Gleam| Confide| Surf| 
 | Amnesia| Draining Kiss| Sweet Kiss| Wish| 
 | Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Audino][5]| 

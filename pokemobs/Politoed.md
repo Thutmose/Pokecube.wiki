@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sudowoodo][2] |
+| [Sudowoodo][2]<- | ->[Hoppip][1] |
 #Politoed
  | 
 --- | ---
@@ -35,7 +35,7 @@ Politoed evolves from [Poliwhirl][5].
 | Surf| Strength| Waterfall| Dive| 
 | Ice Ball| Mud Shot| Splash| Water Pulse| 
 | Water Sport| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Poliwag][9]| 

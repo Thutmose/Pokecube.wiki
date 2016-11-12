@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Spiritomb][2] |
+| [Spiritomb][2]<- | ->[Gabite][1] |
 #Gible
  | 
 --- | ---
@@ -37,7 +37,7 @@ Gible evolves into [Gabite][5] at Level 24.
 | Body Slam| Double-Edge| Dragon Breath| Iron Head| 
 | Iron Tail| Metal Claw| Mud Shot| Outrage| 
 | Rock Climb| Scary Face| Thrash| Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

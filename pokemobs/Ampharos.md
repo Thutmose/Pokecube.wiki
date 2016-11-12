@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Flaaffy][2] |
+| [Flaaffy][2]<- | ->[Bellossom][1] |
 #Ampharos
  | 
 --- | ---
@@ -47,7 +47,7 @@ Ampharos evolves from [Flaaffy][5].
 | Wild Charge| Rock Smash| Secret Power| Power-Up Punch| 
 | Confide| Strength| Agility| Body Slam| 
 | Flatter| Iron Tail| Sand Attack| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 

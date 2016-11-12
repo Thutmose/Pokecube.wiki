@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dragonair][2] |
+| [Dragonair][2]<- | ->[Mewtwo][1] |
 #Dragonite
  | 
 --- | ---
@@ -52,7 +52,7 @@ Dragonite evolves from [Dragonair][5].
 | Surf| Strength| Waterfall| Dive| 
 | Aqua Jet| Dragon Breath| Dragon Pulse| Extreme Speed| 
 | Iron Tail| Supersonic| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Servine][2] |
+| [Servine][2]<- | ->[Tepig][1] |
 #Serperior
  | 
 --- | ---
@@ -43,7 +43,7 @@ Serperior evolves from [Servine][5].
 | Strength| Captivate| Glare| Iron Tail| 
 | Magical Leaf| Mirror Coat| Pursuit| Sweet Scent| 
 | Twister| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 

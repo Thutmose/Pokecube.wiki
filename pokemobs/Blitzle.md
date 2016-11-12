@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Unfezant][2] |
+| [Unfezant][2]<- | ->[Zebstrika][1] |
 #Blitzle
  | 
 --- | ---
@@ -36,7 +36,7 @@ Blitzle evolves into [Zebstrika][5] at Level 27.
 | Volt Switch| Swagger| Substitute| Secret Power| 
 | Confide| Double Kick| Double-Edge| Rage| 
 | Sand Attack| Screech| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Blitzle][6]| [Zebstrika][7]| 

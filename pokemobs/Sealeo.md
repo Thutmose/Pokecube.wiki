@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Spheal][2] |
+| [Spheal][2]<- | ->[Walrein][1] |
 #Sealeo
  | 
 --- | ---
@@ -40,7 +40,7 @@ Sealeo evolves into [Walrein][5] at Level 44. Sealeo evolves from [Spheal][6].
 | Strength| Waterfall| Dive| Belly Drum| 
 | Curse| Fissure| Signal Beam| Water Pulse| 
 | Water Sport| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Seel][7]| [Dewgong][8]| [Spheal][9]| [Sealeo][10]| 

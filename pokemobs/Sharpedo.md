@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Carvanha][2] |
+| [Carvanha][2]<- | ->[Wailmer][1] |
 #Sharpedo
  | 
 --- | ---
@@ -48,7 +48,7 @@ Sharpedo evolves from [Carvanha][5].
 | Surf| Strength| Waterfall| Dive| 
 | Ancient Power| Brine| Double-Edge| Hydro Pump| 
 | Swift| Thrash| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 

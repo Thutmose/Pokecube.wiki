@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Staravia][2] |
+| [Staravia][2]<- | ->[Bidoof][1] |
 #Staraptor
  | 
 --- | ---
@@ -39,7 +39,7 @@ Staraptor evolves from [Staravia][5].
 | Fly| Astonish| Double-Edge| Fury Attack| 
 | Mirror Move| Pursuit| Revenge| Sand Attack| 
 | Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

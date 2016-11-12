@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Paras][2] |
+| [Paras][2]<- | ->[Venonat][1] |
 #Parasect
  | 
 --- | ---
@@ -42,7 +42,7 @@ Parasect evolves from [Paras][5].
 | Confide| Cut| Agility| Bug Bite| 
 | Counter| Fell Stinger| Leech Seed| Metal Claw| 
 | Psybeam| Pursuit| Screech| Sweet Scent| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

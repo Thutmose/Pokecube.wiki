@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Azurill][2] |
+| [Azurill][2]<- | ->[Delcatty][1] |
 #Skitty
  | 
 --- | ---
@@ -42,7 +42,7 @@ Skitty evolves into [Delcatty][5] when given a Moon Stone.
 | Confide| Cosmic Power| Fake Tears| Last Resort| 
 | Mud Bomb| Sucker Punch| Tickle| Uproar| 
 | Wish| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 

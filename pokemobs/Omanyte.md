@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Porygon][2] |
+| [Porygon][2]<- | ->[Omastar][1] |
 #Omanyte
  | 
 --- | ---
@@ -40,7 +40,7 @@ Omanyte evolves into [Omastar][5] at Level 40.
 | Bide| Bubble Beam| Knock Off| Muddy Water| 
 | Slam| Spikes| Supersonic| Toxic Spikes| 
 | Water Pulse| Whirlpool| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Omanyte][6]| [Omastar][7]| 

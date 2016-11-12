@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dusclops][2] |
+| [Dusclops][2]<- | ->[Chimecho][1] |
 #Tropius
  | 
 --- | ---
@@ -40,7 +40,7 @@ Tropius is a Grass/Flying Pokemob.
 | Confide| Cut| Fly| Strength| 
 | Bullet Seed| Curse| Dragon Dance| Headbutt| 
 | Leaf Blade| Leech Seed| Razor Wind| Slam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][5]| [Ivysaur][6]| [Venusaur][7]| [Vileplume][8]| 

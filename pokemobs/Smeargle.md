@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Stantler][2] |
+| [Stantler][2]<- | ->[Tyrogue][1] |
 #Smeargle
  | 
 --- | ---
@@ -24,7 +24,7 @@ Smeargle is a Normal Pokemob.
 | 71| Sketch| 
 | 81| Sketch| 
 | 91| Sketch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Smeargle][5]| 

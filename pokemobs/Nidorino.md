@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[NidoranM][2] |
+| [NidoranM][2]<- | ->[Nidoking][1] |
 #Nidorino
  | 
 --- | ---
@@ -40,7 +40,7 @@ Nidorino evolves into [Nidoking][5] when given a Moon Stone. Nidorino evolves fr
 | Chip Away| Confusion| Counter| Head Smash| 
 | Iron Tail| Poison Tail| Sucker Punch| Supersonic| 
 | Take Down| Venom Drench| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][7]| [Raticate][8]| [Pikachu][9]| [Raichu][10]| 

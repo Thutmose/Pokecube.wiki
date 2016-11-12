@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gardevoir][2] |
+| [Gardevoir][2]<- | ->[Masquerain][1] |
 #Surskit
  | 
 --- | ---
@@ -33,7 +33,7 @@ Surskit evolves into [Masquerain][5] at Level 22.
 | Secret Power| Confide| Bug Bite| Fell Stinger| 
 | Hydro Pump| Mud Shot| Power Split| Psybeam| 
 | Signal Beam| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

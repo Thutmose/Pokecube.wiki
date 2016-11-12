@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Lugia][2] |
+| [Lugia][2]<- | ->[Celebi][1] |
 #Ho-Oh
  | 
 --- | ---
@@ -40,7 +40,7 @@ Ho-Oh is a Fire/Flying Pokemob.
 | Flash| Thunder Wave| Bulldoze| Dream Eater| 
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Confide| Fly| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Ho-Oh][5]| 

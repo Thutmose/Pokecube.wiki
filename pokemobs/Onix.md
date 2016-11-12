@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gengar][2] |
+| [Gengar][2]<- | ->[Drowzee][1] |
 #Onix
  | 
 --- | ---
@@ -46,7 +46,7 @@ Onix evolves into [Steelix][5] when given a MetalCoat.
 | Flash Cannon| Rock Smash| Secret Power| Confide| 
 | Strength| Defense Curl| Rock Blast| Rock Climb| 
 | Rollout| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Onix][6]| [Steelix][7]| 

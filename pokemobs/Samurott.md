@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dewott][2] |
+| [Dewott][2]<- | ->[Patrat][1] |
 #Samurott
  | 
 --- | ---
@@ -46,7 +46,7 @@ Samurott evolves from [Dewott][5].
 | Confide| Cut| Surf| Strength| 
 | Waterfall| Dive| Air Slash| Assurance| 
 | Brine| Night Slash| Screech| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 

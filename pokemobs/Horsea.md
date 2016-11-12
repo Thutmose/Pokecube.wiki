@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Kangaskhan][2] |
+| [Kangaskhan][2]<- | ->[Seadra][1] |
 #Horsea
  | 
 --- | ---
@@ -37,7 +37,7 @@ Horsea evolves into [Seadra][5] at Level 32.
 | Aurora Beam| Clear Smog| Dragon Breath| Dragon Rage| 
 | Muddy Water| Octazooka| Outrage| Razor Wind| 
 | Signal Beam| Splash| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 

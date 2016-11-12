@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Camerupt][2] |
+| [Camerupt][2]<- | ->[Spoink][1] |
 #Torkoal
  | 
 --- | ---
@@ -42,7 +42,7 @@ Torkoal is a Fire Pokemob.
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Confide| Strength| Clear Smog| Fissure| 
 | Flame Burst| Skull Bash| Superpower| Yawn| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Squirtle][5]| [Wartortle][6]| [Blastoise][7]| [Torkoal][8]| 

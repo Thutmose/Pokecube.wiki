@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Rattata][2] |
+| [Rattata][2]<- | ->[Spearow][1] |
 #Raticate
  | 
 --- | ---
@@ -44,7 +44,7 @@ Raticate evolves from [Rattata][5].
 | Secret Power| Confide| Cut| Strength| 
 | Counter| Flame Wheel| Fury Swipes| Last Resort| 
 | Revenge| Screech| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 

@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Graveler][2] |
+| [Graveler][2]<- | ->[Ponyta][1] |
 #Golem
  | 
 --- | ---
@@ -45,7 +45,7 @@ Golem evolves from [Graveler][5].
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Autotomize| Curse| Focus Punch| Hammer Arm| 
 | Mega Punch| Rock Climb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Geodude][6]| [Graveler][7]| [Golem][8]| [Shuckle][9]| 

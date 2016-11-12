@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Tentacruel][2] |
+| [Tentacruel][2]<- | ->[Graveler][1] |
 #Geodude
  | 
 --- | ---
@@ -41,7 +41,7 @@ Geodude evolves into [Graveler][5] at Level 25.
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Autotomize| Curse| Focus Punch| Hammer Arm| 
 | Mega Punch| Rock Climb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Geodude][6]| [Graveler][7]| [Golem][8]| [Shuckle][9]| 

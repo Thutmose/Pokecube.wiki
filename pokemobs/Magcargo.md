@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Slugma][2] |
+| [Slugma][2]<- | ->[Swinub][1] |
 #Magcargo
  | 
 --- | ---
@@ -48,7 +48,7 @@ Magcargo evolves from [Slugma][5].
 | Secret Power| Confide| Strength| Acid Armor| 
 | Curse| Heat Wave| Inferno| Memento| 
 | Rollout| Smokescreen| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slugma][6]| [Magcargo][7]| 

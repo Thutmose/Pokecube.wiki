@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Scolipede][2] |
+| [Scolipede][2]<- | ->[Whimsicott][1] |
 #Cottonee
  | 
 --- | ---
@@ -37,7 +37,7 @@ Cottonee evolves into [Whimsicott][5] when given a Sun Stone.
 | Dream Eater| Grass Knot| Swagger| Substitute| 
 | Secret Power| Dazzling Gleam| Confide| Captivate| 
 | Fake Tears| Grass Whistle| Memento| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Hoppip][6]| [Skiploom][7]| [Jumpluff][8]| [Cottonee][9]| 

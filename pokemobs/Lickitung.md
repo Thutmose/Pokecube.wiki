@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Hitmonchan][2] |
+| [Hitmonchan][2]<- | ->[Koffing][1] |
 #Lickitung
  | 
 --- | ---
@@ -41,7 +41,7 @@ Lickitung evolves into [Lickilicky][5] when leveled up and knows Rollout.
 | Strength| Amnesia| Belch| Belly Drum| 
 | Body Slam| Curse| Hammer Arm| Magnitude| 
 | Muddy Water| Smelling Salts| Snore| Zen Headbutt| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lickitung][6]| [Lickilicky][7]| 

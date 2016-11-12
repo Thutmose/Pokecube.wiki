@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Alakazam][2] |
+| [Alakazam][2]<- | ->[Machoke][1] |
 #Machop
  | 
 --- | ---
@@ -44,7 +44,7 @@ Machop evolves into [Machoke][5] at Level 28.
 | Close Combat| Counter| Fire Punch| Ice Punch| 
 | Meditate| Power Trick| Rolling Kick| Smelling Salts| 
 | Thunder Punch| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 

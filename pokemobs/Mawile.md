@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Sableye][2] |
+| [Sableye][2]<- | ->[Aron][1] |
 #Mawile
  | 
 --- | ---
@@ -44,7 +44,7 @@ Mawile is a Steel/Fairy Pokemob.
 | Confide| Strength| Ancient Power| Captivate| 
 | Fire Fang| Ice Fang| Poison Fang| Seismic Toss| 
 | Slam| Thunder Fang| Tickle| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mawile][5]| 

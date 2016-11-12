@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Goodra][2] |
+| [Goodra][2]<- | ->[Phantump][1] |
 #Klefki
  | 
 --- | ---
@@ -32,7 +32,7 @@ Klefki is a Steel/Fairy Pokemob.
 | Thief| Round| Giga Impact| Thunder Wave| 
 | Swagger| Substitute| Flash Cannon| Secret Power| 
 | Dazzling Gleam| Confide| Cut| Iron Defense| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Klefki][5]| 

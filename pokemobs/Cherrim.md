@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cherubi][2] |
+| [Cherubi][2]<- | ->[Ambipom][1] |
 #Cherrim
  | 
 --- | ---
@@ -35,7 +35,7 @@ Cherrim evolves from [Cherubi][5].
 | Dazzling Gleam| Confide| Defense Curl| Grass Whistle| 
 | Heal Pulse| Razor Leaf| Rollout| Seed Bomb| 
 | Sweet Scent| Tickle| Weather Ball| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Vileplume][9]| 

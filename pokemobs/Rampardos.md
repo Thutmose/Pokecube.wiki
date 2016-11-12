@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Cranidos][2] |
+| [Cranidos][2]<- | ->[Shieldon][1] |
 #Rampardos
  | 
 --- | ---
@@ -44,7 +44,7 @@ Rampardos evolves from [Cranidos][5].
 | Curse| Double-Edge| Hammer Arm| Iron Head| 
 | Iron Tail| Slam| Stomp| Thrash| 
 | Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 

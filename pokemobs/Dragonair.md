@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dratini][2] |
+| [Dratini][2]<- | ->[Dragonite][1] |
 #Dragonair
  | 
 --- | ---
@@ -41,7 +41,7 @@ Dragonair evolves into [Dragonite][5] at Level 55. Dragonair evolves from [Drati
 | Confide| Surf| Waterfall| Aqua Jet| 
 | Dragon Breath| Dragon Pulse| Extreme Speed| Iron Tail| 
 | Supersonic| Water Pulse| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Charizard][7]| [Horsea][8]| [Seadra][9]| [Gyarados][10]| 

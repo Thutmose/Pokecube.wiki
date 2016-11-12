@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Spearow][2] |
+| [Spearow][2]<- | ->[Ekans][1] |
 #Fearow
  | 
 --- | ---
@@ -42,7 +42,7 @@ Fearow evolves from [Spearow][5].
 | Fly| Astonish| Feint Attack| Quick Attack| 
 | Razor Wind| Scary Face| Sky Attack| Tri Attack| 
 | Uproar| Whirlwind| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 

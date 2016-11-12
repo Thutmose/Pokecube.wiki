@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dunsparce][2] |
+| [Dunsparce][2]<- | ->[Steelix][1] |
 #Gligar
  | 
 --- | ---
@@ -45,7 +45,7 @@ Gligar evolves into [Gliscor][5] when given a Iron Pickaxe.
 | Double-Edge| Feint| Metal Claw| Night Slash| 
 | Poison Tail| Power Trick| Razor Wind| Rock Climb| 
 | Sand Tomb| Wing Attack| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 

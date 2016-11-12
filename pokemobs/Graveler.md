@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Geodude][2] |
+| [Geodude][2]<- | ->[Golem][1] |
 #Graveler
  | 
 --- | ---
@@ -44,7 +44,7 @@ Graveler evolves into [Golem][5] after being traded. Graveler evolves from [Geod
 | Secret Power| Power-Up Punch| Confide| Strength| 
 | Autotomize| Curse| Focus Punch| Hammer Arm| 
 | Mega Punch| Rock Climb| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Geodude][7]| [Graveler][8]| [Golem][9]| [Shuckle][10]| 

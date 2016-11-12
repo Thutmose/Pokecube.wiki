@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Wooper][2] |
+| [Wooper][2]<- | ->[Espeon][1] |
 #Quagsire
  | 
 --- | ---
@@ -41,7 +41,7 @@ Quagsire evolves from [Wooper][5].
 | Surf| Strength| Waterfall| Dive| 
 | Acid Spray| Ancient Power| Body Slam| Counter| 
 | Curse| Double Kick| Recover| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 

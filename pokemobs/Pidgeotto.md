@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pidgey][2] |
+| [Pidgey][2]<- | ->[Pidgeot][1] |
 #Pidgeotto
  | 
 --- | ---
@@ -38,7 +38,7 @@ Pidgeotto evolves into [Pidgeot][5] at Level 36. Pidgeotto evolves from [Pidgey]
 | Swagger| U-turn| Substitute| Secret Power| 
 | Confide| Fly| Air Cutter| Brave Bird| 
 | Defog| Feint Attack| Pursuit| Uproar| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 

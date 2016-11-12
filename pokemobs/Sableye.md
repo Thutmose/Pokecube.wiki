@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Delcatty][2] |
+| [Delcatty][2]<- | ->[Mawile][1] |
 #Sableye
  | 
 --- | ---
@@ -43,7 +43,7 @@ Sableye is a Dark/Ghost Pokemob.
 | Dazzling Gleam| Confide| Cut| Captivate| 
 | Feint| Flatter| Nasty Plot| Recover| 
 | Sucker Punch| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Murkrow][5]| [Sableye][6]| 

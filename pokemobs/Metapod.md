@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Caterpie][2] |
+| [Caterpie][2]<- | ->[Butterfree][1] |
 #Metapod
  | 
 --- | ---
@@ -21,7 +21,7 @@ Metapod evolves into [Butterfree][5] at Level 10. Metapod evolves from [Caterpie
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Tackle| String Shot| Bug Bite| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 

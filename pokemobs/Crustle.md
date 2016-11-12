@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Dwebble][2] |
+| [Dwebble][2]<- | ->[Sigilyph][1] |
 #Crustle
  | 
 --- | ---
@@ -44,7 +44,7 @@ Crustle evolves from [Dwebble][5].
 | Rock Smash| Secret Power| Confide| Cut| 
 | Strength| Counter| Curse| Iron Defense| 
 | Night Slash| Sand Tomb| Spikes| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 

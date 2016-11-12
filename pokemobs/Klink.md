@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Ferrothorn][2] |
+| [Ferrothorn][2]<- | ->[Klang][1] |
 #Klink
  | 
 --- | ---
@@ -36,7 +36,7 @@ Klink evolves into [Klang][5] at Level 38.
 | Rock Polish| Volt Switch| Thunder Wave| Swagger| 
 | Substitute| Flash Cannon| Wild Charge| Rock Smash| 
 | Secret Power| Confide| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Klink][6]| [Klang][7]| [Klinklang][8]| 

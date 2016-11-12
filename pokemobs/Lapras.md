@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gyarados][2] |
+| [Gyarados][2]<- | ->[Ditto][1] |
 #Lapras
  | 
 --- | ---
@@ -39,7 +39,7 @@ Lapras is a Water/Ice Pokemob.
 | Ancient Power| Avalanche| Curse| Dragon Dance| 
 | Dragon Pulse| Fissure| Freeze-Dry| Future Sight| 
 | Horn Drill| Tickle| Whirlpool| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Lapras][5]| 

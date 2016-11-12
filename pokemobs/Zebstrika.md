@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Blitzle][2] |
+| [Blitzle][2]<- | ->[Woobat][1] |
 #Zebstrika
  | 
 --- | ---
@@ -41,7 +41,7 @@ Zebstrika evolves from [Blitzle][5].
 | Swagger| Substitute| Rock Smash| Secret Power| 
 | Confide| Double Kick| Double-Edge| Rage| 
 | Sand Attack| Screech| Take Down| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Blitzle][6]| [Zebstrika][7]| 

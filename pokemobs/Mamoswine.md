@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Gliscor][2] |
+| [Gliscor][2]<- | ->[Porygon-Z][1] |
 #Mamoswine
  | 
 --- | ---
@@ -44,7 +44,7 @@ Mamoswine evolves from [Piloswine][5].
 | Avalanche| Bite| Body Slam| Curse| 
 | Double-Edge| Fissure| Freeze-Dry| Icicle Crash| 
 | Icicle Spear| Mud Shot| Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 

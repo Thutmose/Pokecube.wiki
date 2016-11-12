@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Mawile][2] |
+| [Mawile][2]<- | ->[Lairon][1] |
 #Aron
  | 
 --- | ---
@@ -41,7 +41,7 @@ Aron evolves into [Lairon][5] at Level 32.
 | Body Slam| Curse| Dragon Rush| Head Smash| 
 | Screech| Smelling Salts| Stealth Rock| Stomp| 
 | Superpower| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Aron][6]| [Lairon][7]| [Aggron][8]| 

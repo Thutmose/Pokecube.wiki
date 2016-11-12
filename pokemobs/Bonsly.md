@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Bronzong][2] |
+| [Bronzong][2]<- | ->[Mime Jr.][1] |
 #Bonsly
  | 
 --- | ---
@@ -33,7 +33,7 @@ Bonsly evolves into [Sudowoodo][5] when leveled up and knows Mimic.
 | Swagger| Substitute| Secret Power| Confide| 
 | Curse| Defense Curl| Harden| Headbutt| 
 | Rollout| Sand Tomb| Self-Destruct| Stealth Rock| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Sudowoodo][6]| [Bonsly][7]| 

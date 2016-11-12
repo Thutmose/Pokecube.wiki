@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Flygon][2] |
+| [Flygon][2]<- | ->[Cacturne][1] |
 #Cacnea
  | 
 --- | ---
@@ -41,7 +41,7 @@ Cacnea evolves into [Cacturne][5] at Level 32.
 | Counter| Dynamic Punch| Fell Stinger| Grass Whistle| 
 | Low Kick| Magical Leaf| Nasty Plot| Seed Bomb| 
 | Smelling Salts| Teeter Dance| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Cacnea][6]| [Cacturne][7]| [Maractus][8]| 

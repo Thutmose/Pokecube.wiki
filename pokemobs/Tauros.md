@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Pinsir][2] |
+| [Pinsir][2]<- | ->[Magikarp][1] |
 #Tauros
  | 
 --- | ---
@@ -39,7 +39,7 @@ Tauros is a Normal Pokemob.
 | Retaliate| Stone Edge| Bulldoze| Rock Slide| 
 | Substitute| Wild Charge| Rock Smash| Secret Power| 
 | Confide| Surf| Strength| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Tauros][5]| 

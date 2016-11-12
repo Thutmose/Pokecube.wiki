@@ -1,6 +1,6 @@
 | | | 
 | --- | --- | 
-| <- | ->[Numel][2] |
+| [Numel][2]<- | ->[Torkoal][1] |
 #Camerupt
  | 
 --- | ---
@@ -47,7 +47,7 @@ Camerupt evolves from [Numel][5].
 | Strength| Ancient Power| Body Slam| Defense Curl| 
 | Growth| Heat Wave| Howl| Iron Head| 
 | Mud Bomb| Rollout| Scary Face| Stomp| 
-##Compatable for Breeding
+##Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [Slowpoke][6]| [Slowbro][7]| [Mareep][8]| [Flaaffy][9]| 
