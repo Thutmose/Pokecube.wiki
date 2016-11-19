@@ -92,3 +92,24 @@ This results in the following:
 The first preset is "beam", and it is set for duration of 5, and start of 0.  This means it runs for about 0.25 seconds as a beam, the fact that no colour is assigned makes it use the colour appropriate to the type of the move (ice type in this case)
 
 The second preset is "thunder", it is set for duration of 0 (only makes 1 thunderbolt) and start of 5.  the start of 5 makes it run right as the beam is finishing.  Note that the move effect is applied at the end of the animation, so if you make the animations too long, targets might be able to get out of the way before they are affected.
+
+Here is an example of changing to a different particle for the beam:
+```Json
+    {
+      "name": "icebeam",
+      "animations": [
+        {
+          "preset": "beam:psweepAttack",
+          "duration": "5",
+          "starttick": "0"
+        },
+        {
+          "preset": "thunder",
+          "duration": "0",
+          "starttick": "5"
+        }
+      ]
+    }
+```
+It results in this:
+![sweep beam](https://cdn.discordapp.com/attachments/189945022425071616/249354076008087563/multianimations.gif)
