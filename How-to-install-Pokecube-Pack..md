@@ -32,8 +32,23 @@ Once on the minecraft tab, it should look like this:
 ![](http://i.imgur.com/Hcas0US.png)
 Click browse all modpacks, and it should then have a search bar on the left, top, type "Pokecube Pack" into that, it should then have this:
 ![][searchpack]
+Click the pack to get to its page.
 
+## Step 5 - Installing the modpack.
+
+After clicking the pack in Step 4, you should get to a page like this:
+![][installpack]
+Click install, then click the minecraft icon to get back to the mincraft tab, after it finishes downloading, it should look like this:
+![][packinstalled]
+
+## Step 6 - Running the pack.
+
+You can then click play to play the pack.  When you do so, it brings up the minecraft launcher, which you log into with your minecraft details as normal.
+
+## Step 7 - Changing pack version.
+
+//TODO I need to write this.
 
 [searchpack]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/packsetup/search%20pokecube%20pack.png
-
-
+[installpack]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/packsetup/back%20to%20minecraft.png
+[packinstalled]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/packsetup/pack%20installed.png
