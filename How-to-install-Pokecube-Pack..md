@@ -34,6 +34,6 @@ Click browse all modpacks, and it should then have a search bar on the left, top
 ![][searchpack]
 
 
-[searchpack]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/packsetup/search%20pokecube%20pack
+[searchpack]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/packsetup/search%20pokecube%20pack.png
 
 
