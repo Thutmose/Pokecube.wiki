@@ -31,6 +31,9 @@ click the creeper face looking button.
 Once on the minecraft tab, it should look like this:
 ![](http://i.imgur.com/Hcas0US.png)
 Click browse all modpacks, and it should then have a search bar on the left, top, type "Pokecube Pack" into that, it should then have this:
+![][searchpack]
 
-TODO finish this page. imgur broke when I was uploading rest of the instructions.
+
+[searchpack]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/img/packsetup/search%20pokecube%20pack
+
 
