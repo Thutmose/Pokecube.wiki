@@ -18,4 +18,4 @@ More to be added here eventually.
 
 [How to help me animate the moves in Pokecube](https://github.com/Thutmose/Pokecube/wiki/Animating-Moves)
 
-[How to download the curseforge pack](https://github.com/Thutmose/Pokecube/wiki/How-to-install-Pokecube-Pack.)
+[How to download the curseforge pack](https://github.com/Thutmose/Pokecube/wiki/How-to-install-Pokecube-Pack)
