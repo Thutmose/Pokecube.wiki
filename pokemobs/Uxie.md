@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Rotom|2]]<- | ->[[Mesprit|1]] |
 # Uxie
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 480| 
 

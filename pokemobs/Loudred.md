@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Whismur|2]]<- | ->[[Exploud|1]] |
 # Loudred
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 294| 
 

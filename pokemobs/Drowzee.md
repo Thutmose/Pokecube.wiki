@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Onix|2]]<- | ->[[Hypno|1]] |
 # Drowzee
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 096| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Phantump|2]]<- | ->[[Bergmite|1]] |
 # Trevenant
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Grass
 Number: 709| 
 

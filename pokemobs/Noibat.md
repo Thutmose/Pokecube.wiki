@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Avalugg|2]]<- | ->[[Noivern|1]] |
 # Noibat
- | 
---- | ---
+| |
+| --- |
 | Type: Flying/Dragon
 Number: 714| 
 

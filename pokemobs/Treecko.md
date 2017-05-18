@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Celebi|2]]<- | ->[[Grovyle|1]] |
 # Treecko
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 252| 
 

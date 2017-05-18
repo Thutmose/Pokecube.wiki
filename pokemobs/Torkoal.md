@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Camerupt|2]]<- | ->[[Spoink|1]] |
 # Torkoal
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 324| 
 

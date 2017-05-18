@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Fennekin|2]]<- | ->[[Delphox|1]] |
 # Braixen
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 654| 
 

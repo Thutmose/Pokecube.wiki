@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Serperior|2]]<- | ->[[Pignite|1]] |
 # Tepig
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 498| 
 

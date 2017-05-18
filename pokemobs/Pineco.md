@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Girafarig|2]]<- | ->[[Forretress|1]] |
 # Pineco
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 204| 
 

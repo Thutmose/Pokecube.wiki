@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kyogre|2]]<- | ->[[Rayquaza|1]] |
 # Groudon
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 383| 
 

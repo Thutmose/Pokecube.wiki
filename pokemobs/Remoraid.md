@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Corsola|2]]<- | ->[[Octillery|1]] |
 # Remoraid
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 223| 
 

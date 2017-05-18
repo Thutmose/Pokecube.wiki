@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zorua|2]]<- | ->[[Solosis|1]] |
 # Zoroark
- | 
---- | ---
+| |
+| --- |
 | Type: Dark
 Number: 571| 
 

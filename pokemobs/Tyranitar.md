@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pupitar|2]]<- | ->[[Lugia|1]] |
 # Tyranitar
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Dark
 Number: 248| 
 

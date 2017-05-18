@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Yamask|2]]<- | ->[[Zorua|1]] |
 # Cofagrigus
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 563| 
 

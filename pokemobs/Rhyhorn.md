@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Weezing|2]]<- | ->[[Rhydon|1]] |
 # Rhyhorn
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Rock
 Number: 111| 
 

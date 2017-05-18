@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hoothoot|2]]<- | ->[[Ledyba|1]] |
 # Noctowl
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 164| 
 

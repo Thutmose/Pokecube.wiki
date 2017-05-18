@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Machoke|2]]<- | ->[[Bellsprout|1]] |
 # Machamp
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 068| 
 

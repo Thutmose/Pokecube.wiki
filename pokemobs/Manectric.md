@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Electrike|2]]<- | ->[[Plusle|1]] |
 # Manectric
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 310| 
 

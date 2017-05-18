@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Jolteon|2]]<- | ->[[Porygon|1]] |
 # Flareon
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 136| 
 

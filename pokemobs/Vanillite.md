@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Reuniclus|2]]<- | ->[[Vanillish|1]] |
 # Vanillite
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 582| 
 

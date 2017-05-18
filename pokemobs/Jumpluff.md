@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Skiploom|2]]<- | ->[[Aipom|1]] |
 # Jumpluff
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Flying
 Number: 189| 
 

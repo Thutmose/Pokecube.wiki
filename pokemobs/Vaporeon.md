@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Eevee|2]]<- | ->[[Jolteon|1]] |
 # Vaporeon
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 134| 
 

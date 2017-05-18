@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Silcoon|2]]<- | ->[[Cascoon|1]] |
 # Beautifly
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 267| 
 

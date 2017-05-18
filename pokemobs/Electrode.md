@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Voltorb|2]]<- | ->[[Exeggcute|1]] |
 # Electrode
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 101| 
 

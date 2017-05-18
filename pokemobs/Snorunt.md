@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wynaut|2]]<- | ->[[Glalie|1]] |
 # Snorunt
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 361| 
 

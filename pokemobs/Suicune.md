@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Entei|2]]<- | ->[[Larvitar|1]] |
 # Suicune
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 245| 
 

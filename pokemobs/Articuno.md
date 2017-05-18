@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Snorlax|2]]<- | ->[[Zapdos|1]] |
 # Articuno
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Flying
 Number: 144| 
 

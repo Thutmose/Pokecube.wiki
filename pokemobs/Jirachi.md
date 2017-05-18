@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Rayquaza|2]]<- | ->[[Deoxys|1]] |
 # Jirachi
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Psychic
 Number: 385| 
 

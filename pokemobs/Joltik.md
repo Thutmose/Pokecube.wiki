@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Alomomola|2]]<- | ->[[Galvantula|1]] |
 # Joltik
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Electric
 Number: 595| 
 

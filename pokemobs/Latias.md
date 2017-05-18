@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Registeel|2]]<- | ->[[Latios|1]] |
 # Latias
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Psychic
 Number: 380| 
 

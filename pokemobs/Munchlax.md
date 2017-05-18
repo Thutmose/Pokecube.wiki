@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Garchomp|2]]<- | ->[[Riolu|1]] |
 # Munchlax
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 446| 
 

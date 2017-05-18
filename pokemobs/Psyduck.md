@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Persian|2]]<- | ->[[Golduck|1]] |
 # Psyduck
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 054| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sharpedo|2]]<- | ->[[Wailord|1]] |
 # Wailmer
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 320| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dewott|2]]<- | ->[[Patrat|1]] |
 # Samurott
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 503| 
 

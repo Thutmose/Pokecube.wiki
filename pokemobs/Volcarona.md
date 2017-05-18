@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Larvesta|2]]<- | ->[[Reshiram|1]] |
 # Volcarona
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Fire
 Number: 637| 
 

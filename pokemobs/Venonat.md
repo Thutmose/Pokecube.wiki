@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Parasect|2]]<- | ->[[Venomoth|1]] |
 # Venonat
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 048| 
 

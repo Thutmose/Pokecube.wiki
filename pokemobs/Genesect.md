@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Meloetta|2]]<- | ->[[Chespin|1]] |
 # Genesect
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Steel
 Number: 649| 
 

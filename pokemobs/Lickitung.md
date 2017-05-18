@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hitmonchan|2]]<- | ->[[Koffing|1]] |
 # Lickitung
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 108| 
 

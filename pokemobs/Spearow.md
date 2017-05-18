@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Raticate|2]]<- | ->[[Fearow|1]] |
 # Spearow
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 021| 
 

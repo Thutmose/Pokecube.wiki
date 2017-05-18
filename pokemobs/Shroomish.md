@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Masquerain|2]]<- | ->[[Breloom|1]] |
 # Shroomish
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 285| 
 

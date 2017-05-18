@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lombre|2]]<- | ->[[Seedot|1]] |
 # Ludicolo
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Grass
 Number: 272| 
 

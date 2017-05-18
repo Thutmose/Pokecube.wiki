@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mothim|2]]<- | ->[[Vespiquen|1]] |
 # Combee
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 415| 
 

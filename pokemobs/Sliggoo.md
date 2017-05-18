@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Goomy|2]]<- | ->[[Goodra|1]] |
 # Sliggoo
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 705| 
 

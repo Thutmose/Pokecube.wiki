@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ho-Oh|2]]<- | ->[[Treecko|1]] |
 # Celebi
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Grass
 Number: 251| 
 

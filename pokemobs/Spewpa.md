@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Scatterbug|2]]<- | ->[[Vivillon|1]] |
 # Spewpa
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 665| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Volcarona|2]]<- | ->[[Zekrom|1]] |
 # Reshiram
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Fire
 Number: 643| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Solosis|2]]<- | ->[[Reuniclus|1]] |
 # Duosion
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 578| 
 

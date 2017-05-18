@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Whimsicott|2]]<- | ->[[Lilligant|1]] |
 # Petilil
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 548| 
 

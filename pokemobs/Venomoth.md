@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Venonat|2]]<- | ->[[Diglett|1]] |
 # Venomoth
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 049| 
 

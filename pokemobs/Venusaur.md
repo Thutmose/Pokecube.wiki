@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ivysaur|2]]<- | ->[[Charmander|1]] |
 # Venusaur
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 003| 
 

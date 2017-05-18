@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Nincada|2]]<- | ->[[Shedinja|1]] |
 # Ninjask
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 291| 
 

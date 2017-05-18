@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Medicham|2]]<- | ->[[Manectric|1]] |
 # Electrike
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 309| 
 

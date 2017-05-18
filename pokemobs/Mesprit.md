@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Uxie|2]]<- | ->[[Azelf|1]] |
 # Mesprit
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 481| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tyrantrum|2]]<- | ->[[Aurorus|1]] |
 # Amaura
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ice
 Number: 698| 
 

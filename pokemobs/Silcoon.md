@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wurmple|2]]<- | ->[[Beautifly|1]] |
 # Silcoon
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 266| 
 

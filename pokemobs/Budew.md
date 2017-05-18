@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Luxray|2]]<- | ->[[Roserade|1]] |
 # Budew
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 406| 
 

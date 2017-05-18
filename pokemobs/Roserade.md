@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Budew|2]]<- | ->[[Cranidos|1]] |
 # Roserade
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 407| 
 

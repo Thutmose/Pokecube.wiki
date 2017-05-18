@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Magikarp|2]]<- | ->[[Lapras|1]] |
 # Gyarados
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Flying
 Number: 130| 
 

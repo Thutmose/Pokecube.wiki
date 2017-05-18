@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Scolipede|2]]<- | ->[[Whimsicott|1]] |
 # Cottonee
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Fairy
 Number: 546| 
 

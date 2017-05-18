@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wingull|2]]<- | ->[[Ralts|1]] |
 # Pelipper
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Flying
 Number: 279| 
 

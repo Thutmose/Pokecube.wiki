@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ekans|2]]<- | ->[[Pikachu|1]] |
 # Arbok
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 024| 
 

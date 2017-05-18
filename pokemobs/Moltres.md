@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zapdos|2]]<- | ->[[Dratini|1]] |
 # Moltres
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Flying
 Number: 146| 
 

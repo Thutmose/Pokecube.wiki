@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Barboach|2]]<- | ->[[Corphish|1]] |
 # Whiscash
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 340| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cradily|2]]<- | ->[[Armaldo|1]] |
 # Anorith
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Bug
 Number: 347| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bellossom|2]]<- | ->[[Azumarill|1]] |
 # Marill
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Fairy
 Number: 183| 
 

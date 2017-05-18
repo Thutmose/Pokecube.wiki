@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Woobat|2]]<- | ->[[Audino|1]] |
 # Swoobat
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Flying
 Number: 528| 
 

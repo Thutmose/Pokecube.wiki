@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kabuto|2]]<- | ->[[Aerodactyl|1]] |
 # Kabutops
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Water
 Number: 141| 
 

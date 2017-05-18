@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dugtrio|2]]<- | ->[[Persian|1]] |
 # Meowth
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 052| 
 

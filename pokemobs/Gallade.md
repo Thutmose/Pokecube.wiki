@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Porygon-Z|2]]<- | ->[[Probopass|1]] |
 # Gallade
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Fighting
 Number: 475| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Floatzel|2]]<- | ->[[Cherrim|1]] |
 # Cherubi
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 420| 
 

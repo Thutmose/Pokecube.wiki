@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ninetales|2]]<- | ->[[Wigglytuff|1]] |
 # Jigglypuff
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Fairy
 Number: 039| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gastly|2]]<- | ->[[Gengar|1]] |
 # Haunter
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Poison
 Number: 093| 
 

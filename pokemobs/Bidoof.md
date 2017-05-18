@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Staraptor|2]]<- | ->[[Bibarel|1]] |
 # Bidoof
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 399| 
 

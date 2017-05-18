@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Poliwhirl|2]]<- | ->[[Abra|1]] |
 # Poliwrath
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Fighting
 Number: 062| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Linoone|2]]<- | ->[[Silcoon|1]] |
 # Wurmple
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 265| 
 

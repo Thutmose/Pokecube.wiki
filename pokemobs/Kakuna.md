@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Weedle|2]]<- | ->[[Beedrill|1]] |
 # Kakuna
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 014| 
 

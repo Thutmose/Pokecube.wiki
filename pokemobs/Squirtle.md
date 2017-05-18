@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Charizard|2]]<- | ->[[Wartortle|1]] |
 # Squirtle
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 007| 
 

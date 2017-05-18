@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sylveon|2]]<- | ->[[Carbink|1]] |
 # Dedenne
- | 
---- | ---
+| |
+| --- |
 | Type: Electric/Fairy
 Number: 702| 
 

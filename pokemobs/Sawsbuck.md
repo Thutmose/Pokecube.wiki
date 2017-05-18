@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Deerling|2]]<- | ->[[Emolga|1]] |
 # Sawsbuck
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Grass
 Number: 586| 
 

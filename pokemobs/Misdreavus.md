@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Slowking|2]]<- | ->[[Unown|1]] |
 # Misdreavus
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 200| 
 

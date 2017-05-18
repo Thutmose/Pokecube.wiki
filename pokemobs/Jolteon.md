@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vaporeon|2]]<- | ->[[Flareon|1]] |
 # Jolteon
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 135| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Riolu|2]]<- | ->[[Hippopotas|1]] |
 # Lucario
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting/Steel
 Number: 448| 
 

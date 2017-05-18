@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Houndour|2]]<- | ->[[Kingdra|1]] |
 # Houndoom
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Fire
 Number: 229| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Jirachi|2]]<- | ->[[Turtwig|1]] |
 # Deoxys
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 386| 
 

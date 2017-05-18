@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Aron|2]]<- | ->[[Aggron|1]] |
 # Lairon
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Rock
 Number: 305| 
 

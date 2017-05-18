@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Snivy|2]]<- | ->[[Serperior|1]] |
 # Servine
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 496| 
 

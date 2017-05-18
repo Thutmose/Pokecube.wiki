@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Metapod|2]]<- | ->[[Weedle|1]] |
 # Butterfree
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 012| 
 

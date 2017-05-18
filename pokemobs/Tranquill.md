@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pidove|2]]<- | ->[[Unfezant|1]] |
 # Tranquill
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 520| 
 

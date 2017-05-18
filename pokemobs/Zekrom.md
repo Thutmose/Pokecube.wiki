@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Reshiram|2]]<- | ->[[Kyurem|1]] |
 # Zekrom
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Electric
 Number: 644| 
 

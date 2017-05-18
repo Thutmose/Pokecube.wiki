@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Probopass|2]]<- | ->[[Froslass|1]] |
 # Dusknoir
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 477| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Delcatty|2]]<- | ->[[Mawile|1]] |
 # Sableye
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Ghost
 Number: 302| 
 

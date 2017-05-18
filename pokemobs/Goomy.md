@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Carbink|2]]<- | ->[[Sliggoo|1]] |
 # Goomy
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 704| 
 

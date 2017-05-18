@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cascoon|2]]<- | ->[[Lotad|1]] |
 # Dustox
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 269| 
 

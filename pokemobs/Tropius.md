@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dusclops|2]]<- | ->[[Chimecho|1]] |
 # Tropius
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Flying
 Number: 357| 
 

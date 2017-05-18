@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mantyke|2]]<- | ->[[Abomasnow|1]] |
 # Snover
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Ice
 Number: 459| 
 

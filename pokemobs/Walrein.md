@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sealeo|2]]<- | ->[[Clamperl|1]] |
 # Walrein
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Water
 Number: 365| 
 

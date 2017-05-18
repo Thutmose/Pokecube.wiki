@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Croagunk|2]]<- | ->[[Mantyke|1]] |
 # Toxicroak
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Fighting
 Number: 454| 
 

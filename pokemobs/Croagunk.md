@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Drapion|2]]<- | ->[[Toxicroak|1]] |
 # Croagunk
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Fighting
 Number: 453| 
 

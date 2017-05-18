@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Genesect|2]]<- | ->[[Quilladin|1]] |
 # Chespin
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 650| 
 

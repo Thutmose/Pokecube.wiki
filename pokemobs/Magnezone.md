@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Weavile|2]]<- | ->[[Lickilicky|1]] |
 # Magnezone
- | 
---- | ---
+| |
+| --- |
 | Type: Electric/Steel
 Number: 462| 
 

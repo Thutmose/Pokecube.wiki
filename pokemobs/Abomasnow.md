@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Snover|2]]<- | ->[[Weavile|1]] |
 # Abomasnow
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Ice
 Number: 460| 
 

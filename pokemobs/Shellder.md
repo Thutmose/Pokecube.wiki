@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Muk|2]]<- | ->[[Cloyster|1]] |
 # Shellder
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 090| 
 

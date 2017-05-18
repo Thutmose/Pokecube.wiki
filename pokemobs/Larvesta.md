@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hydreigon|2]]<- | ->[[Volcarona|1]] |
 # Larvesta
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Fire
 Number: 636| 
 

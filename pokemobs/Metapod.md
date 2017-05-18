@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Caterpie|2]]<- | ->[[Butterfree|1]] |
 # Metapod
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 011| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tympole|2]]<- | ->[[Seismitoad|1]] |
 # Palpitoad
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 536| 
 

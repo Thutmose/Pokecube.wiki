@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Empoleon|2]]<- | ->[[Staravia|1]] |
 # Starly
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 396| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Xatu|2]]<- | ->[[Flaaffy|1]] |
 # Mareep
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 179| 
 

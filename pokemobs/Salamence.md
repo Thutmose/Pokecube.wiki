@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shelgon|2]]<- | ->[[Beldum|1]] |
 # Salamence
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Flying
 Number: 373| 
 

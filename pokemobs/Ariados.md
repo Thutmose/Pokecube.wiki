@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Spinarak|2]]<- | ->[[Crobat|1]] |
 # Ariados
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 168| 
 

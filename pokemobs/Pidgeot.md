@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pidgeotto|2]]<- | ->[[Rattata|1]] |
 # Pidgeot
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 018| 
 

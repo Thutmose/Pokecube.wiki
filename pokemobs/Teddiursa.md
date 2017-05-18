@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sneasel|2]]<- | ->[[Ursaring|1]] |
 # Teddiursa
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 216| 
 

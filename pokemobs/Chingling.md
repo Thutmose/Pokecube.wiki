@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Honchkrow|2]]<- | ->[[Bronzor|1]] |
 # Chingling
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 433| 
 

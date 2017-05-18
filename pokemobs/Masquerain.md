@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Surskit|2]]<- | ->[[Shroomish|1]] |
 # Masquerain
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 284| 
 

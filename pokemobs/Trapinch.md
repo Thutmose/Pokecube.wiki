@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Grumpig|2]]<- | ->[[Vibrava|1]] |
 # Trapinch
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 328| 
 

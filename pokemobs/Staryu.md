@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Seaking|2]]<- | ->[[Starmie|1]] |
 # Staryu
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 120| 
 

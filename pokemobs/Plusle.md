@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Manectric|2]]<- | ->[[Minun|1]] |
 # Plusle
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 311| 
 

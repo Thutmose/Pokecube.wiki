@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lilligant|2]]<- | ->[[Krokorok|1]] |
 # Sandile
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Dark
 Number: 551| 
 

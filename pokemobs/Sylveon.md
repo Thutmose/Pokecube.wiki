@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Aurorus|2]]<- | ->[[Dedenne|1]] |
 # Sylveon
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 700| 
 

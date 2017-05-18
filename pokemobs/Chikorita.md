@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mew|2]]<- | ->[[Bayleef|1]] |
 # Chikorita
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 152| 
 

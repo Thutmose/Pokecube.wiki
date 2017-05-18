@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Graveler|2]]<- | ->[[Ponyta|1]] |
 # Golem
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ground
 Number: 076| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ponyta|2]]<- | ->[[Slowpoke|1]] |
 # Rapidash
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 078| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Froakie|2]]<- | ->[[Greninja|1]] |
 # Frogadier
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 657| 
 

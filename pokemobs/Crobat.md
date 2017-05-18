@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ariados|2]]<- | ->[[Chinchou|1]] |
 # Crobat
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Flying
 Number: 169| 
 

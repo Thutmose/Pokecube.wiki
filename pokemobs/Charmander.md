@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Venusaur|2]]<- | ->[[Charmeleon|1]] |
 # Charmander
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 004| 
 

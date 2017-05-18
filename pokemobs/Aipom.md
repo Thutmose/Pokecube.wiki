@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Jumpluff|2]]<- | ->[[Sunkern|1]] |
 # Aipom
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 190| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Luxio|2]]<- | ->[[Budew|1]] |
 # Luxray
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 405| 
 

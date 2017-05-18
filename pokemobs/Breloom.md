@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shroomish|2]]<- | ->[[Slakoth|1]] |
 # Breloom
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Fighting
 Number: 286| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Keldeo|2]]<- | ->[[Genesect|1]] |
 # Meloetta
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Psychic
 Number: 648| 
 

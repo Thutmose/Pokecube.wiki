@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Eelektrik|2]]<- | ->[[Litwick|1]] |
 # Eelektross
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 604| 
 

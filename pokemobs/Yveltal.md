@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Xerneas|2]]<- | ->[[Zygarde|1]] |
 # Yveltal
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Flying
 Number: 717| 
 

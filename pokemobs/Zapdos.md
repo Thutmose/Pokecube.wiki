@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Articuno|2]]<- | ->[[Moltres|1]] |
 # Zapdos
- | 
---- | ---
+| |
+| --- |
 | Type: Electric/Flying
 Number: 145| 
 

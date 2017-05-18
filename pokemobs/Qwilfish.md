@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Granbull|2]]<- | ->[[Scizor|1]] |
 # Qwilfish
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Poison
 Number: 211| 
 

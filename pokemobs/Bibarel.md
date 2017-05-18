@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bidoof|2]]<- | ->[[Shinx|1]] |
 # Bibarel
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Water
 Number: 400| 
 

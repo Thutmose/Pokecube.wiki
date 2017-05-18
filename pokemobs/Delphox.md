@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Braixen|2]]<- | ->[[Froakie|1]] |
 # Delphox
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Psychic
 Number: 655| 
 

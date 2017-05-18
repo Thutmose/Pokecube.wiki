@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Remoraid|2]]<- | ->[[Delibird|1]] |
 # Octillery
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 224| 
 

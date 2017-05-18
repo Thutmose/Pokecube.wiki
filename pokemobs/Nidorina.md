@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[NidoranF|2]]<- | ->[[Nidoqueen|1]] |
 # Nidorina
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 030| 
 

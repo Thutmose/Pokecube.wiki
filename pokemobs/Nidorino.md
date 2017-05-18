@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[NidoranM|2]]<- | ->[[Nidoking|1]] |
 # Nidorino
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 033| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Staryu|2]]<- | ->[[Mr. Mime|1]] |
 # Starmie
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Psychic
 Number: 121| 
 

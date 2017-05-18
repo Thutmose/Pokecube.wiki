@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tangela|2]]<- | ->[[Horsea|1]] |
 # Kangaskhan
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 115| 
 

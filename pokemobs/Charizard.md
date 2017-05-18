@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Charmeleon|2]]<- | ->[[Squirtle|1]] |
 # Charizard
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Flying
 Number: 006| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ursaring|2]]<- | ->[[Magcargo|1]] |
 # Slugma
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 218| 
 

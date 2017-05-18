@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kingdra|2]]<- | ->[[Donphan|1]] |
 # Phanpy
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 231| 
 

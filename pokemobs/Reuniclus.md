@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Duosion|2]]<- | ->[[Vanillite|1]] |
 # Reuniclus
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 579| 
 

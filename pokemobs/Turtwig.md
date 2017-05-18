@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Deoxys|2]]<- | ->[[Grotle|1]] |
 # Turtwig
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 387| 
 

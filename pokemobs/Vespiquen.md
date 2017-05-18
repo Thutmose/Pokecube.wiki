@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Combee|2]]<- | ->[[Pachirisu|1]] |
 # Vespiquen
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 416| 
 

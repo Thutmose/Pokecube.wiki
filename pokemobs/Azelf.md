@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mesprit|2]]<- | ->[[Dialga|1]] |
 # Azelf
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 482| 
 

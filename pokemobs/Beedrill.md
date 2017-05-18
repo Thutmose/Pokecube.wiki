@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kakuna|2]]<- | ->[[Pidgey|1]] |
 # Beedrill
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 015| 
 

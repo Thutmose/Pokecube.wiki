@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ditto|2]]<- | ->[[Vaporeon|1]] |
 # Eevee
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 133| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vileplume|2]]<- | ->[[Parasect|1]] |
 # Paras
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Grass
 Number: 046| 
 

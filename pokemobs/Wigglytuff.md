@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Jigglypuff|2]]<- | ->[[Zubat|1]] |
 # Wigglytuff
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Fairy
 Number: 040| 
 

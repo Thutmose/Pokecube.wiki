@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dwebble|2]]<- | ->[[Sigilyph|1]] |
 # Crustle
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Rock
 Number: 558| 
 

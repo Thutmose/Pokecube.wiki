@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Misdreavus|2]]<- | ->[[Wobbuffet|1]] |
 # Unown
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 201| 
 

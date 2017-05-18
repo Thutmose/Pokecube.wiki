@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cofagrigus|2]]<- | ->[[Zoroark|1]] |
 # Zorua
- | 
---- | ---
+| |
+| --- |
 | Type: Dark
 Number: 570| 
 

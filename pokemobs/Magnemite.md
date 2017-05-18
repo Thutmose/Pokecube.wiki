@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Slowbro|2]]<- | ->[[Magneton|1]] |
 # Magnemite
- | 
---- | ---
+| |
+| --- |
 | Type: Electric/Steel
 Number: 081| 
 

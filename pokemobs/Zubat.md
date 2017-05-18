@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wigglytuff|2]]<- | ->[[Golbat|1]] |
 # Zubat
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Flying
 Number: 041| 
 

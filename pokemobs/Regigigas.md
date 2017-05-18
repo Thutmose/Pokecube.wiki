@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Palkia|2]]<- | ->[[Giratina|1]] |
 # Regigigas
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 486| 
 

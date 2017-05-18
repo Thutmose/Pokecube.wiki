@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mamoswine|2]]<- | ->[[Gallade|1]] |
 # Porygon-Z
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 474| 
 

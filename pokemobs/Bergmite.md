@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Trevenant|2]]<- | ->[[Avalugg|1]] |
 # Bergmite
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 712| 
 

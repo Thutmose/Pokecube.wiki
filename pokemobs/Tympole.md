@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Audino|2]]<- | ->[[Palpitoad|1]] |
 # Tympole
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 535| 
 

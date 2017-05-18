@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Diggersby|2]]<- | ->[[Fletchinder|1]] |
 # Fletchling
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 661| 
 

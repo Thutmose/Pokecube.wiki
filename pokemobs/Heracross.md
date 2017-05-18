@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shuckle|2]]<- | ->[[Sneasel|1]] |
 # Heracross
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Fighting
 Number: 214| 
 

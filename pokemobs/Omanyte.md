@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Porygon|2]]<- | ->[[Omastar|1]] |
 # Omanyte
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Water
 Number: 138| 
 

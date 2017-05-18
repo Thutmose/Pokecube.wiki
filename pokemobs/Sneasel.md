@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Heracross|2]]<- | ->[[Teddiursa|1]] |
 # Sneasel
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Ice
 Number: 215| 
 

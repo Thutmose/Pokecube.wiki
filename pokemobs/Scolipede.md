@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Whirlipede|2]]<- | ->[[Cottonee|1]] |
 # Scolipede
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 545| 
 

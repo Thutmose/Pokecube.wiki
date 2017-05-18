@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Starmie|2]]<- | ->[[Scyther|1]] |
 # Mr. Mime
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Fairy
 Number: 122| 
 

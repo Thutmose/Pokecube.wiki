@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zweilous|2]]<- | ->[[Larvesta|1]] |
 # Hydreigon
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Dragon
 Number: 635| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Blaziken|2]]<- | ->[[Marshtomp|1]] |
 # Mudkip
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 258| 
 

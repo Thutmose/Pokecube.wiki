@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Regice|2]]<- | ->[[Latias|1]] |
 # Registeel
- | 
---- | ---
+| |
+| --- |
 | Type: Steel
 Number: 379| 
 

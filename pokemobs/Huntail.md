@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Clamperl|2]]<- | ->[[Gorebyss|1]] |
 # Huntail
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 367| 
 

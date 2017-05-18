@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Greninja|2]]<- | ->[[Diggersby|1]] |
 # Bunnelby
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 659| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cottonee|2]]<- | ->[[Petilil|1]] |
 # Whimsicott
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Fairy
 Number: 547| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Jynx|2]]<- | ->[[Magmar|1]] |
 # Electabuzz
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 125| 
 

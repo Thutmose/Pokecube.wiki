@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Geodude|2]]<- | ->[[Golem|1]] |
 # Graveler
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ground
 Number: 075| 
 

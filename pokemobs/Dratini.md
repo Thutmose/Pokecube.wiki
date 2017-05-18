@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Moltres|2]]<- | ->[[Dragonair|1]] |
 # Dratini
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 147| 
 

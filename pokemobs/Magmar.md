@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Electabuzz|2]]<- | ->[[Pinsir|1]] |
 # Magmar
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 126| 
 

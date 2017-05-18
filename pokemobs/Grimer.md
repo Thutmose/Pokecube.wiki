@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dewgong|2]]<- | ->[[Muk|1]] |
 # Grimer
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 088| 
 

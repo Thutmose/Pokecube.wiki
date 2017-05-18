@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lickitung|2]]<- | ->[[Weezing|1]] |
 # Koffing
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 109| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Froslass|2]]<- | ->[[Uxie|1]] |
 # Rotom
- | 
---- | ---
+| |
+| --- |
 | Type: Electric/Flying
 Number: 479| 
 

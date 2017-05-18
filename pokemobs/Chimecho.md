@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tropius|2]]<- | ->[[Absol|1]] |
 # Chimecho
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 358| 
 

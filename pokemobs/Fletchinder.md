@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Fletchling|2]]<- | ->[[Talonflame|1]] |
 # Fletchinder
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Flying
 Number: 662| 
 

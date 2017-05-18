@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Torkoal|2]]<- | ->[[Grumpig|1]] |
 # Spoink
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 325| 
 

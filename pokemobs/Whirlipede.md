@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Venipede|2]]<- | ->[[Scolipede|1]] |
 # Whirlipede
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 544| 
 

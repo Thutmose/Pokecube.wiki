@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Regirock|2]]<- | ->[[Registeel|1]] |
 # Regice
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 378| 
 

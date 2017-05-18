@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Treecko|2]]<- | ->[[Sceptile|1]] |
 # Grovyle
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 253| 
 

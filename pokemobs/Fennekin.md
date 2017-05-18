@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chesnaught|2]]<- | ->[[Braixen|1]] |
 # Fennekin
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 653| 
 

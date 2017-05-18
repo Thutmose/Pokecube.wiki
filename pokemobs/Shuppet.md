@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Castform|2]]<- | ->[[Banette|1]] |
 # Shuppet
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 353| 
 

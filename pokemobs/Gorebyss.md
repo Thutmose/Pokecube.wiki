@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Huntail|2]]<- | ->[[Relicanth|1]] |
 # Gorebyss
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 368| 
 

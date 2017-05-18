@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Slowpoke|2]]<- | ->[[Magnemite|1]] |
 # Slowbro
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Psychic
 Number: 080| 
 

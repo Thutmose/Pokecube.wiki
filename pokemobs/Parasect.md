@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Paras|2]]<- | ->[[Venonat|1]] |
 # Parasect
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Grass
 Number: 047| 
 

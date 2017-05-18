@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Drifblim|2]]<- | ->[[Honchkrow|1]] |
 # Mismagius
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 429| 
 

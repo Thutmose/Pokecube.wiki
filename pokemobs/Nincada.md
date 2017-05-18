@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Slaking|2]]<- | ->[[Ninjask|1]] |
 # Nincada
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Ground
 Number: 290| 
 

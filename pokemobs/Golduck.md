@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Psyduck|2]]<- | ->[[Mankey|1]] |
 # Golduck
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 055| 
 

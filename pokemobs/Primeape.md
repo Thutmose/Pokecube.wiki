@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mankey|2]]<- | ->[[Growlithe|1]] |
 # Primeape
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 057| 
 

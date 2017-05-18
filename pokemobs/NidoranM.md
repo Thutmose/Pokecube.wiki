@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Nidoqueen|2]]<- | ->[[Nidorino|1]] |
 # NidoranM
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 032| 
 

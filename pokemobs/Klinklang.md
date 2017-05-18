@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Klang|2]]<- | ->[[Tynamo|1]] |
 # Klinklang
- | 
---- | ---
+| |
+| --- |
 | Type: Steel
 Number: 601| 
 

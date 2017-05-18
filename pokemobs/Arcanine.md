@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Growlithe|2]]<- | ->[[Poliwag|1]] |
 # Arcanine
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 059| 
 

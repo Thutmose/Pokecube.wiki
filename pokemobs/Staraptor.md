@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Staravia|2]]<- | ->[[Bidoof|1]] |
 # Staraptor
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 398| 
 

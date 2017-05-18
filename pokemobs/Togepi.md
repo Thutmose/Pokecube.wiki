@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Igglybuff|2]]<- | ->[[Togetic|1]] |
 # Togepi
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 175| 
 

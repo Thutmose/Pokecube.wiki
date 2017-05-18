@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mewtwo|2]]<- | ->[[Chikorita|1]] |
 # Mew
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 151| 
 

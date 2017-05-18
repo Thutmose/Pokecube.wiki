@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Fraxure|2]]<- | ->[[Cubchoo|1]] |
 # Haxorus
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 612| 
 

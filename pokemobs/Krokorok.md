@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sandile|2]]<- | ->[[Krookodile|1]] |
 # Krokorok
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Dark
 Number: 552| 
 

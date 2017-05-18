@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Roselia|2]]<- | ->[[Swalot|1]] |
 # Gulpin
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 316| 
 

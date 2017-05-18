@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Nosepass|2]]<- | ->[[Delcatty|1]] |
 # Skitty
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 300| 
 

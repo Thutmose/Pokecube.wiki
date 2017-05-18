@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Horsea|2]]<- | ->[[Goldeen|1]] |
 # Seadra
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 117| 
 

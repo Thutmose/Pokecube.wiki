@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sudowoodo|2]]<- | ->[[Hoppip|1]] |
 # Politoed
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 186| 
 

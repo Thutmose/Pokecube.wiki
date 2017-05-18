@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chansey|2]]<- | ->[[Kangaskhan|1]] |
 # Tangela
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 114| 
 

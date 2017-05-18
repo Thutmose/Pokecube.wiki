@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Frogadier|2]]<- | ->[[Bunnelby|1]] |
 # Greninja
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Dark
 Number: 658| 
 

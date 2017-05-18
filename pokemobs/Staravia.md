@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Starly|2]]<- | ->[[Staraptor|1]] |
 # Staravia
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 397| 
 

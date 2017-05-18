@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Giratina|2]]<- | ->[[Phione|1]] |
 # Cresselia
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 488| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Goodra|2]]<- | ->[[Phantump|1]] |
 # Klefki
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Fairy
 Number: 707| 
 

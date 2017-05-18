@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Piplup|2]]<- | ->[[Empoleon|1]] |
 # Prinplup
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 394| 
 

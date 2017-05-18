@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cyndaquil|2]]<- | ->[[Typhlosion|1]] |
 # Quilava
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 156| 
 

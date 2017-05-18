@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kabutops|2]]<- | ->[[Snorlax|1]] |
 # Aerodactyl
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Flying
 Number: 142| 
 

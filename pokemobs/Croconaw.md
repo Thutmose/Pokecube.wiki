@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Totodile|2]]<- | ->[[Feraligatr|1]] |
 # Croconaw
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 159| 
 

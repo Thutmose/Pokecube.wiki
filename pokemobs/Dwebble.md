@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Maractus|2]]<- | ->[[Crustle|1]] |
 # Dwebble
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Rock
 Number: 557| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bronzong|2]]<- | ->[[Mime Jr.|1]] |
 # Bonsly
- | 
---- | ---
+| |
+| --- |
 | Type: Rock
 Number: 438| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Liepard|2]]<- | ->[[Musharna|1]] |
 # Munna
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 517| 
 

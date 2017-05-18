@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bronzor|2]]<- | ->[[Bonsly|1]] |
 # Bronzong
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Psychic
 Number: 437| 
 

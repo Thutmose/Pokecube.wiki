@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dedenne|2]]<- | ->[[Goomy|1]] |
 # Carbink
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Fairy
 Number: 703| 
 

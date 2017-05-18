@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Snorunt|2]]<- | ->[[Spheal|1]] |
 # Glalie
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 362| 
 

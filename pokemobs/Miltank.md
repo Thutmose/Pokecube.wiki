@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Magby|2]]<- | ->[[Blissey|1]] |
 # Miltank
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 241| 
 

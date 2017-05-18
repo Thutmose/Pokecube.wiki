@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Yveltal|2]]<- | ->[[Diancie|1]] |
 # Zygarde
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Ground
 Number: 718| 
 

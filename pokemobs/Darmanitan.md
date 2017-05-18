@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Darumaka|2]]<- | ->[[Maractus|1]] |
 # Darmanitan
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Psychic
 Number: 555| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Seismitoad|2]]<- | ->[[Whirlipede|1]] |
 # Venipede
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 543| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Munna|2]]<- | ->[[Pidove|1]] |
 # Musharna
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 518| 
 

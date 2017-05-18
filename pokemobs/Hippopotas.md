@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lucario|2]]<- | ->[[Hippowdon|1]] |
 # Hippopotas
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 449| 
 

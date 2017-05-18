@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chespin|2]]<- | ->[[Chesnaught|1]] |
 # Quilladin
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 651| 
 

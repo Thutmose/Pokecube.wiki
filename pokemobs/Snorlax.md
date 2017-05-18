@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Aerodactyl|2]]<- | ->[[Articuno|1]] |
 # Snorlax
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 143| 
 

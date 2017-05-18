@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ledian|2]]<- | ->[[Ariados|1]] |
 # Spinarak
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 167| 
 

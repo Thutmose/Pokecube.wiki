@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Magneton|2]]<- | ->[[Doduo|1]] |
 # Farfetch'd
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 083| 
 

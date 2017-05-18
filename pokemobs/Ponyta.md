@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Golem|2]]<- | ->[[Rapidash|1]] |
 # Ponyta
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 077| 
 

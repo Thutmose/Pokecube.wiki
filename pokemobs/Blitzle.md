@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Unfezant|2]]<- | ->[[Zebstrika|1]] |
 # Blitzle
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 522| 
 

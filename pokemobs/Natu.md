@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Togetic|2]]<- | ->[[Xatu|1]] |
 # Natu
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Flying
 Number: 177| 
 

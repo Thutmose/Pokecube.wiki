@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Arcanine|2]]<- | ->[[Poliwhirl|1]] |
 # Poliwag
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 060| 
 

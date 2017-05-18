@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vibrava|2]]<- | ->[[Cacnea|1]] |
 # Flygon
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Dragon
 Number: 330| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lairon|2]]<- | ->[[Meditite|1]] |
 # Aggron
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Rock
 Number: 306| 
 

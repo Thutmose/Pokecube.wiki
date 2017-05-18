@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cherubi|2]]<- | ->[[Ambipom|1]] |
 # Cherrim
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 421| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sandshrew|2]]<- | ->[[NidoranF|1]] |
 # Sandslash
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 028| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mismagius|2]]<- | ->[[Chingling|1]] |
 # Honchkrow
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Flying
 Number: 430| 
 

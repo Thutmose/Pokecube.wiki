@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pignite|2]]<- | ->[[Oshawott|1]] |
 # Emboar
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Fighting
 Number: 500| 
 

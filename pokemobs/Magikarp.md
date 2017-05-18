@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tauros|2]]<- | ->[[Gyarados|1]] |
 # Magikarp
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 129| 
 

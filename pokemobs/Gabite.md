@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gible|2]]<- | ->[[Garchomp|1]] |
 # Gabite
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Ground
 Number: 444| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Palpitoad|2]]<- | ->[[Venipede|1]] |
 # Seismitoad
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 537| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Umbreon|2]]<- | ->[[Slowking|1]] |
 # Murkrow
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Flying
 Number: 198| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Doduo|2]]<- | ->[[Seel|1]] |
 # Dodrio
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 085| 
 

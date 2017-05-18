@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gligar|2]]<- | ->[[Snubbull|1]] |
 # Steelix
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Ground
 Number: 208| 
 

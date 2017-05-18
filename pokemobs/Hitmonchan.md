@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hitmonlee|2]]<- | ->[[Lickitung|1]] |
 # Hitmonchan
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 107| 
 

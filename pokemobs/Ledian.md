@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ledyba|2]]<- | ->[[Spinarak|1]] |
 # Ledian
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 166| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shuppet|2]]<- | ->[[Duskull|1]] |
 # Banette
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 354| 
 

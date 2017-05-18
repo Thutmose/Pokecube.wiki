@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tentacruel|2]]<- | ->[[Graveler|1]] |
 # Geodude
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ground
 Number: 074| 
 

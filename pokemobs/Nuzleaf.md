@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Seedot|2]]<- | ->[[Shiftry|1]] |
 # Nuzleaf
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Dark
 Number: 274| 
 

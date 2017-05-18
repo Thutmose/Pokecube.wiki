@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bastiodon|2]]<- | ->[[Wormadam|1]] |
 # Burmy
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 412| 
 

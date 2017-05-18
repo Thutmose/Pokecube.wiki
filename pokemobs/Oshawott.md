@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Emboar|2]]<- | ->[[Dewott|1]] |
 # Oshawott
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 501| 
 

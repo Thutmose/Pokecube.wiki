@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Togepi|2]]<- | ->[[Natu|1]] |
 # Togetic
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy/Flying
 Number: 176| 
 

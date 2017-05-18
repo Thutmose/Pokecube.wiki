@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sceptile|2]]<- | ->[[Combusken|1]] |
 # Torchic
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 255| 
 

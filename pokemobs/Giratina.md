@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Regigigas|2]]<- | ->[[Cresselia|1]] |
 # Giratina
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Dragon
 Number: 487| 
 

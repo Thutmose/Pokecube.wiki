@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tynamo|2]]<- | ->[[Eelektross|1]] |
 # Eelektrik
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 603| 
 

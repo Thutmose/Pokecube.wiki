@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zigzagoon|2]]<- | ->[[Wurmple|1]] |
 # Linoone
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 264| 
 

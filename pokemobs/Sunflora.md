@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sunkern|2]]<- | ->[[Yanma|1]] |
 # Sunflora
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 192| 
 

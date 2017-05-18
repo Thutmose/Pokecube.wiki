@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Amaura|2]]<- | ->[[Sylveon|1]] |
 # Aurorus
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ice
 Number: 699| 
 

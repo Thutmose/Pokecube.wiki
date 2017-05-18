@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zubat|2]]<- | ->[[Oddish|1]] |
 # Golbat
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Flying
 Number: 042| 
 

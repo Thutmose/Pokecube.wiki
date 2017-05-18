@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Loudred|2]]<- | ->[[Makuhita|1]] |
 # Exploud
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 295| 
 

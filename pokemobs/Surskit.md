@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gardevoir|2]]<- | ->[[Masquerain|1]] |
 # Surskit
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Water
 Number: 283| 
 

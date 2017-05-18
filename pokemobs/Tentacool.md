@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Victreebel|2]]<- | ->[[Tentacruel|1]] |
 # Tentacool
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Poison
 Number: 072| 
 

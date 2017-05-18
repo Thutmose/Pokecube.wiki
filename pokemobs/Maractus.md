@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Darmanitan|2]]<- | ->[[Dwebble|1]] |
 # Maractus
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 556| 
 

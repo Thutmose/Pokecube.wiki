@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mantine|2]]<- | ->[[Houndour|1]] |
 # Skarmory
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Flying
 Number: 227| 
 

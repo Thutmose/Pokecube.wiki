@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Phanpy|2]]<- | ->[[Porygon2|1]] |
 # Donphan
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 232| 
 

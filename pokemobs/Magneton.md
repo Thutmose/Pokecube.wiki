@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Magnemite|2]]<- | ->[[Farfetch'd|1]] |
 # Magneton
- | 
---- | ---
+| |
+| --- |
 | Type: Electric/Steel
 Number: 082| 
 

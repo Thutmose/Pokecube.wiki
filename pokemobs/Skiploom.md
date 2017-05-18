@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hoppip|2]]<- | ->[[Jumpluff|1]] |
 # Skiploom
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Flying
 Number: 188| 
 

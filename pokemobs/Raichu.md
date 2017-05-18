@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pikachu|2]]<- | ->[[Sandshrew|1]] |
 # Raichu
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 026| 
 

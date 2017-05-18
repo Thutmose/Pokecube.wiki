@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sigilyph|2]]<- | ->[[Cofagrigus|1]] |
 # Yamask
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 562| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dialga|2]]<- | ->[[Regigigas|1]] |
 # Palkia
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Dragon
 Number: 484| 
 

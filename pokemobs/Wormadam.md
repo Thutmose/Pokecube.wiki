@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Burmy|2]]<- | ->[[Mothim|1]] |
 # Wormadam
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Ground
 Number: 413| 
 

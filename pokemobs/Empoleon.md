@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Prinplup|2]]<- | ->[[Starly|1]] |
 # Empoleon
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Steel
 Number: 395| 
 

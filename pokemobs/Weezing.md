@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Koffing|2]]<- | ->[[Rhyhorn|1]] |
 # Weezing
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Rock
 Number: 110| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Feraligatr|2]]<- | ->[[Furret|1]] |
 # Sentret
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 161| 
 

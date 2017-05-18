@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kangaskhan|2]]<- | ->[[Seadra|1]] |
 # Horsea
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 116| 
 

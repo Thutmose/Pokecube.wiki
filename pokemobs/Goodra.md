@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sliggoo|2]]<- | ->[[Klefki|1]] |
 # Goodra
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 706| 
 

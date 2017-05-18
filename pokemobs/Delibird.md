@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Octillery|2]]<- | ->[[Mantine|1]] |
 # Delibird
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Flying
 Number: 225| 
 

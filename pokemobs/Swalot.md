@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gulpin|2]]<- | ->[[Carvanha|1]] |
 # Swalot
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 317| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Butterfree|2]]<- | ->[[Kakuna|1]] |
 # Weedle
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Poison
 Number: 013| 
 

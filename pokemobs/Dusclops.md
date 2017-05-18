@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Duskull|2]]<- | ->[[Tropius|1]] |
 # Dusclops
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 356| 
 

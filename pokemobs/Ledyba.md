@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Noctowl|2]]<- | ->[[Ledian|1]] |
 # Ledyba
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 165| 
 

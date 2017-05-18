@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shiftry|2]]<- | ->[[Swellow|1]] |
 # Taillow
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 276| 
 

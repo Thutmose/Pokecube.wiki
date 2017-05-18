@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vivillon|2]]<- | ->[[Pangoro|1]] |
 # Pancham
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 674| 
 

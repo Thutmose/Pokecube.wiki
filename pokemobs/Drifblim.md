@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Drifloon|2]]<- | ->[[Mismagius|1]] |
 # Drifblim
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Flying
 Number: 426| 
 

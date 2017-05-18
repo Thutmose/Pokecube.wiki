@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Aipom|2]]<- | ->[[Sunflora|1]] |
 # Sunkern
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 191| 
 

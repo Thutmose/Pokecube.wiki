@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zebstrika|2]]<- | ->[[Swoobat|1]] |
 # Woobat
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Flying
 Number: 527| 
 

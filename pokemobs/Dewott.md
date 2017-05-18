@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Oshawott|2]]<- | ->[[Samurott|1]] |
 # Dewott
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 502| 
 

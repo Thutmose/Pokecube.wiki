@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shieldon|2]]<- | ->[[Burmy|1]] |
 # Bastiodon
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Steel
 Number: 411| 
 

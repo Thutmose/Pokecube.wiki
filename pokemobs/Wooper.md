@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Yanma|2]]<- | ->[[Quagsire|1]] |
 # Wooper
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 194| 
 

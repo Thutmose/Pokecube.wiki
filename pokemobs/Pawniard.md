@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Stunfisk|2]]<- | ->[[Bisharp|1]] |
 # Pawniard
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Steel
 Number: 624| 
 

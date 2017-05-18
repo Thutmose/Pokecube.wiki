@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Delphox|2]]<- | ->[[Frogadier|1]] |
 # Froakie
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 656| 
 

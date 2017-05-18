@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pinsir|2]]<- | ->[[Magikarp|1]] |
 # Tauros
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 128| 
 

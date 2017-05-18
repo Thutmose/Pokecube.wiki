@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Combusken|2]]<- | ->[[Mudkip|1]] |
 # Blaziken
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Fighting
 Number: 257| 
 

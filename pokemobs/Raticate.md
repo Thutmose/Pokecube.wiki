@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Rattata|2]]<- | ->[[Spearow|1]] |
 # Raticate
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 020| 
 

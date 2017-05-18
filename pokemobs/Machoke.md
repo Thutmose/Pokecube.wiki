@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Machop|2]]<- | ->[[Machamp|1]] |
 # Machoke
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 067| 
 

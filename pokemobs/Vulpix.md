@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Clefable|2]]<- | ->[[Ninetales|1]] |
 # Vulpix
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 037| 
 

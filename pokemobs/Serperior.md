@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Servine|2]]<- | ->[[Tepig|1]] |
 # Serperior
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 497| 
 

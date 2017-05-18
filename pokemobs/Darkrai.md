@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Manaphy|2]]<- | ->[[Arceus|1]] |
 # Darkrai
- | 
---- | ---
+| |
+| --- |
 | Type: Dark
 Number: 491| 
 

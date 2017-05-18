@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Latios|2]]<- | ->[[Groudon|1]] |
 # Kyogre
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 382| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Stantler|2]]<- | ->[[Tyrogue|1]] |
 # Smeargle
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 235| 
 

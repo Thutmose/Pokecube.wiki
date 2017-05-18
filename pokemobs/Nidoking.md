@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Nidorino|2]]<- | ->[[Clefairy|1]] |
 # Nidoking
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Ground
 Number: 034| 
 

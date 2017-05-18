@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hypno|2]]<- | ->[[Kingler|1]] |
 # Krabby
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 098| 
 

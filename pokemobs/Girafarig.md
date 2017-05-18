@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wobbuffet|2]]<- | ->[[Pineco|1]] |
 # Girafarig
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Psychic
 Number: 203| 
 

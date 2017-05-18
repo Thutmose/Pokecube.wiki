@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Meowstic|2]]<- | ->[[Malamar|1]] |
 # Inkay
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Psychic
 Number: 686| 
 

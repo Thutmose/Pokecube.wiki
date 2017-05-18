@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Relicanth|2]]<- | ->[[Shelgon|1]] |
 # Bagon
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 371| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pidgeot|2]]<- | ->[[Raticate|1]] |
 # Rattata
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 019| 
 

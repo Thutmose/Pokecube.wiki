@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Emolga|2]]<- | ->[[Amoonguss|1]] |
 # Foongus
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 590| 
 

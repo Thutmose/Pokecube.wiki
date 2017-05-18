@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Flaaffy|2]]<- | ->[[Bellossom|1]] |
 # Ampharos
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 181| 
 

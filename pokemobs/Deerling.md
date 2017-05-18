@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vanilluxe|2]]<- | ->[[Sawsbuck|1]] |
 # Deerling
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Grass
 Number: 585| 
 

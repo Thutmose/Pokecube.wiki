@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Corphish|2]]<- | ->[[Baltoy|1]] |
 # Crawdaunt
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Dark
 Number: 342| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Magnezone|2]]<- | ->[[Togekiss|1]] |
 # Lickilicky
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 463| 
 

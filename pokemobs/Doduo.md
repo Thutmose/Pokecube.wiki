@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Farfetch'd|2]]<- | ->[[Dodrio|1]] |
 # Doduo
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 084| 
 

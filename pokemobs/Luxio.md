@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shinx|2]]<- | ->[[Luxray|1]] |
 # Luxio
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 404| 
 

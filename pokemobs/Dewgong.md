@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Seel|2]]<- | ->[[Grimer|1]] |
 # Dewgong
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ice
 Number: 087| 
 

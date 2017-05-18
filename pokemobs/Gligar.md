@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dunsparce|2]]<- | ->[[Steelix|1]] |
 # Gligar
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Flying
 Number: 207| 
 

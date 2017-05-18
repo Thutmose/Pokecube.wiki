@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Electrode|2]]<- | ->[[Exeggutor|1]] |
 # Exeggcute
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Psychic
 Number: 102| 
 

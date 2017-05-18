@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wooper|2]]<- | ->[[Espeon|1]] |
 # Quagsire
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 195| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Marowak|2]]<- | ->[[Hitmonchan|1]] |
 # Hitmonlee
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 106| 
 

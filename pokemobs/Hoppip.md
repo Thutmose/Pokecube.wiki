@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Politoed|2]]<- | ->[[Skiploom|1]] |
 # Hoppip
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Flying
 Number: 187| 
 

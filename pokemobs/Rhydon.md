@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Rhyhorn|2]]<- | ->[[Chansey|1]] |
 # Rhydon
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Rock
 Number: 112| 
 

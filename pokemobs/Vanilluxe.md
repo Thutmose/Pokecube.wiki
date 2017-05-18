@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vanillish|2]]<- | ->[[Deerling|1]] |
 # Vanilluxe
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 584| 
 

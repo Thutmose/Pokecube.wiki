@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Skitty|2]]<- | ->[[Sableye|1]] |
 # Delcatty
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 301| 
 

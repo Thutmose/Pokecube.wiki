@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Miltank|2]]<- | ->[[Raikou|1]] |
 # Blissey
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 242| 
 

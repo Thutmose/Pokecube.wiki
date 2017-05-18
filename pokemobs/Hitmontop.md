@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tyrogue|2]]<- | ->[[Smoochum|1]] |
 # Hitmontop
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 237| 
 

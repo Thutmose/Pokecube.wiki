@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bagon|2]]<- | ->[[Salamence|1]] |
 # Shelgon
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 372| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Skarmory|2]]<- | ->[[Houndoom|1]] |
 # Houndour
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Fire
 Number: 228| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shellder|2]]<- | ->[[Gastly|1]] |
 # Cloyster
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ice
 Number: 091| 
 

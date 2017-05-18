@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pachirisu|2]]<- | ->[[Floatzel|1]] |
 # Buizel
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 418| 
 

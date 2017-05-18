@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Metagross|2]]<- | ->[[Regice|1]] |
 # Regirock
- | 
---- | ---
+| |
+| --- |
 | Type: Rock
 Number: 377| 
 

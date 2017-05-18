@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chimecho|2]]<- | ->[[Wynaut|1]] |
 # Absol
- | 
---- | ---
+| |
+| --- |
 | Type: Dark
 Number: 359| 
 

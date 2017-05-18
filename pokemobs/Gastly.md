@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cloyster|2]]<- | ->[[Haunter|1]] |
 # Gastly
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Poison
 Number: 092| 
 

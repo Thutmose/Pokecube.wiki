@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gabite|2]]<- | ->[[Munchlax|1]] |
 # Garchomp
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Ground
 Number: 445| 
 

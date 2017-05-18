@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gorebyss|2]]<- | ->[[Bagon|1]] |
 # Relicanth
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Rock
 Number: 369| 
 

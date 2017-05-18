@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Metang|2]]<- | ->[[Regirock|1]] |
 # Metagross
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Psychic
 Number: 376| 
 

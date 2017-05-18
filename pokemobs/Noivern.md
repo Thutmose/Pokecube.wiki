@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Noibat|2]]<- | ->[[Xerneas|1]] |
 # Noivern
- | 
---- | ---
+| |
+| --- |
 | Type: Flying/Dragon
 Number: 715| 
 

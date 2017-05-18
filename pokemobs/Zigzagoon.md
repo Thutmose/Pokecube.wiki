@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mightyena|2]]<- | ->[[Linoone|1]] |
 # Zigzagoon
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 263| 
 

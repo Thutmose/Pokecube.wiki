@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lickilicky|2]]<- | ->[[Yanmega|1]] |
 # Togekiss
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy/Flying
 Number: 468| 
 

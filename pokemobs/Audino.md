@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Swoobat|2]]<- | ->[[Tympole|1]] |
 # Audino
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 531| 
 

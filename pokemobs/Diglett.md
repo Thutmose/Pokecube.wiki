@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Venomoth|2]]<- | ->[[Dugtrio|1]] |
 # Diglett
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 050| 
 

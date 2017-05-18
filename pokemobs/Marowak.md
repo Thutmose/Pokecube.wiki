@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cubone|2]]<- | ->[[Hitmonlee|1]] |
 # Marowak
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 105| 
 

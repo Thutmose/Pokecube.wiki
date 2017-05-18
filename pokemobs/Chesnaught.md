@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Quilladin|2]]<- | ->[[Fennekin|1]] |
 # Chesnaught
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Fighting
 Number: 652| 
 

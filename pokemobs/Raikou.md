@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Blissey|2]]<- | ->[[Entei|1]] |
 # Raikou
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 243| 
 

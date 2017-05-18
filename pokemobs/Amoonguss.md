@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Foongus|2]]<- | ->[[Alomomola|1]] |
 # Amoonguss
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 591| 
 

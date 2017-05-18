@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sunflora|2]]<- | ->[[Wooper|1]] |
 # Yanma
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 193| 
 

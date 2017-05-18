@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Clefairy|2]]<- | ->[[Vulpix|1]] |
 # Clefable
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 036| 
 

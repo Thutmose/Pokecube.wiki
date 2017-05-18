@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Seadra|2]]<- | ->[[Seaking|1]] |
 # Goldeen
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 118| 
 

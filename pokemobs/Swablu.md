@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cacturne|2]]<- | ->[[Altaria|1]] |
 # Swablu
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 333| 
 

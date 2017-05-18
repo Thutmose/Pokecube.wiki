@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cleffa|2]]<- | ->[[Togepi|1]] |
 # Igglybuff
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Fairy
 Number: 174| 
 

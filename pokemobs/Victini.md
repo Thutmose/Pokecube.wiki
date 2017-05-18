@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Arceus|2]]<- | ->[[Snivy|1]] |
 # Victini
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Fire
 Number: 494| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pawniard|2]]<- | ->[[Durant|1]] |
 # Bisharp
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Steel
 Number: 625| 
 

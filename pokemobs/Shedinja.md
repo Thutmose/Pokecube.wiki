@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ninjask|2]]<- | ->[[Whismur|1]] |
 # Shedinja
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Ghost
 Number: 292| 
 

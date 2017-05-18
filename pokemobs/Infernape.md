@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Monferno|2]]<- | ->[[Piplup|1]] |
 # Infernape
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Fighting
 Number: 392| 
 

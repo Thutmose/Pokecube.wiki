@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Noivern|2]]<- | ->[[Yveltal|1]] |
 # Xerneas
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 716| 
 

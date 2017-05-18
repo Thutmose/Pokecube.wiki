@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zekrom|2]]<- | ->[[Keldeo|1]] |
 # Kyurem
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Ice
 Number: 646| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Quilava|2]]<- | ->[[Totodile|1]] |
 # Typhlosion
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 157| 
 

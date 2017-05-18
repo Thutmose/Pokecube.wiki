@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ampharos|2]]<- | ->[[Marill|1]] |
 # Bellossom
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 182| 
 

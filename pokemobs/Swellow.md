@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Taillow|2]]<- | ->[[Wingull|1]] |
 # Swellow
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 277| 
 

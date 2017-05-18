@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Blitzle|2]]<- | ->[[Woobat|1]] |
 # Zebstrika
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 523| 
 

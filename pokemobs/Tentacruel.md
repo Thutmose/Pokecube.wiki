@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tentacool|2]]<- | ->[[Geodude|1]] |
 # Tentacruel
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Poison
 Number: 073| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Walrein|2]]<- | ->[[Huntail|1]] |
 # Clamperl
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 366| 
 

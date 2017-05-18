@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Meganium|2]]<- | ->[[Quilava|1]] |
 # Cyndaquil
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 155| 
 

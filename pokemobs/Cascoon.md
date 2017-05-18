@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Beautifly|2]]<- | ->[[Dustox|1]] |
 # Cascoon
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 268| 
 

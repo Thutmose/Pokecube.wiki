@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Crawdaunt|2]]<- | ->[[Claydol|1]] |
 # Baltoy
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Psychic
 Number: 343| 
 

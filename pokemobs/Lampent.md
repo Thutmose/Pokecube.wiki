@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Litwick|2]]<- | ->[[Chandelure|1]] |
 # Lampent
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Fire
 Number: 608| 
 

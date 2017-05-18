@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Trapinch|2]]<- | ->[[Flygon|1]] |
 # Vibrava
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Dragon
 Number: 329| 
 

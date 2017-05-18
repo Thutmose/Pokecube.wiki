@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kadabra|2]]<- | ->[[Machop|1]] |
 # Alakazam
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 065| 
 

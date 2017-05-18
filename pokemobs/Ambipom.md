@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cherrim|2]]<- | ->[[Drifloon|1]] |
 # Ambipom
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 424| 
 

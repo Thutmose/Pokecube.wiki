@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Durant|2]]<- | ->[[Zweilous|1]] |
 # Deino
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Dragon
 Number: 633| 
 

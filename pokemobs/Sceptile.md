@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Grovyle|2]]<- | ->[[Torchic|1]] |
 # Sceptile
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 254| 
 

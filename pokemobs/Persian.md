@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Meowth|2]]<- | ->[[Psyduck|1]] |
 # Persian
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 053| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dustox|2]]<- | ->[[Lombre|1]] |
 # Lotad
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Grass
 Number: 270| 
 

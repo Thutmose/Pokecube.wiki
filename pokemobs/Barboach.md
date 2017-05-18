@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Solrock|2]]<- | ->[[Whiscash|1]] |
 # Barboach
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 339| 
 

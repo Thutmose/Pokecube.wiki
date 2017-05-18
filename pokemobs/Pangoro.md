@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pancham|2]]<- | ->[[Espurr|1]] |
 # Pangoro
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting/Dark
 Number: 675| 
 

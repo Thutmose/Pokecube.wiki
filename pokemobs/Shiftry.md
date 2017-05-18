@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Nuzleaf|2]]<- | ->[[Taillow|1]] |
 # Shiftry
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Dark
 Number: 275| 
 

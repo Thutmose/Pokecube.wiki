@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Plusle|2]]<- | ->[[Roselia|1]] |
 # Minun
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 312| 
 

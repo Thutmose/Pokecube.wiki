@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hippopotas|2]]<- | ->[[Skorupi|1]] |
 # Hippowdon
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 450| 
 

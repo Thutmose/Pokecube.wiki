@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Raikou|2]]<- | ->[[Suicune|1]] |
 # Entei
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 244| 
 

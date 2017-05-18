@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Torterra|2]]<- | ->[[Monferno|1]] |
 # Chimchar
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 390| 
 

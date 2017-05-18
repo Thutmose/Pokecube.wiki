@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Natu|2]]<- | ->[[Mareep|1]] |
 # Xatu
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Flying
 Number: 178| 
 

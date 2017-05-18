@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Joltik|2]]<- | ->[[Ferroseed|1]] |
 # Galvantula
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Electric
 Number: 596| 
 

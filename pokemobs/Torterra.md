@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Grotle|2]]<- | ->[[Chimchar|1]] |
 # Torterra
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Ground
 Number: 389| 
 

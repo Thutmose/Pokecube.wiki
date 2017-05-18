@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Beedrill|2]]<- | ->[[Pidgeotto|1]] |
 # Pidgey
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 016| 
 

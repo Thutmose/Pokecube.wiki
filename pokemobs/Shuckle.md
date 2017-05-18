@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Scizor|2]]<- | ->[[Heracross|1]] |
 # Shuckle
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Rock
 Number: 213| 
 

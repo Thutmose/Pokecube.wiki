@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Alakazam|2]]<- | ->[[Machoke|1]] |
 # Machop
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 066| 
 

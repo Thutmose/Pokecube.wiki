@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Carvanha|2]]<- | ->[[Wailmer|1]] |
 # Sharpedo
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Dark
 Number: 319| 
 

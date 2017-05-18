@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Diglett|2]]<- | ->[[Meowth|1]] |
 # Dugtrio
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 051| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bunnelby|2]]<- | ->[[Fletchling|1]] |
 # Diggersby
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Ground
 Number: 660| 
 

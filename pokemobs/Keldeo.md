@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kyurem|2]]<- | ->[[Meloetta|1]] |
 # Keldeo
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Fighting
 Number: 647| 
 

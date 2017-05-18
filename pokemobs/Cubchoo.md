@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Haxorus|2]]<- | ->[[Beartic|1]] |
 # Cubchoo
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 613| 
 

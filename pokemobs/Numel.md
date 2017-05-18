@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wailord|2]]<- | ->[[Camerupt|1]] |
 # Numel
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Ground
 Number: 322| 
 

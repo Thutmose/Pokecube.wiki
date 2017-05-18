@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Unown|2]]<- | ->[[Girafarig|1]] |
 # Wobbuffet
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 202| 
 

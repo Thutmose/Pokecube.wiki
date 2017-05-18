@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mime Jr.|2]]<- | ->[[Spiritomb|1]] |
 # Happiny
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 440| 
 

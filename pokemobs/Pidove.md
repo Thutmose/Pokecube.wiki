@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Musharna|2]]<- | ->[[Tranquill|1]] |
 # Pidove
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 519| 
 

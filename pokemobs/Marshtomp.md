@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mudkip|2]]<- | ->[[Swampert|1]] |
 # Marshtomp
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 259| 
 

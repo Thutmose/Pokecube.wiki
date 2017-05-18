@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Goldeen|2]]<- | ->[[Staryu|1]] |
 # Seaking
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 119| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ludicolo|2]]<- | ->[[Nuzleaf|1]] |
 # Seedot
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 273| 
 

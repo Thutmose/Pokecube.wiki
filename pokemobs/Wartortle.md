@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Squirtle|2]]<- | ->[[Blastoise|1]] |
 # Wartortle
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 008| 
 

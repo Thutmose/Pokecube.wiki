@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Minun|2]]<- | ->[[Gulpin|1]] |
 # Roselia
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 315| 
 

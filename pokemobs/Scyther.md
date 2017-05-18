@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mr. Mime|2]]<- | ->[[Jynx|1]] |
 # Scyther
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 123| 
 

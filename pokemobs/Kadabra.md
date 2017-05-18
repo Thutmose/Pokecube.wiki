@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Abra|2]]<- | ->[[Alakazam|1]] |
 # Kadabra
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 064| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Swalot|2]]<- | ->[[Sharpedo|1]] |
 # Carvanha
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Dark
 Number: 318| 
 

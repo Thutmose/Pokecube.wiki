@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wartortle|2]]<- | ->[[Caterpie|1]] |
 # Blastoise
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 009| 
 

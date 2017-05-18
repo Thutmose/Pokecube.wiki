@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Amoonguss|2]]<- | ->[[Joltik|1]] |
 # Alomomola
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 594| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Spheal|2]]<- | ->[[Walrein|1]] |
 # Sealeo
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Water
 Number: 364| 
 

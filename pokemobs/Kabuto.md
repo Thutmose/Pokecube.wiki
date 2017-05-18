@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Omastar|2]]<- | ->[[Kabutops|1]] |
 # Kabuto
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Water
 Number: 140| 
 

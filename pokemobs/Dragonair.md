@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dratini|2]]<- | ->[[Dragonite|1]] |
 # Dragonair
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 148| 
 

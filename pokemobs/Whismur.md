@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Shedinja|2]]<- | ->[[Loudred|1]] |
 # Whismur
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 293| 
 

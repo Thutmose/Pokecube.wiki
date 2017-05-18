@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Quagsire|2]]<- | ->[[Umbreon|1]] |
 # Espeon
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 196| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pidgey|2]]<- | ->[[Pidgeot|1]] |
 # Pidgeotto
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 017| 
 

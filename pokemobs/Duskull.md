@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Banette|2]]<- | ->[[Dusclops|1]] |
 # Duskull
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost
 Number: 355| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Altaria|2]]<- | ->[[Solrock|1]] |
 # Lunatone
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Psychic
 Number: 337| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Armaldo|2]]<- | ->[[Milotic|1]] |
 # Feebas
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 349| 
 

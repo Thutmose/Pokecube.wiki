@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Latias|2]]<- | ->[[Kyogre|1]] |
 # Latios
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Psychic
 Number: 381| 
 

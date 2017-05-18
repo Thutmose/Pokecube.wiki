@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Porygon2|2]]<- | ->[[Smeargle|1]] |
 # Stantler
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 234| 
 

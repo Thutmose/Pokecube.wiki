@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Azumarill|2]]<- | ->[[Politoed|1]] |
 # Sudowoodo
- | 
---- | ---
+| |
+| --- |
 | Type: Rock
 Number: 185| 
 

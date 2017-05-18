@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Talonflame|2]]<- | ->[[Spewpa|1]] |
 # Scatterbug
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 664| 
 

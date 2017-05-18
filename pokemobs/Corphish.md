@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Whiscash|2]]<- | ->[[Crawdaunt|1]] |
 # Corphish
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 341| 
 

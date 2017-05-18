@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Darkrai|2]]<- | ->[[Victini|1]] |
 # Arceus
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 493| 
 

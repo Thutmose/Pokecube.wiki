@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Teddiursa|2]]<- | ->[[Slugma|1]] |
 # Ursaring
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 217| 
 

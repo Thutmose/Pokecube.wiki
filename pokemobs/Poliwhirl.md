@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Poliwag|2]]<- | ->[[Poliwrath|1]] |
 # Poliwhirl
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 061| 
 

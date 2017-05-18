@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Turtwig|2]]<- | ->[[Torterra|1]] |
 # Grotle
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 388| 
 

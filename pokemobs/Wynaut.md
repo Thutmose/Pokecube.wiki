@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Absol|2]]<- | ->[[Snorunt|1]] |
 # Wynaut
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 360| 
 

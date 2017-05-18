@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tepig|2]]<- | ->[[Emboar|1]] |
 # Pignite
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Fighting
 Number: 499| 
 

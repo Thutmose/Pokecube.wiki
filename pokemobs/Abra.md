@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Poliwrath|2]]<- | ->[[Kadabra|1]] |
 # Abra
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 063| 
 

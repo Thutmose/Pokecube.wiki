@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cresselia|2]]<- | ->[[Manaphy|1]] |
 # Phione
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 489| 
 

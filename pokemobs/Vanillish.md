@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vanillite|2]]<- | ->[[Vanilluxe|1]] |
 # Vanillish
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 583| 
 

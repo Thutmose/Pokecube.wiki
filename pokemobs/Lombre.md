@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lotad|2]]<- | ->[[Ludicolo|1]] |
 # Lombre
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Grass
 Number: 271| 
 

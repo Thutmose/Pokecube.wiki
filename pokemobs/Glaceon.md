@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Leafeon|2]]<- | ->[[Gliscor|1]] |
 # Glaceon
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 471| 
 

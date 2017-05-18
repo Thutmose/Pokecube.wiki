@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Toxicroak|2]]<- | ->[[Snover|1]] |
 # Mantyke
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Flying
 Number: 458| 
 

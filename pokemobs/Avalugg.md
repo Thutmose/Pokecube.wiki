@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bergmite|2]]<- | ->[[Noibat|1]] |
 # Avalugg
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 713| 
 

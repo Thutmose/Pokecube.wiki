@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Raichu|2]]<- | ->[[Sandslash|1]] |
 # Sandshrew
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 027| 
 

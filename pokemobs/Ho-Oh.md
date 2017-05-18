@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lugia|2]]<- | ->[[Celebi|1]] |
 # Ho-Oh
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Flying
 Number: 250| 
 

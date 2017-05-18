@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Eelektross|2]]<- | ->[[Lampent|1]] |
 # Litwick
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Fire
 Number: 607| 
 

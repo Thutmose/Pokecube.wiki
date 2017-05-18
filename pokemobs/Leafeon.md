@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Yanmega|2]]<- | ->[[Glaceon|1]] |
 # Leafeon
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 470| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wailmer|2]]<- | ->[[Numel|1]] |
 # Wailord
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 321| 
 

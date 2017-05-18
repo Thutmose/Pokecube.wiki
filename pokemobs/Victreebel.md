@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Weepinbell|2]]<- | ->[[Tentacool|1]] |
 # Victreebel
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 071| 
 

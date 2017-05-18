@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Galvantula|2]]<- | ->[[Ferrothorn|1]] |
 # Ferroseed
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Steel
 Number: 597| 
 

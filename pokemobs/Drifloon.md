@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ambipom|2]]<- | ->[[Drifblim|1]] |
 # Drifloon
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Flying
 Number: 425| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Qwilfish|2]]<- | ->[[Shuckle|1]] |
 # Scizor
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Steel
 Number: 212| 
 

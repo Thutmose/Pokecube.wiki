@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Magcargo|2]]<- | ->[[Piloswine|1]] |
 # Swinub
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Ground
 Number: 220| 
 

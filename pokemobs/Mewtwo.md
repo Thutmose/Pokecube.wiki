@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dragonite|2]]<- | ->[[Mew|1]] |
 # Mewtwo
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 150| 
 

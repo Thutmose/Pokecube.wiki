@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Spearow|2]]<- | ->[[Ekans|1]] |
 # Fearow
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 022| 
 

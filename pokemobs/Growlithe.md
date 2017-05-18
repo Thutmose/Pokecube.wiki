@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Primeape|2]]<- | ->[[Arcanine|1]] |
 # Growlithe
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 058| 
 

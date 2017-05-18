@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Nidoking|2]]<- | ->[[Clefable|1]] |
 # Clefairy
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 035| 
 

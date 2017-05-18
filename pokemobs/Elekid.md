@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Smoochum|2]]<- | ->[[Magby|1]] |
 # Elekid
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 239| 
 

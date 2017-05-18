@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Charmander|2]]<- | ->[[Charizard|1]] |
 # Charmeleon
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 005| 
 

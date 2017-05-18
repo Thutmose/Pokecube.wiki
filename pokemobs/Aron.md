@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mawile|2]]<- | ->[[Lairon|1]] |
 # Aron
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Rock
 Number: 304| 
 

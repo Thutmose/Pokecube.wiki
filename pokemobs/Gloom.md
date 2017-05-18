@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Oddish|2]]<- | ->[[Vileplume|1]] |
 # Gloom
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 044| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Krabby|2]]<- | ->[[Voltorb|1]] |
 # Kingler
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 099| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gloom|2]]<- | ->[[Paras|1]] |
 # Vileplume
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 045| 
 

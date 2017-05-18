@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tyranitar|2]]<- | ->[[Ho-Oh|1]] |
 # Lugia
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Flying
 Number: 249| 
 

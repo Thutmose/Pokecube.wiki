@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Buizel|2]]<- | ->[[Cherubi|1]] |
 # Floatzel
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 419| 
 

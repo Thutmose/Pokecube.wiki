@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Beartic|2]]<- | ->[[Pawniard|1]] |
 # Stunfisk
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Electric
 Number: 618| 
 

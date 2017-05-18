@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Marill|2]]<- | ->[[Sudowoodo|1]] |
 # Azumarill
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Fairy
 Number: 184| 
 

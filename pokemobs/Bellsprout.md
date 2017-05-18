@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Machamp|2]]<- | ->[[Weepinbell|1]] |
 # Bellsprout
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 069| 
 

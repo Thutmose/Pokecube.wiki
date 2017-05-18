@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Claydol|2]]<- | ->[[Cradily|1]] |
 # Lileep
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Grass
 Number: 345| 
 

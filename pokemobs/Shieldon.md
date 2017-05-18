@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Rampardos|2]]<- | ->[[Bastiodon|1]] |
 # Shieldon
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Steel
 Number: 410| 
 

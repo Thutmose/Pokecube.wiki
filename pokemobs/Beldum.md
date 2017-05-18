@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Salamence|2]]<- | ->[[Metang|1]] |
 # Beldum
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Psychic
 Number: 374| 
 

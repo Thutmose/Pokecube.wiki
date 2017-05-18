@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chinchou|2]]<- | ->[[Pichu|1]] |
 # Lanturn
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Electric
 Number: 171| 
 

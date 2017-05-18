@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kingler|2]]<- | ->[[Electrode|1]] |
 # Voltorb
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 100| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Drowzee|2]]<- | ->[[Krabby|1]] |
 # Hypno
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 097| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Feebas|2]]<- | ->[[Castform|1]] |
 # Milotic
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 350| 
 

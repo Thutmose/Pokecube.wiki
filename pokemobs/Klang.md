@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Klink|2]]<- | ->[[Klinklang|1]] |
 # Klang
- | 
---- | ---
+| |
+| --- |
 | Type: Steel
 Number: 600| 
 

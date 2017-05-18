@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Omanyte|2]]<- | ->[[Kabuto|1]] |
 # Omastar
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Water
 Number: 139| 
 

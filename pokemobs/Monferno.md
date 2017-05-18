@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chimchar|2]]<- | ->[[Infernape|1]] |
 # Monferno
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Fighting
 Number: 391| 
 

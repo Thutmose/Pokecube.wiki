@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Slugma|2]]<- | ->[[Swinub|1]] |
 # Magcargo
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Rock
 Number: 219| 
 

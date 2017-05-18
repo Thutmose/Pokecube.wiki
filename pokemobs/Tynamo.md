@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Klinklang|2]]<- | ->[[Eelektrik|1]] |
 # Tynamo
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 602| 
 

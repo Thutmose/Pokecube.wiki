@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Magmar|2]]<- | ->[[Tauros|1]] |
 # Pinsir
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 127| 
 

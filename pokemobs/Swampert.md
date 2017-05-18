@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Marshtomp|2]]<- | ->[[Poochyena|1]] |
 # Swampert
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ground
 Number: 260| 
 

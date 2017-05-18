@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bisharp|2]]<- | ->[[Deino|1]] |
 # Durant
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Steel
 Number: 632| 
 

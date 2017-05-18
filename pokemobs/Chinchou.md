@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Crobat|2]]<- | ->[[Lanturn|1]] |
 # Chinchou
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Electric
 Number: 170| 
 

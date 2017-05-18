@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chikorita|2]]<- | ->[[Meganium|1]] |
 # Bayleef
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 153| 
 

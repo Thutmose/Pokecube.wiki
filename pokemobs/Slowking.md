@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Murkrow|2]]<- | ->[[Misdreavus|1]] |
 # Slowking
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Psychic
 Number: 199| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lunatone|2]]<- | ->[[Barboach|1]] |
 # Solrock
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Psychic
 Number: 338| 
 

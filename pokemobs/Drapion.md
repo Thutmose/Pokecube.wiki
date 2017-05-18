@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Skorupi|2]]<- | ->[[Croagunk|1]] |
 # Drapion
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Dark
 Number: 452| 
 

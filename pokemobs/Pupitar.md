@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Larvitar|2]]<- | ->[[Tyranitar|1]] |
 # Pupitar
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ground
 Number: 247| 
 

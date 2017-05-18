@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pineco|2]]<- | ->[[Dunsparce|1]] |
 # Forretress
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Steel
 Number: 205| 
 

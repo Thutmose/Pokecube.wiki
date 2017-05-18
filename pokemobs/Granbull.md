@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Snubbull|2]]<- | ->[[Qwilfish|1]] |
 # Granbull
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 210| 
 

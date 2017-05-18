@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ferroseed|2]]<- | ->[[Klink|1]] |
 # Ferrothorn
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Steel
 Number: 598| 
 

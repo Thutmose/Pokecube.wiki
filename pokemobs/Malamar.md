@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Inkay|2]]<- | ->[[Tyrunt|1]] |
 # Malamar
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Psychic
 Number: 687| 
 

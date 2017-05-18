@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Swellow|2]]<- | ->[[Pelipper|1]] |
 # Wingull
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Flying
 Number: 278| 
 

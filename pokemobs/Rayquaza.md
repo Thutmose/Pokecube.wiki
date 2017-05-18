@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Groudon|2]]<- | ->[[Jirachi|1]] |
 # Rayquaza
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Flying
 Number: 384| 
 

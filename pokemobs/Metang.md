@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Beldum|2]]<- | ->[[Metagross|1]] |
 # Metang
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Psychic
 Number: 375| 
 

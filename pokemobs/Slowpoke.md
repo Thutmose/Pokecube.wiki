@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Rapidash|2]]<- | ->[[Slowbro|1]] |
 # Slowpoke
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Psychic
 Number: 079| 
 

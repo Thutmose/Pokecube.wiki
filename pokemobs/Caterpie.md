@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Blastoise|2]]<- | ->[[Metapod|1]] |
 # Caterpie
- | 
---- | ---
+| |
+| --- |
 | Type: Bug
 Number: 010| 
 

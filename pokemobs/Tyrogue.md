@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Smeargle|2]]<- | ->[[Hitmontop|1]] |
 # Tyrogue
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 236| 
 

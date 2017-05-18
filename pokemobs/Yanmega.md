@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Togekiss|2]]<- | ->[[Leafeon|1]] |
 # Yanmega
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 469| 
 

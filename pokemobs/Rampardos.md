@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cranidos|2]]<- | ->[[Shieldon|1]] |
 # Rampardos
- | 
---- | ---
+| |
+| --- |
 | Type: Rock
 Number: 409| 
 

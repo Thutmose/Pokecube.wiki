@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vespiquen|2]]<- | ->[[Buizel|1]] |
 # Pachirisu
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 417| 
 

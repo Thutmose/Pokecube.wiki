@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Rhydon|2]]<- | ->[[Tangela|1]] |
 # Chansey
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 113| 
 

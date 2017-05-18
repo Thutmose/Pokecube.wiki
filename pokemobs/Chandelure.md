@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lampent|2]]<- | ->[[Axew|1]] |
 # Chandelure
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Fire
 Number: 609| 
 

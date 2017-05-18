@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Forretress|2]]<- | ->[[Gligar|1]] |
 # Dunsparce
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 206| 
 

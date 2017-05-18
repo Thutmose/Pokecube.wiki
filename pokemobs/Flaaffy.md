@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Mareep|2]]<- | ->[[Ampharos|1]] |
 # Flaaffy
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 180| 
 

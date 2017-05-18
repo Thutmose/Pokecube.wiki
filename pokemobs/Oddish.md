@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Golbat|2]]<- | ->[[Gloom|1]] |
 # Oddish
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 043| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Glalie|2]]<- | ->[[Sealeo|1]] |
 # Spheal
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Water
 Number: 363| 
 

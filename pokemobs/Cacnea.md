@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Flygon|2]]<- | ->[[Cacturne|1]] |
 # Cacnea
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 331| 
 

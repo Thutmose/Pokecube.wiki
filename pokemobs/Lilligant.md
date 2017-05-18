@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Petilil|2]]<- | ->[[Sandile|1]] |
 # Lilligant
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 549| 
 

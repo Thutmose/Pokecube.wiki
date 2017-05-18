@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Delibird|2]]<- | ->[[Skarmory|1]] |
 # Mantine
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Flying
 Number: 226| 
 

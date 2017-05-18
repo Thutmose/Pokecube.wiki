@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Grimer|2]]<- | ->[[Shellder|1]] |
 # Muk
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 089| 
 

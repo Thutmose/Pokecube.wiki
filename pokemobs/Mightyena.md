@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Poochyena|2]]<- | ->[[Zigzagoon|1]] |
 # Mightyena
- | 
---- | ---
+| |
+| --- |
 | Type: Dark
 Number: 262| 
 

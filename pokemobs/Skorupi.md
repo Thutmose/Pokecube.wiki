@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hippowdon|2]]<- | ->[[Drapion|1]] |
 # Skorupi
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Bug
 Number: 451| 
 

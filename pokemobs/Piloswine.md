@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Swinub|2]]<- | ->[[Corsola|1]] |
 # Piloswine
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Ground
 Number: 221| 
 

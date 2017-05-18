@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sandslash|2]]<- | ->[[Nidorina|1]] |
 # NidoranF
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 029| 
 

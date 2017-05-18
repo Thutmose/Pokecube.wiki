@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Baltoy|2]]<- | ->[[Lileep|1]] |
 # Claydol
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Psychic
 Number: 344| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zygarde|2]]<- | ->[[Rowlet|1]] |
 # Diancie
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Fairy
 Number: 719| 
 

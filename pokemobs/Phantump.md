@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Klefki|2]]<- | ->[[Trevenant|1]] |
 # Phantump
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Grass
 Number: 708| 
 

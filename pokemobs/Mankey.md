@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Golduck|2]]<- | ->[[Primeape|1]] |
 # Mankey
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 056| 
 

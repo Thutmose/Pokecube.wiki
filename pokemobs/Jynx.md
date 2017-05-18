@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Scyther|2]]<- | ->[[Electabuzz|1]] |
 # Jynx
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Psychic
 Number: 124| 
 

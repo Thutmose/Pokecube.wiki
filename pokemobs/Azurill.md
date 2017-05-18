@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hariyama|2]]<- | ->[[Nosepass|1]] |
 # Azurill
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Fairy
 Number: 298| 
 

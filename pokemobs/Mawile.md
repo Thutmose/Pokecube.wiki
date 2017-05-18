@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sableye|2]]<- | ->[[Aron|1]] |
 # Mawile
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Fairy
 Number: 303| 
 

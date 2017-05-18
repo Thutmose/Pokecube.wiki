@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lapras|2]]<- | ->[[Eevee|1]] |
 # Ditto
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 132| 
 

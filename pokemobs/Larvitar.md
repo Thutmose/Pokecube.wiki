@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Suicune|2]]<- | ->[[Pupitar|1]] |
 # Larvitar
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ground
 Number: 246| 
 

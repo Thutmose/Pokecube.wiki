@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ferrothorn|2]]<- | ->[[Klang|1]] |
 # Klink
- | 
---- | ---
+| |
+| --- |
 | Type: Steel
 Number: 599| 
 

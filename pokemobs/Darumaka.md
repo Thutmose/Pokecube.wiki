@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Krookodile|2]]<- | ->[[Darmanitan|1]] |
 # Darumaka
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 554| 
 

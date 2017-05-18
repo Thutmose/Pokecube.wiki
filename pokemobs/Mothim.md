@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Wormadam|2]]<- | ->[[Combee|1]] |
 # Mothim
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 414| 
 

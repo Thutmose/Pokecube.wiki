@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Donphan|2]]<- | ->[[Stantler|1]] |
 # Porygon2
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 233| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Houndoom|2]]<- | ->[[Phanpy|1]] |
 # Kingdra
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Dragon
 Number: 230| 
 

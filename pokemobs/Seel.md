@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dodrio|2]]<- | ->[[Dewgong|1]] |
 # Seel
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 086| 
 

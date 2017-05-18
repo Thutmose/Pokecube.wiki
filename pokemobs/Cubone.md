@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Exeggutor|2]]<- | ->[[Marowak|1]] |
 # Cubone
- | 
---- | ---
+| |
+| --- |
 | Type: Ground
 Number: 104| 
 

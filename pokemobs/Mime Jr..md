@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bonsly|2]]<- | ->[[Happiny|1]] |
 # Mime Jr.
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Fairy
 Number: 439| 
 

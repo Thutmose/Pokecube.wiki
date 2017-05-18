@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Abomasnow|2]]<- | ->[[Magnezone|1]] |
 # Weavile
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Ice
 Number: 461| 
 

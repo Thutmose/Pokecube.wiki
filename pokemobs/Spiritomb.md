@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Happiny|2]]<- | ->[[Gible|1]] |
 # Spiritomb
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Dark
 Number: 442| 
 

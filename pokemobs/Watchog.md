@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Patrat|2]]<- | ->[[Purrloin|1]] |
 # Watchog
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 505| 
 

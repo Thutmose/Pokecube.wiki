@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chandelure|2]]<- | ->[[Fraxure|1]] |
 # Axew
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 610| 
 

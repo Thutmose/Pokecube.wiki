@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Phione|2]]<- | ->[[Darkrai|1]] |
 # Manaphy
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 490| 
 

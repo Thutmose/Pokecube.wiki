@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sawsbuck|2]]<- | ->[[Foongus|1]] |
 # Emolga
- | 
---- | ---
+| |
+| --- |
 | Type: Electric/Flying
 Number: 587| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Exeggcute|2]]<- | ->[[Cubone|1]] |
 # Exeggutor
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Psychic
 Number: 103| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Deino|2]]<- | ->[[Hydreigon|1]] |
 # Zweilous
- | 
---- | ---
+| |
+| --- |
 | Type: Dark/Dragon
 Number: 634| 
 

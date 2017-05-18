@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Spewpa|2]]<- | ->[[Pancham|1]] |
 # Vivillon
- | 
---- | ---
+| |
+| --- |
 | Type: Bug/Flying
 Number: 666| 
 

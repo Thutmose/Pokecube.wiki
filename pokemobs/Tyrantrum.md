@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tyrunt|2]]<- | ->[[Amaura|1]] |
 # Tyrantrum
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Dragon
 Number: 697| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Piloswine|2]]<- | ->[[Remoraid|1]] |
 # Corsola
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Rock
 Number: 222| 
 

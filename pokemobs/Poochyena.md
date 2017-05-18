@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Swampert|2]]<- | ->[[Mightyena|1]] |
 # Poochyena
- | 
---- | ---
+| |
+| --- |
 | Type: Dark
 Number: 261| 
 

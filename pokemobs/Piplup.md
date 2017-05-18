@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Infernape|2]]<- | ->[[Prinplup|1]] |
 # Piplup
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 393| 
 

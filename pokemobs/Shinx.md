@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bibarel|2]]<- | ->[[Luxio|1]] |
 # Shinx
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 403| 
 

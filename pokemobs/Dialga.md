@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Azelf|2]]<- | ->[[Palkia|1]] |
 # Dialga
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Dragon
 Number: 483| 
 

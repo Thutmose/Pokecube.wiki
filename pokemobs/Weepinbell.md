@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bellsprout|2]]<- | ->[[Victreebel|1]] |
 # Weepinbell
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 070| 
 

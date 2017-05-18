@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Hitmontop|2]]<- | ->[[Elekid|1]] |
 # Smoochum
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Psychic
 Number: 238| 
 

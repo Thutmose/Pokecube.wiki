@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Sentret|2]]<- | ->[[Hoothoot|1]] |
 # Furret
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 162| 
 

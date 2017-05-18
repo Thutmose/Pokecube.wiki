@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Spiritomb|2]]<- | ->[[Gabite|1]] |
 # Gible
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Ground
 Number: 443| 
 

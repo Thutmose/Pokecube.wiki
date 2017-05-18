@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Elekid|2]]<- | ->[[Miltank|1]] |
 # Magby
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 240| 
 

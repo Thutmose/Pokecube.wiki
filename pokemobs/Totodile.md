@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Typhlosion|2]]<- | ->[[Croconaw|1]] |
 # Totodile
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 158| 
 

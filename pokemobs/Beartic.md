@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cubchoo|2]]<- | ->[[Stunfisk|1]] |
 # Beartic
- | 
---- | ---
+| |
+| --- |
 | Type: Ice
 Number: 614| 
 

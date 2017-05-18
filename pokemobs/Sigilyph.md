@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Crustle|2]]<- | ->[[Yamask|1]] |
 # Sigilyph
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Flying
 Number: 561| 
 

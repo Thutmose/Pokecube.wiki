@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Arbok|2]]<- | ->[[Raichu|1]] |
 # Pikachu
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 025| 
 

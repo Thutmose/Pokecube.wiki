@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Malamar|2]]<- | ->[[Tyrantrum|1]] |
 # Tyrunt
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Dragon
 Number: 696| 
 

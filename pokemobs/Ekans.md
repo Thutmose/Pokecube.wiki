@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Fearow|2]]<- | ->[[Arbok|1]] |
 # Ekans
- | 
---- | ---
+| |
+| --- |
 | Type: Poison
 Number: 023| 
 

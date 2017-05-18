@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Cacnea|2]]<- | ->[[Swablu|1]] |
 # Cacturne
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Dark
 Number: 332| 
 

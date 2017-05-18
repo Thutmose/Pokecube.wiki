@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Roserade|2]]<- | ->[[Rampardos|1]] |
 # Cranidos
- | 
---- | ---
+| |
+| --- |
 | Type: Rock
 Number: 408| 
 

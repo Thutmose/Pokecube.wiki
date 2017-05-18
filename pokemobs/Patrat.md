@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Samurott|2]]<- | ->[[Watchog|1]] |
 # Patrat
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 504| 
 

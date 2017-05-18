@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Anorith|2]]<- | ->[[Feebas|1]] |
 # Armaldo
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Bug
 Number: 348| 
 

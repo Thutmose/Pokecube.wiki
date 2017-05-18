@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lanturn|2]]<- | ->[[Cleffa|1]] |
 # Pichu
- | 
---- | ---
+| |
+| --- |
 | Type: Electric
 Number: 172| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Nidorina|2]]<- | ->[[NidoranM|1]] |
 # Nidoqueen
- | 
---- | ---
+| |
+| --- |
 | Type: Poison/Ground
 Number: 031| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gyarados|2]]<- | ->[[Ditto|1]] |
 # Lapras
- | 
---- | ---
+| |
+| --- |
 | Type: Water/Ice
 Number: 131| 
 

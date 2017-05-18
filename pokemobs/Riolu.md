@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Munchlax|2]]<- | ->[[Lucario|1]] |
 # Riolu
- | 
---- | ---
+| |
+| --- |
 | Type: Fighting
 Number: 447| 
 

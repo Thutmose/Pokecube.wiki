@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dragonair|2]]<- | ->[[Mewtwo|1]] |
 # Dragonite
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Flying
 Number: 149| 
 

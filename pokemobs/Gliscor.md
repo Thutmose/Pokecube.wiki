@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Glaceon|2]]<- | ->[[Mamoswine|1]] |
 # Gliscor
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Flying
 Number: 472| 
 

@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Haunter|2]]<- | ->[[Onix|1]] |
 # Gengar
- | 
---- | ---
+| |
+| --- |
 | Type: Ghost/Poison
 Number: 094| 
 

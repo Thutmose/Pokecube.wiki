@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pichu|2]]<- | ->[[Igglybuff|1]] |
 # Cleffa
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 173| 
 

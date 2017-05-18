@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Pelipper|2]]<- | ->[[Kirlia|1]] |
 # Ralts
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Fairy
 Number: 280| 
 

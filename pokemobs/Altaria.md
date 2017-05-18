@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Swablu|2]]<- | ->[[Lunatone|1]] |
 # Altaria
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon/Flying
 Number: 334| 
 

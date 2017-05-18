@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Zoroark|2]]<- | ->[[Duosion|1]] |
 # Solosis
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 577| 
 

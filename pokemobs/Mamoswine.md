@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gliscor|2]]<- | ->[[Porygon-Z|1]] |
 # Mamoswine
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Ground
 Number: 473| 
 

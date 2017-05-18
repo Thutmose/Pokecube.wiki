@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Kirlia|2]]<- | ->[[Surskit|1]] |
 # Gardevoir
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Fairy
 Number: 282| 
 

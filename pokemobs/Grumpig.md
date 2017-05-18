@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Spoink|2]]<- | ->[[Trapinch|1]] |
 # Grumpig
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic
 Number: 326| 
 

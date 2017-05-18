@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Chingling|2]]<- | ->[[Bronzong|1]] |
 # Bronzor
- | 
---- | ---
+| |
+| --- |
 | Type: Steel/Psychic
 Number: 436| 
 

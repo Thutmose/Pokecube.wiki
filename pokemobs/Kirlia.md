@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Ralts|2]]<- | ->[[Gardevoir|1]] |
 # Kirlia
- | 
---- | ---
+| |
+| --- |
 | Type: Psychic/Fairy
 Number: 281| 
 

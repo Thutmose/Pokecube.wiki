@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Furret|2]]<- | ->[[Noctowl|1]] |
 # Hoothoot
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 163| 
 

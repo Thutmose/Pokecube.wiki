@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Numel|2]]<- | ->[[Torkoal|1]] |
 # Camerupt
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Ground
 Number: 323| 
 

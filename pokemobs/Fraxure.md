@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Axew|2]]<- | ->[[Haxorus|1]] |
 # Fraxure
- | 
---- | ---
+| |
+| --- |
 | Type: Dragon
 Number: 611| 
 

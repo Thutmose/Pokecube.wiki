@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Steelix|2]]<- | ->[[Granbull|1]] |
 # Snubbull
- | 
---- | ---
+| |
+| --- |
 | Type: Fairy
 Number: 209| 
 

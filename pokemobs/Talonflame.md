@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Fletchinder|2]]<- | ->[[Scatterbug|1]] |
 # Talonflame
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Flying
 Number: 663| 
 

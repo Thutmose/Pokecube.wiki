@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Dusknoir|2]]<- | ->[[Rotom|1]] |
 # Froslass
- | 
---- | ---
+| |
+| --- |
 | Type: Ice/Ghost
 Number: 478| 
 

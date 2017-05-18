@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bayleef|2]]<- | ->[[Cyndaquil|1]] |
 # Meganium
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 154| 
 

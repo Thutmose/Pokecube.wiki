@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Lileep|2]]<- | ->[[Anorith|1]] |
 # Cradily
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Grass
 Number: 346| 
 

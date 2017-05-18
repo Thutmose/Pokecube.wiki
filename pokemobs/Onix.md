@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Gengar|2]]<- | ->[[Drowzee|1]] |
 # Onix
- | 
---- | ---
+| |
+| --- |
 | Type: Rock/Ground
 Number: 095| 
 

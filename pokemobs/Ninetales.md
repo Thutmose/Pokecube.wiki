@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Vulpix|2]]<- | ->[[Jigglypuff|1]] |
 # Ninetales
- | 
---- | ---
+| |
+| --- |
 | Type: Fire
 Number: 038| 
 

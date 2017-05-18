@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Krokorok|2]]<- | ->[[Darumaka|1]] |
 # Krookodile
- | 
---- | ---
+| |
+| --- |
 | Type: Ground/Dark
 Number: 553| 
 

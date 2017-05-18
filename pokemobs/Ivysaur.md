@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Bulbasaur|2]]<- | ->[[Venusaur|1]] |
 # Ivysaur
- | 
---- | ---
+| |
+| --- |
 | Type: Grass/Poison
 Number: 002| 
 

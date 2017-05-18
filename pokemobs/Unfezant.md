@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Tranquill|2]]<- | ->[[Blitzle|1]] |
 # Unfezant
- | 
---- | ---
+| |
+| --- |
 | Type: Normal/Flying
 Number: 521| 
 

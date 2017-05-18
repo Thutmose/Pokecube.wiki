@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Flareon|2]]<- | ->[[Omanyte|1]] |
 # Porygon
- | 
---- | ---
+| |
+| --- |
 | Type: Normal
 Number: 137| 
 

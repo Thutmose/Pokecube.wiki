@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Victini|2]]<- | ->[[Servine|1]] |
 # Snivy
- | 
---- | ---
+| |
+| --- |
 | Type: Grass
 Number: 495| 
 

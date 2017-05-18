@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Croconaw|2]]<- | ->[[Sentret|1]] |
 # Feraligatr
- | 
---- | ---
+| |
+| --- |
 | Type: Water
 Number: 160| 
 

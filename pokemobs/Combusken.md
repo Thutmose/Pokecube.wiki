@@ -2,8 +2,8 @@
 | --- | --- | 
 | [[Torchic|2]]<- | ->[[Blaziken|1]] |
 # Combusken
- | 
---- | ---
+| |
+| --- |
 | Type: Fire/Fighting
 Number: 256| 
 
