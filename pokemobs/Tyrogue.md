@@ -1,44 +1,50 @@
 | | | 
 | --- | --- | 
-| [Smeargle][2]<- | ->[Hitmontop][1] |
-#Tyrogue
+| [[Smeargle|2]]<- | ->[[Hitmontop|1]] |
+# Tyrogue
  | 
 --- | ---
 | Type: Fighting
 Number: 236| 
 
 ![][3]![][4]
-##Description
+## Description
 Tyrogue is a Fighting Pokemob. 
-Tyrogue evolves into [Hitmonlee][5] at Level 20. Tyrogue evolves into [Hitmonchan][6] at Level 20. Tyrogue evolves into [Hitmontop][7] at Level 20. 
-##Natural Moves List
+Tyrogue evolves into [[Hitmonlee|5]] at Level 20. Tyrogue evolves into [[Hitmonchan|6]] at Level 20. Tyrogue evolves into [[Hitmontop|7]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
+| -| Helping Hand| 
 | -| Fake Out| 
-##TM or Egg Moves List
+| -| Foresight| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Bulk Up| Hidden Power| Sunny Day| 
-| Rain Dance| Earthquake| Brick Break| Double Team| 
-| Facade| Rest| Attract| Thief| 
-| Low Sweep| Round| Retaliate| Bulldoze| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Strength| Bullet Punch| 
-| Counter| Feint| High Jump Kick| Mach Punch| 
-| Pursuit| Rapid Spin| Vacuum Wave| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulk Up| 
+| Bulldoze| Captivate| Confide| Covet| 
+| Double-Edge| Double Team| Earthquake| Facade| 
+| Frustration| Headbutt| Hidden Power| Low Kick| 
+| Low Sweep| Mega Kick| Mimic| Mud-Slap| 
+| Natural Gift| Protect| Rain Dance| Rest| 
+| Retaliate| Return| Rock Slide| Rock Smash| 
+| Role Play| Round| Secret Power| Seismic Toss| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Sunny Day| Swagger| Swift| Thief| 
+| Toxic| Uproar| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Machop][8]| [Machoke][9]| [Machamp][10]| [Hitmonlee][11]| 
-| [Hitmonchan][12]| [Tyrogue][13]| [Hitmontop][14]| [Blaziken][15]| 
-| [Breloom][16]| [Combusken][17]| [Shroomish][18]| 
-##Biomes Found in
+| [[Machop|8]]| [[Machoke|9]]| [[Machamp|10]]| [[Hitmonlee|11]]| 
+| [[Hitmonchan|12]]| [[Tyrogue|13]]| [[Hitmontop|14]]| [[Blaziken|15]]| 
+| [[Breloom|16]]| [[Makuhita|17]]| [[Hariyama|18]]| [[Meditite|19]]| 
+| [[Meditite|20]]| [[Medicham|21]]| [[Shroomish|22]]| [[Combusken|23]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[List of Pokemobs][19]-------[Home][20]
+[[List of Pokemobs|24]]-------[[Home|25]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
 [2]: https://github.com/Thutmose/Pokecube/wiki/Smeargle
@@ -56,7 +62,12 @@ Tyrogue evolves into [Hitmonlee][5] at Level 20. Tyrogue evolves into [Hitmoncha
 [14]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
 [15]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
 [16]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[17]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[18]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[19]: pokemobList
-[20]: Home
+[17]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
+[18]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
+[19]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
+[20]: https://github.com/Thutmose/Pokecube/wiki/Meditite
+[21]: https://github.com/Thutmose/Pokecube/wiki/Medicham
+[22]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[23]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[24]: pokemobList
+[25]: Home

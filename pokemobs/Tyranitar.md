@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Pupitar][2]<- | ->[Lugia][1] |
-#Tyranitar
+| [[Pupitar|2]]<- | ->[[Lugia|1]] |
+# Tyranitar
  | 
 --- | ---
 | Type: Rock/Dark
 Number: 248| 
 
 ![][3]![][4]
-##Description
+## Description
 Tyranitar is a Rock/Dark Pokemob. 
-Tyranitar evolves from [Pupitar][5].
+Tyranitar evolves from [[Pupitar|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Thunder Fang| 
@@ -35,40 +35,50 @@ Tyranitar evolves from [Pupitar][5].
 | 63| Stone Edge| 
 | 73| Hyper Beam| 
 | 82| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Hidden Power| Sunny Day| Ice Beam| Blizzard| 
-| Rain Dance| Smack Down| Thunderbolt| Thunder| 
-| Dig| Brick Break| Double Team| Flamethrower| 
-| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Round| Focus Blast| 
-| Incinerate| Shadow Claw| Retaliate| Rock Polish| 
-| Thunder Wave| Bulldoze| Dragon Tail| Swagger| 
-| Substitute| Rock Smash| Secret Power| Snarl| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Strength| Ancient Power| Assurance| Curse| 
-| Dragon Dance| Focus Energy| Iron Defense| Iron Head| 
-| Iron Tail| Outrage| Pursuit| Stealth Rock| 
-| Stomp| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Avalanche| 
+| Blizzard| Block| Body Slam| Brick Break| 
+| Bulldoze| Captivate| Confide| Counter| 
+| Cut| Dig| Double-Edge| Double Team| 
+| Dragon Claw| Dragon Pulse| Dragon Tail| Dynamic Punch| 
+| Earth Power| Endure| Facade| Fire Blast| 
+| Fire Punch| Flamethrower| Fling| Focus Blast| 
+| Focus Punch| Foul Play| Frustration| Fury Cutter| 
+| Headbutt| Hidden Power| Hone Claws| Ice Beam| 
+| Ice Punch| Incinerate| Iron Defense| Iron Head| 
+| Iron Tail| Low Kick| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Nightmare| 
+| Outrage| Power-Up Punch| Protect| Rain Dance| 
+| Rest| Retaliate| Return| Roar| 
+| Rock Polish| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Seismic Toss| Shadow Claw| Shock Wave| 
+| Sleep Talk| Smack Down| Snarl| Snore| 
+| Spite| Stealth Rock| Strength| Substitute| 
+| Sunny Day| Superpower| Surf| Swagger| 
+| Taunt| Thunder| Thunderbolt| Thunder Punch| 
+| Thunder Wave| Torment| Toxic| Uproar| 
+| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Donphan][6]| [Larvitar][7]| [Pupitar][8]| [Tyranitar][9]| 
-##Biomes Found in
+| [[Donphan|6]]| [[Tyranitar|7]]| [[Larvitar|8]]| [[Pupitar|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Cave| 
-##Alternate Formes
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
+| Mesa Plateau M| Jungle M| Cave| 
+## Alternate Formes
 ##Mega Tyranitar
 | |
 | --- |
 | Type: Rock/Dark |
 ![][10]![][11]
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Lugia
 [2]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
@@ -76,9 +86,9 @@ Tyranitar evolves from [Pupitar][5].
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
 [6]: https://github.com/Thutmose/Pokecube/wiki/Donphan
-[7]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
-[8]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
-[9]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[7]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[8]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[9]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
 [10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20Mega.png
 [11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20MegaS.png
 [12]: pokemobList

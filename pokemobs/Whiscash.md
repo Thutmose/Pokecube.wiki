@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Barboach][2]<- | ->[Corphish][1] |
-#Whiscash
+| [[Barboach|2]]<- | ->[[Corphish|1]] |
+# Whiscash
  | 
 --- | ---
 | Type: Water/Ground
 Number: 340| 
 
 ![][3]![][4]
-##Description
+## Description
 Whiscash is a Water/Ground Pokemob. 
-Whiscash evolves from [Barboach][5].
+Whiscash evolves from [[Barboach|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tickle| 
@@ -35,27 +35,28 @@ Whiscash evolves from [Barboach][5].
 | 39| Muddy Water| 
 | 45| Future Sight| 
 | 52| Fissure| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Double Team| 
-| Sandstorm| Rock Tomb| Facade| Attract| 
-| Round| Scald| Giga Impact| Stone Edge| 
-| Bulldoze| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Strength| Waterfall| Dive| Dragon Dance| 
-| Earth Power| Hydro Pump| Mud Shot| Spark| 
-| Take Down| Thrash| Whirlpool| 
-##Compatible for Breeding
+| Attract| Blizzard| Bounce| Bulldoze| 
+| Captivate| Confide| Dive| Double-Edge| 
+| Double Team| Earth Power| Endure| Facade| 
+| Frustration| Giga Impact| Hail| Headbutt| 
+| Hidden Power| Hyper Beam| Ice Beam| Icy Wind| 
+| Mimic| Natural Gift| Protect| Rain Dance| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Scald| Secret Power| 
+| Sleep Talk| Stone Edge| Strength| Substitute| 
+| Surf| Swagger| Toxic| Waterfall| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Huntail][18]| [Gorebyss][19]| [Relicanth][20]| [Alomomola][21]| 
-| [Stunfisk][22]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Huntail|18]]| [[Gorebyss|19]]| [[Relicanth|20]]| [[Alomomola|21]]| 
+| [[Stunfisk|22]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -75,7 +76,7 @@ Whiscash evolves from [Barboach][5].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[List of Pokemobs][23]-------[Home][24]
+[[List of Pokemobs|23]]-------[[Home|24]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Corphish
 [2]: https://github.com/Thutmose/Pokecube/wiki/Barboach

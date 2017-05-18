@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Chinchou][2]<- | ->[Pichu][1] |
-#Lanturn
+| [[Chinchou|2]]<- | ->[[Pichu|1]] |
+# Lanturn
  | 
 --- | ---
 | Type: Water/Electric
 Number: 171| 
 
 ![][3]![][4]
-##Description
+## Description
 Lanturn is a Water/Electric Pokemob. 
-Lanturn evolves from [Chinchou][5].
+Lanturn evolves from [[Chinchou|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Eerie Impulse| 
 | -| Bubble| 
 | -| Supersonic| 
 | -| Thunder Wave| 
@@ -25,37 +26,46 @@ Lanturn evolves from [Chinchou][5].
 | 17| Confuse Ray| 
 | 20| Bubble Beam| 
 | 23| Spark| 
+| 27| Stockpile| 
+| 27| Swallow| 
+| 27| Spit Up| 
 | 29| Signal Beam| 
+| 33| Flail| 
 | 37| Discharge| 
 | 43| Take Down| 
+| 47| Aqua Ring| 
 | 51| Hydro Pump| 
+| 54| Ion Deluge| 
 | 58| Charge| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Thunderbolt| 
-| Thunder| Double Team| Facade| Rest| 
-| Attract| Round| Scald| Charge Beam| 
-| Giga Impact| Flash| Volt Switch| Swagger| 
-| Substitute| Wild Charge| Secret Power| Dazzling Gleam| 
-| Confide| Surf| Waterfall| Dive| 
-| Agility| Amnesia| Brine| Psybeam| 
-| Screech| Shock Wave| Water Pulse| Whirlpool| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Blizzard| Bounce| 
+| Captivate| Charge Beam| Confide| Dazzling Gleam| 
+| Dive| Double-Edge| Double Team| Endure| 
+| Facade| Flash| Frustration| Giga Impact| 
+| Hail| Heal Bell| Hidden Power| Hyper Beam| 
+| Ice Beam| Icy Wind| Mimic| Natural Gift| 
+| Protect| Rain Dance| Rest| Return| 
+| Round| Scald| Secret Power| Shock Wave| 
+| Sleep Talk| Snore| Substitute| Sucker Punch| 
+| Surf| Swagger| Thunder| Thunderbolt| 
+| Toxic| Volt Switch| Waterfall| Water Pulse| 
+| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Huntail][18]| [Gorebyss][19]| [Relicanth][20]| [Alomomola][21]| 
-| [Stunfisk][22]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Huntail|18]]| [[Gorebyss|19]]| [[Relicanth|20]]| [[Alomomola|21]]| 
+| [[Stunfisk|22]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][23]-------[Home][24]
+[[List of Pokemobs|23]]-------[[Home|24]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pichu
 [2]: https://github.com/Thutmose/Pokecube/wiki/Chinchou

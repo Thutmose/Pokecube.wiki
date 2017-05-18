@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Emboar][2]<- | ->[Dewott][1] |
-#Oshawott
+| [[Emboar|2]]<- | ->[[Dewott|1]] |
+# Oshawott
  | 
 --- | ---
 | Type: Water
 Number: 501| 
 
 ![][3]![][4]
-##Description
+## Description
 Oshawott is a Water Pokemob. 
-Oshawott evolves into [Dewott][5] at Level 17. 
-##Natural Moves List
+Oshawott evolves into [[Dewott|5]] at Level 17. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -24,34 +24,37 @@ Oshawott evolves into [Dewott][5] at Level 17.
 | 23| Water Pulse| 
 | 25| Revenge| 
 | 29| Aqua Jet| 
+| 31| Encore| 
 | 35| Aqua Tail| 
 | 37| Retaliate| 
 | 41| Swords Dance| 
 | 43| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Dig| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Round| False Swipe| Scald| X-Scissor| 
-| Grass Knot| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Cut| Surf| 
-| Waterfall| Dive| Air Slash| Assurance| 
-| Brine| Night Slash| Screech| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Confide| 
+| Covet| Cut| Dig| Dive| 
+| Double Team| Facade| False Swipe| Fling| 
+| Frustration| Grass Knot| Hail| Helping Hand| 
+| Hidden Power| Ice Beam| Icy Wind| Iron Tail| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Smash| Round| Scald| Secret Power| 
+| Sleep Talk| Snore| Substitute| Surf| 
+| Swagger| Taunt| Toxic| Waterfall| 
+| Water Pledge| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
-| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
-| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
-| [Patrat][18]| [Watchog][19]| 
-##Biomes Found in
+| [[Quilava|6]]| [[Typhlosion|7]]| [[Furret|8]]| [[Sneasel|9]]| 
+| [[Zigzagoon|10]]| [[Linoone|11]]| [[Buizel|12]]| [[Floatzel|13]]| 
+| [[Weavile|14]]| [[Oshawott|15]]| [[Dewott|16]]| [[Samurott|17]]| 
+| [[Patrat|18]]| [[Watchog|19]]| [[Sentret|20]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|21]]-------[[Home|22]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Dewott
 [2]: https://github.com/Thutmose/Pokecube/wiki/Emboar
@@ -72,5 +75,6 @@ Oshawott evolves into [Dewott][5] at Level 17.
 [17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
 [18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
 [19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[21]: pokemobList
+[22]: Home

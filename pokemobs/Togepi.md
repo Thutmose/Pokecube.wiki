@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Igglybuff][2]<- | ->[Togetic][1] |
-#Togepi
+| [[Igglybuff|2]]<- | ->[[Togetic|1]] |
+# Togepi
  | 
 --- | ---
 | Type: Fairy
 Number: 175| 
 
 ![][3]![][4]
-##Description
+## Description
 Togepi is a Fairy Pokemob. 
-Togepi evolves into [Togetic][5] when leveled up when Happy. 
-##Natural Moves List
+Togepi evolves into [[Togetic|5]] when given a Air. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Growl| 
@@ -19,33 +19,45 @@ Togepi evolves into [Togetic][5] when leveled up when Happy.
 | 5| Metronome| 
 | 9| Sweet Kiss| 
 | 13| Yawn| 
+| 17| Encore| 
+| 21| Follow Me| 
+| 25| Bestow| 
 | 29| Wish| 
 | 33| Ancient Power| 
+| 37| Safeguard| 
+| 41| Baton Pass| 
 | 45| Double-Edge| 
 | 49| Last Resort| 
-##TM or Egg Moves List
+| 53| After You| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Toxic| Hidden Power| Sunny Day| 
-| Rain Dance| Solar Beam| Psychic| Shadow Ball| 
-| Double Team| Flamethrower| Fire Blast| Facade| 
-| Rest| Attract| Round| Echoed Voice| 
-| Incinerate| Flash| Thunder Wave| Dream Eater| 
-| Grass Knot| Swagger| Substitute| Rock Smash| 
-| Secret Power| Dazzling Gleam| Confide| Extrasensory| 
-| Future Sight| Mirror Move| Nasty Plot| Peck| 
-| Present| Stored Power| 
-##Compatible for Breeding
+| Attract| Body Slam| Captivate| Confide| 
+| Counter| Covet| Dazzling Gleam| Defense Curl| 
+| Double Team| Dream Eater| Echoed Voice| Endeavor| 
+| Endure| Facade| Fire Blast| Flamethrower| 
+| Flash| Fling| Frustration| Grass Knot| 
+| Headbutt| Heal Bell| Hidden Power| Hyper Voice| 
+| Incinerate| Light Screen| Magic Coat| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Protect| Psychic| Psych Up| Psyshock| 
+| Rain Dance| Reflect| Rest| Return| 
+| Rock Smash| Rollout| Round| Secret Power| 
+| Seismic Toss| Shadow Ball| Shock Wave| Signal Beam| 
+| Sleep Talk| Snore| Soft-Boiled| Solar Beam| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Telekinesis| Thunder Wave| Toxic| Trick| 
+| Uproar| Water Pulse| Work Up| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Togepi][6]| [Togetic][7]| [Togekiss][8]| 
-##Biomes Found in
+| [[Togepi|6]]| [[Togetic|7]]| [[Togekiss|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Togetic
 [2]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff

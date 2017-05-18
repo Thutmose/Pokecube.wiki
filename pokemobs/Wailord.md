@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Wailmer][2]<- | ->[Numel][1] |
-#Wailord
+| [[Wailmer|2]]<- | ->[[Numel|1]] |
+# Wailord
  | 
 --- | ---
 | Type: Water
 Number: 321| 
 
 ![][3]![][4]
-##Description
+## Description
 Wailord is a Water Pokemob. 
-Wailord evolves from [Wailmer][5].
+Wailord evolves from [[Wailmer|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Heavy Slam| 
 | -| Splash| 
 | -| Growl| 
 | -| Water Gun| 
@@ -25,34 +26,39 @@ Wailord evolves from [Wailmer][5].
 | 13| Whirlpool| 
 | 16| Astonish| 
 | 19| Water Pulse| 
+| 22| Mist| 
 | 25| Rest| 
 | 29| Brine| 
+| 33| Water Spout| 
 | 37| Amnesia| 
 | 44| Dive| 
 | 51| Bounce| 
 | 58| Hydro Pump| 
-##TM or Egg Moves List
+| 65| Heavy Slam| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Earthquake| Double Team| Rock Tomb| Facade| 
-| Attract| Round| Echoed Voice| Scald| 
-| Giga Impact| Bulldoze| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Strength| Waterfall| Body Slam| Clear Smog| 
-| Curse| Defense Curl| Double-Edge| Fissure| 
-| Snore| Thrash| Tickle| Zen Headbutt| 
-##Compatible for Breeding
+| Attract| Avalanche| Blizzard| Block| 
+| Bulldoze| Captivate| Confide| Double Team| 
+| Earthquake| Echoed Voice| Endure| Facade| 
+| Frustration| Giga Impact| Hail| Headbutt| 
+| Hidden Power| Hyper Beam| Hyper Voice| Ice Beam| 
+| Icy Wind| Iron Head| Mimic| Natural Gift| 
+| Protect| Rain Dance| Return| Roar| 
+| Rock Smash| Rock Tomb| Round| Scald| 
+| Secret Power| Self-Destruct| Sleep Talk| Snore| 
+| Strength| Substitute| Surf| Swagger| 
+| Toxic| Waterfall| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wailmer][6]| [Wailord][7]| [Kyogre][8]| 
-##Biomes Found in
+| [[Wailmer|6]]| [[Wailord|7]]| [[Kyogre|8]]| [[Primal Kyogre|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Numel
 [2]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
@@ -62,5 +68,6 @@ Wailord evolves from [Wailmer][5].
 [6]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
 [7]: https://github.com/Thutmose/Pokecube/wiki/Wailord
 [8]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
-[9]: pokemobList
-[10]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Kyogre%20Primal
+[10]: pokemobList
+[11]: Home

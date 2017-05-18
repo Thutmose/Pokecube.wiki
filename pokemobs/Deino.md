@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Durant][2]<- | ->[Zweilous][1] |
-#Deino
+| [[Durant|2]]<- | ->[[Zweilous|1]] |
+# Deino
  | 
 --- | ---
 | Type: Dark/Dragon
 Number: 633| 
 
 ![][3]![][4]
-##Description
+## Description
 Deino is a Dark/Dragon Pokemob. 
-Deino evolves into [Zweilous][5] at Level 50. 
-##Natural Moves List
+Deino evolves into [[Zweilous|5]] at Level 50. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -30,33 +30,35 @@ Deino evolves into [Zweilous][5] at Level 50.
 | 50| Scary Face| 
 | 58| Hyper Voice| 
 | 62| Outrage| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Double Team| Facade| Rest| Attract| 
-| Thief| Round| Incinerate| Thunder Wave| 
-| Dragon Tail| Swagger| Substitute| Rock Smash| 
-| Secret Power| Dark Pulse| Confide| Strength| 
-| Assurance| Astonish| Double Hit| Earth Power| 
-| Fire Fang| Head Smash| Ice Fang| Screech| 
-| Thunder Fang| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Confide| Dark Pulse| 
+| Double Team| Draco Meteor| Dragon Tail| Earth Power| 
+| Facade| Frustration| Hidden Power| Incinerate| 
+| Protect| Psych Up| Rain Dance| Rest| 
+| Return| Rock Smash| Round| Secret Power| 
+| Shock Wave| Sleep Talk| Snore| Spite| 
+| Strength| Substitute| Sunny Day| Superpower| 
+| Swagger| Taunt| Thief| Thunder Wave| 
+| Torment| Toxic| Uproar| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
-| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
-| [Flygon][14]| [Altaria][15]| [Milotic][16]| [Bagon][17]| 
-| [Shelgon][18]| [Salamence][19]| [Gible][20]| [Gabite][21]| 
-| [Garchomp][22]| [Axew][23]| [Fraxure][24]| [Haxorus][25]| 
-| [Deino][26]| [Zweilous][27]| [Hydreigon][28]| [Sliggoo][29]| 
-| [Goodra][30]| 
-##Biomes Found in
+| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
+| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
+| [[Flygon|14]]| [[Mega Altaria|15]]| [[Altaria|16]]| [[Milotic|17]]| 
+| [[Bagon|18]]| [[Shelgon|19]]| [[Salamence|20]]| [[Mega Salamence|21]]| 
+| [[Gible|22]]| [[Gabite|23]]| [[Garchomp|24]]| [[Axew|25]]| 
+| [[Fraxure|26]]| [[Haxorus|27]]| [[Deino|28]]| [[Zweilous|29]]| 
+| [[Hydreigon|30]]| [[Sliggoo|31]]| [[Goodra|32]]| [[Feebas|33]]| 
+| [[Vibrava|34]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][31]-------[Home][32]
+[[List of Pokemobs|35]]-------[[Home|36]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
 [2]: https://github.com/Thutmose/Pokecube/wiki/Durant
@@ -72,21 +74,25 @@ Deino evolves into [Zweilous][5] at Level 50.
 [12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
 [13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
 [14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[16]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[17]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[22]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[23]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[24]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[25]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[26]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[27]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[28]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[29]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[30]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[31]: pokemobList
-[32]: Home
+[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[23]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[24]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[25]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[26]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[27]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[28]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[29]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[30]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[31]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[32]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[33]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[34]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[35]: pokemobList
+[36]: Home

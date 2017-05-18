@@ -1,21 +1,21 @@
 | | | 
 | --- | --- | 
-| [Froslass][2]<- | ->[Uxie][1] |
-#Rotom
+| [[Froslass|2]]<- | ->[[Uxie|1]] |
+# Rotom
  | 
 --- | ---
-| Type: Electric/Ghost
+| Type: Electric/Flying
 Number: 479| 
 
 ![][3]![][4]
-##Description
-Rotom is a Electric/Ghost Pokemob. 
+## Description
+Rotom is a Electric/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Discharge| 
-| -| Charge| 
+| -| Trick| 
 | -| Astonish| 
 | -| Thunder Wave| 
 | -| Thunder Shock| 
@@ -29,50 +29,47 @@ Rotom is a Electric/Ghost Pokemob.
 | 50| Hex| 
 | 57| Charge| 
 | 64| Discharge| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Thunderbolt| Thunder| Shadow Ball| Facade| 
-| Rest| Thief| Round| Charge Beam| 
-| Will-O-Wisp| Flash| Volt Switch| Dream Eater| 
-| Swagger| Secret Power| Dark Pulse| Confide| 
-##Compatible for Breeding
+| Air Slash| Blizzard| Charge Beam| Confide| 
+| Dark Pulse| Dream Eater| Electroweb| Endure| 
+| Facade| Flash| Foul Play| Frustration| 
+| Hidden Power| Hydro Pump| Leaf Storm| Light Screen| 
+| Mud-Slap| Natural Gift| Overheat| Pain Split| 
+| Protect| Psych Up| Rain Dance| Reflect| 
+| Rest| Return| Round| Secret Power| 
+| Shadow Ball| Signal Beam| Sleep Talk| Snatch| 
+| Snore| Spite| Sucker Punch| Sunny Day| 
+| Swagger| Swift| Telekinesis| Thief| 
+| Thunder| Thunderbolt| Toxic| Volt Switch| 
+| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rotom][5]| 
-##Biomes Found in
+| [[Rotom|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
-##Alternate Formes
-##pkmn.Rotom Frost.name
+## Alternate Formes
+##Rotom
 | |
 | --- |
 | Type: Electric/Ice |
 ![][6]![][7]
-##pkmn.Rotom Wash.name
-| |
-| --- |
-| Type: Electric/Water |
-![][8]![][9]
-##pkmn.Rotom Fan.name
+##Rotom
 | |
 | --- |
 | Type: Electric/Flying |
-![][10]![][11]
-##pkmn.Rotom Mow.name
-| |
-| --- |
-| Type: Electric/Grass |
-![][12]![][13]
-##pkmn.Rotom Heat.name
+![][8]![][9]
+##Rotom
 | |
 | --- |
 | Type: Electric/Fire |
-![][14]![][15]
+![][10]![][11]
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Uxie
 [2]: https://github.com/Thutmose/Pokecube/wiki/Froslass
@@ -81,13 +78,9 @@ Rotom is a Electric/Ghost Pokemob.
 [5]: https://github.com/Thutmose/Pokecube/wiki/Rotom
 [6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Frost.png
 [7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20FrostS.png
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Wash.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20WashS.png
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Fan.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20FanS.png
-[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Mow.png
-[13]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20MowS.png
-[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Heat.png
-[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20HeatS.png
-[16]: pokemobList
-[17]: Home
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Fan.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20FanS.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20Heat.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rotom%20HeatS.png
+[12]: pokemobList
+[13]: Home

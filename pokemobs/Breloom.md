@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Shroomish][2]<- | ->[Nincada][1] |
-#Breloom
+| [[Shroomish|2]]<- | ->[[Slakoth|1]] |
+# Breloom
  | 
 --- | ---
 | Type: Grass/Fighting
 Number: 286| 
 
 ![][3]![][4]
-##Description
+## Description
 Breloom is a Grass/Fighting Pokemob. 
-Breloom evolves from [Shroomish][5].
+Breloom evolves from [[Shroomish|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Absorb| 
@@ -27,41 +27,49 @@ Breloom evolves from [Shroomish][5].
 | 22| Counter| 
 | 23| Mach Punch| 
 | 28| Force Palm| 
+| 33| Mind Reader| 
 | 39| Sky Uppercut| 
 | 44| Seed Bomb| 
 | 50| Dynamic Punch| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Bulk Up| Venoshock| Hidden Power| 
-| Sunny Day| Hyper Beam| Solar Beam| Brick Break| 
-| Double Team| Sludge Bomb| Rock Tomb| Facade| 
-| Rest| Attract| Low Sweep| Round| 
-| Focus Blast| Energy Ball| False Swipe| Retaliate| 
-| Giga Impact| Flash| Stone Edge| Swords Dance| 
-| Rock Slide| Grass Knot| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Cut| Strength| Bullet Seed| Charm| 
-| Drain Punch| Fake Tears| Focus Punch| Wake-Up Slap| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulk Up| 
+| Captivate| Confide| Cut| Double-Edge| 
+| Double Team| Drain Punch| Endure| Energy Ball| 
+| Facade| False Swipe| Flash| Fling| 
+| Focus Blast| Focus Punch| Frustration| Fury Cutter| 
+| Giga Drain| Giga Impact| Grass Knot| Helping Hand| 
+| Hidden Power| Hyper Beam| Iron Tail| Low Sweep| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Power-Up Punch| Protect| Rest| Retaliate| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Safeguard| Secret Power| Seismic Toss| 
+| Sleep Talk| Sludge Bomb| Snatch| Snore| 
+| Solar Beam| Stone Edge| Strength| Substitute| 
+| Sunny Day| Superpower| Swagger| Swords Dance| 
+| Synthesis| Thunder Punch| Toxic| Vacuum Wave| 
+| Venoshock| Work Up| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras][6]| [Parasect][7]| [Machop][8]| [Machoke][9]| 
-| [Machamp][10]| [Hitmonlee][11]| [Hitmonchan][12]| [Tyrogue][13]| 
-| [Blaziken][14]| [Shroomish][15]| [Breloom][16]| [Foongus][17]| 
-| [Amoonguss][18]| 
-##Biomes Found in
+| [[Paras|6]]| [[Parasect|7]]| [[Machop|8]]| [[Machoke|9]]| 
+| [[Machamp|10]]| [[Hitmonlee|11]]| [[Hitmonchan|12]]| [[Blaziken|13]]| 
+| [[Shroomish|14]]| [[Breloom|15]]| [[Makuhita|16]]| [[Hariyama|17]]| 
+| [[Meditite|18]]| [[Meditite|19]]| [[Medicham|20]]| [[Foongus|21]]| 
+| [[Amoonguss|22]]| [[Tyrogue|23]]| [[Combusken|24]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| MushroomIslandShore| JungleHills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
-| Roofed Forest| Mega Spruce Taiga| Jungle| Birch Forest| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| MushroomIslandShore| 
+| JungleHills| ForestHills| Birch Forest Hills M| Roofed Forest| 
+| JungleEdge M| Mega Spruce Taiga| Jungle| Birch Forest| 
 | MushroomIsland| Jungle M| JungleEdge| 
 
-[List of Pokemobs][19]-------[Home][20]
+[[List of Pokemobs|25]]-------[[Home|26]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Nincada
+[1]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
 [2]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Breloom.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BreloomS.png
@@ -73,11 +81,17 @@ Breloom evolves from [Shroomish][5].
 [10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
 [11]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
 [12]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[13]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[14]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[15]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[16]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[17]: https://github.com/Thutmose/Pokecube/wiki/Foongus
-[18]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss
-[19]: pokemobList
-[20]: Home
+[13]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[14]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[15]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[16]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
+[17]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
+[18]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
+[19]: https://github.com/Thutmose/Pokecube/wiki/Meditite
+[20]: https://github.com/Thutmose/Pokecube/wiki/Medicham
+[21]: https://github.com/Thutmose/Pokecube/wiki/Foongus
+[22]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss
+[23]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[24]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[25]: pokemobList
+[26]: Home

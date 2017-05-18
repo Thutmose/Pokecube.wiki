@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Litwick][2]<- | ->[Chandelure][1] |
-#Lampent
+| [[Litwick|2]]<- | ->[[Chandelure|1]] |
+# Lampent
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 608| 
 
 ![][3]![][4]
-##Description
+## Description
 Lampent is a Ghost/Fire Pokemob. 
-Lampent evolves into [Chandelure][5] when given a Dusk Stone. Lampent evolves from [Litwick][6].
+Lampent evolves into [[Chandelure|5]] when given a Dusk Stone. Lampent evolves from [[Litwick|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Ember| 
@@ -26,33 +26,37 @@ Lampent evolves into [Chandelure][5] when given a Dusk Stone. Lampent evolves fr
 | 13| Night Shade| 
 | 16| Will-O-Wisp| 
 | 20| Flame Burst| 
+| 24| Imprison| 
 | 28| Hex| 
 | 33| Memento| 
 | 38| Inferno| 
 | 45| Curse| 
 | 53| Shadow Ball| 
+| 61| Pain Split| 
 | 69| Overheat| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Solar Beam| Psychic| Double Team| Flamethrower| 
-| Fire Blast| Facade| Flame Charge| Rest| 
-| Attract| Thief| Round| Energy Ball| 
-| Incinerate| Payback| Flash| Dream Eater| 
-| Swagger| Substitute| Secret Power| Dark Pulse| 
-| Confide| Acid| Acid Armor| Captivate| 
-| Clear Smog| Heat Wave| Power Split| 
-##Compatible for Breeding
+| Attract| Calm Mind| Confide| Dark Pulse| 
+| Double Team| Dream Eater| Embargo| Energy Ball| 
+| Facade| Fire Blast| Flame Charge| Flamethrower| 
+| Flash| Frustration| Heat Wave| Hidden Power| 
+| Incinerate| Payback| Protect| Psychic| 
+| Psych Up| Rest| Return| Round| 
+| Safeguard| Secret Power| Shock Wave| Sleep Talk| 
+| Snore| Solar Beam| Spite| Substitute| 
+| Sunny Day| Swagger| Taunt| Telekinesis| 
+| Thief| Toxic| Trick| Trick Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick][7]| [Lampent][8]| [Chandelure][9]| 
-##Biomes Found in
+| [[Lampent|7]]| [[Chandelure|8]]| [[Litwick|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| Hell| 
+| Roofed Forest M| Roofed Forest| Hell| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
 [2]: https://github.com/Thutmose/Pokecube/wiki/Litwick
@@ -60,8 +64,8 @@ Lampent evolves into [Chandelure][5] when given a Dusk Stone. Lampent evolves fr
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LampentS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
 [6]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[7]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[8]: https://github.com/Thutmose/Pokecube/wiki/Lampent
-[9]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
+[7]: https://github.com/Thutmose/Pokecube/wiki/Lampent
+[8]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
+[9]: https://github.com/Thutmose/Pokecube/wiki/Litwick
 [10]: pokemobList
 [11]: Home

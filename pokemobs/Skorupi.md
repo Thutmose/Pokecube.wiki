@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Hippowdon][2]<- | ->[Drapion][1] |
-#Skorupi
+| [[Hippowdon|2]]<- | ->[[Drapion|1]] |
+# Skorupi
  | 
 --- | ---
 | Type: Poison/Bug
 Number: 451| 
 
 ![][3]![][4]
-##Description
+## Description
 Skorupi is a Poison/Bug Pokemob. 
-Skorupi evolves into [Drapion][5] at Level 40. 
-##Natural Moves List
+Skorupi evolves into [[Drapion|5]] at Level 40. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Bite| 
@@ -31,32 +31,33 @@ Skorupi evolves into [Drapion][5] at Level 40.
 | 45| Crunch| 
 | 47| Fell Stinger| 
 | 49| Cross Poison| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Dig| Shadow Ball| Brick Break| Double Team| 
-| Sludge Bomb| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Thief| Round| 
-| False Swipe| Payback| Flash| Swords Dance| 
-| Struggle Bug| X-Scissor| Infestation| Poison Jab| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Dark Pulse| Confide| Cut| Strength| 
-| Agility| Confuse Ray| Feint Attack| Iron Tail| 
-| Poison Tail| Sand Attack| Screech| Slash| 
-| Twineedle| Whirlwind| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Brick Break| 
+| Captivate| Confide| Cut| Dark Pulse| 
+| Dig| Double Team| Endure| Facade| 
+| False Swipe| Flash| Fling| Frustration| 
+| Fury Cutter| Headbutt| Hidden Power| Infestation| 
+| Iron Tail| Mud-Slap| Natural Gift| Payback| 
+| Poison Jab| Protect| Rain Dance| Rest| 
+| Return| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Shadow Ball| Sleep Talk| Sludge Bomb| 
+| Snore| Strength| Struggle Bug| Substitute| 
+| Sunny Day| Swagger| Swords Dance| Taunt| 
+| Thief| Torment| Toxic| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
-| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
-| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
-##Biomes Found in
+| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
+| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
+| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][17]-------[Home][18]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Drapion
 [2]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon

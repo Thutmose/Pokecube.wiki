@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Ledian][2]<- | ->[Ariados][1] |
-#Spinarak
+| [[Ledian|2]]<- | ->[[Ariados|1]] |
+# Spinarak
  | 
 --- | ---
 | Type: Bug/Poison
 Number: 167| 
 
 ![][3]![][4]
-##Description
+## Description
 Spinarak is a Bug/Poison Pokemob. 
-Spinarak evolves into [Ariados][5] at Level 22. 
-##Natural Moves List
+Spinarak evolves into [[Ariados|5]] at Level 22. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Poison Sting| 
@@ -23,38 +23,41 @@ Spinarak evolves into [Ariados][5] at Level 22.
 | 19| Shadow Sneak| 
 | 22| Fury Swipes| 
 | 26| Sucker Punch| 
+| 29| Spider Web| 
 | 33| Agility| 
 | 36| Pin Missile| 
 | 40| Psychic| 
 | 43| Poison Jab| 
 | 47| Cross Poison| 
 | 50| Sticky Web| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Venoshock| Hidden Power| 
-| Sunny Day| Solar Beam| Dig| Double Team| 
-| Sludge Bomb| Facade| Rest| Attract| 
-| Thief| Round| Flash| Struggle Bug| 
-| X-Scissor| Infestation| Swagger| Substitute| 
-| Secret Power| Confide| Electroweb| Megahorn| 
-| Night Slash| Psybeam| Pursuit| Signal Beam| 
-| Sonic Boom| Toxic Spikes| Twineedle| 
-##Compatible for Breeding
+| Attract| Body Slam| Bounce| Bug Bite| 
+| Captivate| Confide| Dig| Double-Edge| 
+| Double Team| Electroweb| Endure| Facade| 
+| Flash| Foul Play| Frustration| Giga Drain| 
+| Hidden Power| Hone Claws| Infestation| Mimic| 
+| Natural Gift| Protect| Rest| Return| 
+| Round| Secret Power| Signal Beam| Sleep Talk| 
+| Sludge Bomb| Snore| Solar Beam| Struggle Bug| 
+| Substitute| Sunny Day| Swagger| Thief| 
+| Toxic| Venoshock| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
-| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
-| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
-##Biomes Found in
+| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
+| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
+| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
-| Birch Forest| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
+| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
+| JungleEdge| 
 
-[List of Pokemobs][17]-------[Home][18]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Ariados
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ledian

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Omanyte][2]<- | ->[Kabuto][1] |
-#Omastar
+| [[Omanyte|2]]<- | ->[[Kabuto|1]] |
+# Omastar
  | 
 --- | ---
 | Type: Rock/Water
 Number: 139| 
 
 ![][3]![][4]
-##Description
+## Description
 Omastar is a Rock/Water Pokemob. 
-Omastar evolves from [Omanyte][5].
+Omastar evolves from [[Omanyte|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hydro Pump| 
@@ -25,32 +25,35 @@ Omastar evolves from [Omanyte][5].
 | 19| Leer| 
 | 25| Mud Shot| 
 | 28| Brine| 
+| 34| Protect| 
 | 37| Ancient Power| 
 | 40| Spike Cannon| 
 | 48| Tickle| 
 | 56| Rock Blast| 
 | 67| Shell Smash| 
 | 75| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Smack Down| 
-| Double Team| Sandstorm| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Scald| Giga Impact| Rock Polish| Stone Edge| 
-| Gyro Ball| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Waterfall| Dive| Aurora Beam| Bide| 
-| Bubble Beam| Knock Off| Muddy Water| Slam| 
-| Spikes| Supersonic| Toxic Spikes| Water Pulse| 
-| Whirlpool| 
-##Compatible for Breeding
+| Attract| Bind| Blizzard| Body Slam| 
+| Captivate| Confide| Dive| Double-Edge| 
+| Double Team| Earth Power| Endure| Facade| 
+| Frustration| Giga Impact| Gyro Ball| Hail| 
+| Headbutt| Hidden Power| Hyper Beam| Ice Beam| 
+| Icy Wind| Iron Defense| Knock Off| Mimic| 
+| Natural Gift| Rain Dance| Rest| Return| 
+| Rock Polish| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Scald| Secret Power| 
+| Seismic Toss| Sleep Talk| Smack Down| Snore| 
+| Stealth Rock| Stone Edge| Substitute| Surf| 
+| Swagger| Thief| Toxic| Waterfall| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Omanyte][6]| [Omastar][7]| 
+| [[Omanyte|6]]| [[Omastar|7]]| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Kabuto
 [2]: https://github.com/Thutmose/Pokecube/wiki/Omanyte

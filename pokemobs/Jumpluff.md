@@ -1,23 +1,25 @@
 | | | 
 | --- | --- | 
-| [Skiploom][2]<- | ->[Aipom][1] |
-#Jumpluff
+| [[Skiploom|2]]<- | ->[[Aipom|1]] |
+# Jumpluff
  | 
 --- | ---
 | Type: Grass/Flying
 Number: 189| 
 
 ![][3]![][4]
-##Description
+## Description
 Jumpluff is a Grass/Flying Pokemob. 
-Jumpluff evolves from [Skiploom][5].
+Jumpluff evolves from [[Skiploom|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Splash| 
+| -| Synthesis| 
 | -| Tail Whip| 
 | -| Tackle| 
+| 4| Synthesis| 
 | 6| Tail Whip| 
 | 8| Tackle| 
 | 10| Fairy Wind| 
@@ -28,33 +30,37 @@ Jumpluff evolves from [Skiploom][5].
 | 24| Leech Seed| 
 | 29| Mega Drain| 
 | 34| Acrobatics| 
+| 39| Rage Powder| 
 | 44| Cotton Spore| 
 | 49| U-turn| 
+| 54| Worry Seed| 
 | 59| Giga Drain| 
 | 64| Bounce| 
 | 69| Memento| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Solar Beam| Double Team| Aerial Ace| Facade| 
-| Rest| Attract| Round| Energy Ball| 
-| Giga Impact| Flash| Swords Dance| Infestation| 
-| Grass Knot| Swagger| Substitute| Secret Power| 
-| Dazzling Gleam| Confide| Amnesia| Confusion| 
-| Cotton Guard| Double-Edge| Seed Bomb| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Captivate| Confide| 
+| Dazzling Gleam| Defense Curl| Double Team| Energy Ball| 
+| Facade| Flash| Frustration| Giga Impact| 
+| Grass Knot| Headbutt| Helping Hand| Hidden Power| 
+| Hyper Beam| Infestation| Mimic| Natural Gift| 
+| Protect| Psych Up| Reflect| Rest| 
+| Return| Round| Secret Power| Seed Bomb| 
+| Silver Wind| Sleep Talk| Snore| Solar Beam| 
+| Substitute| Sunny Day| Swagger| Swords Dance| 
+| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip][6]| [Skiploom][7]| [Jumpluff][8]| [Cottonee][9]| 
-| [Whimsicott][10]| 
-##Biomes Found in
+| [[Hoppip|6]]| [[Skiploom|7]]| [[Jumpluff|8]]| [[Cottonee|9]]| 
+| [[Whimsicott|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Aipom
 [2]: https://github.com/Thutmose/Pokecube/wiki/Skiploom

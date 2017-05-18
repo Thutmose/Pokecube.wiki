@@ -1,21 +1,23 @@
 | | | 
 | --- | --- | 
-| [Frogadier][2]<- | ->[Bunnelby][1] |
-#Greninja
+| [[Frogadier|2]]<- | ->[[Bunnelby|1]] |
+# Greninja
  | 
 --- | ---
 | Type: Water/Dark
 Number: 658| 
 
 ![][3]![][4]
-##Description
+## Description
 Greninja is a Water/Dark Pokemob. 
-Greninja evolves from [Frogadier][5].
+Greninja evolves from [[Frogadier|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Night Slash| 
+| -| Role Play| 
+| -| Mat Block| 
 | -| Pound| 
 | -| Growl| 
 | 5| Bubble| 
@@ -30,33 +32,44 @@ Greninja evolves from [Frogadier][5].
 | 43| Substitute| 
 | 49| Extrasensory| 
 | 52| Double Team| 
+| 56| Haze| 
 | 60| Hydro Pump| 
 | 70| Night Slash| 
 | 75| Water Shuriken| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Ice Beam| Blizzard| 
-| Hyper Beam| Rain Dance| Smack Down| Dig| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Echoed Voice| 
-| Scald| Acrobatics| Giga Impact| Rock Slide| 
-| Grass Knot| Swagger| U-turn| Rock Smash| 
-| Secret Power| Dark Pulse| Power-Up Punch| Confide| 
-| Cut| Surf| Strength| Waterfall| 
-| Dive| Mud Sport| Toxic Spikes| Water Sport| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Attract| Blizzard| 
+| Bounce| Confide| Cut| Dark Pulse| 
+| Dig| Dive| Echoed Voice| Facade| 
+| Fling| Frustration| Giga Impact| Grass Knot| 
+| Gunk Shot| Hidden Power| Hydro Cannon| Hyper Beam| 
+| Ice Beam| Ice Punch| Icy Wind| Low Kick| 
+| Power-Up Punch| Protect| Rain Dance| Rest| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Scald| Secret Power| Sleep Talk| 
+| Smack Down| Snatch| Snore| Spite| 
+| Strength| Surf| Swagger| Taunt| 
+| Thief| Toxic| U-turn| Waterfall| 
+| Water Pledge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 
-| [Croagunk][10]| [Toxicroak][11]| [Froakie][12]| [Frogadier][13]| 
-| [Greninja][14]| 
-##Biomes Found in
+| [[Bulbasaur|6]]| [[Ivysaur|7]]| [[Venusaur|8]]| [[Politoed|9]]| 
+| [[Croagunk|10]]| [[Toxicroak|11]]| [[Froakie|12]]| [[Frogadier|13]]| 
+| [[Greninja|14]]| [[Poliwhirl|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
+## Alternate Formes
+##Greninja
+| |
+| --- |
+| Type: Water/Dark |
+![][16]![][17]
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|18]]-------[[Home|19]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
 [2]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
@@ -72,5 +85,8 @@ Greninja evolves from [Frogadier][5].
 [12]: https://github.com/Thutmose/Pokecube/wiki/Froakie
 [13]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
 [14]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[15]: pokemobList
-[16]: Home
+[15]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja%20Ash.png
+[17]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja%20AshS.png
+[18]: pokemobList
+[19]: Home

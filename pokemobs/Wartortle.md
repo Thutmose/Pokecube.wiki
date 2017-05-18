@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Squirtle][2]<- | ->[Blastoise][1] |
-#Wartortle
+| [[Squirtle|2]]<- | ->[[Blastoise|1]] |
+# Wartortle
  | 
 --- | ---
 | Type: Water
 Number: 008| 
 
 ![][3]![][4]
-##Description
+## Description
 Wartortle is a Water Pokemob. 
-Wartortle evolves into [Blastoise][5] at Level 36. Wartortle evolves from [Squirtle][6].
+Wartortle evolves into [[Blastoise|5]] at Level 36. Wartortle evolves from [[Squirtle|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -24,35 +24,41 @@ Wartortle evolves into [Blastoise][5] at Level 36. Wartortle evolves from [Squir
 | 13| Bubble| 
 | 16| Bite| 
 | 20| Rapid Spin| 
+| 24| Protect| 
 | 28| Water Pulse| 
 | 32| Aqua Tail| 
 | 36| Skull Bash| 
 | 40| Iron Defense| 
 | 44| Rain Dance| 
 | 48| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Dig| Brick Break| Double Team| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Scald| Gyro Ball| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Surf| Strength| Waterfall| 
-| Dive| Aqua Jet| Aura Sphere| Brine| 
-| Dragon Pulse| Fake Out| Mirror Coat| Mud Sport| 
-| Muddy Water| Yawn| 
-##Compatible for Breeding
+| Attract| Blizzard| Body Slam| Brick Break| 
+| Captivate| Confide| Counter| Defense Curl| 
+| Dig| Dive| Double-Edge| Double Team| 
+| Dragon Pulse| Dynamic Punch| Endure| Facade| 
+| Fling| Focus Punch| Frustration| Gyro Ball| 
+| Hail| Headbutt| Hidden Power| Ice Beam| 
+| Ice Punch| Icy Wind| Iron Tail| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Power-Up Punch| Rest| Return| Rock Smash| 
+| Rock Tomb| Rollout| Round| Scald| 
+| Secret Power| Seismic Toss| Sleep Talk| Snore| 
+| Strength| Substitute| Surf| Swagger| 
+| Toxic| Waterfall| Water Pledge| Whirlpool| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle][7]| [Wartortle][8]| [Blastoise][9]| [Torkoal][10]| 
-| [Turtwig][11]| [Grotle][12]| [Torterra][13]| 
-##Biomes Found in
+| [[Squirtle|7]]| [[Wartortle|8]]| [[Blastoise|9]]| [[Torkoal|10]]| 
+| [[Turtwig|11]]| [[Grotle|12]]| [[Torterra|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
 [2]: https://github.com/Thutmose/Pokecube/wiki/Squirtle

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Bisharp][2]<- | ->[Deino][1] |
-#Durant
+| [[Bisharp|2]]<- | ->[[Deino|1]] |
+# Durant
  | 
 --- | ---
 | Type: Bug/Steel
 Number: 632| 
 
 ![][3]![][4]
-##Description
+## Description
 Durant is a Bug/Steel Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Guillotine| 
@@ -27,41 +27,43 @@ Durant is a Bug/Steel Pokemob.
 | 31| Crunch| 
 | 36| Iron Head| 
 | 41| Dig| 
+| 46| Entrainment| 
 | 51| X-Scissor| 
 | 56| Iron Defense| 
 | 61| Guillotine| 
 | 66| Metal Sound| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Double Team| 
-| Sandstorm| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Round| Energy Ball| 
-| Shadow Claw| Retaliate| Giga Impact| Rock Polish| 
-| Stone Edge| Thunder Wave| Struggle Bug| Rock Slide| 
-| Swagger| Substitute| Flash Cannon| Rock Smash| 
-| Secret Power| Confide| Cut| Strength| 
-| Feint Attack| Rock Climb| Screech| Thunder Fang| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Confide| Cut| 
+| Double Team| Endeavor| Energy Ball| Facade| 
+| Flash Cannon| Frustration| Giga Impact| Hidden Power| 
+| Hone Claws| Protect| Rest| Retaliate| 
+| Return| Rock Polish| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Sandstorm| Secret Power| 
+| Shadow Claw| Sleep Talk| Snore| Stone Edge| 
+| Strength| Struggle Bug| Substitute| Superpower| 
+| Swagger| Thunder Wave| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 
-| [Kakuna][9]| [Beedrill][10]| [Venomoth][11]| [Scyther][12]| 
-| [Pinsir][13]| [Ledyba][14]| [Ledian][15]| [Yanma][16]| 
-| [Pineco][17]| [Forretress][18]| [Scizor][19]| [Heracross][20]| 
-| [Wurmple][21]| [Silcoon][22]| [Beautifly][23]| [Cascoon][24]| 
-| [Dustox][25]| [Surskit][26]| [Masquerain][27]| [Nincada][28]| 
-| [Ninjask][29]| [Shedinja][30]| [Trapinch][31]| [Vibrava][32]| 
-| [Burmy][33]| [Wormadam][34]| [Mothim][35]| [Combee][36]| 
-| [Vespiquen][37]| [Yanmega][38]| [Dwebble][39]| [Crustle][40]| 
-| [Durant][41]| [Larvesta][42]| [Volcarona][43]| [Genesect][44]| 
-| [Scatterbug][45]| [Spewpa][46]| [Vivillon][47]| 
-##Biomes Found in
+| [[Caterpie|5]]| [[Metapod|6]]| [[Butterfree|7]]| [[Weedle|8]]| 
+| [[Kakuna|9]]| [[Beedrill|10]]| [[Venomoth|11]]| [[Scyther|12]]| 
+| [[Pinsir|13]]| [[Ledyba|14]]| [[Ledian|15]]| [[Yanma|16]]| 
+| [[Pineco|17]]| [[Forretress|18]]| [[Scizor|19]]| [[Heracross|20]]| 
+| [[Wurmple|21]]| [[Silcoon|22]]| [[Beautifly|23]]| [[Cascoon|24]]| 
+| [[Dustox|25]]| [[Surskit|26]]| [[Masquerain|27]]| [[Nincada|28]]| 
+| [[Ninjask|29]]| [[Shedinja|30]]| [[Trapinch|31]]| [[Vibrava|32]]| 
+| [[Burmy|33]]| [[Wormadam|34]]| [[Mothim|35]]| [[Combee|36]]| 
+| [[Vespiquen|37]]| [[Yanmega|38]]| [[Dwebble|39]]| [[Crustle|40]]| 
+| [[Durant|41]]| [[Larvesta|42]]| [[Volcarona|43]]| [[Genesect|44]]| 
+| [[Scatterbug|45]]| [[Spewpa|46]]| [[Vivillon|47]]| [[Venonat|48]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][48]-------[Home][49]
+[[List of Pokemobs|49]]-------[[Home|50]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Deino
 [2]: https://github.com/Thutmose/Pokecube/wiki/Bisharp
@@ -110,5 +112,6 @@ Durant is a Bug/Steel Pokemob.
 [45]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [46]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [47]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[48]: pokemobList
-[49]: Home
+[48]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[49]: pokemobList
+[50]: Home

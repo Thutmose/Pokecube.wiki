@@ -1,51 +1,59 @@
 | | | 
 | --- | --- | 
-| [Shieldon][2]<- | ->[Burmy][1] |
-#Bastiodon
+| [[Shieldon|2]]<- | ->[[Burmy|1]] |
+# Bastiodon
  | 
 --- | ---
 | Type: Rock/Steel
 Number: 411| 
 
 ![][3]![][4]
-##Description
+## Description
 Bastiodon is a Rock/Steel Pokemob. 
-Bastiodon evolves from [Shieldon][5].
+Bastiodon evolves from [[Shieldon|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
+| -| Protect| 
+| -| Taunt| 
 | -| Metal Sound| 
+| 6| Taunt| 
 | 10| Metal Sound| 
 | 15| Take Down| 
 | 19| Iron Defense| 
 | 24| Swagger| 
 | 28| Ancient Power| 
+| 30| Block| 
+| 36| Endure| 
+| 43| Metal Burst| 
 | 51| Iron Head| 
-##TM or Egg Moves List
+| 58| Heavy Slam| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Smack Down| Thunderbolt| Thunder| Earthquake| 
-| Dig| Double Team| Flamethrower| Sandstorm| 
-| Fire Blast| Rock Tomb| Facade| Rest| 
-| Attract| Round| Incinerate| Giga Impact| 
-| Rock Polish| Stone Edge| Bulldoze| Rock Slide| 
-| Substitute| Flash Cannon| Rock Smash| Secret Power| 
-| Confide| Strength| Body Slam| Counter| 
-| Curse| Double-Edge| Fissure| Focus Energy| 
-| Guard Split| Headbutt| Rock Blast| Scary Face| 
-| Screech| Stealth Rock| 
-##Compatible for Breeding
+| Attract| Avalanche| Blizzard| Bulldoze| 
+| Captivate| Confide| Dig| Double Team| 
+| Earth Power| Earthquake| Facade| Fire Blast| 
+| Flamethrower| Flash Cannon| Frustration| Giga Impact| 
+| Hidden Power| Hyper Beam| Ice Beam| Incinerate| 
+| Iron Tail| Magic Coat| Magnet Rise| Mud-Slap| 
+| Natural Gift| Outrage| Rain Dance| Rest| 
+| Return| Roar| Rock Polish| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Sandstorm| 
+| Secret Power| Shock Wave| Sleep Talk| Smack Down| 
+| Snore| Stealth Rock| Stone Edge| Strength| 
+| Substitute| Sunny Day| Thunder| Thunderbolt| 
+| Torment| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Burmy
 [2]: https://github.com/Thutmose/Pokecube/wiki/Shieldon

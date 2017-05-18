@@ -1,63 +1,72 @@
 | | | 
 | --- | --- | 
-| [Crustle][2]<- | ->[Yamask][1] |
-#Sigilyph
+| [[Crustle|2]]<- | ->[[Yamask|1]] |
+# Sigilyph
  | 
 --- | ---
 | Type: Psychic/Flying
 Number: 561| 
 
 ![][3]![][4]
-##Description
+## Description
 Sigilyph is a Psychic/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Gust| 
+| -| Miracle Eye| 
 | 4| Hypnosis| 
 | 8| Psywave| 
+| 11| Tailwind| 
 | 14| Whirlwind| 
 | 18| Psybeam| 
 | 21| Air Cutter| 
+| 24| Light Screen| 
+| 28| Reflect| 
 | 31| Synchronoise| 
 | 34| Mirror Move| 
+| 38| Gravity| 
 | 41| Air Slash| 
 | 44| Psychic| 
 | 48| Cosmic Power| 
 | 50| Sky Attack| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Hidden Power| 
-| Ice Beam| Hyper Beam| Rain Dance| Roost| 
-| Solar Beam| Smack Down| Shadow Ball| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Round| Steel Wing| Energy Ball| 
-| Charge Beam| Flash| Thunder Wave| Dream Eater| 
-| Swagger| Substitute| Flash Cannon| Secret Power| 
-| Dark Pulse| Dazzling Gleam| Confide| Fly| 
-| Ancient Power| Future Sight| Stored Power| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Calm Mind| Charge Beam| 
+| Confide| Dark Pulse| Dazzling Gleam| Double Team| 
+| Dream Eater| Energy Ball| Facade| Flash| 
+| Flash Cannon| Fly| Frustration| Heat Wave| 
+| Hidden Power| Hyper Beam| Ice Beam| Icy Wind| 
+| Magic Coat| Magic Room| Pluck| Protect| 
+| Psych Up| Psyshock| Rain Dance| Rest| 
+| Return| Roost| Round| Safeguard| 
+| Secret Power| Shadow Ball| Shock Wave| Signal Beam| 
+| Skill Swap| Sleep Talk| Smack Down| Snore| 
+| Solar Beam| Steel Wing| Substitute| Swagger| 
+| Telekinesis| Thief| Thunder Wave| Toxic| 
+| Trick| Trick Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 
-| [Fearow][9]| [Psyduck][10]| [Golduck][11]| [Farfetch'd][12]| 
-| [Doduo][13]| [Dodrio][14]| [Aerodactyl][15]| [Hoothoot][16]| 
-| [Noctowl][17]| [Natu][18]| [Xatu][19]| [Delibird][20]| 
-| [Skarmory][21]| [Torchic][22]| [Combusken][23]| [Blaziken][24]| 
-| [Taillow][25]| [Swellow][26]| [Wingull][27]| [Pelipper][28]| 
-| [Swablu][29]| [Piplup][30]| [Prinplup][31]| [Empoleon][32]| 
-| [Starly][33]| [Staravia][34]| [Staraptor][35]| [Honchkrow][36]| 
-| [Pidove][37]| [Tranquill][38]| [Unfezant][39]| [Sigilyph][40]| 
-| [Fletchling][41]| [Fletchinder][42]| [Talonflame][43]| 
-##Biomes Found in
+| [[Pidgey|5]]| [[Pidgeotto|6]]| [[Pidgeot|7]]| [[Spearow|8]]| 
+| [[Fearow|9]]| [[Psyduck|10]]| [[Golduck|11]]| [[Farfetch'd|12]]| 
+| [[Doduo|13]]| [[Dodrio|14]]| [[Aerodactyl|15]]| [[Hoothoot|16]]| 
+| [[Noctowl|17]]| [[Natu|18]]| [[Xatu|19]]| [[Delibird|20]]| 
+| [[Skarmory|21]]| [[Torchic|22]]| [[Combusken|23]]| [[Blaziken|24]]| 
+| [[Taillow|25]]| [[Swellow|26]]| [[Wingull|27]]| [[Pelipper|28]]| 
+| [[Swablu|29]]| [[Piplup|30]]| [[Prinplup|31]]| [[Empoleon|32]]| 
+| [[Starly|33]]| [[Staravia|34]]| [[Staraptor|35]]| [[Honchkrow|36]]| 
+| [[Pidove|37]]| [[Tranquill|38]]| [[Unfezant|39]]| [[Sigilyph|40]]| 
+| [[Fletchling|41]]| [[Fletchinder|42]]| [[Talonflame|43]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][44]-------[Home][45]
+[[List of Pokemobs|44]]-------[[Home|45]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Yamask
 [2]: https://github.com/Thutmose/Pokecube/wiki/Crustle

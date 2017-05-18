@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Aerodactyl][2]<- | ->[Articuno][1] |
-#Snorlax
+| [[Aerodactyl|2]]<- | ->[[Articuno|1]] |
+# Snorlax
  | 
 --- | ---
 | Type: Normal
 Number: 143| 
 
 ![][3]![][4]
-##Description
+## Description
 Snorlax is a Normal Pokemob. 
-Snorlax evolves from [Munchlax][5].
+Snorlax evolves from [[Munchlax|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -24,30 +24,40 @@ Snorlax evolves from [Munchlax][5].
 | 25| Body Slam| 
 | 28| Rest| 
 | 28| Snore| 
+| 33| Sleep Talk| 
 | 36| Rollout| 
+| 41| Block| 
 | 44| Belly Drum| 
 | 49| Crunch| 
+| 50| Heavy Slam| 
 | 57| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Solar Beam| 
-| Smack Down| Thunderbolt| Thunder| Earthquake| 
-| Psychic| Shadow Ball| Brick Break| Double Team| 
-| Flamethrower| Sandstorm| Fire Blast| Rock Tomb| 
-| Facade| Attract| Round| Focus Blast| 
-| Incinerate| Retaliate| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Wild Charge| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Surf| 
-| Strength| Belch| Charm| Counter| 
-| Curse| Double-Edge| Fissure| Pursuit| 
-| Whirlwind| 
-##Compatible for Breeding
+| After You| Attract| Blizzard| Brick Break| 
+| Bulldoze| Captivate| Confide| Covet| 
+| Double Team| Dynamic Punch| Earthquake| Endure| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Gunk Shot| Headbutt| Hidden Power| Hyper Beam| 
+| Hyper Voice| Ice Beam| Ice Punch| Icy Wind| 
+| Incinerate| Iron Head| Last Resort| Mega Kick| 
+| Mega Punch| Metronome| Mimic| Mud-Slap| 
+| Outrage| Power-Up Punch| Protect| Psychic| 
+| Psych Up| Rain Dance| Recycle| Retaliate| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Secret Power| Seed Bomb| 
+| Seismic Toss| Self-Destruct| Shadow Ball| Shock Wave| 
+| Smack Down| Solar Beam| Strength| Substitute| 
+| Sunny Day| Superpower| Surf| Swagger| 
+| Thunder| Thunderbolt| Thunder Punch| Toxic| 
+| Water Pulse| Whirlpool| Wild Charge| Work Up| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorlax][6]| [Munchlax][7]| 
-##Biomes Found in
+| [[Snorlax|6]]| [[Munchlax|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -67,7 +77,7 @@ Snorlax evolves from [Munchlax][5].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Articuno
 [2]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl

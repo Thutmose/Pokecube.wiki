@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Vivillon][2]<- | ->[Pangoro][1] |
-#Pancham
+| [[Vivillon|2]]<- | ->[[Pangoro|1]] |
+# Pancham
  | 
 --- | ---
 | Type: Fighting
 Number: 674| 
 
 ![][3]![][4]
-##Description
+## Description
 Pancham is a Fighting Pokemob. 
-Pancham evolves into [Pangoro][5] when given a Dusk Stone. 
-##Natural Moves List
+Pancham evolves into [[Pangoro|5]] when given a Dusk Stone. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -25,34 +25,43 @@ Pancham evolves into [Pangoro][5] when given a Dusk Stone.
 | 27| Vital Throw| 
 | 33| Body Slam| 
 | 39| Crunch| 
+| 42| Entrainment| 
+| 45| Parting Shot| 
 | 48| Sky Uppercut| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Bulk Up| Hidden Power| 
-| Sunny Day| Rain Dance| Dig| Brick Break| 
-| Double Team| Sludge Bomb| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Low Sweep| 
-| Round| Echoed Voice| False Swipe| Shadow Claw| 
-| Payback| Retaliate| Stone Edge| Swords Dance| 
-| Bulldoze| Rock Slide| Grass Knot| Swagger| 
-| Substitute| Rock Smash| Secret Power| Dark Pulse| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Strength| Foul Play| Storm Throw| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Block| Brick Break| 
+| Bulk Up| Bulldoze| Confide| Covet| 
+| Cut| Dark Pulse| Dig| Double Team| 
+| Drain Punch| Dual Chop| Echoed Voice| Endeavor| 
+| Facade| False Swipe| Fire Punch| Fling| 
+| Focus Punch| Foul Play| Frustration| Grass Knot| 
+| Gunk Shot| Helping Hand| Hidden Power| Hyper Voice| 
+| Ice Punch| Iron Head| Knock Off| Low Kick| 
+| Low Sweep| Payback| Power-Up Punch| Protect| 
+| Rain Dance| Rest| Retaliate| Return| 
+| Roar| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Secret Power| Shadow Claw| Sleep Talk| 
+| Sludge Bomb| Snatch| Snore| Spite| 
+| Stone Edge| Strength| Substitute| Sunny Day| 
+| Superpower| Surf| Swagger| Swords Dance| 
+| Thunder Punch| Torment| Toxic| Uproar| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pancham][6]| [Pangoro][7]| 
-##Biomes Found in
+| [[Pancham|6]]| [[Pangoro|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Roofed Forest| 
-| TaigaHills| Cold Taiga Hills| Cold Taiga| Mega Spruce Taiga| 
-| Mega Taiga| Birch Forest| Taiga| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
+| Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
+| Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
 [2]: https://github.com/Thutmose/Pokecube/wiki/Vivillon

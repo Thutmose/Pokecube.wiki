@@ -1,30 +1,32 @@
 | | | 
 | --- | --- | 
-| [Tauros][2]<- | ->[Gyarados][1] |
-#Magikarp
+| [[Tauros|2]]<- | ->[[Gyarados|1]] |
+# Magikarp
  | 
 --- | ---
 | Type: Water
 Number: 129| 
 
 ![][3]![][4]
-##Description
+## Description
 Magikarp is a Water Pokemob. 
-Magikarp evolves into [Gyarados][5] at Level 20. 
-##Natural Moves List
+Magikarp evolves into [[Gyarados|5]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Splash| 
 | 15| Tackle| 
-##Compatible for Breeding
+| 30| Flail| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Gyarados][9]| 
-| [Chinchou][10]| [Lanturn][11]| [Qwilfish][12]| [Remoraid][13]| 
-| [Carvanha][14]| [Sharpedo][15]| [Barboach][16]| [Whiscash][17]| 
-| [Feebas][18]| [Huntail][19]| [Gorebyss][20]| [Relicanth][21]| 
-| [Alomomola][22]| [Stunfisk][23]| 
-##Biomes Found in
+| [[Seadra|6]]| [[Goldeen|7]]| [[Seaking|8]]| [[Magikarp|9]]| 
+| [[Gyarados|10]]| [[Dratini|11]]| [[Chinchou|12]]| [[Lanturn|13]]| 
+| [[Qwilfish|14]]| [[Remoraid|15]]| [[Carvanha|16]]| [[Sharpedo|17]]| 
+| [[Barboach|18]]| [[Whiscash|19]]| [[Feebas|20]]| [[Huntail|21]]| 
+| [[Gorebyss|22]]| [[Relicanth|23]]| [[Alomomola|24]]| [[Stunfisk|25]]| 
+| [[Horsea|26]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -44,30 +46,33 @@ Magikarp evolves into [Gyarados][5] at Level 20.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[List of Pokemobs][24]-------[Home][25]
+[[List of Pokemobs|27]]-------[[Home|28]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
 [2]: https://github.com/Thutmose/Pokecube/wiki/Tauros
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magikarp.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagikarpS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[6]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
-[7]: https://github.com/Thutmose/Pokecube/wiki/Seaking
-[8]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[10]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
-[11]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
-[12]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
-[13]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[14]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
-[16]: https://github.com/Thutmose/Pokecube/wiki/Barboach
-[17]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
-[18]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[19]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[21]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
-[22]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
-[23]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[24]: pokemobList
-[25]: Home
+[6]: https://github.com/Thutmose/Pokecube/wiki/Seadra
+[7]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
+[8]: https://github.com/Thutmose/Pokecube/wiki/Seaking
+[9]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
+[10]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dratini
+[12]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
+[13]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
+[14]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
+[15]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
+[16]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
+[17]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
+[18]: https://github.com/Thutmose/Pokecube/wiki/Barboach
+[19]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
+[20]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[21]: https://github.com/Thutmose/Pokecube/wiki/Huntail
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
+[23]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
+[24]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
+[25]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
+[26]: https://github.com/Thutmose/Pokecube/wiki/Horsea
+[27]: pokemobList
+[28]: Home

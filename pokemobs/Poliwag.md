@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Arcanine][2]<- | ->[Poliwhirl][1] |
-#Poliwag
+| [[Arcanine|2]]<- | ->[[Poliwhirl|1]] |
+# Poliwag
  | 
 --- | ---
 | Type: Water
 Number: 060| 
 
 ![][3]![][4]
-##Description
+## Description
 Poliwag is a Water Pokemob. 
-Poliwag evolves into [Poliwhirl][5] at Level 25. 
-##Natural Moves List
+Poliwag evolves into [[Poliwhirl|5]] at Level 25. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Water Sport| 
@@ -27,26 +27,30 @@ Poliwag evolves into [Poliwhirl][5] at Level 25.
 | 35| Wake-Up Slap| 
 | 38| Hydro Pump| 
 | 41| Mud Bomb| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Dig| Psychic| Double Team| 
-| Facade| Rest| Attract| Thief| 
-| Round| Scald| Swagger| Substitute| 
-| Secret Power| Confide| Surf| Waterfall| 
-| Dive| Ice Ball| Splash| Water Pulse| 
-##Compatible for Breeding
+| Attract| Blizzard| Captivate| Confide| 
+| Defense Curl| Dig| Dive| Double-Edge| 
+| Double Team| Endeavor| Facade| Frustration| 
+| Hail| Headbutt| Helping Hand| Hidden Power| 
+| Ice Beam| Icy Wind| Mimic| Natural Gift| 
+| Protect| Psychic| Rest| Return| 
+| Round| Scald| Secret Power| Sleep Talk| 
+| Snore| Substitute| Surf| Swagger| 
+| Thief| Toxic| Waterfall| Water Pulse| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag][6]| [Poliwhirl][7]| [Poliwrath][8]| [Politoed][9]| 
-| [Tympole][10]| [Palpitoad][11]| [Seismitoad][12]| 
-##Biomes Found in
+| [[Poliwag|6]]| [[Poliwhirl|7]]| [[Poliwrath|8]]| [[Politoed|9]]| 
+| [[Tympole|10]]| [[Palpitoad|11]]| [[Seismitoad|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| River| Swampland| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
 [2]: https://github.com/Thutmose/Pokecube/wiki/Arcanine

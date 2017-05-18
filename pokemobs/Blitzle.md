@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Unfezant][2]<- | ->[Zebstrika][1] |
-#Blitzle
+| [[Unfezant|2]]<- | ->[[Zebstrika|1]] |
+# Blitzle
  | 
 --- | ---
 | Type: Electric
 Number: 522| 
 
 ![][3]![][4]
-##Description
+## Description
 Blitzle is a Electric Pokemob. 
-Blitzle evolves into [Zebstrika][5] at Level 27. 
-##Natural Moves List
+Blitzle evolves into [[Zebstrika|5]] at Level 27. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Quick Attack| 
@@ -27,26 +27,26 @@ Blitzle evolves into [Zebstrika][5] at Level 27.
 | 36| Agility| 
 | 39| Wild Charge| 
 | 43| Thrash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Rain Dance| Thunderbolt| 
-| Thunder| Double Team| Facade| Rest| 
-| Attract| Round| Charge Beam| Flash| 
-| Volt Switch| Swagger| Substitute| Secret Power| 
-| Confide| Double Kick| Double-Edge| Rage| 
-| Sand Attack| Screech| Take Down| 
-##Compatible for Breeding
+| Attract| Bounce| Charge Beam| Confide| 
+| Double Team| Facade| Flash| Frustration| 
+| Hidden Power| Light Screen| Magnet Rise| Protect| 
+| Rain Dance| Rest| Return| Round| 
+| Secret Power| Signal Beam| Sleep Talk| Snatch| 
+| Snore| Substitute| Swagger| Thunder| 
+| Thunderbolt| Toxic| Volt Switch| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Blitzle][6]| [Zebstrika][7]| 
-##Biomes Found in
+| [[Blitzle|6]]| [[Zebstrika|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika
 [2]: https://github.com/Thutmose/Pokecube/wiki/Unfezant

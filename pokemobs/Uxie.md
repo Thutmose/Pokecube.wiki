@@ -1,49 +1,64 @@
 | | | 
 | --- | --- | 
-| [Rotom][2]<- | ->[Mesprit][1] |
-#Uxie
+| [[Rotom|2]]<- | ->[[Mesprit|1]] |
+# Uxie
  | 
 --- | ---
 | Type: Psychic
 Number: 480| 
 
 ![][3]![][4]
-##Description
+## Description
 Uxie is a Psychic Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Memento| 
+| -| Natural Gift| 
+| -| Flail| 
 | -| Rest| 
 | -| Confusion| 
+| 6| Imprison| 
+| 16| Endure| 
 | 21| Swift| 
 | 31| Yawn| 
 | 36| Future Sight| 
 | 46| Amnesia| 
 | 50| Extrasensory| 
+| 61| Flail| 
+| 66| Natural Gift| 
 | 76| Memento| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Hidden Power| 
-| Sunny Day| Hyper Beam| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Psychic| Shadow Ball| 
-| Double Team| Sandstorm| Facade| Round| 
-| Energy Ball| Charge Beam| Acrobatics| Giga Impact| 
-| Flash| Thunder Wave| Dream Eater| Grass Knot| 
-| Swagger| U-turn| Substitute| Secret Power| 
-| Power-Up Punch| Dazzling Gleam| Confide| 
-##Compatible for Breeding
+| Acrobatics| Calm Mind| Charge Beam| Confide| 
+| Dazzling Gleam| Double Team| Dream Eater| Energy Ball| 
+| Facade| Fire Punch| Flash| Fling| 
+| Foul Play| Frustration| Giga Drain| Giga Impact| 
+| Grass Knot| Headbutt| Heal Bell| Helping Hand| 
+| Hidden Power| Hyper Beam| Ice Punch| Iron Tail| 
+| Knock Off| Light Screen| Magic Coat| Magic Room| 
+| Mud-Slap| Power-Up Punch| Protect| Psychic| 
+| Psych Up| Psyshock| Rain Dance| Recycle| 
+| Reflect| Return| Role Play| Round| 
+| Safeguard| Sandstorm| Secret Power| Shadow Ball| 
+| Shock Wave| Signal Beam| Skill Swap| Sleep Talk| 
+| Snore| Solar Beam| Stealth Rock| Substitute| 
+| Sunny Day| Swagger| Telekinesis| Thunder| 
+| Thunderbolt| Thunder Punch| Thunder Wave| Toxic| 
+| Trick| Trick Room| U-turn| Water Pulse| 
+| Wonder Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Uxie][5]| 
-##Biomes Found in
+| [[Uxie|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Mesprit
 [2]: https://github.com/Thutmose/Pokecube/wiki/Rotom

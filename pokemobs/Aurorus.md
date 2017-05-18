@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Amaura][2]<- | ->[Sylveon][1] |
-#Aurorus
+| [[Amaura|2]]<- | ->[[Sylveon|1]] |
+# Aurorus
  | 
 --- | ---
 | Type: Rock/Ice
 Number: 699| 
 
 ![][3]![][4]
-##Description
+## Description
 Aurorus is a Rock/Ice Pokemob. 
-Aurorus evolves from [Amaura][5].
+Aurorus evolves from [[Amaura|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Freeze-Dry| 
@@ -22,35 +22,43 @@ Aurorus evolves from [Amaura][5].
 | 10| Rock Throw| 
 | 13| Icy Wind| 
 | 15| Take Down| 
+| 18| Mist| 
 | 20| Aurora Beam| 
 | 26| Ancient Power| 
 | 30| Round| 
 | 34| Avalanche| 
 | 38| Hail| 
+| 43| Nature Power| 
+| 46| Encore| 
+| 50| Light Screen| 
 | 56| Ice Beam| 
 | 63| Hyper Beam| 
 | 74| Blizzard| 
 | 77| Freeze-Dry| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Roar| Toxic| Hidden Power| 
-| Rain Dance| Thunderbolt| Thunder| Earthquake| 
-| Psychic| Double Team| Sandstorm| Rock Tomb| 
-| Facade| Rest| Attract| Echoed Voice| 
-| Charge Beam| Giga Impact| Rock Polish| Flash| 
-| Stone Edge| Bulldoze| Frost Breath| Rock Slide| 
-| Dragon Tail| Dream Eater| Swagger| Substitute| 
-| Flash Cannon| Rock Smash| Secret Power| Dark Pulse| 
-| Confide| Discharge| Mirror Coat| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bulldoze| Calm Mind| 
+| Charge Beam| Confide| Dark Pulse| Double Team| 
+| Dragon Tail| Dream Eater| Earth Power| Earthquake| 
+| Echoed Voice| Facade| Flash| Flash Cannon| 
+| Frost Breath| Frustration| Giga Impact| Hidden Power| 
+| Hyper Voice| Iron Defense| Iron Head| Iron Tail| 
+| Magnet Rise| Outrage| Protect| Psychic| 
+| Psych Up| Rain Dance| Reflect| Rest| 
+| Return| Roar| Rock Polish| Rock Slide| 
+| Rock Smash| Rock Tomb| Safeguard| Sandstorm| 
+| Secret Power| Sleep Talk| Snore| Stealth Rock| 
+| Stone Edge| Substitute| Swagger| Thunder| 
+| Thunderbolt| Toxic| Water Pulse| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Amaura

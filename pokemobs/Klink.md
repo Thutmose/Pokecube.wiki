@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Ferrothorn][2]<- | ->[Klang][1] |
-#Klink
+| [[Ferrothorn|2]]<- | ->[[Klang|1]] |
+# Klink
  | 
 --- | ---
 | Type: Steel
 Number: 599| 
 
 ![][3]![][4]
-##Description
+## Description
 Klink is a Steel Pokemob. 
-Klink evolves into [Klang][5] at Level 38. 
-##Natural Moves List
+Klink evolves into [[Klang|5]] at Level 38. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Vice Grip| 
@@ -26,26 +26,30 @@ Klink evolves into [Klang][5] at Level 38.
 | 42| Discharge| 
 | 45| Metal Sound| 
 | 48| Shift Gear| 
+| 50| Lock-On| 
 | 54| Zap Cannon| 
 | 57| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Thunderbolt| Double Team| 
-| Sandstorm| Facade| Rest| Round| 
-| Rock Polish| Volt Switch| Thunder Wave| Swagger| 
-| Substitute| Flash Cannon| Wild Charge| Rock Smash| 
-| Secret Power| Confide| 
-##Compatible for Breeding
+| Confide| Double Team| Facade| Flash Cannon| 
+| Frustration| Gravity| Hidden Power| Iron Defense| 
+| Magic Coat| Magnet Rise| Protect| Recycle| 
+| Rest| Return| Rock Polish| Rock Smash| 
+| Round| Sandstorm| Secret Power| Shock Wave| 
+| Signal Beam| Sleep Talk| Snore| Substitute| 
+| Swagger| Thunderbolt| Thunder Wave| Toxic| 
+| Uproar| Volt Switch| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klink][6]| [Klang][7]| [Klinklang][8]| 
-##Biomes Found in
+| [[Klink|6]]| [[Klang|7]]| [[Klinklang|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Klang
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Dewott][2]<- | ->[Patrat][1] |
-#Samurott
+| [[Dewott|2]]<- | ->[[Patrat|1]] |
+# Samurott
  | 
 --- | ---
 | Type: Water
 Number: 503| 
 
 ![][3]![][4]
-##Description
+## Description
 Samurott is a Water Pokemob. 
-Samurott evolves from [Dewott][5].
+Samurott evolves from [[Dewott|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Megahorn| 
@@ -30,35 +30,39 @@ Samurott evolves from [Dewott][5].
 | 28| Revenge| 
 | 33| Aqua Jet| 
 | 36| Slash| 
+| 38| Encore| 
 | 45| Aqua Tail| 
 | 50| Retaliate| 
 | 57| Swords Dance| 
 | 62| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Dig| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Round| False Swipe| Scald| 
-| Giga Impact| X-Scissor| Dragon Tail| Grass Knot| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Cut| Surf| Strength| 
-| Waterfall| Dive| Air Slash| Assurance| 
-| Brine| Night Slash| Screech| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Block| 
+| Confide| Covet| Cut| Dig| 
+| Dive| Double Team| Dragon Tail| Facade| 
+| False Swipe| Fling| Frustration| Giga Impact| 
+| Grass Knot| Hail| Helping Hand| Hidden Power| 
+| Hold Back| Hydro Cannon| Hyper Beam| Ice Beam| 
+| Icy Wind| Iron Tail| Knock Off| Protect| 
+| Rain Dance| Rest| Return| Rock Smash| 
+| Round| Scald| Secret Power| Sleep Talk| 
+| Snore| Strength| Substitute| Superpower| 
+| Surf| Swagger| Taunt| Toxic| 
+| Waterfall| Water Pledge| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
-| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
-| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
-| [Patrat][18]| [Watchog][19]| 
-##Biomes Found in
+| [[Quilava|6]]| [[Typhlosion|7]]| [[Furret|8]]| [[Sneasel|9]]| 
+| [[Zigzagoon|10]]| [[Linoone|11]]| [[Buizel|12]]| [[Floatzel|13]]| 
+| [[Weavile|14]]| [[Oshawott|15]]| [[Dewott|16]]| [[Samurott|17]]| 
+| [[Patrat|18]]| [[Watchog|19]]| [[Sentret|20]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|21]]-------[[Home|22]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Patrat
 [2]: https://github.com/Thutmose/Pokecube/wiki/Dewott
@@ -79,5 +83,6 @@ Samurott evolves from [Dewott][5].
 [17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
 [18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
 [19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[21]: pokemobList
+[22]: Home

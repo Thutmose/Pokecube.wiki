@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Dragonair][2]<- | ->[Mewtwo][1] |
-#Dragonite
+| [[Dragonair|2]]<- | ->[[Mewtwo|1]] |
+# Dragonite
  | 
 --- | ---
 | Type: Dragon/Flying
 Number: 149| 
 
 ![][3]![][4]
-##Description
+## Description
 Dragonite is a Dragon/Flying Pokemob. 
-Dragonite evolves from [Dragonair][5].
+Dragonite evolves from [[Dragonair|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hurricane| 
@@ -31,43 +31,52 @@ Dragonite evolves from [Dragonair][5].
 | 33| Dragon Tail| 
 | 39| Aqua Tail| 
 | 47| Dragon Rush| 
+| 53| Safeguard| 
 | 55| Wing Attack| 
 | 61| Dragon Dance| 
 | 67| Outrage| 
 | 75| Hyper Beam| 
 | 81| Hurricane| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Hail| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Rain Dance| Thunderbolt| Thunder| 
-| Earthquake| Brick Break| Double Team| Flamethrower| 
-| Sandstorm| Fire Blast| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Round| 
-| Steel Wing| Focus Blast| Sky Drop| Incinerate| 
-| Giga Impact| Stone Edge| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Fly| 
-| Surf| Strength| Waterfall| Dive| 
-| Aqua Jet| Dragon Breath| Dragon Pulse| Extreme Speed| 
-| Iron Tail| Supersonic| Water Pulse| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Attract| Barrier| 
+| Bind| Blizzard| Body Slam| Brick Break| 
+| Bulldoze| Captivate| Confide| Cut| 
+| Defog| Dive| Double-Edge| Double Team| 
+| Draco Meteor| Dragon Claw| Dragon Pulse| Dynamic Punch| 
+| Earthquake| Endure| Facade| Fire Blast| 
+| Flamethrower| Fling| Fly| Focus Blast| 
+| Focus Punch| Frustration| Fury Cutter| Giga Impact| 
+| Hail| Headbutt| Heat Wave| Hidden Power| 
+| Hone Claws| Ice Beam| Ice Punch| Icy Wind| 
+| Incinerate| Iron Head| Iron Tail| Light Screen| 
+| Mimic| Mud-Slap| Natural Gift| Ominous Wind| 
+| Power-Up Punch| Protect| Rain Dance| Rest| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Sandstorm| Secret Power| 
+| Shock Wave| Sky Drop| Sleep Talk| Snore| 
+| Steel Wing| Stone Edge| Strength| Substitute| 
+| Sunny Day| Superpower| Surf| Swagger| 
+| Swift| Tailwind| Thunder| Thunderbolt| 
+| Toxic| Waterfall| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
-| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
-| [Flygon][14]| [Altaria][15]| [Milotic][16]| [Bagon][17]| 
-| [Shelgon][18]| [Salamence][19]| [Gible][20]| [Gabite][21]| 
-| [Garchomp][22]| [Axew][23]| [Fraxure][24]| [Haxorus][25]| 
-| [Deino][26]| [Zweilous][27]| [Hydreigon][28]| [Sliggoo][29]| 
-| [Goodra][30]| 
-##Biomes Found in
+| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
+| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
+| [[Flygon|14]]| [[Altaria|15]]| [[Mega Altaria|16]]| [[Milotic|17]]| 
+| [[Bagon|18]]| [[Shelgon|19]]| [[Salamence|20]]| [[Mega Salamence|21]]| 
+| [[Gible|22]]| [[Gabite|23]]| [[Garchomp|24]]| [[Axew|25]]| 
+| [[Fraxure|26]]| [[Haxorus|27]]| [[Deino|28]]| [[Zweilous|29]]| 
+| [[Hydreigon|30]]| [[Sliggoo|31]]| [[Goodra|32]]| [[Feebas|33]]| 
+| [[Vibrava|34]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][31]-------[Home][32]
+[[List of Pokemobs|35]]-------[[Home|36]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Mewtwo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
@@ -84,20 +93,24 @@ Dragonite evolves from [Dragonair][5].
 [13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
 [14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
 [15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[16]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[17]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[22]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[23]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[24]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[25]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[26]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[27]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[28]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[29]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[30]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[31]: pokemobList
-[32]: Home
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[23]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[24]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[25]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[26]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[27]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[28]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[29]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[30]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[31]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[32]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[33]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[34]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[35]: pokemobList
+[36]: Home

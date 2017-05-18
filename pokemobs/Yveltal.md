@@ -1,26 +1,28 @@
 | | | 
 | --- | --- | 
-| [Xerneas][2]<- | ->[Zygarde][1] |
-#Yveltal
+| [[Xerneas|2]]<- | ->[[Zygarde|1]] |
+# Yveltal
  | 
 --- | ---
 | Type: Dark/Flying
 Number: 717| 
 
 ![][3]![][4]
-##Description
+## Description
 Yveltal is a Dark/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hurricane| 
 | -| Razor Wind| 
+| -| Taunt| 
 | -| Roost| 
 | 5| Double Team| 
 | 10| Air Slash| 
 | 18| Snarl| 
 | 26| Oblivion Wing| 
+| 35| Disable| 
 | 44| Dark Pulse| 
 | 51| Foul Play| 
 | 55| Phantom Force| 
@@ -30,31 +32,34 @@ Yveltal is a Dark/Flying Pokemob.
 | 80| Sucker Punch| 
 | 88| Hyper Beam| 
 | 93| Sky Attack| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Toxic| Hidden Power| 
-| Sunny Day| Rain Dance| Shadow Ball| Aerial Ace| 
-| Facade| Rest| Thief| Round| 
-| Steel Wing| Sky Drop| Acrobatics| Shadow Claw| 
-| Giga Impact| Rock Slide| Dream Eater| Swagger| 
-| U-turn| Substitute| Secret Power| Confide| 
-| Cut| Fly| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Block| Confide| 
+| Cut| Dragon Claw| Dream Eater| Embargo| 
+| Facade| Fly| Frustration| Giga Impact| 
+| Heat Wave| Hidden Power| Hone Claws| Hyper Voice| 
+| Knock Off| Protect| Rain Dance| Rest| 
+| Return| Rock Slide| Round| Secret Power| 
+| Shadow Ball| Shadow Claw| Sky Drop| Sleep Talk| 
+| Snore| Steel Wing| Substitute| Sunny Day| 
+| Swagger| Tailwind| Thief| Torment| 
+| Toxic| U-turn| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Yveltal][5]| 
-##Biomes Found in
+| [[Yveltal|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Zygarde
 [2]: https://github.com/Thutmose/Pokecube/wiki/Xerneas

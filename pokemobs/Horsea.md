@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Kangaskhan][2]<- | ->[Seadra][1] |
-#Horsea
+| [[Kangaskhan|2]]<- | ->[[Seadra|1]] |
+# Horsea
  | 
 --- | ---
 | Type: Water
 Number: 116| 
 
 ![][3]![][4]
-##Description
+## Description
 Horsea is a Water Pokemob. 
-Horsea evolves into [Seadra][5] at Level 32. 
-##Natural Moves List
+Horsea evolves into [[Seadra|5]] at Level 32. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Bubble| 
@@ -26,34 +26,37 @@ Horsea evolves into [Seadra][5] at Level 32.
 | 41| Dragon Pulse| 
 | 46| Dragon Dance| 
 | 52| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Double Team| Facade| 
-| Rest| Attract| Round| Scald| 
-| Swagger| Substitute| Flash Cannon| Secret Power| 
-| Confide| Surf| Waterfall| Dive| 
-| Aurora Beam| Clear Smog| Dragon Breath| Dragon Rage| 
-| Muddy Water| Octazooka| Outrage| Razor Wind| 
-| Signal Beam| Splash| Water Pulse| 
-##Compatible for Breeding
+| Attract| Blizzard| Bounce| Captivate| 
+| Confide| Dive| Double-Edge| Double Team| 
+| Endure| Facade| Flash Cannon| Frustration| 
+| Hail| Headbutt| Hidden Power| Ice Beam| 
+| Icy Wind| Mimic| Natural Gift| Outrage| 
+| Protect| Rain Dance| Rest| Return| 
+| Round| Scald| Secret Power| Signal Beam| 
+| Sleep Talk| Snore| Substitute| Surf| 
+| Swagger| Swift| Toxic| Waterfall| 
+| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
-| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
-| [Flygon][14]| [Altaria][15]| [Milotic][16]| [Bagon][17]| 
-| [Shelgon][18]| [Salamence][19]| [Gible][20]| [Gabite][21]| 
-| [Garchomp][22]| [Axew][23]| [Fraxure][24]| [Haxorus][25]| 
-| [Deino][26]| [Zweilous][27]| [Hydreigon][28]| [Sliggoo][29]| 
-| [Goodra][30]| 
-##Biomes Found in
+| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Magikarp|9]]| 
+| [[Gyarados|10]]| [[Dratini|11]]| [[Dragonair|12]]| [[Dragonite|13]]| 
+| [[Kingdra|14]]| [[Flygon|15]]| [[Swablu|16]]| [[Mega Altaria|17]]| 
+| [[Altaria|18]]| [[Feebas|19]]| [[Milotic|20]]| [[Bagon|21]]| 
+| [[Shelgon|22]]| [[Salamence|23]]| [[Mega Salamence|24]]| [[Gible|25]]| 
+| [[Gabite|26]]| [[Garchomp|27]]| [[Axew|28]]| [[Fraxure|29]]| 
+| [[Haxorus|30]]| [[Deino|31]]| [[Zweilous|32]]| [[Hydreigon|33]]| 
+| [[Sliggoo|34]]| [[Goodra|35]]| [[Vibrava|36]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[List of Pokemobs][31]-------[Home][32]
+[[List of Pokemobs|37]]-------[[Home|38]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Seadra
 [2]: https://github.com/Thutmose/Pokecube/wiki/Kangaskhan
@@ -63,27 +66,33 @@ Horsea evolves into [Seadra][5] at Level 32.
 [6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
 [7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
 [8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[10]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[16]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[17]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[22]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[23]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[24]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[25]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[26]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[27]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[28]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[29]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[30]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[31]: pokemobList
-[32]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
+[10]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[11]: https://github.com/Thutmose/Pokecube/wiki/Dratini
+[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
+[13]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
+[14]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
+[15]: https://github.com/Thutmose/Pokecube/wiki/Flygon
+[16]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[17]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[18]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[19]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[20]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[21]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[22]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[23]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[24]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[25]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[26]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[27]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[28]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[29]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[30]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[31]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[32]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[33]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[34]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[35]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[36]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[37]: pokemobList
+[38]: Home

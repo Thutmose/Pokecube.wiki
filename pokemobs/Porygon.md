@@ -1,48 +1,59 @@
 | | | 
 | --- | --- | 
-| [Flareon][2]<- | ->[Omanyte][1] |
-#Porygon
+| [[Flareon|2]]<- | ->[[Omanyte|1]] |
+# Porygon
  | 
 --- | ---
 | Type: Normal
 Number: 137| 
 
 ![][3]![][4]
-##Description
+## Description
 Porygon is a Normal Pokemob. 
-Porygon evolves into [Porygon2][5] when given a Up grade. 
-##Natural Moves List
+Porygon evolves into [[Porygon2|5]] when given a Up grade. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Conversion 2| 
 | -| Tackle| 
 | -| Sharpen| 
 | 7| Psybeam| 
 | 12| Agility| 
 | 18| Recover| 
+| 23| Magnet Rise| 
 | 29| Signal Beam| 
+| 34| Recycle| 
 | 40| Discharge| 
+| 45| Lock-On| 
 | 50| Tri Attack| 
+| 56| Magic Coat| 
 | 62| Zap Cannon| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Solar Beam| Thunderbolt| Thunder| Psychic| 
-| Shadow Ball| Double Team| Aerial Ace| Facade| 
-| Rest| Thief| Round| Charge Beam| 
-| Giga Impact| Flash| Thunder Wave| Dream Eater| 
-| Swagger| Substitute| Secret Power| Confide| 
-##Compatible for Breeding
+| Aerial Ace| Blizzard| Charge Beam| Confide| 
+| Double-Edge| Double Team| Dream Eater| Electroweb| 
+| Endure| Facade| Flash| Foul Play| 
+| Frustration| Giga Impact| Gravity| Hidden Power| 
+| Hyper Beam| Ice Beam| Icy Wind| Iron Tail| 
+| Last Resort| Mimic| Natural Gift| Nightmare| 
+| Pain Split| Protect| Psychic| Psych Up| 
+| Psyshock| Rain Dance| Rest| Return| 
+| Round| Secret Power| Shadow Ball| Shock Wave| 
+| Sleep Talk| Snore| Solar Beam| Substitute| 
+| Sunny Day| Swagger| Swift| Thief| 
+| Thunder| Thunderbolt| Thunder Wave| Toxic| 
+| Trick| Trick Room| Wonder Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Porygon][6]| [Porygon2][7]| [Porygon-Z][8]| 
-##Biomes Found in
+| [[Porygon|6]]| [[Porygon2|7]]| [[Porygon-Z|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Omanyte
 [2]: https://github.com/Thutmose/Pokecube/wiki/Flareon

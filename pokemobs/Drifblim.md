@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Drifloon][2]<- | ->[Mismagius][1] |
-#Drifblim
+| [[Drifloon|2]]<- | ->[[Mismagius|1]] |
+# Drifblim
  | 
 --- | ---
 | Type: Ghost/Flying
 Number: 426| 
 
 ![][3]![][4]
-##Description
+## Description
 Drifblim is a Ghost/Flying Pokemob. 
-Drifblim evolves from [Drifloon][5].
+Drifblim evolves from [[Drifloon|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Phantom Force| 
@@ -25,29 +25,39 @@ Drifblim evolves from [Drifloon][5].
 | 13| Focus Energy| 
 | 16| Payback| 
 | 20| Ominous Wind| 
+| 25| Stockpile| 
 | 27| Hex| 
+| 34| Swallow| 
+| 34| Spit Up| 
 | 40| Shadow Ball| 
 | 46| Amnesia| 
+| 52| Baton Pass| 
 | 60| Explosion| 
 | 65| Phantom Force| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Thunderbolt| Thunder| 
-| Psychic| Double Team| Facade| Rest| 
-| Attract| Thief| Round| Charge Beam| 
-| Will-O-Wisp| Acrobatics| Giga Impact| Flash| 
-| Thunder Wave| Gyro Ball| Dream Eater| Swagger| 
-| Substitute| Secret Power| Confide| Cut| 
-| Fly| Body Slam| Clear Smog| Defog| 
-| Hypnosis| Memento| Weather Ball| 
-##Compatible for Breeding
+| Acrobatics| Air Cutter| Attract| Bind| 
+| Calm Mind| Captivate| Charge Beam| Confide| 
+| Cut| Double Team| Dream Eater| Embargo| 
+| Endure| Facade| Flash| Fly| 
+| Frustration| Giga Impact| Gyro Ball| Hidden Power| 
+| Hyper Beam| Icy Wind| Knock Off| Magic Coat| 
+| Mud-Slap| Natural Gift| Pain Split| Protect| 
+| Psychic| Psych Up| Rain Dance| Recycle| 
+| Rest| Return| Rollout| Round| 
+| Secret Power| Shock Wave| Silver Wind| Skill Swap| 
+| Sleep Talk| Snore| Spite| Substitute| 
+| Sucker Punch| Sunny Day| Swagger| Swift| 
+| Tailwind| Telekinesis| Thief| Thunder| 
+| Thunderbolt| Thunder Wave| Toxic| Trick| 
+| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 
-| [Drifblim][10]| 
-##Biomes Found in
+| [[Jigglypuff|6]]| [[Wigglytuff|7]]| [[Igglybuff|8]]| [[Drifloon|9]]| 
+| [[Drifblim|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -67,7 +77,7 @@ Drifblim evolves from [Drifloon][5].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Village| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
 [2]: https://github.com/Thutmose/Pokecube/wiki/Drifloon

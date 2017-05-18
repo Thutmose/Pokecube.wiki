@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Houndoom][2]<- | ->[Phanpy][1] |
-#Kingdra
+| [[Houndoom|2]]<- | ->[[Phanpy|1]] |
+# Kingdra
  | 
 --- | ---
 | Type: Water/Dragon
 Number: 230| 
 
 ![][3]![][4]
-##Description
+## Description
 Kingdra is a Water/Dragon Pokemob. 
-Kingdra evolves from [Seadra][5].
+Kingdra evolves from [[Seadra|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hydro Pump| 
@@ -32,35 +32,38 @@ Kingdra evolves from [Seadra][5].
 | 45| Dragon Pulse| 
 | 52| Dragon Dance| 
 | 60| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Double Team| 
-| Facade| Rest| Attract| Round| 
-| Scald| Giga Impact| Swagger| Substitute| 
-| Flash Cannon| Secret Power| Confide| Surf| 
-| Waterfall| Dive| Aurora Beam| Clear Smog| 
-| Dragon Breath| Dragon Rage| Muddy Water| Octazooka| 
-| Outrage| Razor Wind| Signal Beam| Splash| 
-| Water Pulse| 
-##Compatible for Breeding
+| Attract| Blizzard| Body Slam| Bounce| 
+| Captivate| Confide| Dive| Double-Edge| 
+| Double Team| Draco Meteor| Endure| Facade| 
+| Flash Cannon| Frustration| Giga Impact| Hail| 
+| Headbutt| Hidden Power| Hyper Beam| Ice Beam| 
+| Icy Wind| Iron Head| Mimic| Natural Gift| 
+| Outrage| Protect| Quash| Rain Dance| 
+| Rest| Return| Round| Scald| 
+| Secret Power| Signal Beam| Sleep Talk| Snore| 
+| Substitute| Surf| Swagger| Swift| 
+| Toxic| Waterfall| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
-| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
-| [Flygon][14]| [Altaria][15]| [Milotic][16]| [Bagon][17]| 
-| [Shelgon][18]| [Salamence][19]| [Gible][20]| [Gabite][21]| 
-| [Garchomp][22]| [Axew][23]| [Fraxure][24]| [Haxorus][25]| 
-| [Deino][26]| [Zweilous][27]| [Hydreigon][28]| [Sliggoo][29]| 
-| [Goodra][30]| 
-##Biomes Found in
+| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
+| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
+| [[Flygon|14]]| [[Mega Altaria|15]]| [[Altaria|16]]| [[Milotic|17]]| 
+| [[Bagon|18]]| [[Shelgon|19]]| [[Salamence|20]]| [[Mega Salamence|21]]| 
+| [[Gible|22]]| [[Gabite|23]]| [[Garchomp|24]]| [[Axew|25]]| 
+| [[Fraxure|26]]| [[Haxorus|27]]| [[Deino|28]]| [[Zweilous|29]]| 
+| [[Hydreigon|30]]| [[Sliggoo|31]]| [[Goodra|32]]| [[Feebas|33]]| 
+| [[Vibrava|34]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[List of Pokemobs][31]-------[Home][32]
+[[List of Pokemobs|35]]-------[[Home|36]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Phanpy
 [2]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
@@ -76,21 +79,25 @@ Kingdra evolves from [Seadra][5].
 [12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
 [13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
 [14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[16]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[17]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[22]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[23]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[24]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[25]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[26]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[27]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[28]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[29]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[30]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[31]: pokemobList
-[32]: Home
+[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[23]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[24]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[25]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[26]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[27]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[28]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[29]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[30]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[31]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[32]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[33]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[34]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[35]: pokemobList
+[36]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Buizel][2]<- | ->[Cherubi][1] |
-#Floatzel
+| [[Buizel|2]]<- | ->[[Cherubi|1]] |
+# Floatzel
  | 
 --- | ---
 | Type: Water
 Number: 419| 
 
 ![][3]![][4]
-##Description
+## Description
 Floatzel is a Water Pokemob. 
-Floatzel evolves from [Buizel][5].
+Floatzel evolves from [[Buizel|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Ice Fang| 
@@ -34,27 +34,30 @@ Floatzel evolves from [Buizel][5].
 | 46| Aqua Tail| 
 | 51| Agility| 
 | 57| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Bulk Up| 
-| Hidden Power| Ice Beam| Blizzard| Hyper Beam| 
-| Rain Dance| Dig| Brick Break| Double Team| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Echoed Voice| Focus Blast| Scald| 
-| Payback| Giga Impact| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Surf| Strength| Waterfall| Dive| 
-| Double Slap| Fury Cutter| Fury Swipes| Headbutt| 
-| Mud-Slap| Slash| Tail Slap| 
-##Compatible for Breeding
+| Attract| Blizzard| Brick Break| Brine| 
+| Bulk Up| Captivate| Confide| Dig| 
+| Dive| Double Team| Echoed Voice| Endure| 
+| Facade| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Hail| Hidden Power| Hyper Beam| 
+| Ice Beam| Ice Punch| Icy Wind| Iron Tail| 
+| Low Kick| Natural Gift| Payback| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Return| 
+| Roar| Rock Smash| Rock Tomb| Round| 
+| Scald| Secret Power| Sleep Talk| Snore| 
+| Strength| Substitute| Surf| Swagger| 
+| Taunt| Torment| Toxic| Waterfall| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
-| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
-| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
-| [Patrat][18]| [Watchog][19]| 
-##Biomes Found in
+| [[Quilava|6]]| [[Typhlosion|7]]| [[Furret|8]]| [[Sneasel|9]]| 
+| [[Zigzagoon|10]]| [[Linoone|11]]| [[Buizel|12]]| [[Floatzel|13]]| 
+| [[Weavile|14]]| [[Oshawott|15]]| [[Dewott|16]]| [[Samurott|17]]| 
+| [[Patrat|18]]| [[Watchog|19]]| [[Sentret|20]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| Swampland M| 
@@ -63,15 +66,15 @@ Floatzel evolves from [Buizel][5].
 | Redwood Taiga Hills M| Roofed Forest M| Sunflower Plains| Ocean| 
 | Birch Forest M| MushroomIslandShore| Savanna Plateau| Stone Beach| 
 | Swampland| Desert| JungleHills| Mesa Plateau| 
-| Taiga M| Extreme Hills| ForestHills| Desert M| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
-| Deep Ocean| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| 
-| Mesa| Mesa (Bryce)| Jungle| Mesa Plateau M| 
-| Birch Forest| MushroomIsland| Hell| Savanna| 
-| Mesa Plateau F| Beach| Jungle M| JungleEdge| 
-| Lake| Cave| 
+| Extreme Hills| ForestHills| Desert M| Birch Forest Hills M| 
+| Mesa Plateau F M| Roofed Forest| JungleEdge M| Deep Ocean| 
+| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| Mesa| 
+| Mesa (Bryce)| Jungle| Mesa Plateau M| Birch Forest| 
+| MushroomIsland| Hell| Savanna| Mesa Plateau F| 
+| Beach| Jungle M| JungleEdge| Lake| 
+| Cave| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|21]]-------[[Home|22]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
 [2]: https://github.com/Thutmose/Pokecube/wiki/Buizel
@@ -92,5 +95,6 @@ Floatzel evolves from [Buizel][5].
 [17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
 [18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
 [19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[21]: pokemobList
+[22]: Home

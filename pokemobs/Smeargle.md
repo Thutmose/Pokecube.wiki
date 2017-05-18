@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Stantler][2]<- | ->[Tyrogue][1] |
-#Smeargle
+| [[Stantler|2]]<- | ->[[Tyrogue|1]] |
+# Smeargle
  | 
 --- | ---
 | Type: Normal
 Number: 235| 
 
 ![][3]![][4]
-##Description
+## Description
 Smeargle is a Normal Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sketch| 
@@ -24,16 +24,16 @@ Smeargle is a Normal Pokemob.
 | 71| Sketch| 
 | 81| Sketch| 
 | 91| Sketch| 
-##Compatible for Breeding
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Smeargle][5]| 
-##Biomes Found in
+| [[Smeargle|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
 [2]: https://github.com/Thutmose/Pokecube/wiki/Stantler

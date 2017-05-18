@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Anorith][2]<- | ->[Feebas][1] |
-#Armaldo
+| [[Anorith|2]]<- | ->[[Feebas|1]] |
+# Armaldo
  | 
 --- | ---
 | Type: Rock/Bug
 Number: 348| 
 
 ![][3]![][4]
-##Description
+## Description
 Armaldo is a Rock/Bug Pokemob. 
-Armaldo evolves from [Anorith][5].
+Armaldo evolves from [[Anorith|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -30,27 +30,32 @@ Armaldo evolves from [Anorith][5].
 | 34| Slash| 
 | 39| Crush Claw| 
 | 46| X-Scissor| 
+| 53| Protect| 
 | 61| Rock Blast| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Earthquake| Dig| Brick Break| 
-| Double Team| Sandstorm| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Round| 
-| False Swipe| Giga Impact| Rock Polish| Stone Edge| 
-| Swords Dance| Struggle Bug| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Flash Cannon| Rock Smash| 
-| Secret Power| Confide| Cut| Strength| 
-| Aqua Jet| Cross Poison| Curse| Iron Defense| 
-| Knock Off| Rapid Spin| Sand Attack| Screech| 
+| Aerial Ace| Aqua Tail| Attract| Block| 
+| Body Slam| Brick Break| Bug Bite| Bulldoze| 
+| Captivate| Confide| Cut| Dig| 
+| Double-Edge| Double Team| Earth Power| Earthquake| 
+| Endure| Facade| False Swipe| Flash Cannon| 
+| Frustration| Giga Impact| Headbutt| Hidden Power| 
+| Hone Claws| Hyper Beam| Iron Defense| Iron Tail| 
+| Knock Off| Low Kick| Mimic| Mud-Slap| 
+| Natural Gift| Rest| Return| Rock Polish| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Sandstorm| Secret Power| Seismic Toss| Sleep Talk| 
+| Snore| Stealth Rock| Stone Edge| Strength| 
+| String Shot| Struggle Bug| Substitute| Sunny Day| 
+| Superpower| Swagger| Swords Dance| Toxic| 
 | Water Pulse| 
-##Compatible for Breeding
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto][6]| [Kabutops][7]| [Anorith][8]| [Armaldo][9]| 
+| [[Kabuto|6]]| [[Kabutops|7]]| [[Anorith|8]]| [[Armaldo|9]]| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Feebas
 [2]: https://github.com/Thutmose/Pokecube/wiki/Anorith

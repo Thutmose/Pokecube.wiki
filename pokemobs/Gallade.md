@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Porygon-Z][2]<- | ->[Dusknoir][1] |
-#Gallade
+| [[Porygon-Z|2]]<- | ->[[Probopass|1]] |
+# Gallade
  | 
 --- | ---
 | Type: Psychic/Fighting
 Number: 475| 
 
 ![][3]![][4]
-##Description
+## Description
 Gallade is a Psychic/Fighting Pokemob. 
-Gallade evolves from [Kirlia][5].
+Gallade evolves from [[Kirlia|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Stored Power| 
@@ -26,49 +26,63 @@ Gallade evolves from [Kirlia][5].
 | 4| Confusion| 
 | 6| Double Team| 
 | 9| Teleport| 
+| 11| Quick Guard| 
 | 14| Fury Cutter| 
 | 17| Slash| 
 | 19| Heal Pulse| 
+| 23| Wide Guard| 
 | 26| Swords Dance| 
 | 31| Psycho Cut| 
+| 35| Helping Hand| 
 | 40| Feint| 
 | 44| False Swipe| 
+| 49| Protect| 
 | 53| Close Combat| 
 | 58| Stored Power| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Bulk Up| 
-| Hidden Power| Sunny Day| Hyper Beam| Rain Dance| 
-| Thunderbolt| Earthquake| Psychic| Shadow Ball| 
-| Brick Break| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Thief| Low Sweep| 
-| Round| Echoed Voice| Focus Blast| Charge Beam| 
-| Will-O-Wisp| Retaliate| Giga Impact| Flash| 
-| Stone Edge| Thunder Wave| Bulldoze| Rock Slide| 
-| X-Scissor| Poison Jab| Dream Eater| Grass Knot| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Dazzling Gleam| Confide| Cut| 
-| Strength| Confuse Ray| Memento| Shadow Sneak| 
-| Synchronoise| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Brick Break| Bulk Up| 
+| Bulldoze| Calm Mind| Captivate| Charge Beam| 
+| Confide| Cut| Dazzling Gleam| Drain Punch| 
+| Dream Eater| Dual Chop| Earthquake| Echoed Voice| 
+| Endure| Facade| Fire Punch| Flash| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Grass Knot| Headbutt| Hidden Power| 
+| Hyper Beam| Hyper Voice| Ice Punch| Knock Off| 
+| Light Screen| Low Kick| Low Sweep| Magic Coat| 
+| Magic Room| Mud-Slap| Natural Gift| Pain Split| 
+| Poison Jab| Power-Up Punch| Psychic| Psych Up| 
+| Psyshock| Rain Dance| Recycle| Reflect| 
+| Rest| Retaliate| Return| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Safeguard| 
+| Secret Power| Shadow Ball| Shock Wave| Signal Beam| 
+| Skill Swap| Sleep Talk| Snatch| Snore| 
+| Stone Edge| Strength| Substitute| Sunny Day| 
+| Swagger| Swift| Taunt| Telekinesis| 
+| Thief| Thunderbolt| Thunder Punch| Thunder Wave| 
+| Torment| Toxic| Trick| Trick Room| 
+| Vacuum Wave| Will-O-Wisp| Wonder Room| Work Up| 
+| X-Scissor| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ralts][6]| [Kirlia][7]| [Gardevoir][8]| [Gallade][9]| 
-##Biomes Found in
+| [[Ralts|6]]| [[Kirlia|7]]| [[Gardevoir|8]]| [[Mega Gallade|9]]| 
+| [[Gallade|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Gallade
 | |
 | --- |
 | Type: Psychic/Fighting |
-![][10]![][11]
+![][11]![][12]
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[1]: https://github.com/Thutmose/Pokecube/wiki/Probopass
 [2]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png
@@ -76,8 +90,9 @@ Gallade evolves from [Kirlia][5].
 [6]: https://github.com/Thutmose/Pokecube/wiki/Ralts
 [7]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
 [8]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gallade
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20Mega.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20MegaS.png
-[12]: pokemobList
-[13]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Gallade%20Mega
+[10]: https://github.com/Thutmose/Pokecube/wiki/Gallade
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20Mega.png
+[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20MegaS.png
+[13]: pokemobList
+[14]: Home

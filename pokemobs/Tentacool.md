@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Victreebel][2]<- | ->[Tentacruel][1] |
-#Tentacool
+| [[Victreebel|2]]<- | ->[[Tentacruel|1]] |
+# Tentacool
  | 
 --- | ---
 | Type: Water/Poison
 Number: 072| 
 
 ![][3]![][4]
-##Description
+## Description
 Tentacool is a Water/Poison Pokemob. 
-Tentacool evolves into [Tentacruel][5] at Level 30. 
-##Natural Moves List
+Tentacool evolves into [[Tentacruel|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Poison Sting| 
@@ -23,34 +23,38 @@ Tentacool evolves into [Tentacruel][5] at Level 30.
 | 19| Wrap| 
 | 22| Acid Spray| 
 | 25| Bubble Beam| 
+| 28| Barrier| 
 | 31| Poison Jab| 
 | 34| Brine| 
 | 37| Screech| 
 | 40| Hex| 
 | 43| Sludge Wave| 
 | 46| Hydro Pump| 
-##TM or Egg Moves List
+| 49| Wring Out| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Venoshock| Hidden Power| 
-| Ice Beam| Blizzard| Rain Dance| Double Team| 
-| Sludge Bomb| Facade| Rest| Attract| 
-| Thief| Round| Scald| Payback| 
-| Swords Dance| Infestation| Swagger| Substitute| 
-| Secret Power| Dazzling Gleam| Confide| Cut| 
-| Surf| Waterfall| Dive| Acupressure| 
-| Aurora Beam| Bubble| Confuse Ray| Knock Off| 
-| Mirror Coat| Muddy Water| Rapid Spin| Tickle| 
-##Compatible for Breeding
+| Attract| Bind| Blizzard| Captivate| 
+| Confide| Cut| Dazzling Gleam| Dive| 
+| Double-Edge| Double Team| Endure| Facade| 
+| Frustration| Giga Drain| Hail| Hidden Power| 
+| Ice Beam| Icy Wind| Infestation| Knock Off| 
+| Magic Coat| Mimic| Natural Gift| Payback| 
+| Protect| Rain Dance| Rest| Return| 
+| Round| Safeguard| Scald| Secret Power| 
+| Sleep Talk| Sludge Bomb| Snore| Substitute| 
+| Surf| Swagger| Swords Dance| Thief| 
+| Toxic| Venoshock| Waterfall| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tentacool][6]| [Tentacruel][7]| 
-##Biomes Found in
+| [[Tentacool|6]]| [[Tentacruel|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Tentacruel
 [2]: https://github.com/Thutmose/Pokecube/wiki/Victreebel

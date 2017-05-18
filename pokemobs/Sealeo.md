@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Spheal][2]<- | ->[Walrein][1] |
-#Sealeo
+| [[Spheal|2]]<- | ->[[Walrein|1]] |
+# Sealeo
  | 
 --- | ---
 | Type: Ice/Water
 Number: 364| 
 
 ![][3]![][4]
-##Description
+## Description
 Sealeo is a Ice/Water Pokemob. 
-Sealeo evolves into [Walrein][5] at Level 44. Sealeo evolves from [Spheal][6].
+Sealeo evolves into [[Walrein|5]] at Level 44. Sealeo evolves from [[Spheal|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Defense Curl| 
@@ -20,6 +20,7 @@ Sealeo evolves into [Walrein][5] at Level 44. Sealeo evolves from [Spheal][6].
 | -| Growl| 
 | -| Water Gun| 
 | 5| Rollout| 
+| 9| Encore| 
 | 13| Ice Ball| 
 | 17| Brine| 
 | 21| Aurora Beam| 
@@ -29,29 +30,33 @@ Sealeo evolves into [Walrein][5] at Level 44. Sealeo evolves from [Spheal][6].
 | 32| Swagger| 
 | 38| Hail| 
 | 45| Blizzard| 
-##TM or Egg Moves List
+| 52| Sheer Cold| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Ice Beam| 
-| Rain Dance| Earthquake| Double Team| Rock Tomb| 
-| Facade| Attract| Round| Echoed Voice| 
-| Bulldoze| Frost Breath| Rock Slide| Substitute| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Strength| Waterfall| Dive| Belly Drum| 
-| Curse| Fissure| Signal Beam| Water Pulse| 
-| Water Sport| Yawn| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bulldoze| Captivate| 
+| Confide| Dive| Double-Edge| Double Team| 
+| Earthquake| Echoed Voice| Endure| Facade| 
+| Frost Breath| Frustration| Headbutt| Hidden Power| 
+| Ice Beam| Icy Wind| Iron Tail| Mimic| 
+| Mud-Slap| Natural Gift| Protect| Rain Dance| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Secret Power| Signal Beam| 
+| Sleep Talk| Strength| Substitute| Super Fang| 
+| Surf| Toxic| Waterfall| Water Pulse| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel][7]| [Dewgong][8]| [Spheal][9]| [Sealeo][10]| 
-| [Walrein][11]| 
-##Biomes Found in
+| [[Seel|7]]| [[Dewgong|8]]| [[Spheal|9]]| [[Sealeo|10]]| 
+| [[Walrein|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| Cave| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Walrein
 [2]: https://github.com/Thutmose/Pokecube/wiki/Spheal

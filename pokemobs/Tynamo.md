@@ -1,33 +1,34 @@
 | | | 
 | --- | --- | 
-| [Klinklang][2]<- | ->[Eelektrik][1] |
-#Tynamo
+| [[Klinklang|2]]<- | ->[[Eelektrik|1]] |
+# Tynamo
  | 
 --- | ---
 | Type: Electric
 Number: 602| 
 
 ![][3]![][4]
-##Description
+## Description
 Tynamo is a Electric Pokemob. 
-Tynamo evolves into [Eelektrik][5] at Level 39. 
-##Natural Moves List
+Tynamo evolves into [[Eelektrik|5]] at Level 39. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
-| -| Tackle| 
-| -| Thunder Wave| 
-| -| Spark| 
 | -| Charge Beam| 
-##Compatible for Breeding
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tynamo][6]| [Eelektrik][7]| [Eelektross][8]| 
-##Biomes Found in
+| Thunder Wave| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [[Tynamo|6]]| [[Eelektrik|7]]| [[Eelektross|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Eelektrik
 [2]: https://github.com/Thutmose/Pokecube/wiki/Klinklang

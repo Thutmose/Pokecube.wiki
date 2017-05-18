@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Tangela][2]<- | ->[Horsea][1] |
-#Kangaskhan
+| [[Tangela|2]]<- | ->[[Horsea|1]] |
+# Kangaskhan
  | 
 --- | ---
 | Type: Normal
 Number: 115| 
 
 ![][3]![][4]
-##Description
+## Description
 Kangaskhan is a Normal Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Comet Punch| 
@@ -25,41 +25,50 @@ Kangaskhan is a Normal Pokemob.
 | 31| Chip Away| 
 | 34| Dizzy Punch| 
 | 37| Crunch| 
+| 43| Endure| 
 | 46| Outrage| 
 | 49| Sucker Punch| 
-##TM or Egg Moves List
+| 50| Reversal| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Sunny Day| Ice Beam| Blizzard| Hyper Beam| 
-| Rain Dance| Solar Beam| Thunderbolt| Thunder| 
-| Earthquake| Dig| Shadow Ball| Brick Break| 
-| Double Team| Flamethrower| Sandstorm| Fire Blast| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Focus Blast| 
-| Incinerate| Shadow Claw| Retaliate| Giga Impact| 
-| Bulldoze| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Cut| Surf| Strength| Circle Throw| 
-| Counter| Crush Claw| Double-Edge| Focus Energy| 
-| Focus Punch| Hammer Arm| Stomp| Uproar| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Avalanche| 
+| Blizzard| Body Slam| Brick Break| Bulldoze| 
+| Captivate| Confide| Covet| Cut| 
+| Dig| Double Team| Drain Punch| Dynamic Punch| 
+| Earthquake| Endeavor| Facade| Fire Blast| 
+| Fire Punch| Flamethrower| Fling| Focus Blast| 
+| Focus Punch| Frustration| Fury Cutter| Giga Impact| 
+| Hail| Headbutt| Helping Hand| Hidden Power| 
+| Hyper Beam| Ice Beam| Ice Punch| Icy Wind| 
+| Incinerate| Iron Tail| Low Kick| Mega Kick| 
+| Mimic| Mud-Slap| Natural Gift| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Retaliate| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Safeguard| Sandstorm| 
+| Secret Power| Seismic Toss| Shadow Ball| Shadow Claw| 
+| Shock Wave| Sleep Talk| Snore| Solar Beam| 
+| Spite| Strength| Substitute| Sunny Day| 
+| Surf| Swagger| Thief| Thunder| 
+| Thunderbolt| Thunder Punch| Toxic| Uproar| 
+| Water Pulse| Whirlpool| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kangaskhan][5]| 
-##Biomes Found in
+| [[Kangaskhan|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Savanna Plateau M| Savanna Plateau| Desert M| 
-| Mesa Plateau F M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-##Alternate Formes
+| Savanna M| Savanna Plateau M| Savanna Plateau| Mesa (Bryce)| 
+| Mesa Plateau M| Savanna| 
+## Alternate Formes
 ##Mega Kangaskhan
 | |
 | --- |
 | Type: Normal |
 ![][6]![][7]
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Horsea
 [2]: https://github.com/Thutmose/Pokecube/wiki/Tangela

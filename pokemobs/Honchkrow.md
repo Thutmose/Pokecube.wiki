@@ -1,65 +1,71 @@
 | | | 
 | --- | --- | 
-| [Mismagius][2]<- | ->[Chingling][1] |
-#Honchkrow
+| [[Mismagius|2]]<- | ->[[Chingling|1]] |
+# Honchkrow
  | 
 --- | ---
 | Type: Dark/Flying
 Number: 430| 
 
 ![][3]![][4]
-##Description
+## Description
 Honchkrow is a Dark/Flying Pokemob. 
-Honchkrow evolves from [Murkrow][5].
+Honchkrow evolves from [[Murkrow|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Night Slash| 
 | -| Sucker Punch| 
 | -| Astonish| 
 | -| Pursuit| 
+| -| Haze| 
 | -| Wing Attack| 
 | 25| Swagger| 
 | 35| Nasty Plot| 
 | 45| Foul Play| 
 | 55| Night Slash| 
+| 65| Quash| 
 | 75| Dark Pulse| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Roost| Psychic| 
-| Shadow Ball| Double Team| Aerial Ace| Facade| 
-| Rest| Attract| Thief| Round| 
-| Steel Wing| Incinerate| Payback| Retaliate| 
-| Giga Impact| Thunder Wave| Dream Eater| Substitute| 
-| Secret Power| Snarl| Confide| Fly| 
-| Assurance| Brave Bird| Confuse Ray| Drill Peck| 
-| Feint Attack| Flatter| Mirror Move| Perish Song| 
-| Screech| Sky Attack| Whirlwind| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Attract| Calm Mind| 
+| Captivate| Confide| Defog| Double Team| 
+| Dream Eater| Embargo| Endure| Facade| 
+| Fly| Frustration| Giga Impact| Heat Wave| 
+| Hidden Power| Hyper Beam| Icy Wind| Incinerate| 
+| Mud-Slap| Natural Gift| Ominous Wind| Payback| 
+| Pluck| Protect| Psychic| Psych Up| 
+| Rain Dance| Rest| Retaliate| Return| 
+| Roost| Round| Secret Power| Shadow Ball| 
+| Sky Attack| Sleep Talk| Snarl| Snatch| 
+| Snore| Spite| Steel Wing| Substitute| 
+| Sunny Day| Superpower| Swift| Tailwind| 
+| Taunt| Thief| Thunder Wave| Torment| 
+| Toxic| Twister| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Murkrow][21]| 
-| [Delibird][22]| [Skarmory][23]| [Torchic][24]| [Combusken][25]| 
-| [Blaziken][26]| [Taillow][27]| [Swellow][28]| [Wingull][29]| 
-| [Pelipper][30]| [Swablu][31]| [Piplup][32]| [Prinplup][33]| 
-| [Empoleon][34]| [Starly][35]| [Staravia][36]| [Staraptor][37]| 
-| [Honchkrow][38]| [Pidove][39]| [Tranquill][40]| [Unfezant][41]| 
-| [Sigilyph][42]| [Fletchling][43]| [Fletchinder][44]| [Talonflame][45]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Aerodactyl|16]]| [[Hoothoot|17]]| 
+| [[Noctowl|18]]| [[Natu|19]]| [[Xatu|20]]| [[Murkrow|21]]| 
+| [[Delibird|22]]| [[Skarmory|23]]| [[Torchic|24]]| [[Combusken|25]]| 
+| [[Blaziken|26]]| [[Taillow|27]]| [[Swellow|28]]| [[Wingull|29]]| 
+| [[Pelipper|30]]| [[Swablu|31]]| [[Piplup|32]]| [[Prinplup|33]]| 
+| [[Empoleon|34]]| [[Starly|35]]| [[Staravia|36]]| [[Staraptor|37]]| 
+| [[Honchkrow|38]]| [[Pidove|39]]| [[Tranquill|40]]| [[Unfezant|41]]| 
+| [[Sigilyph|42]]| [[Fletchling|43]]| [[Fletchinder|44]]| [[Talonflame|45]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
-| Birch Forest| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
+| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
+| JungleEdge| 
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|46]]-------[[Home|47]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Chingling
 [2]: https://github.com/Thutmose/Pokecube/wiki/Mismagius

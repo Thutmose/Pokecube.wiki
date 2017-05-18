@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Electabuzz][2]<- | ->[Pinsir][1] |
-#Magmar
+| [[Electabuzz|2]]<- | ->[[Pinsir|1]] |
+# Magmar
  | 
 --- | ---
 | Type: Fire
 Number: 126| 
 
 ![][3]![][4]
-##Description
+## Description
 Magmar is a Fire Pokemob. 
-Magmar evolves from [Magby][5].
+Magmar evolves from [[Magby|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Smog| 
@@ -30,29 +30,32 @@ Magmar evolves from [Magby][5].
 | 42| Sunny Day| 
 | 49| Flamethrower| 
 | 55| Fire Blast| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Hyper Beam| Psychic| 
-| Brick Break| Double Team| Facade| Flame Charge| 
-| Rest| Attract| Thief| Low Sweep| 
-| Round| Overheat| Focus Blast| Incinerate| 
-| Will-O-Wisp| Giga Impact| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Strength| Belch| Belly Drum| Cross Chop| 
-| Dynamic Punch| Flare Blitz| Focus Energy| Iron Tail| 
-| Karate Chop| Mach Punch| Mega Punch| Screech| 
-| Thunder Punch| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Captivate| 
+| Confide| Counter| Covet| Double-Edge| 
+| Double Team| Dual Chop| Endure| Facade| 
+| Flame Charge| Fling| Focus Blast| Focus Punch| 
+| Frustration| Giga Impact| Headbutt| Heat Wave| 
+| Helping Hand| Hidden Power| Hyper Beam| Incinerate| 
+| Iron Tail| Low Kick| Low Sweep| Mega Kick| 
+| Mimic| Mud-Slap| Natural Gift| Overheat| 
+| Power-Up Punch| Protect| Psychic| Rest| 
+| Return| Rock Smash| Round| Secret Power| 
+| Seismic Toss| Sleep Talk| Snore| Strength| 
+| Substitute| Swagger| Thief| Thunder Punch| 
+| Toxic| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magmar][6]| [Magby][7]| 
-##Biomes Found in
+| [[Magmar|6]]| [[Magby|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pinsir
 [2]: https://github.com/Thutmose/Pokecube/wiki/Electabuzz

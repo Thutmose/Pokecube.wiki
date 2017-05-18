@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Huntail][2]<- | ->[Relicanth][1] |
-#Gorebyss
+| [[Huntail|2]]<- | ->[[Relicanth|1]] |
+# Gorebyss
  | 
 --- | ---
 | Type: Water
 Number: 368| 
 
 ![][3]![][4]
-##Description
+## Description
 Gorebyss is a Water Pokemob. 
-Gorebyss evolves from [Clamperl][5].
+Gorebyss evolves from [[Clamperl|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Whirlpool| 
@@ -22,36 +22,41 @@ Gorebyss evolves from [Clamperl][5].
 | 11| Draining Kiss| 
 | 14| Water Pulse| 
 | 16| Amnesia| 
+| 19| Aqua Ring| 
 | 23| Captivate| 
 | 26| Dive| 
+| 29| Baton Pass| 
 | 34| Psychic| 
 | 39| Aqua Tail| 
 | 45| Coil| 
 | 50| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Shadow Ball| 
-| Double Team| Facade| Rest| Attract| 
-| Round| Scald| Giga Impact| Infestation| 
-| Swagger| Substitute| Secret Power| Confide| 
-| Surf| Waterfall| Body Slam| Brine| 
-| Confuse Ray| Mud Sport| Muddy Water| Supersonic| 
-##Compatible for Breeding
+| Attract| Bind| Blizzard| Bounce| 
+| Confide| Double-Edge| Double Team| Facade| 
+| Frustration| Giga Impact| Hail| Hidden Power| 
+| Hyper Beam| Ice Beam| Icy Wind| Infestation| 
+| Mimic| Mud-Slap| Natural Gift| Protect| 
+| Psych Up| Rain Dance| Rest| Return| 
+| Round| Safeguard| Scald| Secret Power| 
+| Shadow Ball| Signal Beam| Sleep Talk| Snore| 
+| Substitute| Surf| Swagger| Swift| 
+| Toxic| Waterfall| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Clamperl][18]| [Huntail][19]| [Gorebyss][20]| [Relicanth][21]| 
-| [Alomomola][22]| [Stunfisk][23]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Clamperl|18]]| [[Huntail|19]]| [[Gorebyss|20]]| [[Relicanth|21]]| 
+| [[Alomomola|22]]| [[Stunfisk|23]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 
-[List of Pokemobs][24]-------[Home][25]
+[[List of Pokemobs|24]]-------[[Home|25]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
 [2]: https://github.com/Thutmose/Pokecube/wiki/Huntail

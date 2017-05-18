@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Teddiursa][2]<- | ->[Slugma][1] |
-#Ursaring
+| [[Teddiursa|2]]<- | ->[[Slugma|1]] |
+# Ursaring
  | 
 --- | ---
 | Type: Normal
 Number: 217| 
 
 ![][3]![][4]
-##Description
+## Description
 Ursaring is a Normal Pokemob. 
-Ursaring evolves from [Teddiursa][5].
+Ursaring evolves from [[Teddiursa|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hammer Arm| 
@@ -31,33 +31,39 @@ Ursaring evolves from [Teddiursa][5].
 | 49| Snore| 
 | 58| Thrash| 
 | 67| Hammer Arm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Bulk Up| 
-| Hidden Power| Sunny Day| Hyper Beam| Rain Dance| 
-| Smack Down| Earthquake| Dig| Brick Break| 
-| Double Team| Rock Tomb| Aerial Ace| Facade| 
-| Attract| Thief| Round| Focus Blast| 
-| Shadow Claw| Payback| Retaliate| Giga Impact| 
-| Stone Edge| Swords Dance| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Strength| 
-| Belly Drum| Chip Away| Close Combat| Counter| 
-| Cross Chop| Crunch| Double-Edge| Metal Claw| 
-| Night Slash| Play Rough| Seismic Toss| Take Down| 
-| Yawn| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Avalanche| Body Slam| 
+| Brick Break| Bulk Up| Bulldoze| Captivate| 
+| Confide| Cut| Defense Curl| Dig| 
+| Double Team| Dynamic Punch| Earthquake| Endure| 
+| Facade| Fire Punch| Fling| Focus Blast| 
+| Focus Punch| Frustration| Fury Cutter| Giga Impact| 
+| Gunk Shot| Headbutt| Hidden Power| Hone Claws| 
+| Hyper Beam| Hyper Voice| Ice Punch| Last Resort| 
+| Low Kick| Mega Kick| Mega Punch| Metronome| 
+| Mimic| Mud-Slap| Natural Gift| Payback| 
+| Power-Up Punch| Protect| Rain Dance| Retaliate| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Rollout| Round| Secret Power| 
+| Seed Bomb| Shadow Claw| Sleep Talk| Smack Down| 
+| Stone Edge| Strength| Substitute| Sunny Day| 
+| Superpower| Swagger| Swift| Swords Dance| 
+| Taunt| Thief| Thunder Punch| Torment| 
+| Toxic| Uproar| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 
-##Biomes Found in
+| [[Teddiursa|6]]| [[Ursaring|7]]| [[Cubchoo|8]]| [[Beartic|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Cold Taiga M| Mega Taiga Hills| TaigaHills| Cold Taiga Hills| 
-| Cold Taiga| Mega Taiga| Taiga| Cave| 
+| Cold Taiga M| Mega Taiga Hills| Taiga M| TaigaHills| 
+| Cold Taiga Hills| Cold Taiga| Mega Taiga| Taiga| 
+| Cave| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Slugma
 [2]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa

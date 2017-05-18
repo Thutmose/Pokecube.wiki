@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Cranidos][2]<- | ->[Shieldon][1] |
-#Rampardos
+| [[Cranidos|2]]<- | ->[[Shieldon|1]] |
+# Rampardos
  | 
 --- | ---
 | Type: Rock
 Number: 409| 
 
 ![][3]![][4]
-##Description
+## Description
 Rampardos is a Rock Pokemob. 
-Rampardos evolves from [Cranidos][5].
+Rampardos evolves from [[Cranidos|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Headbutt| 
@@ -23,35 +23,40 @@ Rampardos evolves from [Cranidos][5].
 | 19| Scary Face| 
 | 24| Assurance| 
 | 28| Chip Away| 
+| 30| Endeavor| 
 | 36| Ancient Power| 
 | 43| Zen Headbutt| 
 | 51| Screech| 
 | 58| Head Smash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Smack Down| Thunderbolt| Thunder| Earthquake| 
-| Dig| Brick Break| Double Team| Flamethrower| 
-| Sandstorm| Fire Blast| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Focus Blast| Incinerate| Payback| Giga Impact| 
-| Rock Polish| Stone Edge| Swords Dance| Bulldoze| 
-| Rock Slide| Dragon Tail| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Cut| Surf| Strength| Crunch| 
-| Curse| Double-Edge| Hammer Arm| Iron Head| 
-| Iron Tail| Slam| Stomp| Thrash| 
-| Whirlwind| 
-##Compatible for Breeding
+| Attract| Avalanche| Blizzard| Brick Break| 
+| Bulldoze| Captivate| Confide| Cut| 
+| Dig| Double Team| Dragon Pulse| Dragon Tail| 
+| Earth Power| Earthquake| Endure| Facade| 
+| Fire Blast| Fire Punch| Flamethrower| Fling| 
+| Focus Blast| Focus Punch| Frustration| Giga Impact| 
+| Hidden Power| Hyper Beam| Ice Beam| Incinerate| 
+| Iron Head| Iron Tail| Mud-Slap| Natural Gift| 
+| Outrage| Pain Split| Payback| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Return| 
+| Roar| Rock Polish| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Sandstorm| Secret Power| 
+| Shock Wave| Sleep Talk| Smack Down| Snore| 
+| Spite| Stealth Rock| Stone Edge| Strength| 
+| Substitute| Sunny Day| Superpower| Surf| 
+| Swagger| Swords Dance| Thief| Thunder| 
+| Thunderbolt| Thunder Punch| Toxic| Uproar| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Cranidos

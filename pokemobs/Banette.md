@@ -1,62 +1,74 @@
 | | | 
 | --- | --- | 
-| [Shuppet][2]<- | ->[Duskull][1] |
-#Banette
+| [[Shuppet|2]]<- | ->[[Duskull|1]] |
+# Banette
  | 
 --- | ---
 | Type: Ghost
 Number: 354| 
 
 ![][3]![][4]
-##Description
+## Description
 Banette is a Ghost Pokemob. 
-Banette evolves from [Shuppet][5].
+Banette evolves from [[Shuppet|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Phantom Force| 
 | -| Knock Off| 
 | -| Screech| 
 | -| Night Shade| 
+| -| Spite| 
 | 4| Screech| 
 | 7| Night Shade| 
+| 10| Spite| 
 | 13| Shadow Sneak| 
 | 16| Will-O-Wisp| 
 | 19| Feint Attack| 
 | 22| Hex| 
 | 26| Curse| 
 | 30| Shadow Ball| 
+| 34| Embargo| 
 | 40| Sucker Punch| 
+| 46| Snatch| 
+| 52| Grudge| 
+| 58| Trick| 
 | 64| Phantom Force| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Thunderbolt| Thunder| 
-| Psychic| Double Team| Facade| Rest| 
-| Attract| Thief| Round| Charge Beam| 
-| Shadow Claw| Payback| Giga Impact| Flash| 
-| Thunder Wave| Infestation| Dream Eater| Swagger| 
-| Substitute| Secret Power| Dark Pulse| Dazzling Gleam| 
-| Confide| Astonish| Confuse Ray| Gunk Shot| 
-| Ominous Wind| Pursuit| 
-##Compatible for Breeding
+| Attract| Body Slam| Calm Mind| Captivate| 
+| Charge Beam| Confide| Dark Pulse| Dazzling Gleam| 
+| Double-Edge| Double Team| Dream Eater| Endure| 
+| Facade| Flash| Fling| Foul Play| 
+| Frustration| Giga Impact| Headbutt| Hidden Power| 
+| Hyper Beam| Icy Wind| Infestation| Magic Coat| 
+| Magic Room| Metronome| Mimic| Mud-Slap| 
+| Natural Gift| Nightmare| Pain Split| Payback| 
+| Protect| Psychic| Psych Up| Rain Dance| 
+| Rest| Return| Role Play| Round| 
+| Secret Power| Shadow Claw| Shock Wave| Skill Swap| 
+| Sleep Talk| Snore| Substitute| Sunny Day| 
+| Swagger| Taunt| Telekinesis| Thief| 
+| Thunder| Thunderbolt| Thunder Wave| Torment| 
+| Toxic| Trick Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Baltoy][6]| [Claydol][7]| [Shuppet][8]| [Banette][9]| 
-##Biomes Found in
+| [[Baltoy|6]]| [[Claydol|7]]| [[Shuppet|8]]| [[Banette|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| 
-##Alternate Formes
+| Roofed Forest M| Roofed Forest| 
+## Alternate Formes
 ##Mega Banette
 | |
 | --- |
 | Type: Ghost |
 ![][10]![][11]
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Duskull
 [2]: https://github.com/Thutmose/Pokecube/wiki/Shuppet

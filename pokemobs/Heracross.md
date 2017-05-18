@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Shuckle][2]<- | ->[Sneasel][1] |
-#Heracross
+| [[Shuckle|2]]<- | ->[[Sneasel|1]] |
+# Heracross
  | 
 --- | ---
 | Type: Bug/Fighting
 Number: 214| 
 
 ![][3]![][4]
-##Description
+## Description
 Heracross is a Bug/Fighting Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Arm Thrust| 
@@ -20,6 +20,7 @@ Heracross is a Bug/Fighting Pokemob.
 | -| Tackle| 
 | -| Leer| 
 | -| Horn Attack| 
+| -| Endure| 
 | 7| Feint| 
 | 10| Aerial Ace| 
 | 16| Chip Away| 
@@ -30,48 +31,52 @@ Heracross is a Bug/Fighting Pokemob.
 | 34| Take Down| 
 | 37| Megahorn| 
 | 43| Close Combat| 
-##TM or Egg Moves List
+| 46| Reversal| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Bulk Up| Venoshock| Hidden Power| 
-| Sunny Day| Hyper Beam| Rain Dance| Smack Down| 
-| Earthquake| Dig| Double Team| Rock Tomb| 
-| Facade| Rest| Attract| Thief| 
-| Round| Focus Blast| False Swipe| Shadow Claw| 
-| Retaliate| Giga Impact| Stone Edge| Swords Dance| 
-| Struggle Bug| Bulldoze| Rock Slide| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Cut| Strength| Bide| Double-Edge| 
-| Focus Punch| Harden| Pursuit| Revenge| 
-| Rock Blast| Seismic Toss| 
-##Compatible for Breeding
+| Attract| Body Slam| Bug Bite| Bulk Up| 
+| Bulldoze| Captivate| Confide| Cut| 
+| Dig| Double Team| Earthquake| Facade| 
+| False Swipe| Fling| Focus Blast| Focus Punch| 
+| Frustration| Fury Cutter| Giga Impact| Headbutt| 
+| Helping Hand| Hidden Power| Hyper Beam| Iron Defense| 
+| Knock Off| Low Kick| Mimic| Natural Gift| 
+| Protect| Rain Dance| Rest| Retaliate| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Secret Power| Shadow Claw| Sleep Talk| 
+| Smack Down| Snore| Stone Edge| Strength| 
+| Struggle Bug| Substitute| Sunny Day| Swagger| 
+| Swords Dance| Thief| Toxic| Vacuum Wave| 
+| Venoshock| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 
-| [Kakuna][9]| [Beedrill][10]| [Venomoth][11]| [Scyther][12]| 
-| [Pinsir][13]| [Ledyba][14]| [Ledian][15]| [Yanma][16]| 
-| [Pineco][17]| [Forretress][18]| [Scizor][19]| [Heracross][20]| 
-| [Wurmple][21]| [Silcoon][22]| [Beautifly][23]| [Cascoon][24]| 
-| [Dustox][25]| [Surskit][26]| [Masquerain][27]| [Nincada][28]| 
-| [Ninjask][29]| [Shedinja][30]| [Trapinch][31]| [Vibrava][32]| 
-| [Burmy][33]| [Wormadam][34]| [Mothim][35]| [Combee][36]| 
-| [Vespiquen][37]| [Yanmega][38]| [Dwebble][39]| [Crustle][40]| 
-| [Durant][41]| [Larvesta][42]| [Volcarona][43]| [Genesect][44]| 
-| [Scatterbug][45]| [Spewpa][46]| [Vivillon][47]| 
-##Biomes Found in
+| [[Caterpie|5]]| [[Metapod|6]]| [[Butterfree|7]]| [[Weedle|8]]| 
+| [[Kakuna|9]]| [[Beedrill|10]]| [[Venomoth|11]]| [[Scyther|12]]| 
+| [[Pinsir|13]]| [[Ledyba|14]]| [[Ledian|15]]| [[Yanma|16]]| 
+| [[Pineco|17]]| [[Forretress|18]]| [[Scizor|19]]| [[Heracross|20]]| 
+| [[Wurmple|21]]| [[Silcoon|22]]| [[Beautifly|23]]| [[Cascoon|24]]| 
+| [[Dustox|25]]| [[Surskit|26]]| [[Masquerain|27]]| [[Nincada|28]]| 
+| [[Ninjask|29]]| [[Shedinja|30]]| [[Trapinch|31]]| [[Vibrava|32]]| 
+| [[Burmy|33]]| [[Wormadam|34]]| [[Mothim|35]]| [[Combee|36]]| 
+| [[Vespiquen|37]]| [[Yanmega|38]]| [[Dwebble|39]]| [[Crustle|40]]| 
+| [[Durant|41]]| [[Larvesta|42]]| [[Volcarona|43]]| [[Genesect|44]]| 
+| [[Scatterbug|45]]| [[Spewpa|46]]| [[Vivillon|47]]| [[Venonat|48]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Birch Forest Hills| Flower Forest| Birch Forest M| JungleHills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Jungle| 
+| Birch Forest Hills| Flower Forest| Redwood Taiga Hills M| Birch Forest M| 
+| JungleHills| ForestHills| JungleEdge M| Jungle| 
 | Jungle M| JungleEdge| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Heracross
 | |
 | --- |
 | Type: Bug/Fighting |
-![][48]![][49]
+![][49]![][50]
 
-[List of Pokemobs][50]-------[Home][51]
+[[List of Pokemobs|51]]-------[[Home|52]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
 [2]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
@@ -120,7 +125,8 @@ Heracross is a Bug/Fighting Pokemob.
 [45]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [46]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [47]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[48]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Heracross%20Mega.png
-[49]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Heracross%20MegaS.png
-[50]: pokemobList
-[51]: Home
+[48]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[49]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Heracross%20Mega.png
+[50]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Heracross%20MegaS.png
+[51]: pokemobList
+[52]: Home

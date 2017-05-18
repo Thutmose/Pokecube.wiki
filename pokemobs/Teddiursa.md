@@ -1,19 +1,20 @@
 | | | 
 | --- | --- | 
-| [Sneasel][2]<- | ->[Ursaring][1] |
-#Teddiursa
+| [[Sneasel|2]]<- | ->[[Ursaring|1]] |
+# Teddiursa
  | 
 --- | ---
 | Type: Normal
 Number: 216| 
 
 ![][3]![][4]
-##Description
+## Description
 Teddiursa is a Normal Pokemob. 
-Teddiursa evolves into [Ursaring][5] at Level 30. 
-##Natural Moves List
+Teddiursa evolves into [[Ursaring|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Fling| 
 | -| Covet| 
 | -| Scratch| 
 | -| Baby-Doll Eyes| 
@@ -28,31 +29,38 @@ Teddiursa evolves into [Ursaring][5] at Level 30.
 | 43| Rest| 
 | 43| Snore| 
 | 50| Thrash| 
-##TM or Egg Moves List
+| 57| Fling| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Bulk Up| 
-| Hidden Power| Sunny Day| Rain Dance| Earthquake| 
-| Dig| Brick Break| Double Team| Rock Tomb| 
-| Aerial Ace| Facade| Attract| Thief| 
-| Round| Shadow Claw| Payback| Retaliate| 
-| Swords Dance| Bulldoze| Rock Slide| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Cut| Strength| Belly Drum| 
-| Chip Away| Close Combat| Counter| Cross Chop| 
-| Crunch| Double-Edge| Metal Claw| Night Slash| 
-| Play Rough| Seismic Toss| Take Down| Yawn| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Brick Break| 
+| Bulk Up| Bulldoze| Captivate| Confide| 
+| Cut| Defense Curl| Dig| Double Team| 
+| Dynamic Punch| Earthquake| Endure| Facade| 
+| Fire Punch| Focus Punch| Frustration| Fury Cutter| 
+| Gunk Shot| Headbutt| Hidden Power| Hone Claws| 
+| Hyper Voice| Ice Punch| Last Resort| Leer| 
+| Mega Kick| Mega Punch| Metronome| Mimic| 
+| Mud-Slap| Natural Gift| Payback| Power-Up Punch| 
+| Protect| Rain Dance| Retaliate| Return| 
+| Roar| Rock Slide| Rock Smash| Rock Tomb| 
+| Rollout| Round| Secret Power| Seed Bomb| 
+| Shadow Claw| Sleep Talk| Strength| Substitute| 
+| Sunny Day| Superpower| Swagger| Swift| 
+| Swords Dance| Taunt| Thief| Thunder Punch| 
+| Torment| Toxic| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 
-##Biomes Found in
+| [[Teddiursa|6]]| [[Ursaring|7]]| [[Cubchoo|8]]| [[Beartic|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Cold Taiga M| Mega Taiga Hills| TaigaHills| Cold Taiga Hills| 
-| Cold Taiga| Mega Taiga| Taiga| Cave| 
+| Cold Taiga M| Mega Taiga Hills| Taiga M| TaigaHills| 
+| Cold Taiga Hills| Cold Taiga| Mega Taiga| Taiga| 
+| Cave| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
 [2]: https://github.com/Thutmose/Pokecube/wiki/Sneasel

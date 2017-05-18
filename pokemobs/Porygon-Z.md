@@ -1,51 +1,64 @@
 | | | 
 | --- | --- | 
-| [Mamoswine][2]<- | ->[Gallade][1] |
-#Porygon-Z
+| [[Mamoswine|2]]<- | ->[[Gallade|1]] |
+# Porygon-Z
  | 
 --- | ---
 | Type: Normal
 Number: 474| 
 
 ![][3]![][4]
-##Description
+## Description
 Porygon-Z is a Normal Pokemob. 
-Porygon-Z evolves from [Porygon2][5].
+Porygon-Z evolves from [[Porygon2|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Trick Room| 
 | -| Zap Cannon| 
+| -| Magic Coat| 
+| -| Conversion 2| 
 | -| Tackle| 
 | -| Nasty Plot| 
 | 7| Psybeam| 
 | 12| Agility| 
 | 18| Recover| 
+| 23| Magnet Rise| 
 | 29| Signal Beam| 
+| 34| Embargo| 
 | 40| Discharge| 
+| 45| Lock-On| 
 | 50| Tri Attack| 
+| 56| Magic Coat| 
 | 62| Zap Cannon| 
 | 67| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Psychic| Shadow Ball| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Thief| Round| Charge Beam| Giga Impact| 
-| Flash| Thunder Wave| Dream Eater| Swagger| 
-| Substitute| Secret Power| Dark Pulse| Confide| 
-##Compatible for Breeding
+| Aerial Ace| Blizzard| Charge Beam| Confide| 
+| Dark Pulse| Double Team| Dream Eater| Electroweb| 
+| Endure| Facade| Flash| Foul Play| 
+| Frustration| Giga Impact| Gravity| Hidden Power| 
+| Ice Beam| Icy Wind| Iron Tail| Last Resort| 
+| Natural Gift| Pain Split| Protect| Psychic| 
+| Psych Up| Psyshock| Rain Dance| Recycle| 
+| Rest| Return| Round| Secret Power| 
+| Shadow Ball| Shock Wave| Sleep Talk| Snore| 
+| Solar Beam| Substitute| Sunny Day| Swagger| 
+| Swift| Thief| Thunder| Thunderbolt| 
+| Thunder Wave| Toxic| Trick| Uproar| 
+| Wonder Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Porygon][6]| [Porygon2][7]| [Porygon-Z][8]| 
-##Biomes Found in
+| [[Porygon|6]]| [[Porygon2|7]]| [[Porygon-Z|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Gallade
 [2]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine

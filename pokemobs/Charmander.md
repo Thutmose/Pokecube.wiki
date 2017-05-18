@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Venusaur][2]<- | ->[Charmeleon][1] |
-#Charmander
+| [[Venusaur|2]]<- | ->[[Charmeleon|1]] |
+# Charmander
  | 
 --- | ---
 | Type: Fire
 Number: 004| 
 
 ![][3]![][4]
-##Description
+## Description
 Charmander is a Fire Pokemob. 
-Charmander evolves into [Charmeleon][5] at Level 16. 
-##Natural Moves List
+Charmander evolves into [[Charmeleon|5]] at Level 16. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -26,36 +26,41 @@ Charmander evolves into [Charmeleon][5] at Level 16.
 | 37| Flamethrower| 
 | 43| Fire Spin| 
 | 46| Inferno| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Toxic| Hidden Power| 
-| Sunny Day| Dig| Brick Break| Double Team| 
-| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
-| Flame Charge| Rest| Attract| Round| 
-| Echoed Voice| Overheat| Incinerate| Will-O-Wisp| 
-| Shadow Claw| Swords Dance| Rock Slide| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Cut| Strength| Air Cutter| 
-| Ancient Power| Belly Drum| Bite| Counter| 
-| Crunch| Dragon Dance| Dragon Pulse| Dragon Rush| 
-| Flare Blitz| Focus Punch| Metal Claw| Outrage| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Brick Break| 
+| Captivate| Celebrate| Confide| Cut| 
+| Defense Curl| Dig| Double-Edge| Double Team| 
+| Dragon Claw| Dragon Pulse| Dynamic Punch| Echoed Voice| 
+| Endure| Facade| Fire Blast| Fire Pledge| 
+| Fire Punch| Flame Charge| Fling| Focus Punch| 
+| Frustration| Fury Cutter| Headbutt| Heat Wave| 
+| Hidden Power| Hone Claws| Incinerate| Iron Tail| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Overheat| Power-Up Punch| Protect| 
+| Rest| Return| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Secret Power| Seismic Toss| 
+| Shadow Claw| Sleep Talk| Snore| Strength| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Swords Dance| Thunder Punch| Toxic| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 
-| [Slowbro][10]| [Treecko][11]| [Grovyle][12]| [Sceptile][13]| 
-##Biomes Found in
+| [[Charmander|6]]| [[Charmeleon|7]]| [[Charizard|8]]| [[Slowpoke|9]]| 
+| [[Slowbro|10]]| [[Mega Slowbro|11]]| [[Treecko|12]]| [[Grovyle|13]]| 
+| [[Mega Sceptile|14]]| [[Sceptile|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
@@ -67,8 +72,10 @@ Charmander evolves into [Charmeleon][5] at Level 16.
 [8]: https://github.com/Thutmose/Pokecube/wiki/Charizard
 [9]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
 [10]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[11]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[12]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[13]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[14]: pokemobList
-[15]: Home
+[11]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
+[12]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[13]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[14]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
+[15]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[16]: pokemobList
+[17]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Skorupi][2]<- | ->[Croagunk][1] |
-#Drapion
+| [[Skorupi|2]]<- | ->[[Croagunk|1]] |
+# Drapion
  | 
 --- | ---
 | Type: Poison/Dark
 Number: 452| 
 
 ![][3]![][4]
-##Description
+## Description
 Drapion is a Poison/Dark Pokemob. 
-Drapion evolves from [Skorupi][5].
+Drapion evolves from [[Skorupi|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Thunder Fang| 
@@ -36,34 +36,35 @@ Drapion evolves from [Skorupi][5].
 | 49| Crunch| 
 | 53| Fell Stinger| 
 | 57| Cross Poison| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Earthquake| Dig| 
-| Shadow Ball| Brick Break| Double Team| Sludge Bomb| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| False Swipe| 
-| Payback| Retaliate| Giga Impact| Flash| 
-| Swords Dance| Struggle Bug| Bulldoze| Rock Slide| 
-| X-Scissor| Infestation| Poison Jab| Swagger| 
-| Substitute| Rock Smash| Secret Power| Snarl| 
-| Dark Pulse| Confide| Cut| Strength| 
-| Agility| Confuse Ray| Feint Attack| Iron Tail| 
-| Poison Tail| Sand Attack| Screech| Slash| 
-| Twineedle| Whirlwind| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Brick Break| 
+| Bulldoze| Captivate| Confide| Cut| 
+| Dark Pulse| Dig| Double Team| Earthquake| 
+| Endure| Facade| False Swipe| Flash| 
+| Fling| Frustration| Fury Cutter| Giga Impact| 
+| Headbutt| Hidden Power| Hyper Beam| Infestation| 
+| Iron Tail| Mud-Slap| Natural Gift| Payback| 
+| Poison Jab| Protect| Rain Dance| Rest| 
+| Retaliate| Return| Roar| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Secret Power| 
+| Shadow Ball| Sleep Talk| Sludge Bomb| Snarl| 
+| Snore| Strength| Struggle Bug| Substitute| 
+| Sunny Day| Swagger| Swords Dance| Taunt| 
+| Thief| Torment| Toxic| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
-| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
-| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
-##Biomes Found in
+| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
+| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
+| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][17]-------[Home][18]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
 [2]: https://github.com/Thutmose/Pokecube/wiki/Skorupi

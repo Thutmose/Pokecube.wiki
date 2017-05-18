@@ -1,21 +1,22 @@
 | | | 
 | --- | --- | 
-| [Granbull][2]<- | ->[Scizor][1] |
-#Qwilfish
+| [[Granbull|2]]<- | ->[[Scizor|1]] |
+# Qwilfish
  | 
 --- | ---
 | Type: Water/Poison
 Number: 211| 
 
 ![][3]![][4]
-##Description
+## Description
 Qwilfish is a Water/Poison Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Fell Stinger| 
 | -| Hydro Pump| 
+| -| Destiny Bond| 
 | -| Water Gun| 
 | -| Spikes| 
 | -| Tackle| 
@@ -25,40 +26,47 @@ Qwilfish is a Water/Poison Pokemob.
 | 13| Bubble| 
 | 17| Rollout| 
 | 21| Toxic Spikes| 
+| 25| Stockpile| 
+| 25| Spit Up| 
 | 29| Revenge| 
 | 33| Brine| 
 | 37| Pin Missile| 
 | 41| Take Down| 
 | 45| Aqua Tail| 
 | 49| Poison Jab| 
+| 53| Destiny Bond| 
 | 57| Hydro Pump| 
 | 60| Fell Stinger| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Venoshock| Hidden Power| 
-| Ice Beam| Blizzard| Rain Dance| Shadow Ball| 
-| Double Team| Sludge Wave| Sludge Bomb| Facade| 
-| Rest| Attract| Round| Scald| 
-| Explosion| Payback| Thunder Wave| Gyro Ball| 
-| Swagger| Substitute| Secret Power| Confide| 
-| Surf| Waterfall| Dive| Acid Spray| 
-| Aqua Jet| Astonish| Bubble Beam| Signal Beam| 
-| Supersonic| Water Pulse| 
-##Compatible for Breeding
+| Attract| Blizzard| Bounce| Captivate| 
+| Confide| Defense Curl| Dive| Double-Edge| 
+| Double Team| Endure| Explosion| Facade| 
+| Frustration| Gyro Ball| Hail| Headbutt| 
+| Hidden Power| Ice Beam| Icy Wind| Mimic| 
+| Natural Gift| Pain Split| Payback| Protect| 
+| Rain Dance| Rest| Return| Round| 
+| Scald| Secret Power| Self-Destruct| Shadow Ball| 
+| Shock Wave| Signal Beam| Sleep Talk| Sludge Bomb| 
+| Sludge Wave| Snore| Substitute| Surf| 
+| Swagger| Swift| Swords Dance| Taunt| 
+| Thunder Wave| Toxic| Venoshock| Waterfall| 
+| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 
-| [Lanturn][9]| [Qwilfish][10]| [Remoraid][11]| [Carvanha][12]| 
-| [Sharpedo][13]| [Barboach][14]| [Whiscash][15]| [Feebas][16]| 
-| [Huntail][17]| [Gorebyss][18]| [Relicanth][19]| [Alomomola][20]| 
-| [Stunfisk][21]| 
-##Biomes Found in
+| [[Goldeen|5]]| [[Seaking|6]]| [[Magikarp|7]]| [[Chinchou|8]]| 
+| [[Lanturn|9]]| [[Qwilfish|10]]| [[Remoraid|11]]| [[Carvanha|12]]| 
+| [[Sharpedo|13]]| [[Barboach|14]]| [[Whiscash|15]]| [[Feebas|16]]| 
+| [[Huntail|17]]| [[Gorebyss|18]]| [[Relicanth|19]]| [[Alomomola|20]]| 
+| [[Stunfisk|21]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][22]-------[Home][23]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Scizor
 [2]: https://github.com/Thutmose/Pokecube/wiki/Granbull

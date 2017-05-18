@@ -1,30 +1,31 @@
 | | | 
 | --- | --- | 
-| [Krokorok][2]<- | ->[Darumaka][1] |
-#Krookodile
+| [[Krokorok|2]]<- | ->[[Darumaka|1]] |
+# Krookodile
  | 
 --- | ---
 | Type: Ground/Dark
 Number: 553| 
 
 ![][3]![][4]
-##Description
+## Description
 Krookodile is a Ground/Dark Pokemob. 
-Krookodile evolves from [Krokorok][5].
+Krookodile evolves from [[Krokorok|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Outrage| 
 | -| Leer| 
-| -| Rage| 
 | -| Bite| 
 | -| Sand Attack| 
 | 4| Bite| 
 | 7| Sand Attack| 
+| 10| Torment| 
 | 13| Sand Tomb| 
 | 16| Assurance| 
 | 19| Mud-Slap| 
+| 22| Embargo| 
 | 25| Swagger| 
 | 28| Crunch| 
 | 32| Dig| 
@@ -33,33 +34,36 @@ Krookodile evolves from [Krokorok][5].
 | 48| Sandstorm| 
 | 54| Earthquake| 
 | 60| Outrage| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Bulk Up| Hidden Power| Hyper Beam| Smack Down| 
-| Brick Break| Double Team| Sludge Bomb| Rock Tomb| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Low Sweep| Round| Focus Blast| 
-| Incinerate| Shadow Claw| Payback| Retaliate| 
-| Giga Impact| Stone Edge| Bulldoze| Rock Slide| 
-| Dragon Tail| Grass Knot| Substitute| Rock Smash| 
-| Secret Power| Snarl| Dark Pulse| Power-Up Punch| 
-| Confide| Cut| Strength| Counter| 
-| Double-Edge| Fire Fang| Focus Energy| Pursuit| 
-| Rock Climb| Thunder Fang| Uproar| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Block| 
+| Brick Break| Bulk Up| Bulldoze| Confide| 
+| Cut| Dark Pulse| Double Team| Dragon Claw| 
+| Dragon Pulse| Dragon Tail| Earth Power| Facade| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Grass Knot| Hidden Power| Hone Claws| 
+| Hyper Beam| Incinerate| Iron Tail| Knock Off| 
+| Low Kick| Low Sweep| Payback| Power-Up Punch| 
+| Protect| Rest| Retaliate| Return| 
+| Roar| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Secret Power| Shadow Claw| Sleep Talk| 
+| Sludge Bomb| Smack Down| Snarl| Snatch| 
+| Snore| Spite| Stealth Rock| Stone Edge| 
+| Strength| Substitute| Superpower| Taunt| 
+| Thief| Toxic| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 
-| [Krokorok][10]| [Krookodile][11]| 
-##Biomes Found in
+| [[Totodile|6]]| [[Croconaw|7]]| [[Feraligatr|8]]| [[Sandile|9]]| 
+| [[Krokorok|10]]| [[Krookodile|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
 [2]: https://github.com/Thutmose/Pokecube/wiki/Krokorok

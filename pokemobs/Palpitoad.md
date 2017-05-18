@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Tympole][2]<- | ->[Seismitoad][1] |
-#Palpitoad
+| [[Tympole|2]]<- | ->[[Seismitoad|1]] |
+# Palpitoad
  | 
 --- | ---
 | Type: Water/Ground
 Number: 536| 
 
 ![][3]![][4]
-##Description
+## Description
 Palpitoad is a Water/Ground Pokemob. 
-Palpitoad evolves into [Seismitoad][5] at Level 36. Palpitoad evolves from [Tympole][6].
+Palpitoad evolves into [[Seismitoad|5]] at Level 36. Palpitoad evolves from [[Tympole|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Bubble| 
@@ -23,32 +23,36 @@ Palpitoad evolves into [Seismitoad][5] at Level 36. Palpitoad evolves from [Tymp
 | 9| Round| 
 | 12| Bubble Beam| 
 | 16| Mud Shot| 
+| 20| Aqua Ring| 
 | 23| Uproar| 
 | 28| Muddy Water| 
 | 33| Rain Dance| 
+| 37| Flail| 
 | 42| Echoed Voice| 
 | 47| Hydro Pump| 
 | 51| Hyper Voice| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Double Team| 
-| Sludge Wave| Sludge Bomb| Facade| Rest| 
-| Attract| Scald| Bulldoze| Infestation| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Surf| Earth Power| Mud Bomb| 
-| Mud Sport| Snore| Water Pulse| 
-##Compatible for Breeding
+| After You| Attract| Bounce| Bulldoze| 
+| Confide| Double Team| Earth Power| Endeavor| 
+| Facade| Focus Punch| Frustration| Gastro Acid| 
+| Hail| Hidden Power| Icy Wind| Infestation| 
+| Protect| Rest| Return| Rock Smash| 
+| Scald| Secret Power| Sleep Talk| Sludge Bomb| 
+| Sludge Wave| Snore| Stealth Rock| Substitute| 
+| Surf| Swagger| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag][7]| [Poliwhirl][8]| [Poliwrath][9]| [Tympole][10]| 
-| [Palpitoad][11]| [Seismitoad][12]| 
-##Biomes Found in
+| [[Poliwag|7]]| [[Poliwhirl|8]]| [[Poliwrath|9]]| [[Tympole|10]]| 
+| [[Palpitoad|11]]| [[Seismitoad|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
 [2]: https://github.com/Thutmose/Pokecube/wiki/Tympole

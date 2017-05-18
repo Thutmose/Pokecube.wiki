@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Aggron][2]<- | ->[Manectric][1] |
-#Electrike
+| [[Medicham|2]]<- | ->[[Manectric|1]] |
+# Electrike
  | 
 --- | ---
 | Type: Electric
 Number: 309| 
 
 ![][3]![][4]
-##Description
+## Description
 Electrike is a Electric Pokemob. 
-Electrike evolves into [Manectric][5] at Level 26. 
-##Natural Moves List
+Electrike evolves into [[Manectric|5]] at Level 26. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -20,6 +20,7 @@ Electrike evolves into [Manectric][5] at Level 26.
 | 7| Howl| 
 | 10| Quick Attack| 
 | 13| Spark| 
+| 16| Odor Sleuth| 
 | 19| Thunder Fang| 
 | 24| Bite| 
 | 29| Discharge| 
@@ -27,32 +28,33 @@ Electrike evolves into [Manectric][5] at Level 26.
 | 39| Wild Charge| 
 | 44| Charge| 
 | 49| Thunder| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Rain Dance| Thunderbolt| 
-| Double Team| Flamethrower| Facade| Rest| 
-| Attract| Thief| Round| Charge Beam| 
-| Flash| Volt Switch| Swagger| Substitute| 
-| Secret Power| Snarl| Confide| Strength| 
-| Crunch| Curse| Electro Ball| Fire Fang| 
-| Flame Burst| Headbutt| Ice Fang| Shock Wave| 
-| Swift| Uproar| 
-##Compatible for Breeding
+| Attract| Body Slam| Captivate| Charge Beam| 
+| Confide| Double-Edge| Double Team| Endure| 
+| Facade| Flamethrower| Flash| Frustration| 
+| Hidden Power| Iron Tail| Light Screen| Magnet Rise| 
+| Mimic| Mud-Slap| Natural Gift| Protect| 
+| Rain Dance| Rest| Return| Round| 
+| Secret Power| Shock Wave| Signal Beam| Sleep Talk| 
+| Snarl| Snore| Strength| Substitute| 
+| Swagger| Thief| Thunderbolt| Toxic| 
+| Uproar| Volt Switch| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
-| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
-##Biomes Found in
+| [[Growlithe|6]]| [[Arcanine|7]]| [[Houndour|8]]| [[Houndoom|9]]| 
+| [[Poochyena|10]]| [[Mightyena|11]]| [[Electrike|12]]| [[Manectric|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Manectric
-[2]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[2]: https://github.com/Thutmose/Pokecube/wiki/Medicham
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electrike.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectrikeS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Manectric

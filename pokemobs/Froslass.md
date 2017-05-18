@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Dusknoir][2]<- | ->[Rotom][1] |
-#Froslass
+| [[Dusknoir|2]]<- | ->[[Rotom|1]] |
+# Froslass
  | 
 --- | ---
 | Type: Ice/Ghost
 Number: 478| 
 
 ![][3]![][4]
-##Description
+## Description
 Froslass is a Ice/Ghost Pokemob. 
-Froslass evolves from [Snorunt][5].
+Froslass evolves from [[Snorunt|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Destiny Bond| 
 | -| Powder Snow| 
 | -| Leer| 
 | -| Double Team| 
@@ -31,30 +32,36 @@ Froslass evolves from [Snorunt][5].
 | 42| Shadow Ball| 
 | 48| Blizzard| 
 | 54| Hail| 
-##TM or Egg Moves List
+| 61| Destiny Bond| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Ice Beam| Hyper Beam| 
-| Rain Dance| Thunderbolt| Thunder| Psychic| 
-| Facade| Rest| Attract| Round| 
-| Payback| Giga Impact| Flash| Thunder Wave| 
-| Frost Breath| Dream Eater| Swagger| Substitute| 
-| Secret Power| Confide| Avalanche| Bide| 
-| Fake Tears| Hex| Rollout| Spikes| 
-| Weather Ball| 
-##Compatible for Breeding
+| Attract| Block| Confide| Dream Eater| 
+| Embargo| Endure| Facade| Flash| 
+| Fling| Frost Breath| Frustration| Giga Impact| 
+| Headbutt| Hidden Power| Hyper Beam| Ice Beam| 
+| Ice Punch| Light Screen| Mud-Slap| Natural Gift| 
+| Pain Split| Payback| Protect| Psychic| 
+| Psych Up| Rain Dance| Rest| Return| 
+| Round| Safeguard| Secret Power| Shock Wave| 
+| Signal Beam| Sleep Talk| Snatch| Snore| 
+| Spite| Substitute| Sucker Punch| Swagger| 
+| Taunt| Telekinesis| Thunder| Thunderbolt| 
+| Thunder Wave| Torment| Toxic| Trick| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 
-| [Vanillish][10]| [Vanilluxe][11]| [Bergmite][12]| [Avalugg][13]| 
-##Biomes Found in
+| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
+| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Rotom
 [2]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir

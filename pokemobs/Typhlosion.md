@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Quilava][2]<- | ->[Totodile][1] |
-#Typhlosion
+| [[Quilava|2]]<- | ->[[Totodile|1]] |
+# Typhlosion
  | 
 --- | ---
 | Type: Fire
 Number: 157| 
 
 ![][3]![][4]
-##Description
+## Description
 Typhlosion is a Fire Pokemob. 
-Typhlosion evolves from [Quilava][5].
+Typhlosion evolves from [[Quilava|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Eruption| 
 | -| Double-Edge| 
 | -| Gyro Ball| 
 | -| Tackle| 
@@ -33,38 +34,44 @@ Typhlosion evolves from [Quilava][5].
 | 56| Inferno| 
 | 61| Rollout| 
 | 69| Double-Edge| 
-##TM or Egg Moves List
+| 74| Eruption| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Solar Beam| Earthquake| Dig| 
-| Brick Break| Double Team| Fire Blast| Rock Tomb| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Round| Overheat| Focus Blast| Incinerate| 
-| Will-O-Wisp| Shadow Claw| Giga Impact| Bulldoze| 
-| Rock Slide| Swagger| Substitute| Wild Charge| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Cut| Strength| Covet| Crush Claw| 
-| Double Kick| Extrasensory| Flame Burst| Flare Blitz| 
-| Fury Swipes| Howl| Thrash| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blast Burn| Body Slam| 
+| Brick Break| Bulldoze| Captivate| Confide| 
+| Counter| Covet| Cut| Dig| 
+| Double Team| Dynamic Punch| Earthquake| Endure| 
+| Facade| Fire Blast| Fire Pledge| Fire Punch| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Fury Cutter| Giga Impact| Headbutt| Heat Wave| 
+| Hidden Power| Hyper Beam| Incinerate| Low Kick| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Nature Power| Overheat| Power-Up Punch| 
+| Protect| Rest| Return| Roar| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Seismic Toss| Shadow Claw| Sleep Talk| 
+| Snore| Solar Beam| Strength| Substitute| 
+| Sunny Day| Swagger| Thunder Punch| Toxic| 
+| Wild Charge| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cyndaquil][6]| [Quilava][7]| [Typhlosion][8]| [Furret][9]| 
-| [Sneasel][10]| [Zigzagoon][11]| [Linoone][12]| [Buizel][13]| 
-| [Floatzel][14]| [Weavile][15]| [Oshawott][16]| [Dewott][17]| 
-| [Samurott][18]| [Patrat][19]| [Watchog][20]| 
-##Biomes Found in
+| [[Cyndaquil|6]]| [[Quilava|7]]| [[Typhlosion|8]]| [[Sentret|9]]| 
+| [[Furret|10]]| [[Sneasel|11]]| [[Zigzagoon|12]]| [[Linoone|13]]| 
+| [[Buizel|14]]| [[Floatzel|15]]| [[Weavile|16]]| [[Oshawott|17]]| 
+| [[Dewott|18]]| [[Samurott|19]]| [[Patrat|20]]| [[Watchog|21]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][21]-------[Home][22]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Totodile
 [2]: https://github.com/Thutmose/Pokecube/wiki/Quilava
@@ -74,17 +81,18 @@ Typhlosion evolves from [Quilava][5].
 [6]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
 [7]: https://github.com/Thutmose/Pokecube/wiki/Quilava
 [8]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[9]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[11]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[12]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[13]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[15]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[16]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[17]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[18]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[19]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[20]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[21]: pokemobList
-[22]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[10]: https://github.com/Thutmose/Pokecube/wiki/Furret
+[11]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
+[12]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
+[13]: https://github.com/Thutmose/Pokecube/wiki/Linoone
+[14]: https://github.com/Thutmose/Pokecube/wiki/Buizel
+[15]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
+[16]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[17]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[18]: https://github.com/Thutmose/Pokecube/wiki/Dewott
+[19]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[20]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[21]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[22]: pokemobList
+[23]: Home

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Tyrantrum][2]<- | ->[Aurorus][1] |
-#Amaura
+| [[Tyrantrum|2]]<- | ->[[Aurorus|1]] |
+# Amaura
  | 
 --- | ---
 | Type: Rock/Ice
 Number: 698| 
 
 ![][3]![][4]
-##Description
+## Description
 Amaura is a Rock/Ice Pokemob. 
-Amaura evolves into [Aurorus][5] at Level 39. 
-##Natural Moves List
+Amaura evolves into [[Aurorus|5]] at Level 39. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Growl| 
@@ -20,33 +20,41 @@ Amaura evolves into [Aurorus][5] at Level 39.
 | 10| Rock Throw| 
 | 13| Icy Wind| 
 | 15| Take Down| 
+| 18| Mist| 
 | 20| Aurora Beam| 
 | 26| Ancient Power| 
 | 30| Round| 
 | 34| Avalanche| 
 | 38| Hail| 
+| 41| Nature Power| 
+| 44| Encore| 
+| 47| Light Screen| 
 | 50| Ice Beam| 
 | 57| Hyper Beam| 
 | 65| Blizzard| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Roar| Toxic| Hidden Power| 
-| Rain Dance| Thunderbolt| Double Team| Sandstorm| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Echoed Voice| Charge Beam| Rock Polish| Flash| 
-| Stone Edge| Bulldoze| Frost Breath| Rock Slide| 
-| Dragon Tail| Dream Eater| Swagger| Substitute| 
-| Flash Cannon| Rock Smash| Secret Power| Dark Pulse| 
-| Confide| Discharge| Mirror Coat| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bulldoze| Calm Mind| 
+| Charge Beam| Confide| Dark Pulse| Double Team| 
+| Dragon Tail| Dream Eater| Earth Power| Echoed Voice| 
+| Facade| Flash| Flash Cannon| Frost Breath| 
+| Frustration| Hidden Power| Hyper Voice| Iron Defense| 
+| Iron Head| Iron Tail| Magnet Rise| Outrage| 
+| Protect| Psych Up| Rain Dance| Reflect| 
+| Rest| Return| Roar| Rock Polish| 
+| Rock Slide| Rock Smash| Rock Tomb| Safeguard| 
+| Sandstorm| Secret Power| Sleep Talk| Snore| 
+| Stealth Rock| Stone Edge| Substitute| Swagger| 
+| Thunderbolt| Toxic| Water Pulse| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
 [2]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum

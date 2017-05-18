@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Ninjask][2]<- | ->[Whismur][1] |
-#Shedinja
+| [[Ninjask|2]]<- | ->[[Whismur|1]] |
+# Shedinja
  | 
 --- | ---
 | Type: Bug/Ghost
 Number: 292| 
 
 ![][3]![][4]
-##Description
+## Description
 Shedinja is a Bug/Ghost Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -19,38 +19,44 @@ Shedinja is a Bug/Ghost Pokemob.
 | 5| Leech Life| 
 | 9| Sand Attack| 
 | 13| Fury Swipes| 
+| 17| Spite| 
 | 21| Shadow Sneak| 
+| 25| Mind Reader| 
 | 29| Confuse Ray| 
 | 33| Shadow Ball| 
+| 37| Grudge| 
+| 41| Heal Block| 
 | 45| Phantom Force| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Solar Beam| Dig| Double Team| 
-| Sandstorm| Aerial Ace| Facade| Rest| 
-| Thief| Round| False Swipe| Will-O-Wisp| 
-| Shadow Claw| Giga Impact| Flash| Struggle Bug| 
-| X-Scissor| Dream Eater| Swagger| Substitute| 
-| Secret Power| Confide| Cut| Bug Bite| 
-| Bug Buzz| Feint Attack| Gust| Night Slash| 
-| Silver Wind| 
-##Compatible for Breeding
+| Aerial Ace| Bug Bite| Confide| Cut| 
+| Dig| Double-Edge| Double Team| Dream Eater| 
+| Facade| False Swipe| Flash| Frustration| 
+| Fury Cutter| Giga Drain| Giga Impact| Hidden Power| 
+| Hone Claws| Hyper Beam| Mimic| Mud-Slap| 
+| Natural Gift| Nightmare| Protect| Rest| 
+| Return| Round| Sandstorm| Secret Power| 
+| Shadow Claw| Sleep Talk| Snore| Solar Beam| 
+| String Shot| Struggle Bug| Substitute| Sucker Punch| 
+| Sunny Day| Swagger| Telekinesis| Thief| 
+| Toxic| Trick| Will-O-Wisp| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][5]| [Metapod][6]| [Butterfree][7]| [Weedle][8]| 
-| [Kakuna][9]| [Beedrill][10]| [Venomoth][11]| [Scyther][12]| 
-| [Pinsir][13]| [Ledyba][14]| [Ledian][15]| [Yanma][16]| 
-| [Pineco][17]| [Forretress][18]| [Scizor][19]| [Heracross][20]| 
-| [Wurmple][21]| [Silcoon][22]| [Beautifly][23]| [Cascoon][24]| 
-| [Dustox][25]| [Surskit][26]| [Masquerain][27]| [Nincada][28]| 
-| [Ninjask][29]| [Shedinja][30]| [Trapinch][31]| [Vibrava][32]| 
-| [Burmy][33]| [Wormadam][34]| [Mothim][35]| [Combee][36]| 
-| [Vespiquen][37]| [Yanmega][38]| [Dwebble][39]| [Crustle][40]| 
-| [Durant][41]| [Larvesta][42]| [Volcarona][43]| [Genesect][44]| 
-| [Scatterbug][45]| [Spewpa][46]| [Vivillon][47]| 
+| [[Caterpie|5]]| [[Metapod|6]]| [[Butterfree|7]]| [[Weedle|8]]| 
+| [[Kakuna|9]]| [[Beedrill|10]]| [[Venonat|11]]| [[Venomoth|12]]| 
+| [[Scyther|13]]| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| 
+| [[Yanma|17]]| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| 
+| [[Heracross|21]]| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| 
+| [[Cascoon|25]]| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| 
+| [[Nincada|29]]| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| 
+| [[Vibrava|33]]| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| 
+| [[Combee|37]]| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| 
+| [[Crustle|41]]| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| 
+| [[Genesect|45]]| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| 
 
-[List of Pokemobs][48]-------[Home][49]
+[[List of Pokemobs|49]]-------[[Home|50]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Whismur
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ninjask
@@ -62,42 +68,43 @@ Shedinja is a Bug/Ghost Pokemob.
 [8]: https://github.com/Thutmose/Pokecube/wiki/Weedle
 [9]: https://github.com/Thutmose/Pokecube/wiki/Kakuna
 [10]: https://github.com/Thutmose/Pokecube/wiki/Beedrill
-[11]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
-[12]: https://github.com/Thutmose/Pokecube/wiki/Scyther
-[13]: https://github.com/Thutmose/Pokecube/wiki/Pinsir
-[14]: https://github.com/Thutmose/Pokecube/wiki/Ledyba
-[15]: https://github.com/Thutmose/Pokecube/wiki/Ledian
-[16]: https://github.com/Thutmose/Pokecube/wiki/Yanma
-[17]: https://github.com/Thutmose/Pokecube/wiki/Pineco
-[18]: https://github.com/Thutmose/Pokecube/wiki/Forretress
-[19]: https://github.com/Thutmose/Pokecube/wiki/Scizor
-[20]: https://github.com/Thutmose/Pokecube/wiki/Heracross
-[21]: https://github.com/Thutmose/Pokecube/wiki/Wurmple
-[22]: https://github.com/Thutmose/Pokecube/wiki/Silcoon
-[23]: https://github.com/Thutmose/Pokecube/wiki/Beautifly
-[24]: https://github.com/Thutmose/Pokecube/wiki/Cascoon
-[25]: https://github.com/Thutmose/Pokecube/wiki/Dustox
-[26]: https://github.com/Thutmose/Pokecube/wiki/Surskit
-[27]: https://github.com/Thutmose/Pokecube/wiki/Masquerain
-[28]: https://github.com/Thutmose/Pokecube/wiki/Nincada
-[29]: https://github.com/Thutmose/Pokecube/wiki/Ninjask
-[30]: https://github.com/Thutmose/Pokecube/wiki/Shedinja
-[31]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
-[32]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[33]: https://github.com/Thutmose/Pokecube/wiki/Burmy
-[34]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
-[35]: https://github.com/Thutmose/Pokecube/wiki/Mothim
-[36]: https://github.com/Thutmose/Pokecube/wiki/Combee
-[37]: https://github.com/Thutmose/Pokecube/wiki/Vespiquen
-[38]: https://github.com/Thutmose/Pokecube/wiki/Yanmega
-[39]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[40]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[41]: https://github.com/Thutmose/Pokecube/wiki/Durant
-[42]: https://github.com/Thutmose/Pokecube/wiki/Larvesta
-[43]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
-[44]: https://github.com/Thutmose/Pokecube/wiki/Genesect
-[45]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
-[46]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
-[47]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[48]: pokemobList
-[49]: Home
+[11]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[12]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
+[13]: https://github.com/Thutmose/Pokecube/wiki/Scyther
+[14]: https://github.com/Thutmose/Pokecube/wiki/Pinsir
+[15]: https://github.com/Thutmose/Pokecube/wiki/Ledyba
+[16]: https://github.com/Thutmose/Pokecube/wiki/Ledian
+[17]: https://github.com/Thutmose/Pokecube/wiki/Yanma
+[18]: https://github.com/Thutmose/Pokecube/wiki/Pineco
+[19]: https://github.com/Thutmose/Pokecube/wiki/Forretress
+[20]: https://github.com/Thutmose/Pokecube/wiki/Scizor
+[21]: https://github.com/Thutmose/Pokecube/wiki/Heracross
+[22]: https://github.com/Thutmose/Pokecube/wiki/Wurmple
+[23]: https://github.com/Thutmose/Pokecube/wiki/Silcoon
+[24]: https://github.com/Thutmose/Pokecube/wiki/Beautifly
+[25]: https://github.com/Thutmose/Pokecube/wiki/Cascoon
+[26]: https://github.com/Thutmose/Pokecube/wiki/Dustox
+[27]: https://github.com/Thutmose/Pokecube/wiki/Surskit
+[28]: https://github.com/Thutmose/Pokecube/wiki/Masquerain
+[29]: https://github.com/Thutmose/Pokecube/wiki/Nincada
+[30]: https://github.com/Thutmose/Pokecube/wiki/Ninjask
+[31]: https://github.com/Thutmose/Pokecube/wiki/Shedinja
+[32]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
+[33]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[34]: https://github.com/Thutmose/Pokecube/wiki/Burmy
+[35]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
+[36]: https://github.com/Thutmose/Pokecube/wiki/Mothim
+[37]: https://github.com/Thutmose/Pokecube/wiki/Combee
+[38]: https://github.com/Thutmose/Pokecube/wiki/Vespiquen
+[39]: https://github.com/Thutmose/Pokecube/wiki/Yanmega
+[40]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[41]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[42]: https://github.com/Thutmose/Pokecube/wiki/Durant
+[43]: https://github.com/Thutmose/Pokecube/wiki/Larvesta
+[44]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
+[45]: https://github.com/Thutmose/Pokecube/wiki/Genesect
+[46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
+[47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
+[48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
+[49]: pokemobList
+[50]: Home

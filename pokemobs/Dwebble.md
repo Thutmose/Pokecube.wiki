@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Maractus][2]<- | ->[Crustle][1] |
-#Dwebble
+| [[Maractus|2]]<- | ->[[Crustle|1]] |
+# Dwebble
  | 
 --- | ---
 | Type: Bug/Rock
 Number: 557| 
 
 ![][3]![][4]
-##Description
+## Description
 Dwebble is a Bug/Rock Pokemob. 
-Dwebble evolves into [Crustle][5] at Level 34. 
-##Natural Moves List
+Dwebble evolves into [[Crustle|5]] at Level 34. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Fury Cutter| 
@@ -27,41 +27,43 @@ Dwebble evolves into [Crustle][5] at Level 34.
 | 31| Slash| 
 | 35| X-Scissor| 
 | 37| Shell Smash| 
+| 41| Flail| 
 | 43| Rock Wrecker| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Solar Beam| 
-| Earthquake| Dig| Double Team| Sandstorm| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Round| Shadow Claw| Stone Edge| 
-| Swords Dance| Struggle Bug| Bulldoze| Poison Jab| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Cut| Strength| Counter| 
-| Curse| Iron Defense| Night Slash| Sand Tomb| 
-| Spikes| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Block| Bulldoze| 
+| Confide| Cut| Dig| Double Team| 
+| Earthquake| Facade| Frustration| Hidden Power| 
+| Hone Claws| Iron Defense| Knock Off| Nature Power| 
+| Poison Jab| Protect| Rest| Return| 
+| Rock Smash| Rock Tomb| Round| Sandstorm| 
+| Secret Power| Shadow Claw| Sleep Talk| Snore| 
+| Solar Beam| Stone Edge| Strength| Struggle Bug| 
+| Substitute| Swagger| Swords Dance| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Slowbro][13]| 
-| [Krabby][14]| [Kingler][15]| [Scyther][16]| [Pinsir][17]| 
-| [Ledyba][18]| [Ledian][19]| [Yanma][20]| [Pineco][21]| 
-| [Forretress][22]| [Scizor][23]| [Heracross][24]| [Wurmple][25]| 
-| [Silcoon][26]| [Beautifly][27]| [Cascoon][28]| [Dustox][29]| 
-| [Surskit][30]| [Masquerain][31]| [Nincada][32]| [Ninjask][33]| 
-| [Shedinja][34]| [Trapinch][35]| [Vibrava][36]| [Corphish][37]| 
-| [Crawdaunt][38]| [Burmy][39]| [Wormadam][40]| [Mothim][41]| 
-| [Combee][42]| [Vespiquen][43]| [Yanmega][44]| [Dwebble][45]| 
-| [Crustle][46]| [Durant][47]| [Larvesta][48]| [Volcarona][49]| 
-| [Genesect][50]| [Scatterbug][51]| [Spewpa][52]| [Vivillon][53]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Slowbro|13]]| 
+| [[Mega Slowbro|14]]| [[Krabby|15]]| [[Kingler|16]]| [[Scyther|17]]| 
+| [[Pinsir|18]]| [[Ledyba|19]]| [[Ledian|20]]| [[Yanma|21]]| 
+| [[Pineco|22]]| [[Forretress|23]]| [[Scizor|24]]| [[Heracross|25]]| 
+| [[Wurmple|26]]| [[Silcoon|27]]| [[Beautifly|28]]| [[Cascoon|29]]| 
+| [[Dustox|30]]| [[Surskit|31]]| [[Masquerain|32]]| [[Nincada|33]]| 
+| [[Ninjask|34]]| [[Shedinja|35]]| [[Trapinch|36]]| [[Vibrava|37]]| 
+| [[Corphish|38]]| [[Crawdaunt|39]]| [[Burmy|40]]| [[Wormadam|41]]| 
+| [[Mothim|42]]| [[Combee|43]]| [[Vespiquen|44]]| [[Yanmega|45]]| 
+| [[Dwebble|46]]| [[Crustle|47]]| [[Durant|48]]| [[Larvesta|49]]| 
+| [[Volcarona|50]]| [[Genesect|51]]| [[Scatterbug|52]]| [[Spewpa|53]]| 
+| [[Vivillon|54]]| [[Venonat|55]]| [[Slowpoke|56]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][54]-------[Home][55]
+[[List of Pokemobs|57]]-------[[Home|58]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Crustle
 [2]: https://github.com/Thutmose/Pokecube/wiki/Maractus
@@ -76,45 +78,48 @@ Dwebble evolves into [Crustle][5] at Level 34.
 [11]: https://github.com/Thutmose/Pokecube/wiki/Beedrill
 [12]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
 [13]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[14]: https://github.com/Thutmose/Pokecube/wiki/Krabby
-[15]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[16]: https://github.com/Thutmose/Pokecube/wiki/Scyther
-[17]: https://github.com/Thutmose/Pokecube/wiki/Pinsir
-[18]: https://github.com/Thutmose/Pokecube/wiki/Ledyba
-[19]: https://github.com/Thutmose/Pokecube/wiki/Ledian
-[20]: https://github.com/Thutmose/Pokecube/wiki/Yanma
-[21]: https://github.com/Thutmose/Pokecube/wiki/Pineco
-[22]: https://github.com/Thutmose/Pokecube/wiki/Forretress
-[23]: https://github.com/Thutmose/Pokecube/wiki/Scizor
-[24]: https://github.com/Thutmose/Pokecube/wiki/Heracross
-[25]: https://github.com/Thutmose/Pokecube/wiki/Wurmple
-[26]: https://github.com/Thutmose/Pokecube/wiki/Silcoon
-[27]: https://github.com/Thutmose/Pokecube/wiki/Beautifly
-[28]: https://github.com/Thutmose/Pokecube/wiki/Cascoon
-[29]: https://github.com/Thutmose/Pokecube/wiki/Dustox
-[30]: https://github.com/Thutmose/Pokecube/wiki/Surskit
-[31]: https://github.com/Thutmose/Pokecube/wiki/Masquerain
-[32]: https://github.com/Thutmose/Pokecube/wiki/Nincada
-[33]: https://github.com/Thutmose/Pokecube/wiki/Ninjask
-[34]: https://github.com/Thutmose/Pokecube/wiki/Shedinja
-[35]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
-[36]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[37]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[38]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
-[39]: https://github.com/Thutmose/Pokecube/wiki/Burmy
-[40]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
-[41]: https://github.com/Thutmose/Pokecube/wiki/Mothim
-[42]: https://github.com/Thutmose/Pokecube/wiki/Combee
-[43]: https://github.com/Thutmose/Pokecube/wiki/Vespiquen
-[44]: https://github.com/Thutmose/Pokecube/wiki/Yanmega
-[45]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[46]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[47]: https://github.com/Thutmose/Pokecube/wiki/Durant
-[48]: https://github.com/Thutmose/Pokecube/wiki/Larvesta
-[49]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
-[50]: https://github.com/Thutmose/Pokecube/wiki/Genesect
-[51]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
-[52]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
-[53]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[54]: pokemobList
-[55]: Home
+[14]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
+[15]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[16]: https://github.com/Thutmose/Pokecube/wiki/Kingler
+[17]: https://github.com/Thutmose/Pokecube/wiki/Scyther
+[18]: https://github.com/Thutmose/Pokecube/wiki/Pinsir
+[19]: https://github.com/Thutmose/Pokecube/wiki/Ledyba
+[20]: https://github.com/Thutmose/Pokecube/wiki/Ledian
+[21]: https://github.com/Thutmose/Pokecube/wiki/Yanma
+[22]: https://github.com/Thutmose/Pokecube/wiki/Pineco
+[23]: https://github.com/Thutmose/Pokecube/wiki/Forretress
+[24]: https://github.com/Thutmose/Pokecube/wiki/Scizor
+[25]: https://github.com/Thutmose/Pokecube/wiki/Heracross
+[26]: https://github.com/Thutmose/Pokecube/wiki/Wurmple
+[27]: https://github.com/Thutmose/Pokecube/wiki/Silcoon
+[28]: https://github.com/Thutmose/Pokecube/wiki/Beautifly
+[29]: https://github.com/Thutmose/Pokecube/wiki/Cascoon
+[30]: https://github.com/Thutmose/Pokecube/wiki/Dustox
+[31]: https://github.com/Thutmose/Pokecube/wiki/Surskit
+[32]: https://github.com/Thutmose/Pokecube/wiki/Masquerain
+[33]: https://github.com/Thutmose/Pokecube/wiki/Nincada
+[34]: https://github.com/Thutmose/Pokecube/wiki/Ninjask
+[35]: https://github.com/Thutmose/Pokecube/wiki/Shedinja
+[36]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
+[37]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[38]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[39]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
+[40]: https://github.com/Thutmose/Pokecube/wiki/Burmy
+[41]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
+[42]: https://github.com/Thutmose/Pokecube/wiki/Mothim
+[43]: https://github.com/Thutmose/Pokecube/wiki/Combee
+[44]: https://github.com/Thutmose/Pokecube/wiki/Vespiquen
+[45]: https://github.com/Thutmose/Pokecube/wiki/Yanmega
+[46]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[47]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[48]: https://github.com/Thutmose/Pokecube/wiki/Durant
+[49]: https://github.com/Thutmose/Pokecube/wiki/Larvesta
+[50]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
+[51]: https://github.com/Thutmose/Pokecube/wiki/Genesect
+[52]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
+[53]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
+[54]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
+[55]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[56]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[57]: pokemobList
+[58]: Home

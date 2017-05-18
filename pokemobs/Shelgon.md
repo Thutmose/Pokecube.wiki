@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Bagon][2]<- | ->[Salamence][1] |
-#Shelgon
+| [[Bagon|2]]<- | ->[[Salamence|1]] |
+# Shelgon
  | 
 --- | ---
 | Type: Dragon
 Number: 372| 
 
 ![][3]![][4]
-##Description
+## Description
 Shelgon is a Dragon Pokemob. 
-Shelgon evolves into [Salamence][5] at Level 50. Shelgon evolves from [Bagon][6].
+Shelgon evolves into [[Salamence|5]] at Level 50. Shelgon evolves from [[Bagon|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Rage| 
@@ -27,38 +27,42 @@ Shelgon evolves into [Salamence][5] at Level 50. Shelgon evolves from [Bagon][6]
 | 21| Focus Energy| 
 | 25| Crunch| 
 | 29| Dragon Claw| 
+| 30| Protect| 
 | 35| Zen Headbutt| 
 | 42| Scary Face| 
 | 49| Flamethrower| 
 | 56| Double-Edge| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hidden Power| 
-| Sunny Day| Rain Dance| Brick Break| Double Team| 
-| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Round| Incinerate| 
-| Shadow Claw| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Cut| 
-| Strength| Defense Curl| Dragon Dance| Dragon Pulse| 
-| Dragon Rage| Dragon Rush| Fire Fang| Hydro Pump| 
-| Thrash| Twister| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Brick Break| 
+| Captivate| Confide| Cut| Double Team| 
+| Draco Meteor| Dragon Pulse| Facade| Fire Blast| 
+| Frustration| Fury Cutter| Hidden Power| Hone Claws| 
+| Hyper Voice| Incinerate| Iron Defense| Mimic| 
+| Mud-Slap| Natural Gift| Outrage| Rain Dance| 
+| Rest| Return| Roar| Rock Slide| 
+| Rock Smash| Rock Tomb| Rollout| Round| 
+| Secret Power| Shadow Claw| Sleep Talk| Snore| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][7]| [Horsea][8]| [Seadra][9]| [Gyarados][10]| 
-| [Dratini][11]| [Dragonair][12]| [Dragonite][13]| [Kingdra][14]| 
-| [Flygon][15]| [Altaria][16]| [Milotic][17]| [Bagon][18]| 
-| [Shelgon][19]| [Salamence][20]| [Gible][21]| [Gabite][22]| 
-| [Garchomp][23]| [Axew][24]| [Fraxure][25]| [Haxorus][26]| 
-| [Deino][27]| [Zweilous][28]| [Hydreigon][29]| [Sliggoo][30]| 
-| [Goodra][31]| 
-##Biomes Found in
+| [[Charizard|7]]| [[Horsea|8]]| [[Seadra|9]]| [[Gyarados|10]]| 
+| [[Dratini|11]]| [[Dragonair|12]]| [[Dragonite|13]]| [[Kingdra|14]]| 
+| [[Flygon|15]]| [[Mega Altaria|16]]| [[Altaria|17]]| [[Milotic|18]]| 
+| [[Bagon|19]]| [[Shelgon|20]]| [[Mega Salamence|21]]| [[Salamence|22]]| 
+| [[Gible|23]]| [[Gabite|24]]| [[Garchomp|25]]| [[Axew|26]]| 
+| [[Fraxure|27]]| [[Haxorus|28]]| [[Deino|29]]| [[Zweilous|30]]| 
+| [[Hydreigon|31]]| [[Sliggoo|32]]| [[Goodra|33]]| [[Feebas|34]]| 
+| [[Vibrava|35]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][32]-------[Home][33]
+[[List of Pokemobs|36]]-------[[Home|37]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Salamence
 [2]: https://github.com/Thutmose/Pokecube/wiki/Bagon
@@ -75,21 +79,25 @@ Shelgon evolves into [Salamence][5] at Level 50. Shelgon evolves from [Bagon][6]
 [13]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
 [14]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
 [15]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[22]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[23]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[24]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[25]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[26]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[27]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[28]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[29]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[30]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[31]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[32]: pokemobList
-[33]: Home
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[17]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[18]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[19]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[22]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[23]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[24]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[25]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[26]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[27]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[28]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[29]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[30]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[31]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[32]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[33]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[34]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[35]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[36]: pokemobList
+[37]: Home

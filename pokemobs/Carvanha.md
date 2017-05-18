@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Swalot][2]<- | ->[Sharpedo][1] |
-#Carvanha
+| [[Swalot|2]]<- | ->[[Sharpedo|1]] |
+# Carvanha
  | 
 --- | ---
 | Type: Water/Dark
 Number: 318| 
 
 ![][3]![][4]
-##Description
+## Description
 Carvanha is a Water/Dark Pokemob. 
-Carvanha evolves into [Sharpedo][5] at Level 30. 
-##Natural Moves List
+Carvanha evolves into [[Sharpedo|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Leer| 
@@ -28,31 +28,34 @@ Carvanha evolves into [Sharpedo][5] at Level 30.
 | 36| Crunch| 
 | 39| Agility| 
 | 43| Take Down| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Double Team| Facade| 
-| Rest| Attract| Thief| Round| 
-| Scald| Payback| Retaliate| Substitute| 
-| Secret Power| Snarl| Dark Pulse| Confide| 
-| Surf| Waterfall| Dive| Ancient Power| 
-| Brine| Double-Edge| Hydro Pump| Swift| 
-| Thrash| 
-##Compatible for Breeding
+| Attract| Blizzard| Bounce| Captivate| 
+| Confide| Dark Pulse| Dive| Double Team| 
+| Endure| Facade| Frustration| Fury Cutter| 
+| Hail| Hidden Power| Ice Beam| Icy Wind| 
+| Mimic| Mud-Slap| Natural Gift| Payback| 
+| Protect| Rain Dance| Rest| Retaliate| 
+| Return| Round| Scald| Secret Power| 
+| Sleep Talk| Snarl| Snore| Spite| 
+| Substitute| Super Fang| Surf| Taunt| 
+| Thief| Torment| Toxic| Uproar| 
+| Waterfall| Water Pulse| Whirlpool| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Huntail][18]| [Gorebyss][19]| [Relicanth][20]| [Alomomola][21]| 
-| [Stunfisk][22]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Huntail|18]]| [[Gorebyss|19]]| [[Relicanth|20]]| [[Alomomola|21]]| 
+| [[Stunfisk|22]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][23]-------[Home][24]
+[[List of Pokemobs|23]]-------[[Home|24]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Swalot

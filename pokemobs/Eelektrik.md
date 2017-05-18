@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Tynamo][2]<- | ->[Eelektross][1] |
-#Eelektrik
+| [[Tynamo|2]]<- | ->[[Eelektross|1]] |
+# Eelektrik
  | 
 --- | ---
 | Type: Electric
 Number: 603| 
 
 ![][3]![][4]
-##Description
+## Description
 Eelektrik is a Electric Pokemob. 
-Eelektrik evolves into [Eelektross][5] when given a Thunder Stone. Eelektrik evolves from [Tynamo][6].
+Eelektrik evolves into [[Eelektross|5]] when given a Thunder Stone. Eelektrik evolves from [[Tynamo|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Headbutt| 
@@ -27,26 +27,31 @@ Eelektrik evolves into [Eelektross][5] when given a Thunder Stone. Eelektrik evo
 | 49| Acid Spray| 
 | 54| Coil| 
 | 59| Wild Charge| 
+| 64| Gastro Acid| 
 | 69| Zap Cannon| 
 | 74| Thrash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Rain Dance| Thunder| 
-| Double Team| Facade| Rest| Attract| 
-| Round| Acrobatics| Flash| Volt Switch| 
-| Swagger| U-turn| Substitute| Flash Cannon| 
-| Secret Power| Confide| 
-##Compatible for Breeding
+| Acrobatics| Aqua Tail| Attract| Bounce| 
+| Confide| Double Team| Facade| Flash| 
+| Flash Cannon| Frustration| Giga Drain| Hidden Power| 
+| Iron Tail| Knock Off| Light Screen| Magnet Rise| 
+| Protect| Rain Dance| Rest| Return| 
+| Round| Secret Power| Shock Wave| Signal Beam| 
+| Sleep Talk| Snore| Substitute| Super Fang| 
+| Swagger| Thunder| Toxic| U-turn| 
+| Volt Switch| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tynamo][7]| [Eelektrik][8]| [Eelektross][9]| 
-##Biomes Found in
+| [[Tynamo|7]]| [[Eelektrik|8]]| [[Eelektross|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
 [2]: https://github.com/Thutmose/Pokecube/wiki/Tynamo

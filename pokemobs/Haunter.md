@@ -1,22 +1,25 @@
 | | | 
 | --- | --- | 
-| [Gastly][2]<- | ->[Gengar][1] |
-#Haunter
+| [[Gastly|2]]<- | ->[[Gengar|1]] |
+# Haunter
  | 
 --- | ---
 | Type: Ghost/Poison
 Number: 093| 
 
 ![][3]![][4]
-##Description
+## Description
 Haunter is a Ghost/Poison Pokemob. 
-Haunter evolves into [Gengar][5] after being traded. Haunter evolves from [Gastly][6].
+Haunter evolves into [[Gengar|5]] when given a Air. Haunter evolves from [[Gastly|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hypnosis| 
 | -| Lick| 
+| -| Spite| 
+| 5| Spite| 
+| 8| Mean Look| 
 | 12| Curse| 
 | 15| Night Shade| 
 | 19| Confuse Ray| 
@@ -26,30 +29,37 @@ Haunter evolves into [Gengar][5] after being traded. Haunter evolves from [Gastl
 | 33| Shadow Ball| 
 | 39| Dream Eater| 
 | 44| Dark Pulse| 
+| 50| Destiny Bond| 
 | 55| Hex| 
-##TM or Egg Moves List
+| 61| Nightmare| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Rain Dance| Thunderbolt| Psychic| Double Team| 
-| Sludge Bomb| Facade| Rest| Attract| 
-| Thief| Round| Energy Ball| Will-O-Wisp| 
-| Explosion| Shadow Claw| Infestation| Poison Jab| 
-| Swagger| Substitute| Secret Power| Dazzling Gleam| 
-| Confide| Astonish| Clear Smog| Fire Punch| 
-| Ice Punch| Perish Song| Psywave| Scary Face| 
-| Smog| Thunder Punch| 
-##Compatible for Breeding
+| Attract| Captivate| Confide| Dazzling Gleam| 
+| Double Team| Embargo| Endure| Energy Ball| 
+| Explosion| Facade| Fire Punch| Fling| 
+| Foul Play| Frustration| Giga Drain| Hidden Power| 
+| Ice Punch| Icy Wind| Infestation| Knock Off| 
+| Mimic| Natural Gift| Ominous Wind| Pain Split| 
+| Poison Jab| Protect| Psychic| Psych Up| 
+| Rain Dance| Rest| Return| Round| 
+| Secret Power| Self-Destruct| Shadow Claw| Skill Swap| 
+| Sleep Talk| Sludge Bomb| Snatch| Snore| 
+| Substitute| Sunny Day| Swagger| Taunt| 
+| Telekinesis| Thief| Thunderbolt| Thunder Punch| 
+| Torment| Toxic| Trick| Trick Room| 
+| Uproar| Venoshock| Will-O-Wisp| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly][7]| [Haunter][8]| [Gengar][9]| [Duskull][10]| 
-| [Dusclops][11]| [Mismagius][12]| [Spiritomb][13]| [Dusknoir][14]| 
-##Biomes Found in
+| [[Gastly|7]]| [[Haunter|8]]| [[Gengar|9]]| [[Duskull|10]]| 
+| [[Dusclops|11]]| [[Mismagius|12]]| [[Spiritomb|13]]| [[Dusknoir|14]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| Hell| 
+| Roofed Forest M| Roofed Forest| Hell| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Gengar
 [2]: https://github.com/Thutmose/Pokecube/wiki/Gastly

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Scizor][2]<- | ->[Heracross][1] |
-#Shuckle
+| [[Scizor|2]]<- | ->[[Heracross|1]] |
+# Shuckle
  | 
 --- | ---
 | Type: Bug/Rock
 Number: 213| 
 
 ![][3]![][4]
-##Description
+## Description
 Shuckle is a Bug/Rock Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sticky Web| 
@@ -19,10 +19,13 @@ Shuckle is a Bug/Rock Pokemob.
 | -| Constrict| 
 | -| Bide| 
 | -| Rollout| 
+| 5| Encore| 
 | 9| Wrap| 
 | 12| Struggle Bug| 
+| 16| Safeguard| 
 | 20| Rest| 
 | 23| Rock Throw| 
+| 27| Gastro Acid| 
 | 31| Power Trick| 
 | 34| Shell Smash| 
 | 38| Rock Slide| 
@@ -31,23 +34,28 @@ Shuckle is a Bug/Rock Pokemob.
 | 45| Guard Split| 
 | 49| Stone Edge| 
 | 53| Sticky Web| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Smack Down| Earthquake| Dig| Double Team| 
-| Sludge Wave| Sludge Bomb| Sandstorm| Rock Tomb| 
-| Facade| Attract| Round| Rock Polish| 
-| Flash| Gyro Ball| Bulldoze| Infestation| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Strength| Acid| Acupressure| 
-| Knock Off| Mud-Slap| Rock Blast| Sand Tomb| 
-| Sweet Scent| 
-##Compatible for Breeding
+| After You| Ancient Power| Attract| Bind| 
+| Body Slam| Bulldoze| Captivate| Confide| 
+| Defense Curl| Dig| Double-Edge| Double Team| 
+| Earth Power| Earthquake| Endure| Facade| 
+| Flash| Frustration| Gyro Ball| Headbutt| 
+| Helping Hand| Hidden Power| Infestation| Knock Off| 
+| Mimic| Natural Gift| Protect| Return| 
+| Rock Polish| Rock Smash| Rock Tomb| Round| 
+| Sandstorm| Secret Power| Sleep Talk| Sludge Bomb| 
+| Sludge Wave| Smack Down| Snore| Stealth Rock| 
+| Strength| String Shot| Substitute| Sunny Day| 
+| Swagger| Toxic| Venoshock| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude][5]| [Graveler][6]| [Golem][7]| [Shuckle][8]| 
-##Biomes Found in
+| [[Geodude|5]]| [[Geodude|6]]| [[Graveler|7]]| [[Graveler|8]]| 
+| [[Golem|9]]| [[Golem|10]]| [[Shuckle|11]]| [[Nosepass|12]]| 
+| [[Probopass|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -67,15 +75,20 @@ Shuckle is a Bug/Rock Pokemob.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Heracross
 [2]: https://github.com/Thutmose/Pokecube/wiki/Scizor
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuckle.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuckleS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[6]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[7]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[8]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[9]: pokemobList
-[10]: Home
+[5]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
+[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
+[7]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
+[9]: https://github.com/Thutmose/Pokecube/wiki/Golem
+[10]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
+[11]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
+[12]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
+[13]: https://github.com/Thutmose/Pokecube/wiki/Probopass
+[14]: pokemobList
+[15]: Home

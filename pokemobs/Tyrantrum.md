@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Tyrunt][2]<- | ->[Amaura][1] |
-#Tyrantrum
+| [[Tyrunt|2]]<- | ->[[Amaura|1]] |
+# Tyrantrum
  | 
 --- | ---
 | Type: Rock/Dragon
 Number: 697| 
 
 ![][3]![][4]
-##Description
+## Description
 Tyrantrum is a Rock/Dragon Pokemob. 
-Tyrantrum evolves from [Tyrunt][5].
+Tyrantrum evolves from [[Tyrunt|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Head Smash| 
@@ -34,25 +34,28 @@ Tyrantrum evolves from [Tyrunt][5].
 | 58| Head Smash| 
 | 68| Rock Slide| 
 | 75| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Dig| Brick Break| Double Team| 
-| Sandstorm| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Round| Rock Polish| 
-| Stone Edge| Bulldoze| Swagger| Substitute| 
-| Rock Smash| Secret Power| Dark Pulse| Confide| 
-| Strength| Curse| Dragon Dance| Fire Fang| 
-| Ice Fang| Poison Fang| Thunder Fang| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Block| Brick Break| 
+| Bulldoze| Confide| Dark Pulse| Dig| 
+| Double Team| Draco Meteor| Dragon Pulse| Earth Power| 
+| Facade| Frustration| Hidden Power| Hone Claws| 
+| Hyper Beam| Hyper Voice| Iron Defense| Iron Head| 
+| Iron Tail| Outrage| Protect| Rest| 
+| Return| Rock Polish| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Secret Power| Sleep Talk| 
+| Snore| Stone Edge| Strength| Substitute| 
+| Sunny Day| Superpower| Swagger| Toxic| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Amaura
 [2]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt

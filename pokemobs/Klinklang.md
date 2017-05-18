@@ -1,24 +1,20 @@
 | | | 
 | --- | --- | 
-| [Klang][2]<- | ->[Tynamo][1] |
-#Klinklang
+| [[Klang|2]]<- | ->[[Tynamo|1]] |
+# Klinklang
  | 
 --- | ---
 | Type: Steel
 Number: 601| 
 
 ![][3]![][4]
-##Description
+## Description
 Klinklang is a Steel Pokemob. 
-Klinklang evolves from [Klang][5].
+Klinklang evolves from [[Klang|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
-| -| Zap Cannon| 
-| -| Vice Grip| 
-| -| Charge| 
-| -| Thunder Shock| 
 | -| Gear Grind| 
 | 6| Charge| 
 | 11| Thunder Shock| 
@@ -31,26 +27,30 @@ Klinklang evolves from [Klang][5].
 | 44| Discharge| 
 | 48| Metal Sound| 
 | 54| Shift Gear| 
+| 60| Lock-On| 
 | 66| Zap Cannon| 
 | 72| Hyper Beam| 
-##TM or Egg Moves List
+| 76| Magnetic Flux| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Thunderbolt| Thunder| 
-| Double Team| Sandstorm| Facade| Rest| 
-| Round| Giga Impact| Rock Polish| Volt Switch| 
-| Thunder Wave| Swagger| Substitute| Flash Cannon| 
-| Wild Charge| Rock Smash| Secret Power| Confide| 
-##Compatible for Breeding
+| Confide| Double Team| Facade| Flash Cannon| 
+| Frustration| Giga Impact| Hidden Power| Protect| 
+| Rest| Return| Rock Polish| Rock Smash| 
+| Round| Sandstorm| Secret Power| Sleep Talk| 
+| Substitute| Swagger| Thunder| Thunderbolt| 
+| Thunder Wave| Toxic| Trick Room| Volt Switch| 
+| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klink][6]| [Klang][7]| [Klinklang][8]| 
-##Biomes Found in
+| [[Klink|6]]| [[Klang|7]]| [[Klinklang|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Tynamo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Klang

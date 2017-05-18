@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Malamar][2]<- | ->[Tyrantrum][1] |
-#Tyrunt
+| [[Malamar|2]]<- | ->[[Tyrantrum|1]] |
+# Tyrunt
  | 
 --- | ---
 | Type: Rock/Dragon
 Number: 696| 
 
 ![][3]![][4]
-##Description
+## Description
 Tyrunt is a Rock/Dragon Pokemob. 
-Tyrunt evolves into [Tyrantrum][5] at Level 39. 
-##Natural Moves List
+Tyrunt evolves into [[Tyrantrum|5]] at Level 39. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tail Whip| 
@@ -29,25 +29,28 @@ Tyrunt evolves into [Tyrantrum][5] at Level 39.
 | 40| Thrash| 
 | 44| Earthquake| 
 | 49| Horn Drill| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Dig| Brick Break| Double Team| Sandstorm| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Round| Rock Polish| Stone Edge| 
-| Bulldoze| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Dark Pulse| Confide| 
-| Strength| Curse| Dragon Dance| Fire Fang| 
-| Ice Fang| Poison Fang| Thunder Fang| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Block| Brick Break| 
+| Bulldoze| Confide| Dark Pulse| Dig| 
+| Double Team| Draco Meteor| Dragon Pulse| Earth Power| 
+| Facade| Frustration| Hidden Power| Hone Claws| 
+| Hyper Voice| Iron Defense| Iron Head| Iron Tail| 
+| Outrage| Protect| Rest| Return| 
+| Rock Polish| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Secret Power| Sleep Talk| 
+| Snore| Stone Edge| Strength| Substitute| 
+| Sunny Day| Superpower| Swagger| Toxic| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
 [2]: https://github.com/Thutmose/Pokecube/wiki/Malamar

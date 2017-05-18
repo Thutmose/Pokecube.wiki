@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Klink][2]<- | ->[Klinklang][1] |
-#Klang
+| [[Klink|2]]<- | ->[[Klinklang|1]] |
+# Klang
  | 
 --- | ---
 | Type: Steel
 Number: 600| 
 
 ![][3]![][4]
-##Description
+## Description
 Klang is a Steel Pokemob. 
-Klang evolves into [Klinklang][5] at Level 49. Klang evolves from [Klink][6].
+Klang evolves into [[Klinklang|5]] at Level 49. Klang evolves from [[Klink|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Vice Grip| 
@@ -30,26 +30,30 @@ Klang evolves into [Klinklang][5] at Level 49. Klang evolves from [Klink][6].
 | 44| Discharge| 
 | 48| Metal Sound| 
 | 52| Shift Gear| 
+| 56| Lock-On| 
 | 60| Zap Cannon| 
 | 64| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Thunderbolt| Double Team| 
-| Sandstorm| Facade| Rest| Round| 
-| Rock Polish| Volt Switch| Thunder Wave| Swagger| 
-| Substitute| Flash Cannon| Wild Charge| Rock Smash| 
-| Secret Power| Confide| 
-##Compatible for Breeding
+| Confide| Double Team| Facade| Flash Cannon| 
+| Frustration| Gravity| Hidden Power| Iron Defense| 
+| Magic Coat| Magnet Rise| Protect| Recycle| 
+| Rest| Return| Rock Polish| Rock Smash| 
+| Round| Sandstorm| Secret Power| Shock Wave| 
+| Signal Beam| Sleep Talk| Snore| Substitute| 
+| Swagger| Thunderbolt| Thunder Wave| Toxic| 
+| Uproar| Volt Switch| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Klink][7]| [Klang][8]| [Klinklang][9]| 
-##Biomes Found in
+| [[Klink|7]]| [[Klang|8]]| [[Klinklang|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Klinklang
 [2]: https://github.com/Thutmose/Pokecube/wiki/Klink

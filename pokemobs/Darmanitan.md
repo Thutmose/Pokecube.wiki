@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Darumaka][2]<- | ->[Maractus][1] |
-#Darmanitan
+| [[Darumaka|2]]<- | ->[[Maractus|1]] |
+# Darmanitan
  | 
 --- | ---
 | Type: Fire/Psychic
 Number: 555| 
 
 ![][3]![][4]
-##Description
+## Description
 Darmanitan is a Fire/Psychic Pokemob. 
-Darmanitan evolves from [Darumaka][5].
+Darmanitan evolves from [[Darumaka|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -32,40 +32,42 @@ Darmanitan evolves from [Darumaka][5].
 | 30| Belly Drum| 
 | 33| Flare Blitz| 
 | 35| Hammer Arm| 
+| 39| Taunt| 
 | 47| Superpower| 
 | 54| Overheat| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Bulk Up| Hidden Power| 
-| Sunny Day| Hyper Beam| Solar Beam| Smack Down| 
-| Earthquake| Dig| Psychic| Brick Break| 
-| Double Team| Flamethrower| Fire Blast| Rock Tomb| 
-| Flame Charge| Rest| Attract| Thief| 
-| Round| Focus Blast| Will-O-Wisp| Payback| 
-| Giga Impact| Stone Edge| Gyro Ball| Bulldoze| 
-| Rock Slide| Grass Knot| U-turn| Substitute| 
-| Rock Smash| Power-Up Punch| Confide| Strength| 
-| Flame Wheel| Focus Energy| Focus Punch| Take Down| 
-| Yawn| Uproar| Heat Wave| Snore| 
-| Zen Headbutt| 
-##Compatible for Breeding
+| Attract| Brick Break| Bulk Up| Bulldoze| 
+| Confide| Dig| Double Team| Earthquake| 
+| Endeavor| Fire Blast| Flame Charge| Flamethrower| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Grass Knot| Gyro Ball| Heat Wave| 
+| Hidden Power| Hyper Beam| Payback| Power-Up Punch| 
+| Protect| Psychic| Rest| Return| 
+| Roar| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Secret Power| Sleep Talk| Smack Down| 
+| Snatch| Snore| Solar Beam| Stone Edge| 
+| Strength| Substitute| Sunny Day| Thief| 
+| Torment| Toxic| Uproar| U-turn| 
+| Will-O-Wisp| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darumaka][6]| [Darmanitan][7]| 
-##Biomes Found in
+| [[Darumaka|6]]| [[Darmanitan|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
-##Alternate Formes
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
+## Alternate Formes
 ##Darmanitan
 | |
 | --- |
 | Type: Fire/Psychic |
 ![][8]![][9]
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Maractus
 [2]: https://github.com/Thutmose/Pokecube/wiki/Darumaka

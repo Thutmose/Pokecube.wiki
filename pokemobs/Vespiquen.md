@@ -1,21 +1,22 @@
 | | | 
 | --- | --- | 
-| [Combee][2]<- | ->[Pachirisu][1] |
-#Vespiquen
+| [[Combee|2]]<- | ->[[Pachirisu|1]] |
+# Vespiquen
  | 
 --- | ---
 | Type: Bug/Flying
 Number: 416| 
 
 ![][3]![][4]
-##Description
+## Description
 Vespiquen is a Bug/Flying Pokemob. 
-Vespiquen evolves from [Combee][5].
+Vespiquen evolves from [[Combee|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Fell Stinger| 
+| -| Destiny Bond| 
 | -| Sweet Scent| 
 | -| Gust| 
 | -| Poison Sting| 
@@ -32,42 +33,47 @@ Vespiquen evolves from [Combee][5].
 | 41| Captivate| 
 | 45| Attack Order| 
 | 49| Swagger| 
+| 53| Destiny Bond| 
 | 57| Fell Stinger| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Venoshock| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Roost| Double Team| 
-| Sludge Bomb| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Acrobatics| 
-| Giga Impact| Flash| Struggle Bug| X-Scissor| 
-| Infestation| U-turn| Substitute| Secret Power| 
-| Confide| Cut| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Air Cutter| Attract| 
+| Bug Bite| Confide| Cut| Defog| 
+| Double Team| Endeavor| Endure| Facade| 
+| Flash| Fling| Frustration| Giga Impact| 
+| Hidden Power| Hone Claws| Hyper Beam| Infestation| 
+| Mud-Slap| Natural Gift| Ominous Wind| Protect| 
+| Quash| Rain Dance| Rest| Return| 
+| Roost| Round| Secret Power| Signal Beam| 
+| Silver Wind| Sleep Talk| Sludge Bomb| Snore| 
+| String Shot| Struggle Bug| Substitute| Sunny Day| 
+| Swift| Tailwind| Thief| U-turn| 
+| Venoshock| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Burmy][34]| [Wormadam][35]| [Mothim][36]| [Combee][37]| 
-| [Vespiquen][38]| [Yanmega][39]| [Dwebble][40]| [Crustle][41]| 
-| [Durant][42]| [Larvesta][43]| [Volcarona][44]| [Genesect][45]| 
-| [Scatterbug][46]| [Spewpa][47]| [Vivillon][48]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| [[Combee|37]]| 
+| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| [[Crustle|41]]| 
+| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| [[Genesect|45]]| 
+| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| [[Venonat|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Birch Forest Hills| Forest| Extreme Hills+| The Void| 
-| Plains| Flower Forest| Redwood Taiga Hills M| Sunflower Plains| 
-| Birch Forest M| Savanna Plateau| Taiga M| ForestHills| 
-| Desert M| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| 
-| Mega Spruce Taiga| Mesa (Bryce)| Mesa Plateau M| Birch Forest| 
-| Savanna| JungleEdge| 
+| Birch Forest Hills| Forest| Extreme Hills+| Plains| 
+| Flower Forest| Redwood Taiga Hills M| Roofed Forest M| Sunflower Plains| 
+| Birch Forest M| Savanna Plateau| ForestHills| Birch Forest Hills M| 
+| Roofed Forest| Mega Spruce Taiga| Birch Forest| Savanna| 
+| JungleEdge| 
 
-[List of Pokemobs][49]-------[Home][50]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
 [2]: https://github.com/Thutmose/Pokecube/wiki/Combee
@@ -117,5 +123,6 @@ Vespiquen evolves from [Combee][5].
 [46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[49]: pokemobList
-[50]: Home
+[49]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[50]: pokemobList
+[51]: Home

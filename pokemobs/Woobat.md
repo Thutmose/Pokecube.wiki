@@ -1,23 +1,25 @@
 | | | 
 | --- | --- | 
-| [Zebstrika][2]<- | ->[Swoobat][1] |
-#Woobat
+| [[Zebstrika|2]]<- | ->[[Swoobat|1]] |
+# Woobat
  | 
 --- | ---
 | Type: Psychic/Flying
 Number: 527| 
 
 ![][3]![][4]
-##Description
+## Description
 Woobat is a Psychic/Flying Pokemob. 
-Woobat evolves into [Swoobat][5] when leveled up when Happy. 
-##Natural Moves List
+Woobat evolves into [[Swoobat|5]] when given a Air. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Confusion| 
+| 4| Odor Sleuth| 
 | 8| Gust| 
 | 12| Assurance| 
 | 15| Heart Stamp| 
+| 19| Imprison| 
 | 21| Air Cutter| 
 | 25| Attract| 
 | 29| Amnesia| 
@@ -25,29 +27,35 @@ Woobat evolves into [Swoobat][5] when leveled up when Happy.
 | 32| Air Slash| 
 | 36| Future Sight| 
 | 41| Psychic| 
-##TM or Egg Moves List
+| 47| Endeavor| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Toxic| Hidden Power| Rain Dance| 
-| Roost| Shadow Ball| Double Team| Aerial Ace| 
-| Facade| Rest| Thief| Round| 
-| Steel Wing| Energy Ball| Charge Beam| Acrobatics| 
-| Flash| Thunder Wave| Gyro Ball| Dream Eater| 
-| Swagger| U-turn| Substitute| Secret Power| 
-| Confide| Fly| Captivate| Charm| 
-| Fake Tears| Flatter| Knock Off| Stored Power| 
-| Supersonic| Synchronoise| Venom Drench| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| After You| Charge Beam| 
+| Confide| Double Team| Dream Eater| Embargo| 
+| Energy Ball| Facade| Flash| Fly| 
+| Frustration| Giga Drain| Gyro Ball| Heat Wave| 
+| Helping Hand| Hidden Power| Knock Off| Light Screen| 
+| Magic Coat| Pluck| Protect| Psych Up| 
+| Psyshock| Rain Dance| Reflect| Rest| 
+| Return| Roost| Round| Safeguard| 
+| Secret Power| Shadow Ball| Shock Wave| Signal Beam| 
+| Skill Swap| Sleep Talk| Snore| Steel Wing| 
+| Substitute| Super Fang| Swagger| Tailwind| 
+| Taunt| Telekinesis| Thief| Thunder Wave| 
+| Torment| Toxic| Trick| Trick Room| 
+| Uproar| U-turn| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 
-| [Swoobat][10]| [Noibat][11]| [Noivern][12]| 
-##Biomes Found in
+| [[Zubat|6]]| [[Golbat|7]]| [[Crobat|8]]| [[Woobat|9]]| 
+| [[Swoobat|10]]| [[Noibat|11]]| [[Noivern|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
 [2]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika

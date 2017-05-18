@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Pidove][2]<- | ->[Unfezant][1] |
-#Tranquill
+| [[Pidove|2]]<- | ->[[Unfezant|1]] |
+# Tranquill
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 520| 
 
 ![][3]![][4]
-##Description
+## Description
 Tranquill is a Normal/Flying Pokemob. 
-Tranquill evolves into [Unfezant][5] at Level 32. Tranquill evolves from [Pidove][6].
+Tranquill evolves into [[Unfezant|5]] at Level 32. Tranquill evolves from [[Pidove|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Gust| 
@@ -24,33 +24,39 @@ Tranquill evolves into [Unfezant][5] at Level 32. Tranquill evolves from [Pidove
 | 11| Quick Attack| 
 | 15| Air Cutter| 
 | 18| Roost| 
+| 23| Detect| 
+| 27| Taunt| 
 | 32| Air Slash| 
 | 36| Razor Wind| 
+| 41| Feather Dance| 
 | 45| Swagger| 
 | 50| Facade| 
+| 54| Tailwind| 
 | 59| Sky Attack| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Double Team| Aerial Ace| Rest| Attract| 
-| Round| Echoed Voice| Steel Wing| U-turn| 
-| Substitute| Secret Power| Confide| Fly| 
-| Hypnosis| Night Slash| Uproar| Wish| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Confide| Double Team| 
+| Echoed Voice| Fly| Frustration| Heat Wave| 
+| Hidden Power| Pluck| Protect| Rain Dance| 
+| Rest| Return| Round| Secret Power| 
+| Sleep Talk| Snore| Steel Wing| Substitute| 
+| Sunny Day| Toxic| Uproar| U-turn| 
+| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 
-| [Fearow][11]| [Psyduck][12]| [Golduck][13]| [Farfetch'd][14]| 
-| [Doduo][15]| [Dodrio][16]| [Aerodactyl][17]| [Hoothoot][18]| 
-| [Noctowl][19]| [Natu][20]| [Xatu][21]| [Delibird][22]| 
-| [Skarmory][23]| [Torchic][24]| [Combusken][25]| [Blaziken][26]| 
-| [Taillow][27]| [Swellow][28]| [Wingull][29]| [Pelipper][30]| 
-| [Swablu][31]| [Piplup][32]| [Prinplup][33]| [Empoleon][34]| 
-| [Starly][35]| [Staravia][36]| [Staraptor][37]| [Honchkrow][38]| 
-| [Pidove][39]| [Tranquill][40]| [Unfezant][41]| [Sigilyph][42]| 
-| [Fletchling][43]| [Fletchinder][44]| [Talonflame][45]| 
-##Biomes Found in
+| [[Pidgey|7]]| [[Pidgeotto|8]]| [[Pidgeot|9]]| [[Spearow|10]]| 
+| [[Fearow|11]]| [[Psyduck|12]]| [[Golduck|13]]| [[Farfetch'd|14]]| 
+| [[Doduo|15]]| [[Dodrio|16]]| [[Aerodactyl|17]]| [[Hoothoot|18]]| 
+| [[Noctowl|19]]| [[Natu|20]]| [[Xatu|21]]| [[Delibird|22]]| 
+| [[Skarmory|23]]| [[Torchic|24]]| [[Combusken|25]]| [[Blaziken|26]]| 
+| [[Taillow|27]]| [[Swellow|28]]| [[Wingull|29]]| [[Pelipper|30]]| 
+| [[Swablu|31]]| [[Piplup|32]]| [[Prinplup|33]]| [[Empoleon|34]]| 
+| [[Starly|35]]| [[Staravia|36]]| [[Staraptor|37]]| [[Honchkrow|38]]| 
+| [[Pidove|39]]| [[Tranquill|40]]| [[Unfezant|41]]| [[Sigilyph|42]]| 
+| [[Fletchling|43]]| [[Fletchinder|44]]| [[Talonflame|45]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| Swampland M| 
@@ -59,15 +65,14 @@ Tranquill evolves into [Unfezant][5] at Level 32. Tranquill evolves from [Pidove
 | Redwood Taiga Hills M| Roofed Forest M| Sunflower Plains| Ocean| 
 | Birch Forest M| MushroomIslandShore| Savanna Plateau| Stone Beach| 
 | Swampland| Desert| JungleHills| Mesa Plateau| 
-| Taiga M| Extreme Hills| ForestHills| Desert M| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
-| Deep Ocean| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| 
-| Mesa| Mesa (Bryce)| Jungle| Mesa Plateau M| 
-| Birch Forest| MushroomIsland| Hell| Savanna| 
-| Mesa Plateau F| Beach| Jungle M| JungleEdge| 
-| Village| 
+| Extreme Hills| ForestHills| Desert M| Birch Forest Hills M| 
+| Mesa Plateau F M| Roofed Forest| JungleEdge M| Deep Ocean| 
+| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| Mesa| 
+| Mesa (Bryce)| Jungle| Mesa Plateau M| Birch Forest| 
+| MushroomIsland| Hell| Savanna| Mesa Plateau F| 
+| Beach| Jungle M| JungleEdge| Village| 
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|46]]-------[[Home|47]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
 [2]: https://github.com/Thutmose/Pokecube/wiki/Pidove

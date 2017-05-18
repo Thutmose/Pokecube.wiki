@@ -1,56 +1,61 @@
 | | | 
 | --- | --- | 
-| [Magcargo][2]<- | ->[Piloswine][1] |
-#Swinub
+| [[Magcargo|2]]<- | ->[[Piloswine|1]] |
+# Swinub
  | 
 --- | ---
 | Type: Ice/Ground
 Number: 220| 
 
 ![][3]![][4]
-##Description
+## Description
 Swinub is a Ice/Ground Pokemob. 
-Swinub evolves into [Piloswine][5] at Level 33. 
-##Natural Moves List
+Swinub evolves into [[Piloswine|5]] at Level 33. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
+| -| Odor Sleuth| 
 | 5| Mud Sport| 
 | 8| Powder Snow| 
 | 11| Mud-Slap| 
+| 14| Endure| 
 | 18| Mud Bomb| 
 | 21| Icy Wind| 
 | 24| Ice Shard| 
 | 28| Take Down| 
+| 35| Mist| 
 | 37| Earthquake| 
+| 40| Flail| 
 | 44| Blizzard| 
 | 48| Amnesia| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Ice Beam| Rain Dance| Dig| Double Team| 
-| Sandstorm| Rock Tomb| Facade| Rest| 
-| Attract| Round| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Strength| Ancient Power| Avalanche| 
-| Bite| Body Slam| Curse| Double-Edge| 
-| Fissure| Freeze-Dry| Icicle Crash| Icicle Spear| 
-| Mud Shot| Stealth Rock| 
-##Compatible for Breeding
+| Attract| Bulldoze| Captivate| Confide| 
+| Defense Curl| Dig| Double Team| Earth Power| 
+| Endeavor| Facade| Frustration| Hail| 
+| Headbutt| Hidden Power| Ice Beam| Light Screen| 
+| Mimic| Natural Gift| Protect| Rain Dance| 
+| Reflect| Rest| Return| Roar| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Sandstorm| Secret Power| Sleep Talk| Snore| 
+| Stealth Rock| Strength| Substitute| Superpower| 
+| Swagger| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 
-| [Spoink][10]| [Grumpig][11]| [Mamoswine][12]| [Tepig][13]| 
-| [Pignite][14]| [Emboar][15]| 
-##Biomes Found in
+| [[Mankey|6]]| [[Primeape|7]]| [[Swinub|8]]| [[Piloswine|9]]| 
+| [[Spoink|10]]| [[Grumpig|11]]| [[Mamoswine|12]]| [[Tepig|13]]| 
+| [[Pignite|14]]| [[Emboar|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
 [2]: https://github.com/Thutmose/Pokecube/wiki/Magcargo

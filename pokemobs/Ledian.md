@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Ledyba][2]<- | ->[Spinarak][1] |
-#Ledian
+| [[Ledyba|2]]<- | ->[[Spinarak|1]] |
+# Ledian
  | 
 --- | ---
 | Type: Bug/Flying
 Number: 166| 
 
 ![][3]![][4]
-##Description
+## Description
 Ledian is a Bug/Flying Pokemob. 
-Ledian evolves from [Ledyba][5].
+Ledian evolves from [[Ledyba|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -20,48 +20,56 @@ Ledian evolves from [Ledyba][5].
 | -| Comet Punch| 
 | 6| Supersonic| 
 | 9| Comet Punch| 
+| 14| Light Screen| 
+| 14| Reflect| 
+| 14| Safeguard| 
 | 17| Mach Punch| 
+| 24| Baton Pass| 
 | 29| Silver Wind| 
 | 36| Agility| 
 | 41| Swift| 
 | 48| Double-Edge| 
 | 53| Bug Buzz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Roost| Solar Beam| Dig| Brick Break| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Focus Blast| 
-| Acrobatics| Giga Impact| Flash| Swords Dance| 
-| Struggle Bug| Infestation| Swagger| U-turn| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Strength| Bide| Bug Bite| 
-| Dizzy Punch| Drain Punch| Focus Punch| Knock Off| 
-| Psybeam| Screech| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Air Cutter| Attract| 
+| Brick Break| Bug Bite| Captivate| Confide| 
+| Dig| Double Team| Drain Punch| Dynamic Punch| 
+| Endure| Facade| Flash| Fling| 
+| Focus Blast| Focus Punch| Frustration| Giga Drain| 
+| Giga Impact| Headbutt| Hidden Power| Hyper Beam| 
+| Ice Punch| Infestation| Knock Off| Mega Punch| 
+| Mimic| Natural Gift| Ominous Wind| Power-Up Punch| 
+| Protect| Rest| Return| Rock Smash| 
+| Rollout| Roost| Round| Secret Power| 
+| Sleep Talk| Snore| Solar Beam| Strength| 
+| String Shot| Struggle Bug| Substitute| Sunny Day| 
+| Swagger| Swords Dance| Tailwind| Thief| 
+| Thunder Punch| Toxic| Uproar| U-turn| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Burmy][34]| [Wormadam][35]| [Mothim][36]| [Combee][37]| 
-| [Vespiquen][38]| [Yanmega][39]| [Dwebble][40]| [Crustle][41]| 
-| [Durant][42]| [Larvesta][43]| [Volcarona][44]| [Genesect][45]| 
-| [Scatterbug][46]| [Spewpa][47]| [Vivillon][48]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| [[Combee|37]]| 
+| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| [[Crustle|41]]| 
+| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| [[Genesect|45]]| 
+| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| [[Venonat|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
-| Birch Forest| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
+| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
+| JungleEdge| 
 
-[List of Pokemobs][49]-------[Home][50]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Spinarak
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ledyba
@@ -111,5 +119,6 @@ Ledian evolves from [Ledyba][5].
 [46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[49]: pokemobList
-[50]: Home
+[49]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[50]: pokemobList
+[51]: Home

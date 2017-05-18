@@ -1,67 +1,74 @@
 | | | 
 | --- | --- | 
-| [Seedot][2]<- | ->[Shiftry][1] |
-#Nuzleaf
+| [[Seedot|2]]<- | ->[[Shiftry|1]] |
+# Nuzleaf
  | 
 --- | ---
 | Type: Grass/Dark
 Number: 274| 
 
 ![][3]![][4]
-##Description
+## Description
 Nuzleaf is a Grass/Dark Pokemob. 
-Nuzleaf evolves into [Shiftry][5] when given a Leaf Stone. Nuzleaf evolves from [Seedot][6].
+Nuzleaf evolves into [[Shiftry|5]] when given a Leaf Stone. Nuzleaf evolves from [[Seedot|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Pound| 
 | 3| Harden| 
 | 6| Growth| 
+| 9| Nature Power| 
 | 12| Fake Out| 
 | 14| Razor Leaf| 
+| 16| Torment| 
 | 20| Razor Wind| 
 | 24| Feint Attack| 
 | 28| Leaf Blade| 
 | 32| Swagger| 
 | 36| Extrasensory| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Solar Beam| Dig| Shadow Ball| Brick Break| 
-| Double Team| Rock Tomb| Facade| Rest| 
-| Attract| Thief| Low Sweep| Round| 
-| Energy Ball| False Swipe| Explosion| Payback| 
-| Retaliate| Flash| Swords Dance| Rock Slide| 
-| Grass Knot| Substitute| Rock Smash| Secret Power| 
-| Snarl| Dark Pulse| Power-Up Punch| Confide| 
-| Cut| Strength| Amnesia| Bullet Seed| 
-| Defog| Foul Play| Leech Seed| Nasty Plot| 
-| Quick Attack| Take Down| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Captivate| 
+| Confide| Cut| Dark Pulse| Defense Curl| 
+| Dig| Double-Edge| Double Team| Embargo| 
+| Endure| Energy Ball| Explosion| Facade| 
+| False Swipe| Flash| Fling| Foul Play| 
+| Frustration| Fury Cutter| Giga Drain| Grass Knot| 
+| Headbutt| Hidden Power| Hyper Beam| Low Kick| 
+| Low Sweep| Mega Kick| Mimic| Mud-Slap| 
+| Natural Gift| Payback| Power-Up Punch| Protect| 
+| Psych Up| Rest| Retaliate| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Rollout| 
+| Round| Secret Power| Seed Bomb| Self-Destruct| 
+| Shadow Ball| Sleep Talk| Snarl| Snore| 
+| Solar Beam| Spite| Strength| Substitute| 
+| Sunny Day| Swift| Swords Dance| Synthesis| 
+| Thief| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Vileplume][10]| 
-| [Bellsprout][11]| [Weepinbell][12]| [Victreebel][13]| [Exeggcute][14]| 
-| [Exeggutor][15]| [Tangela][16]| [Bellossom][17]| [Sunkern][18]| 
-| [Sunflora][19]| [Pineco][20]| [Forretress][21]| [Treecko][22]| 
-| [Grovyle][23]| [Sceptile][24]| [Lotad][25]| [Lombre][26]| 
-| [Ludicolo][27]| [Seedot][28]| [Nuzleaf][29]| [Shiftry][30]| 
-| [Roselia][31]| [Tropius][32]| [Budew][33]| [Roserade][34]| 
-| [Cherubi][35]| [Cherrim][36]| [Snover][37]| [Abomasnow][38]| 
-| [Petilil][39]| [Lilligant][40]| [Ferroseed][41]| [Ferrothorn][42]| 
-| [Chespin][43]| [Quilladin][44]| [Chesnaught][45]| [Phantump][46]| 
-| [Trevenant][47]| 
-##Biomes Found in
+| [[Bulbasaur|7]]| [[Ivysaur|8]]| [[Venusaur|9]]| [[Vileplume|10]]| 
+| [[Bellsprout|11]]| [[Weepinbell|12]]| [[Victreebel|13]]| [[Exeggcute|14]]| 
+| [[Exeggutor|15]]| [[Tangela|16]]| [[Bellossom|17]]| [[Sunkern|18]]| 
+| [[Sunflora|19]]| [[Pineco|20]]| [[Forretress|21]]| [[Treecko|22]]| 
+| [[Grovyle|23]]| [[Sceptile|24]]| [[Mega Sceptile|25]]| [[Lotad|26]]| 
+| [[Lombre|27]]| [[Ludicolo|28]]| [[Seedot|29]]| [[Nuzleaf|30]]| 
+| [[Shiftry|31]]| [[Roselia|32]]| [[Tropius|33]]| [[Budew|34]]| 
+| [[Roserade|35]]| [[Cherubi|36]]| [[Cherrim|37]]| [[Snover|38]]| 
+| [[Abomasnow|39]]| [[Petilil|40]]| [[Lilligant|41]]| [[Ferroseed|42]]| 
+| [[Ferrothorn|43]]| [[Chespin|44]]| [[Quilladin|45]]| [[Chesnaught|46]]| 
+| [[Phantump|47]]| [[Trevenant|48]]| [[Gloom|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
-| Birch Forest| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
+| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
+| JungleEdge| 
 
-[List of Pokemobs][48]-------[Home][49]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
 [2]: https://github.com/Thutmose/Pokecube/wiki/Seedot
@@ -87,28 +94,30 @@ Nuzleaf evolves into [Shiftry][5] when given a Leaf Stone. Nuzleaf evolves from 
 [22]: https://github.com/Thutmose/Pokecube/wiki/Treecko
 [23]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
 [24]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[25]: https://github.com/Thutmose/Pokecube/wiki/Lotad
-[26]: https://github.com/Thutmose/Pokecube/wiki/Lombre
-[27]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
-[28]: https://github.com/Thutmose/Pokecube/wiki/Seedot
-[29]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
-[30]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
-[31]: https://github.com/Thutmose/Pokecube/wiki/Roselia
-[32]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[33]: https://github.com/Thutmose/Pokecube/wiki/Budew
-[34]: https://github.com/Thutmose/Pokecube/wiki/Roserade
-[35]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
-[36]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
-[37]: https://github.com/Thutmose/Pokecube/wiki/Snover
-[38]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
-[39]: https://github.com/Thutmose/Pokecube/wiki/Petilil
-[40]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
-[41]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
-[42]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
-[43]: https://github.com/Thutmose/Pokecube/wiki/Chespin
-[44]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
-[45]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
-[46]: https://github.com/Thutmose/Pokecube/wiki/Phantump
-[47]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
-[48]: pokemobList
-[49]: Home
+[25]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
+[26]: https://github.com/Thutmose/Pokecube/wiki/Lotad
+[27]: https://github.com/Thutmose/Pokecube/wiki/Lombre
+[28]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
+[29]: https://github.com/Thutmose/Pokecube/wiki/Seedot
+[30]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
+[31]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
+[32]: https://github.com/Thutmose/Pokecube/wiki/Roselia
+[33]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[34]: https://github.com/Thutmose/Pokecube/wiki/Budew
+[35]: https://github.com/Thutmose/Pokecube/wiki/Roserade
+[36]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
+[37]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[38]: https://github.com/Thutmose/Pokecube/wiki/Snover
+[39]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
+[40]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[41]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
+[42]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[43]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
+[44]: https://github.com/Thutmose/Pokecube/wiki/Chespin
+[45]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
+[46]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
+[47]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[48]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
+[49]: https://github.com/Thutmose/Pokecube/wiki/Gloom
+[50]: pokemobList
+[51]: Home

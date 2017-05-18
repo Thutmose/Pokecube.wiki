@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Corsola][2]<- | ->[Octillery][1] |
-#Remoraid
+| [[Corsola|2]]<- | ->[[Octillery|1]] |
+# Remoraid
  | 
 --- | ---
 | Type: Water
 Number: 223| 
 
 ![][3]![][4]
-##Description
+## Description
 Remoraid is a Water Pokemob. 
-Remoraid evolves into [Octillery][5] at Level 25. 
-##Natural Moves List
+Remoraid evolves into [[Octillery|5]] at Level 25. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Water Gun| 
+| 6| Lock-On| 
 | 10| Psybeam| 
 | 14| Aurora Beam| 
 | 18| Bubble Beam| 
@@ -25,32 +26,36 @@ Remoraid evolves into [Octillery][5] at Level 25.
 | 38| Bullet Seed| 
 | 42| Hydro Pump| 
 | 46| Hyper Beam| 
-##TM or Egg Moves List
+| 50| Soak| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Blizzard| 
-| Rain Dance| Smack Down| Psychic| Double Team| 
-| Flamethrower| Fire Blast| Facade| Rest| 
-| Attract| Thief| Round| Scald| 
-| Charge Beam| Incinerate| Thunder Wave| Swagger| 
-| Substitute| Secret Power| Confide| Surf| 
-| Waterfall| Dive| Acid Spray| Mud Shot| 
-| Octazooka| Rock Blast| Screech| Snore| 
-| Supersonic| Swift| 
-##Compatible for Breeding
+| Attract| Blizzard| Bounce| Brine| 
+| Captivate| Charge Beam| Confide| Defense Curl| 
+| Dive| Double-Edge| Double Team| Endure| 
+| Facade| Fire Blast| Flamethrower| Frustration| 
+| Gunk Shot| Hidden Power| Icy Wind| Incinerate| 
+| Mimic| Mud-Slap| Natural Gift| Protect| 
+| Psychic| Rain Dance| Rest| Return| 
+| Round| Scald| Secret Power| Seed Bomb| 
+| Sleep Talk| Smack Down| Snore| String Shot| 
+| Substitute| Sunny Day| Surf| Swagger| 
+| Thief| Thunder Wave| Toxic| Waterfall| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Octillery][13]| 
-| [Carvanha][14]| [Sharpedo][15]| [Barboach][16]| [Whiscash][17]| 
-| [Feebas][18]| [Huntail][19]| [Gorebyss][20]| [Relicanth][21]| 
-| [Alomomola][22]| [Stunfisk][23]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Octillery|13]]| 
+| [[Carvanha|14]]| [[Sharpedo|15]]| [[Barboach|16]]| [[Whiscash|17]]| 
+| [[Feebas|18]]| [[Huntail|19]]| [[Gorebyss|20]]| [[Relicanth|21]]| 
+| [[Alomomola|22]]| [[Stunfisk|23]]| [[Inkay|24]]| [[Malamar|25]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][24]-------[Home][25]
+[[List of Pokemobs|26]]-------[[Home|27]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Octillery
 [2]: https://github.com/Thutmose/Pokecube/wiki/Corsola
@@ -75,5 +80,7 @@ Remoraid evolves into [Octillery][5] at Level 25.
 [21]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
 [22]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
 [23]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[24]: pokemobList
-[25]: Home
+[24]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[25]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[26]: pokemobList
+[27]: Home

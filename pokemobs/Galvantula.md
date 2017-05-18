@@ -1,29 +1,31 @@
 | | | 
 | --- | --- | 
-| [Joltik][2]<- | ->[Ferroseed][1] |
-#Galvantula
+| [[Joltik|2]]<- | ->[[Ferroseed|1]] |
+# Galvantula
  | 
 --- | ---
 | Type: Bug/Electric
 Number: 596| 
 
 ![][3]![][4]
-##Description
+## Description
 Galvantula is a Bug/Electric Pokemob. 
-Galvantula evolves from [Joltik][5].
+Galvantula evolves from [[Joltik|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sticky Web| 
 | -| String Shot| 
 | -| Leech Life| 
+| -| Spider Web| 
 | -| Thunder Wave| 
 | 4| Thunder Wave| 
 | 7| Screech| 
 | 12| Fury Cutter| 
 | 15| Electroweb| 
 | 18| Bug Bite| 
+| 23| Gastro Acid| 
 | 26| Slash| 
 | 29| Electro Ball| 
 | 34| Signal Beam| 
@@ -32,30 +34,31 @@ Galvantula evolves from [Joltik][5].
 | 54| Discharge| 
 | 60| Bug Buzz| 
 | 65| Sticky Web| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Hyper Beam| Rain Dance| 
-| Thunderbolt| Thunder| Double Team| Facade| 
-| Rest| Attract| Thief| Round| 
-| Energy Ball| Charge Beam| Giga Impact| Flash| 
-| Volt Switch| Struggle Bug| X-Scissor| Infestation| 
-| Poison Jab| Swagger| Substitute| Wild Charge| 
-| Secret Power| Confide| Cut| Cross Poison| 
-| Feint Attack| Pin Missile| Poison Sting| Pursuit| 
-| Rock Climb| 
-##Compatible for Breeding
+| Attract| Bounce| Charge Beam| Confide| 
+| Cut| Double Team| Energy Ball| Facade| 
+| Flash| Frustration| Giga Drain| Giga Impact| 
+| Hidden Power| Hyper Beam| Infestation| Light Screen| 
+| Magnet Rise| Poison Jab| Protect| Rain Dance| 
+| Rest| Return| Round| Secret Power| 
+| Shock Wave| Sleep Talk| Snore| Struggle Bug| 
+| Substitute| Swagger| Thief| Thunder| 
+| Thunderbolt| Toxic| Volt Switch| Wild Charge| 
+| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
-| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
-| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
-##Biomes Found in
+| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
+| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
+| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| Cave| 
 
-[List of Pokemobs][17]-------[Home][18]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
 [2]: https://github.com/Thutmose/Pokecube/wiki/Joltik

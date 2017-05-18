@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Piplup][2]<- | ->[Empoleon][1] |
-#Prinplup
+| [[Piplup|2]]<- | ->[[Empoleon|1]] |
+# Prinplup
  | 
 --- | ---
 | Type: Water
 Number: 394| 
 
 ![][3]![][4]
-##Description
+## Description
 Prinplup is a Water Pokemob. 
-Prinplup evolves into [Empoleon][5] at Level 36. Prinplup evolves from [Piplup][6].
+Prinplup evolves into [[Empoleon|5]] at Level 36. Prinplup evolves from [[Piplup|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -27,40 +27,44 @@ Prinplup evolves into [Empoleon][5] at Level 36. Prinplup evolves from [Piplup][
 | 28| Fury Attack| 
 | 33| Brine| 
 | 37| Whirlpool| 
+| 42| Mist| 
 | 46| Drill Peck| 
 | 50| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Rain Dance| Dig| 
-| Brick Break| Double Team| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Round| 
-| Echoed Voice| Scald| Shadow Claw| Grass Knot| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Cut| Surf| Strength| 
-| Waterfall| Dive| Agility| Double Hit| 
-| Icy Wind| Mud Sport| Mud-Slap| Snore| 
-| Supersonic| Yawn| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Brick Break| 
+| Captivate| Confide| Covet| Cut| 
+| Defog| Dig| Dive| Double Team| 
+| Echoed Voice| Endure| Facade| Fling| 
+| Frustration| Grass Knot| Hail| Headbutt| 
+| Hidden Power| Hone Claws| Ice Beam| Icy Wind| 
+| Natural Gift| Pluck| Protect| Quash| 
+| Rain Dance| Rest| Return| Rock Smash| 
+| Rock Tomb| Round| Scald| Secret Power| 
+| Shadow Claw| Signal Beam| Sleep Talk| Snore| 
+| Stealth Rock| Strength| Substitute| Surf| 
+| Swagger| Toxic| Waterfall| Water Pledge| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 
-| [Fearow][11]| [Psyduck][12]| [Golduck][13]| [Farfetch'd][14]| 
-| [Doduo][15]| [Dodrio][16]| [Aerodactyl][17]| [Hoothoot][18]| 
-| [Noctowl][19]| [Natu][20]| [Xatu][21]| [Delibird][22]| 
-| [Skarmory][23]| [Torchic][24]| [Combusken][25]| [Blaziken][26]| 
-| [Taillow][27]| [Swellow][28]| [Wingull][29]| [Pelipper][30]| 
-| [Swablu][31]| [Piplup][32]| [Prinplup][33]| [Empoleon][34]| 
-| [Starly][35]| [Staravia][36]| [Staraptor][37]| [Honchkrow][38]| 
-| [Pidove][39]| [Tranquill][40]| [Unfezant][41]| [Sigilyph][42]| 
-| [Fletchling][43]| [Fletchinder][44]| [Talonflame][45]| 
-##Biomes Found in
+| [[Pidgey|7]]| [[Pidgeotto|8]]| [[Pidgeot|9]]| [[Spearow|10]]| 
+| [[Fearow|11]]| [[Psyduck|12]]| [[Golduck|13]]| [[Farfetch'd|14]]| 
+| [[Doduo|15]]| [[Dodrio|16]]| [[Aerodactyl|17]]| [[Hoothoot|18]]| 
+| [[Noctowl|19]]| [[Natu|20]]| [[Xatu|21]]| [[Delibird|22]]| 
+| [[Skarmory|23]]| [[Torchic|24]]| [[Combusken|25]]| [[Blaziken|26]]| 
+| [[Taillow|27]]| [[Swellow|28]]| [[Wingull|29]]| [[Pelipper|30]]| 
+| [[Swablu|31]]| [[Piplup|32]]| [[Prinplup|33]]| [[Empoleon|34]]| 
+| [[Starly|35]]| [[Staravia|36]]| [[Staraptor|37]]| [[Honchkrow|38]]| 
+| [[Pidove|39]]| [[Tranquill|40]]| [[Unfezant|41]]| [[Sigilyph|42]]| 
+| [[Fletchling|43]]| [[Fletchinder|44]]| [[Talonflame|45]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|46]]-------[[Home|47]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Piplup

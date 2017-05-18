@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Toxicroak][2]<- | ->[Snover][1] |
-#Mantyke
+| [[Toxicroak|2]]<- | ->[[Snover|1]] |
+# Mantyke
  | 
 --- | ---
 | Type: Water/Flying
 Number: 458| 
 
 ![][3]![][4]
-##Description
+## Description
 Mantyke is a Water/Flying Pokemob. 
-
-##Natural Moves List
+Mantyke evolves into [[Mantine|5]] when given a Air. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -22,28 +22,32 @@ Mantyke is a Water/Flying Pokemob.
 | 14| Wing Attack| 
 | 16| Headbutt| 
 | 19| Water Pulse| 
+| 23| Wide Guard| 
 | 27| Take Down| 
 | 32| Agility| 
 | 36| Air Slash| 
+| 39| Aqua Ring| 
 | 46| Bounce| 
 | 49| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Earthquake| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Round| Scald| Acrobatics| Bulldoze| 
-| Rock Slide| Swagger| Substitute| Secret Power| 
-| Confide| Surf| Waterfall| Dive| 
-| Amnesia| Mirror Coat| Mud Sport| Signal Beam| 
-| Slam| Splash| Twister| Water Sport| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Air Cutter| Attract| 
+| Blizzard| Bulldoze| Captivate| Confide| 
+| Dive| Double Team| Earthquake| Endure| 
+| Facade| Frustration| Hail| Helping Hand| 
+| Hidden Power| Ice Beam| Icy Wind| Mud-Slap| 
+| Natural Gift| Protect| Rain Dance| Rest| 
+| Return| Rock Slide| Round| Scald| 
+| Secret Power| Signal Beam| Sleep Talk| Snore| 
+| Substitute| Surf| Swagger| Swift| 
+| Toxic| Waterfall| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mantine][6]| [Mantyke][7]| 
+| [[Mantine|6]]| [[Mantyke|7]]| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Snover
 [2]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Dialga][2]<- | ->[Regigigas][1] |
-#Palkia
+| [[Dialga|2]]<- | ->[[Regigigas|1]] |
+# Palkia
  | 
 --- | ---
 | Type: Water/Dragon
 Number: 484| 
 
 ![][3]![][4]
-##Description
+## Description
 Palkia is a Water/Dragon Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Dragon Breath| 
@@ -27,26 +27,33 @@ Palkia is a Water/Dragon Pokemob.
 | 42| Aqua Tail| 
 | 46| Spacial Rend| 
 | 50| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hail| 
-| Bulk Up| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Thunderbolt| 
-| Thunder| Earthquake| Brick Break| Double Team| 
-| Flamethrower| Sandstorm| Fire Blast| Rock Tomb| 
-| Aerial Ace| Facade| Rest| Round| 
-| Echoed Voice| Focus Blast| Incinerate| Shadow Claw| 
-| Giga Impact| Stone Edge| Thunder Wave| Bulldoze| 
-| Rock Slide| Dragon Tail| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Cut| 
-| Surf| Strength| Dive| 
-##Compatible for Breeding
+| Aerial Ace| Avalanche| Blizzard| Brick Break| 
+| Brine| Bulk Up| Bulldoze| Confide| 
+| Cut| Dive| Double Team| Draco Meteor| 
+| Dragon Pulse| Dragon Tail| Earthquake| Echoed Voice| 
+| Endure| Facade| Fire Blast| Flamethrower| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Fury Cutter| Giga Impact| Gravity| Hail| 
+| Headbutt| Hidden Power| Hone Claws| Hyper Beam| 
+| Hyper Voice| Ice Beam| Incinerate| Mud-Slap| 
+| Natural Gift| Outrage| Protect| Psych Up| 
+| Rain Dance| Rest| Return| Roar| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Safeguard| Sandstorm| Secret Power| Shadow Claw| 
+| Shock Wave| Sleep Talk| Snore| Stone Edge| 
+| Strength| Substitute| Sunny Day| Surf| 
+| Swagger| Swift| Thunder| Thunderbolt| 
+| Thunder Wave| Toxic| Trick Room| Twister| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Palkia][5]| 
+| [[Palkia|5]]| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Regigigas
 [2]: https://github.com/Thutmose/Pokecube/wiki/Dialga

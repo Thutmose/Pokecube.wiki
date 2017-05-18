@@ -1,21 +1,22 @@
 | | | 
 | --- | --- | 
-| [Sableye][2]<- | ->[Aron][1] |
-#Mawile
+| [[Sableye|2]]<- | ->[[Aron|1]] |
+# Mawile
  | 
 --- | ---
 | Type: Steel/Fairy
 Number: 303| 
 
 ![][3]![][4]
-##Description
+## Description
 Mawile is a Steel/Fairy Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Play Rough| 
 | -| Iron Head| 
+| -| Taunt| 
 | -| Growl| 
 | -| Fairy Wind| 
 | -| Astonish| 
@@ -24,43 +25,55 @@ Mawile is a Steel/Fairy Pokemob.
 | 13| Sweet Scent| 
 | 17| Vice Grip| 
 | 21| Feint Attack| 
+| 25| Baton Pass| 
 | 29| Crunch| 
 | 33| Iron Defense| 
 | 37| Sucker Punch| 
+| 41| Stockpile| 
+| 41| Swallow| 
+| 41| Spit Up| 
 | 45| Iron Head| 
 | 49| Play Rough| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Ice Beam| 
-| Hyper Beam| Rain Dance| Solar Beam| Shadow Ball| 
-| Brick Break| Double Team| Flamethrower| Sludge Bomb| 
-| Sandstorm| Fire Blast| Rock Tomb| Facade| 
-| Rest| Attract| Round| Focus Blast| 
-| False Swipe| Charge Beam| Incinerate| Payback| 
-| Giga Impact| Stone Edge| Swords Dance| Rock Slide| 
-| Grass Knot| Swagger| Substitute| Flash Cannon| 
-| Rock Smash| Secret Power| Dark Pulse| Power-Up Punch| 
-| Confide| Strength| Ancient Power| Captivate| 
-| Fire Fang| Ice Fang| Poison Fang| Seismic Toss| 
-| Slam| Thunder Fang| Tickle| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Charge Beam| 
+| Confide| Counter| Dark Pulse| Double-Edge| 
+| Double Team| Dynamic Punch| Embargo| Endure| 
+| Facade| False Swipe| Fire Blast| Flamethrower| 
+| Flash Cannon| Fling| Focus Blast| Focus Punch| 
+| Foul Play| Frustration| Giga Impact| Grass Knot| 
+| Headbutt| Hidden Power| Hyper Beam| Ice Beam| 
+| Ice Punch| Icy Wind| Incinerate| Knock Off| 
+| Last Resort| Magnet Rise| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Pain Split| 
+| Payback| Power-Up Punch| Protect| Psych Up| 
+| Rain Dance| Rest| Return| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Sandstorm| 
+| Secret Power| Shadow Ball| Sleep Talk| Sludge Bomb| 
+| Snatch| Snore| Solar Beam| Stealth Rock| 
+| Stone Edge| Strength| Substitute| Sunny Day| 
+| Super Fang| Swagger| Swords Dance| Thunder Punch| 
+| Torment| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mawile][5]| 
-##Biomes Found in
+| [[Mawile|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Ice Plains| 
-##Alternate Formes
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Ice Plains| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Jungle M| 
+## Alternate Formes
 ##Mega Mawile
 | |
 | --- |
 | Type: Steel/Fairy |
 ![][6]![][7]
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Aron
 [2]: https://github.com/Thutmose/Pokecube/wiki/Sableye

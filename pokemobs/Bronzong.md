@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Bronzor][2]<- | ->[Bonsly][1] |
-#Bronzong
+| [[Bronzor|2]]<- | ->[[Bonsly|1]] |
+# Bronzong
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 437| 
 
 ![][3]![][4]
-##Description
+## Description
 Bronzong is a Steel/Psychic Pokemob. 
-Bronzong evolves from [Bronzor][5].
+Bronzong evolves from [[Bronzor|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sunny Day| 
@@ -20,37 +20,49 @@ Bronzong evolves from [Bronzor][5].
 | -| Tackle| 
 | -| Confusion| 
 | -| Hypnosis| 
+| -| Imprison| 
 | 5| Hypnosis| 
+| 9| Imprison| 
 | 11| Confuse Ray| 
 | 15| Psywave| 
 | 19| Iron Defense| 
 | 21| Feint Attack| 
+| 25| Safeguard| 
 | 29| Future Sight| 
 | 31| Metal Sound| 
+| 33| Block| 
 | 36| Gyro Ball| 
 | 42| Extrasensory| 
 | 46| Payback| 
-##TM or Egg Moves List
+| 52| Heal Block| 
+| 58| Heavy Slam| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Hidden Power| 
-| Hyper Beam| Solar Beam| Earthquake| Psychic| 
-| Shadow Ball| Double Team| Sandstorm| Rock Tomb| 
-| Facade| Rest| Round| Charge Beam| 
-| Explosion| Giga Impact| Rock Polish| Flash| 
-| Bulldoze| Rock Slide| Dream Eater| Grass Knot| 
-| Swagger| Substitute| Flash Cannon| Rock Smash| 
-| Secret Power| Confide| Strength| 
-##Compatible for Breeding
+| Ancient Power| Bulldoze| Calm Mind| Charge Beam| 
+| Confide| Double Team| Dream Eater| Earthquake| 
+| Endure| Explosion| Facade| Flash| 
+| Flash Cannon| Frustration| Giga Impact| Grass Knot| 
+| Gravity| Hidden Power| Hyper Beam| Iron Head| 
+| Light Screen| Natural Gift| Protect| Psychic| 
+| Psych Up| Psyshock| Recycle| Reflect| 
+| Rest| Return| Rock Polish| Rock Slide| 
+| Rock Smash| Rock Tomb| Rollout| Round| 
+| Sandstorm| Secret Power| Shadow Ball| Signal Beam| 
+| Skill Swap| Sleep Talk| Snore| Solar Beam| 
+| Stealth Rock| Strength| Substitute| Swagger| 
+| Telekinesis| Toxic| Trick| Trick Room| 
+| Wonder Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chimecho][6]| [Chingling][7]| [Bronzor][8]| [Bronzong][9]| 
-##Biomes Found in
+| [[Chimecho|6]]| [[Chingling|7]]| [[Bronzong|8]]| [[Bronzor|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Ruins| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
 [2]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
@@ -59,7 +71,7 @@ Bronzong evolves from [Bronzor][5].
 [5]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
 [6]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
 [7]: https://github.com/Thutmose/Pokecube/wiki/Chingling
-[8]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
-[9]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
+[8]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
+[9]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
 [10]: pokemobList
 [11]: Home

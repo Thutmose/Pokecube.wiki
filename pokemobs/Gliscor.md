@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Glaceon][2]<- | ->[Mamoswine][1] |
-#Gliscor
+| [[Glaceon|2]]<- | ->[[Mamoswine|1]] |
+# Gliscor
  | 
 --- | ---
 | Type: Ground/Flying
 Number: 472| 
 
 ![][3]![][4]
-##Description
+## Description
 Gliscor is a Ground/Flying Pokemob. 
-Gliscor evolves from [Gligar][5].
+Gliscor evolves from [[Gligar|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Guillotine| 
@@ -37,40 +37,43 @@ Gliscor evolves from [Gligar][5].
 | 45| Sky Uppercut| 
 | 50| Swords Dance| 
 | 55| Guillotine| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Venoshock| Hidden Power| 
-| Sunny Day| Hyper Beam| Rain Dance| Roost| 
-| Earthquake| Dig| Brick Break| Double Team| 
-| Sludge Bomb| Sandstorm| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Round| Steel Wing| False Swipe| Payback| 
-| Giga Impact| Rock Polish| Stone Edge| Struggle Bug| 
-| Bulldoze| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Dark Pulse| Confide| 
-| Cut| Strength| Agility| Counter| 
-| Cross Poison| Double-Edge| Feint| Metal Claw| 
-| Poison Tail| Power Trick| Razor Wind| Rock Climb| 
-| Sand Tomb| Wing Attack| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Brick Break| 
+| Bug Bite| Bulldoze| Captivate| Confide| 
+| Cut| Dark Pulse| Defog| Dig| 
+| Double Team| Earth Power| Earthquake| Endure| 
+| Facade| False Swipe| Fling| Frustration| 
+| Giga Impact| Headbutt| Hidden Power| Hone Claws| 
+| Hyper Beam| Iron Tail| Mud-Slap| Natural Gift| 
+| Payback| Protect| Rain Dance| Rest| 
+| Return| Rock Polish| Rock Slide| Rock Smash| 
+| Rock Tomb| Roost| Round| Sandstorm| 
+| Secret Power| Sky Attack| Sleep Talk| Sludge Bomb| 
+| Snore| Stealth Rock| Steel Wing| Stone Edge| 
+| Strength| Struggle Bug| Substitute| Sunny Day| 
+| Swagger| Swift| Tailwind| Taunt| 
+| Thief| Torment| Toxic| Venoshock| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
-| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
-| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
-##Biomes Found in
+| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
+| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
+| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Birch Forest Hills| Extreme Hills Edge| Extreme Hills M| 
-| Savanna Plateau M| Extreme Hills+| Flower Forest| Cold Taiga M| 
-| Roofed Forest M| Birch Forest M| Ice Plains Spikes| Mega Taiga Hills| 
-| JungleHills| Taiga M| Extreme Hills| ForestHills| 
-| Ice Mountains| Birch Forest Hills M| JungleEdge M| TaigaHills| 
-| Cold Taiga Hills| DesertHills| Extreme Hills+ M| Jungle M| 
-| Cave| 
+| Savanna M| Birch Forest Hills| Extreme Hills Edge| Swampland M| 
+| Extreme Hills M| Savanna Plateau M| Extreme Hills+| Flower Forest| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Ice Plains Spikes| Mega Taiga Hills| JungleHills| Taiga M| 
+| Extreme Hills| ForestHills| Ice Mountains| Birch Forest Hills M| 
+| Mesa Plateau F M| JungleEdge M| TaigaHills| Cold Taiga Hills| 
+| DesertHills| Extreme Hills+ M| Mesa (Bryce)| Mesa Plateau M| 
+| Jungle M| Cave| 
 
-[List of Pokemobs][17]-------[Home][18]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
 [2]: https://github.com/Thutmose/Pokecube/wiki/Glaceon

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Snubbull][2]<- | ->[Qwilfish][1] |
-#Granbull
+| [[Snubbull|2]]<- | ->[[Qwilfish|1]] |
+# Granbull
  | 
 --- | ---
 | Type: Fairy
 Number: 210| 
 
 ![][3]![][4]
-##Description
+## Description
 Granbull is a Fairy Pokemob. 
-Granbull evolves from [Snubbull][5].
+Granbull evolves from [[Snubbull|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Outrage| 
@@ -32,33 +32,39 @@ Granbull evolves from [Snubbull][5].
 | 51| Payback| 
 | 59| Crunch| 
 | 67| Outrage| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Bulk Up| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Solar Beam| Thunderbolt| 
-| Thunder| Earthquake| Dig| Shadow Ball| 
-| Brick Break| Double Team| Flamethrower| Sludge Bomb| 
-| Fire Blast| Rock Tomb| Facade| Rest| 
-| Attract| Thief| Round| Overheat| 
-| Focus Blast| Incinerate| Retaliate| Giga Impact| 
-| Stone Edge| Thunder Wave| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Wild Charge| Rock Smash| 
-| Secret Power| Snarl| Power-Up Punch| Dazzling Gleam| 
-| Confide| Strength| Close Combat| Double-Edge| 
-| Fake Tears| Feint Attack| Focus Punch| Metronome| 
-| Present| Smelling Salts| Snore| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulk Up| 
+| Bulldoze| Captivate| Confide| Counter| 
+| Covet| Dazzling Gleam| Defense Curl| Dig| 
+| Double Team| Dynamic Punch| Earthquake| Endure| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Heal Bell| Hidden Power| Hyper Beam| 
+| Hyper Voice| Ice Punch| Incinerate| Iron Tail| 
+| Last Resort| Low Kick| Mega Kick| Mega Punch| 
+| Mud-Slap| Natural Gift| Overheat| Power-Up Punch| 
+| Protect| Rain Dance| Reflect| Rest| 
+| Retaliate| Return| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Secret Power| Seismic Toss| 
+| Shadow Ball| Shock Wave| Sleep Talk| Sludge Bomb| 
+| Snarl| Snore| Solar Beam| Stone Edge| 
+| Strength| Substitute| Sunny Day| Super Fang| 
+| Superpower| Swagger| Take Down| Taunt| 
+| Thief| Thunder| Thunderbolt| Thunder Punch| 
+| Thunder Wave| Torment| Toxic| Water Pulse| 
+| Wild Charge| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy][6]| [Clefable][7]| [Cleffa][8]| [Snubbull][9]| 
-| [Granbull][10]| 
-##Biomes Found in
+| [[Clefairy|6]]| [[Clefable|7]]| [[Snubbull|8]]| [[Granbull|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
 [2]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
@@ -67,8 +73,7 @@ Granbull evolves from [Snubbull][5].
 [5]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
 [6]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
 [7]: https://github.com/Thutmose/Pokecube/wiki/Clefable
-[8]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
-[9]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
-[10]: https://github.com/Thutmose/Pokecube/wiki/Granbull
-[11]: pokemobList
-[12]: Home
+[8]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
+[9]: https://github.com/Thutmose/Pokecube/wiki/Granbull
+[10]: pokemobList
+[11]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Slowpoke][2]<- | ->[Magnemite][1] |
-#Slowbro
+| [[Slowpoke|2]]<- | ->[[Magnemite|1]] |
+# Slowbro
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 080| 
 
 ![][3]![][4]
-##Description
+## Description
 Slowbro is a Water/Psychic Pokemob. 
-Slowbro evolves from [Slowpoke][5].
+Slowbro evolves from [[Slowpoke|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Heal Pulse| 
@@ -23,6 +23,7 @@ Slowbro evolves from [Slowpoke][5].
 | 5| Growl| 
 | 9| Water Gun| 
 | 14| Confusion| 
+| 19| Disable| 
 | 23| Headbutt| 
 | 28| Water Pulse| 
 | 32| Zen Headbutt| 
@@ -31,33 +32,44 @@ Slowbro evolves from [Slowpoke][5].
 | 43| Amnesia| 
 | 49| Psychic| 
 | 55| Rain Dance| 
+| 62| Psych Up| 
 | 68| Heal Pulse| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Hail| 
-| Hidden Power| Sunny Day| Ice Beam| Blizzard| 
-| Hyper Beam| Earthquake| Dig| Shadow Ball| 
-| Brick Break| Double Team| Flamethrower| Fire Blast| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Round| Echoed Voice| Focus Blast| Scald| 
-| Incinerate| Giga Impact| Flash| Thunder Wave| 
-| Bulldoze| Dream Eater| Grass Knot| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Surf| Strength| Dive| Belch| 
-| Belly Drum| Future Sight| Mud Sport| Snore| 
-| Stomp| 
-##Compatible for Breeding
+| Aerial Ace| After You| Aqua Tail| Attract| 
+| Avalanche| Blizzard| Block| Body Slam| 
+| Brick Break| Brine| Bulldoze| Calm Mind| 
+| Captivate| Confide| Counter| Dig| 
+| Dive| Double-Edge| Double Team| Drain Punch| 
+| Dream Eater| Dynamic Punch| Earthquake| Echoed Voice| 
+| Endure| Facade| Fire Blast| Flamethrower| 
+| Flash| Fling| Focus Blast| Focus Punch| 
+| Foul Play| Frustration| Fury Cutter| Giga Impact| 
+| Grass Knot| Hail| Hidden Power| Hyper Beam| 
+| Ice Beam| Ice Punch| Icy Wind| Incinerate| 
+| Iron Defense| Iron Tail| Light Screen| Magic Coat| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Nightmare| Protect| Psyshock| 
+| Recycle| Rest| Return| Rock Smash| 
+| Round| Safeguard| Scald| Secret Power| 
+| Seismic Toss| Shadow Ball| Signal Beam| Skill Swap| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Sunny Day| Surf| Swagger| Swift| 
+| Telekinesis| Thunder Wave| Toxic| Trick| 
+| Trick Room| Whirlpool| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 
-| [Slowbro][10]| [Krabby][11]| [Kingler][12]| [Mareep][13]| 
-| [Flaaffy][14]| [Ampharos][15]| [Slowking][16]| [Girafarig][17]| 
-| [Stantler][18]| [Treecko][19]| [Grovyle][20]| [Sceptile][21]| 
-| [Numel][22]| [Camerupt][23]| [Corphish][24]| [Crawdaunt][25]| 
-| [Hippopotas][26]| [Hippowdon][27]| [Dwebble][28]| [Crustle][29]| 
-| [Deerling][30]| [Sawsbuck][31]| 
-##Biomes Found in
+| [[Charmander|6]]| [[Charmeleon|7]]| [[Charizard|8]]| [[Slowpoke|9]]| 
+| [[Mega Slowbro|10]]| [[Slowbro|11]]| [[Krabby|12]]| [[Kingler|13]]| 
+| [[Mareep|14]]| [[Flaaffy|15]]| [[Ampharos|16]]| [[Girafarig|17]]| 
+| [[Stantler|18]]| [[Treecko|19]]| [[Grovyle|20]]| [[Mega Sceptile|21]]| 
+| [[Sceptile|22]]| [[Numel|23]]| [[Camerupt|24]]| [[Corphish|25]]| 
+| [[Crawdaunt|26]]| [[Hippopotas|27]]| [[Hippowdon|28]]| [[Hippowdon|29]]| 
+| [[Dwebble|30]]| [[Crustle|31]]| [[Deerling|32]]| [[Sawsbuck|33]]| 
+| [[Slowking|34]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -76,14 +88,14 @@ Slowbro evolves from [Slowpoke][5].
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Slowbro
 | |
 | --- |
 | Type: Water/Psychic |
-![][32]![][33]
+![][35]![][36]
 
-[List of Pokemobs][34]-------[Home][35]
+[[List of Pokemobs|37]]-------[[Home|38]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Magnemite
 [2]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
@@ -94,29 +106,32 @@ Slowbro evolves from [Slowpoke][5].
 [7]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
 [8]: https://github.com/Thutmose/Pokecube/wiki/Charizard
 [9]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[10]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[11]: https://github.com/Thutmose/Pokecube/wiki/Krabby
-[12]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[13]: https://github.com/Thutmose/Pokecube/wiki/Mareep
-[14]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
-[15]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
-[16]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[10]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
+[11]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
+[12]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[13]: https://github.com/Thutmose/Pokecube/wiki/Kingler
+[14]: https://github.com/Thutmose/Pokecube/wiki/Mareep
+[15]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[16]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
 [17]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
 [18]: https://github.com/Thutmose/Pokecube/wiki/Stantler
 [19]: https://github.com/Thutmose/Pokecube/wiki/Treecko
 [20]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[21]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[22]: https://github.com/Thutmose/Pokecube/wiki/Numel
-[23]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
-[24]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[25]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
-[26]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
-[27]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
-[28]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[29]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[30]: https://github.com/Thutmose/Pokecube/wiki/Deerling
-[31]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
-[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro%20Mega.png
-[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro%20MegaS.png
-[34]: pokemobList
-[35]: Home
+[21]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
+[22]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[23]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[24]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[25]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[26]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
+[27]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[28]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon%20Female
+[29]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[30]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[31]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[32]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[33]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[34]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[35]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro%20Mega.png
+[36]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowbro%20MegaS.png
+[37]: pokemobList
+[38]: Home

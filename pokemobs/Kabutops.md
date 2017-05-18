@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Kabuto][2]<- | ->[Aerodactyl][1] |
-#Kabutops
+| [[Kabuto|2]]<- | ->[[Aerodactyl|1]] |
+# Kabutops
  | 
 --- | ---
 | Type: Rock/Water
 Number: 141| 
 
 ![][3]![][4]
-##Description
+## Description
 Kabutops is a Rock/Water Pokemob. 
-Kabutops evolves from [Kabuto][5].
+Kabutops evolves from [[Kabuto|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Night Slash| 
@@ -25,33 +25,40 @@ Kabutops evolves from [Kabuto][5].
 | 11| Leer| 
 | 16| Mud Shot| 
 | 21| Sand Attack| 
+| 26| Endure| 
 | 31| Aqua Jet| 
 | 36| Mega Drain| 
 | 40| Slash| 
 | 45| Metal Sound| 
 | 54| Ancient Power| 
+| 63| Wring Out| 
 | 72| Night Slash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Smack Down| Dig| Brick Break| Double Team| 
-| Sandstorm| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Thief| Round| 
-| Scald| Giga Impact| Rock Polish| Stone Edge| 
-| Swords Dance| Rock Slide| X-Scissor| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Cut| Surf| Waterfall| Dive| 
-| Aurora Beam| Bubble Beam| Confuse Ray| Giga Drain| 
-| Icy Wind| Knock Off| Rapid Spin| Screech| 
-| Take Down| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Blizzard| 
+| Body Slam| Brick Break| Brine| Captivate| 
+| Confide| Cut| Dig| Dive| 
+| Double-Edge| Double Team| Earth Power| Facade| 
+| Frustration| Fury Cutter| Giga Drain| Giga Impact| 
+| Hail| Headbutt| Hidden Power| Hone Claws| 
+| Hyper Beam| Ice Beam| Icy Wind| Iron Defense| 
+| Knock Off| Low Kick| Mega Kick| Mimic| 
+| Mud-Slap| Natural Gift| Nature Power| Protect| 
+| Rain Dance| Rest| Return| Rock Polish| 
+| Rock Slide| Rock Smash| Rock Tomb| Rollout| 
+| Round| Sandstorm| Scald| Secret Power| 
+| Seismic Toss| Sleep Talk| Smack Down| Snore| 
+| Stealth Rock| Stone Edge| Substitute| Superpower| 
+| Surf| Swagger| Swords Dance| Thief| 
+| Toxic| Waterfall| Water Pulse| Whirlpool| 
+| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto][6]| [Kabutops][7]| [Anorith][8]| [Armaldo][9]| 
+| [[Kabuto|6]]| [[Kabutops|7]]| [[Anorith|8]]| [[Armaldo|9]]| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
 [2]: https://github.com/Thutmose/Pokecube/wiki/Kabuto

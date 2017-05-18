@@ -1,39 +1,47 @@
 | | | 
 | --- | --- | 
-| [Mime Jr.][2]<- | ->[Spiritomb][1] |
-#Happiny
+| [[Mime Jr.|2]]<- | ->[[Spiritomb|1]] |
+# Happiny
  | 
 --- | ---
 | Type: Normal
 Number: 440| 
 
 ![][3]![][4]
-##Description
+## Description
 Happiny is a Normal Pokemob. 
-Happiny evolves into [Chansey][5] when given a Oval Stone. 
-##Natural Moves List
+Happiny evolves into [[Chansey|5]] when given a Oval Stone. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Pound| 
 | -| Charm| 
+| 5| Copycat| 
+| 9| Refresh| 
 | 12| Sweet Kiss| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Sunny Day| 
-| Rain Dance| Solar Beam| Psychic| Shadow Ball| 
-| Double Team| Flamethrower| Fire Blast| Facade| 
-| Rest| Attract| Round| Echoed Voice| 
-| Incinerate| Flash| Thunder Wave| Dream Eater| 
-| Grass Knot| Swagger| Substitute| Secret Power| 
-| Confide| Counter| Last Resort| Metronome| 
-| Mud Bomb| Present| 
-##Compatible for Breeding
+| Attract| Captivate| Confide| Covet| 
+| Double Team| Drain Punch| Dream Eater| Echoed Voice| 
+| Endeavor| Facade| Fire Blast| Flamethrower| 
+| Flash| Fling| Frustration| Grass Knot| 
+| Gravity| Hail| Headbutt| Heal Bell| 
+| Helping Hand| Hidden Power| Hyper Voice| Icy Wind| 
+| Incinerate| Last Resort| Light Screen| Mud-Slap| 
+| Protect| Psychic| Psych Up| Rain Dance| 
+| Recycle| Rest| Return| Rollout| 
+| Round| Safeguard| Secret Power| Shadow Ball| 
+| Shock Wave| Sleep Talk| Snore| Solar Beam| 
+| Substitute| Sunny Day| Swagger| Thunder Wave| 
+| Toxic| Uproar| Water Pulse| Work Up| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chansey][6]| [Blissey][7]| [Happiny][8]| 
+| [[Chansey|6]]| [[Blissey|7]]| [[Happiny|8]]| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
 [2]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.

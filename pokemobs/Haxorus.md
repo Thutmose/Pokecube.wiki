@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Fraxure][2]<- | ->[Cubchoo][1] |
-#Haxorus
+| [[Fraxure|2]]<- | ->[[Cubchoo|1]] |
+# Haxorus
  | 
 --- | ---
 | Type: Dragon
 Number: 612| 
 
 ![][3]![][4]
-##Description
+## Description
 Haxorus is a Dragon Pokemob. 
-Haxorus evolves from [Fraxure][5].
+Haxorus evolves from [[Fraxure|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Outrage| 
@@ -29,41 +29,44 @@ Haxorus evolves from [Fraxure][5].
 | 24| False Swipe| 
 | 28| Dragon Claw| 
 | 32| Dragon Dance| 
+| 36| Taunt| 
 | 42| Dragon Pulse| 
 | 50| Swords Dance| 
 | 58| Guillotine| 
 | 66| Outrage| 
 | 74| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hidden Power| 
-| Sunny Day| Hyper Beam| Rain Dance| Earthquake| 
-| Dig| Brick Break| Double Team| Rock Tomb| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Round| Focus Blast| Incinerate| Shadow Claw| 
-| Payback| Bulldoze| Rock Slide| X-Scissor| 
-| Dragon Tail| Poison Jab| Grass Knot| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Cut| Surf| Strength| Counter| 
-| Focus Energy| Harden| Iron Tail| Night Slash| 
-| Razor Wind| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Brick Break| 
+| Bulldoze| Confide| Cut| Dig| 
+| Double Team| Draco Meteor| Dragon Tail| Earthquake| 
+| Endeavor| Facade| Fling| Focus Blast| 
+| Frustration| Grass Knot| Hidden Power| Hone Claws| 
+| Hyper Beam| Incinerate| Iron Tail| Low Kick| 
+| Payback| Poison Jab| Protect| Rain Dance| 
+| Rest| Return| Roar| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Secret Power| 
+| Shadow Claw| Shock Wave| Sleep Talk| Snore| 
+| Strength| Substitute| Sunny Day| Superpower| 
+| Surf| Swagger| Toxic| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
-| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
-| [Flygon][14]| [Altaria][15]| [Milotic][16]| [Bagon][17]| 
-| [Shelgon][18]| [Salamence][19]| [Gible][20]| [Gabite][21]| 
-| [Garchomp][22]| [Axew][23]| [Fraxure][24]| [Haxorus][25]| 
-| [Deino][26]| [Zweilous][27]| [Hydreigon][28]| [Sliggoo][29]| 
-| [Goodra][30]| 
-##Biomes Found in
+| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
+| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
+| [[Flygon|14]]| [[Mega Altaria|15]]| [[Altaria|16]]| [[Milotic|17]]| 
+| [[Bagon|18]]| [[Shelgon|19]]| [[Mega Salamence|20]]| [[Salamence|21]]| 
+| [[Gible|22]]| [[Gabite|23]]| [[Garchomp|24]]| [[Axew|25]]| 
+| [[Fraxure|26]]| [[Haxorus|27]]| [[Deino|28]]| [[Zweilous|29]]| 
+| [[Hydreigon|30]]| [[Sliggoo|31]]| [[Goodra|32]]| [[Feebas|33]]| 
+| [[Vibrava|34]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][31]-------[Home][32]
+[[List of Pokemobs|35]]-------[[Home|36]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
@@ -79,21 +82,25 @@ Haxorus evolves from [Fraxure][5].
 [12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
 [13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
 [14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[16]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[17]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[22]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[23]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[24]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[25]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[26]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[27]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[28]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[29]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[30]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[31]: pokemobList
-[32]: Home
+[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[22]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[23]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[24]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[25]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[26]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[27]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[28]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[29]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[30]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[31]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[32]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[33]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[34]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[35]: pokemobList
+[36]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Remoraid][2]<- | ->[Delibird][1] |
-#Octillery
+| [[Remoraid|2]]<- | ->[[Delibird|1]] |
+# Octillery
  | 
 --- | ---
 | Type: Water
 Number: 224| 
 
 ![][3]![][4]
-##Description
+## Description
 Octillery is a Water Pokemob. 
-Octillery evolves from [Remoraid][5].
+Octillery evolves from [[Remoraid|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Gunk Shot| 
@@ -27,43 +27,49 @@ Octillery evolves from [Remoraid][5].
 | 18| Bubble Beam| 
 | 22| Focus Energy| 
 | 25| Octazooka| 
+| 28| Wring Out| 
 | 34| Signal Beam| 
 | 40| Ice Beam| 
 | 46| Bullet Seed| 
 | 52| Hydro Pump| 
 | 58| Hyper Beam| 
-##TM or Egg Moves List
+| 64| Soak| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Blizzard| 
-| Rain Dance| Smack Down| Psychic| Double Team| 
-| Sludge Wave| Flamethrower| Sludge Bomb| Fire Blast| 
-| Facade| Rest| Attract| Thief| 
-| Round| Energy Ball| Scald| Charge Beam| 
-| Incinerate| Payback| Giga Impact| Thunder Wave| 
-| Swagger| Substitute| Flash Cannon| Secret Power| 
-| Confide| Surf| Waterfall| Dive| 
-| Acid Spray| Mud Shot| Screech| Snore| 
-| Supersonic| Swift| Water Pulse| 
-##Compatible for Breeding
+| Attract| Bind| Blizzard| Bounce| 
+| Brine| Captivate| Charge Beam| Confide| 
+| Defense Curl| Dive| Double-Edge| Double Team| 
+| Endure| Energy Ball| Facade| Fire Blast| 
+| Flamethrower| Flash Cannon| Frustration| Giga Impact| 
+| Hidden Power| Icy Wind| Incinerate| Mimic| 
+| Mud-Slap| Natural Gift| Payback| Protect| 
+| Psychic| Rain Dance| Rest| Return| 
+| Round| Scald| Secret Power| Seed Bomb| 
+| Seismic Toss| Sleep Talk| Sludge Bomb| Sludge Wave| 
+| Smack Down| Snore| String Shot| Substitute| 
+| Sunny Day| Surf| Swagger| Thief| 
+| Thunder Wave| Toxic| Waterfall| Water Pulse| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Remoraid][6]| [Octillery][7]| [Inkay][8]| [Malamar][9]| 
-##Biomes Found in
+| [[Octillery|6]]| [[Inkay|7]]| [[Malamar|8]]| [[Remoraid|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Delibird
 [2]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Octillery.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OctilleryS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[6]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[7]: https://github.com/Thutmose/Pokecube/wiki/Octillery
-[8]: https://github.com/Thutmose/Pokecube/wiki/Inkay
-[9]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[6]: https://github.com/Thutmose/Pokecube/wiki/Octillery
+[7]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[8]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[9]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
 [10]: pokemobList
 [11]: Home

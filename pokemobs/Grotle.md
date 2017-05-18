@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Turtwig][2]<- | ->[Torterra][1] |
-#Grotle
+| [[Turtwig|2]]<- | ->[[Torterra|1]] |
+# Grotle
  | 
 --- | ---
 | Type: Grass
 Number: 388| 
 
 ![][3]![][4]
-##Description
+## Description
 Grotle is a Grass Pokemob. 
-Grotle evolves into [Torterra][5] at Level 32. Grotle evolves from [Turtwig][6].
+Grotle evolves into [[Torterra|5]] at Level 32. Grotle evolves from [[Turtwig|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -24,36 +24,40 @@ Grotle evolves into [Torterra][5] at Level 32. Grotle evolves from [Turtwig][6].
 | 22| Bite| 
 | 27| Mega Drain| 
 | 32| Leech Seed| 
+| 37| Synthesis| 
 | 42| Crunch| 
 | 47| Giga Drain| 
 | 52| Leaf Storm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Solar Beam| 
-| Double Team| Facade| Rest| Attract| 
-| Round| Energy Ball| Flash| Swords Dance| 
-| Grass Knot| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Cut| Strength| 
-| Amnesia| Body Slam| Double-Edge| Earth Power| 
-| Growth| Sand Tomb| Seed Bomb| Superpower| 
-| Thrash| Tickle| 
-##Compatible for Breeding
+| Attract| Bullet Seed| Captivate| Confide| 
+| Cut| Double Team| Earth Power| Endure| 
+| Energy Ball| Facade| Flash| Frustration| 
+| Grass Knot| Grass Pledge| Headbutt| Hidden Power| 
+| Iron Tail| Light Screen| Mud-Slap| Natural Gift| 
+| Nature Power| Protect| Reflect| Rest| 
+| Return| Rock Smash| Round| Safeguard| 
+| Secret Power| Seed Bomb| Sleep Talk| Snore| 
+| Solar Beam| Stealth Rock| Strength| Substitute| 
+| Sunny Day| Superpower| Swagger| Swords Dance| 
+| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle][7]| [Wartortle][8]| [Blastoise][9]| [Torkoal][10]| 
-| [Turtwig][11]| [Grotle][12]| [Torterra][13]| 
-##Biomes Found in
+| [[Squirtle|7]]| [[Wartortle|8]]| [[Blastoise|9]]| [[Torkoal|10]]| 
+| [[Turtwig|11]]| [[Grotle|12]]| [[Torterra|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Torterra
 [2]: https://github.com/Thutmose/Pokecube/wiki/Turtwig

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Gorebyss][2]<- | ->[Bagon][1] |
-#Relicanth
+| [[Gorebyss|2]]<- | ->[[Bagon|1]] |
+# Relicanth
  | 
 --- | ---
 | Type: Water/Rock
 Number: 369| 
 
 ![][3]![][4]
-##Description
+## Description
 Relicanth is a Water/Rock Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Head Smash| 
@@ -30,34 +30,37 @@ Relicanth is a Water/Rock Pokemob.
 | 46| Hydro Pump| 
 | 50| Double-Edge| 
 | 56| Head Smash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Smack Down| Earthquake| Double Team| Sandstorm| 
-| Facade| Attract| Round| Scald| 
-| Giga Impact| Rock Polish| Stone Edge| Bulldoze| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Surf| Waterfall| 
-| Amnesia| Aqua Tail| Brine| Magnitude| 
-| Mud Shot| Mud-Slap| Muddy Water| Skull Bash| 
-| Snore| Water Sport| Zen Headbutt| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Blizzard| Body Slam| 
+| Bounce| Bulldoze| Calm Mind| Captivate| 
+| Confide| Double Team| Earth Power| Earthquake| 
+| Endure| Facade| Frustration| Giga Impact| 
+| Hail| Headbutt| Hidden Power| Hyper Beam| 
+| Ice Beam| Icy Wind| Mimic| Natural Gift| 
+| Protect| Psych Up| Rain Dance| Return| 
+| Rock Polish| Rock Slide| Rock Smash| Round| 
+| Safeguard| Sandstorm| Scald| Secret Power| 
+| Sleep Talk| Smack Down| Snore| Stealth Rock| 
+| Stone Edge| Substitute| Surf| Swagger| 
+| Toxic| Waterfall| Water Pulse| Whirlpool| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 
-| [Lanturn][9]| [Qwilfish][10]| [Remoraid][11]| [Carvanha][12]| 
-| [Sharpedo][13]| [Barboach][14]| [Whiscash][15]| [Feebas][16]| 
-| [Huntail][17]| [Gorebyss][18]| [Relicanth][19]| [Alomomola][20]| 
-| [Stunfisk][21]| 
-##Biomes Found in
+| [[Goldeen|5]]| [[Seaking|6]]| [[Magikarp|7]]| [[Chinchou|8]]| 
+| [[Lanturn|9]]| [[Qwilfish|10]]| [[Remoraid|11]]| [[Carvanha|12]]| 
+| [[Sharpedo|13]]| [[Barboach|14]]| [[Whiscash|15]]| [[Feebas|16]]| 
+| [[Huntail|17]]| [[Gorebyss|18]]| [[Relicanth|19]]| [[Alomomola|20]]| 
+| [[Stunfisk|21]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 | Cave Lake| 
 
-[List of Pokemobs][22]-------[Home][23]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Bagon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Latios][2]<- | ->[Groudon][1] |
-#Kyogre
+| [[Latios|2]]<- | ->[[Groudon|1]] |
+# Kyogre
  | 
 --- | ---
 | Type: Water
 Number: 382| 
 
 ![][3]![][4]
-##Description
+## Description
 Kyogre is a Water Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Ancient Power| 
@@ -19,39 +19,48 @@ Kyogre is a Water Pokemob.
 | 5| Scary Face| 
 | 15| Aqua Tail| 
 | 20| Body Slam| 
+| 30| Aqua Ring| 
 | 35| Ice Beam| 
 | 45| Origin Pulse| 
 | 50| Calm Mind| 
 | 60| Muddy Water| 
+| 65| Sheer Cold| 
 | 75| Hydro Pump| 
 | 80| Double-Edge| 
-##TM or Egg Moves List
+| 90| Water Spout| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Blizzard| Hyper Beam| Rain Dance| Thunderbolt| 
-| Thunder| Earthquake| Brick Break| Double Team| 
-| Rock Tomb| Facade| Rest| Round| 
-| Scald| Giga Impact| Thunder Wave| Bulldoze| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Surf| Strength| 
-| Waterfall| Dive| 
-##Compatible for Breeding
+| Avalanche| Blizzard| Block| Brick Break| 
+| Brine| Bulldoze| Confide| Defense Curl| 
+| Dive| Double Team| Earthquake| Endure| 
+| Facade| Frustration| Giga Impact| Hail| 
+| Headbutt| Hidden Power| Hyper Beam| Icy Wind| 
+| Iron Head| Mimic| Mud-Slap| Natural Gift| 
+| Protect| Psych Up| Rain Dance| Rest| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Safeguard| Scald| 
+| Secret Power| Shock Wave| Signal Beam| Sleep Talk| 
+| Snore| Strength| Substitute| Surf| 
+| Swagger| Swift| Thunder| Thunderbolt| 
+| Thunder Wave| Toxic| Uproar| Waterfall| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wailmer][5]| [Wailord][6]| [Kyogre][7]| 
-##Biomes Found in
+| [[Wailmer|5]]| [[Wailord|6]]| [[Primal Kyogre|7]]| [[Kyogre|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
-##Alternate Formes
+## Alternate Formes
 ##Primal Kyogre
 | |
 | --- |
 | Type: Water |
-![][8]![][9]
+![][9]![][10]
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Groudon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Latios
@@ -59,8 +68,9 @@ Kyogre is a Water Pokemob.
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyogreS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
 [6]: https://github.com/Thutmose/Pokecube/wiki/Wailord
-[7]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre%20Primal.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre%20PrimalS.png
-[10]: pokemobList
-[11]: Home
+[7]: https://github.com/Thutmose/Pokecube/wiki/Kyogre%20Primal
+[8]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre%20Primal.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyogre%20PrimalS.png
+[11]: pokemobList
+[12]: Home

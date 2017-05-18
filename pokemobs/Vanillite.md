@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Reuniclus][2]<- | ->[Vanillish][1] |
-#Vanillite
+| [[Reuniclus|2]]<- | ->[[Vanillish|1]] |
+# Vanillite
  | 
 --- | ---
 | Type: Ice
 Number: 582| 
 
 ![][3]![][4]
-##Description
+## Description
 Vanillite is a Ice Pokemob. 
-Vanillite evolves into [Vanillish][5] at Level 35. 
-##Natural Moves List
+Vanillite evolves into [[Vanillish|5]] at Level 35. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Icicle Spear| 
@@ -19,34 +19,39 @@ Vanillite evolves into [Vanillish][5] at Level 35.
 | 7| Astonish| 
 | 10| Uproar| 
 | 13| Icy Wind| 
+| 16| Mist| 
 | 19| Avalanche| 
+| 22| Taunt| 
 | 26| Mirror Shot| 
 | 31| Acid Armor| 
 | 35| Ice Beam| 
 | 40| Hail| 
 | 44| Mirror Coat| 
 | 49| Blizzard| 
-##TM or Egg Moves List
+| 53| Sheer Cold| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Rain Dance| Double Team| 
-| Facade| Rest| Attract| Round| 
-| Explosion| Frost Breath| Swagger| Substitute| 
-| Flash Cannon| Secret Power| Confide| Autotomize| 
-| Ice Shard| Iron Defense| Powder Snow| Water Pulse| 
-##Compatible for Breeding
+| Attract| Confide| Double Team| Explosion| 
+| Facade| Flash Cannon| Frost Breath| Frustration| 
+| Hidden Power| Iron Defense| Light Screen| Magic Coat| 
+| Magnet Rise| Protect| Rain Dance| Rest| 
+| Return| Round| Secret Power| Signal Beam| 
+| Sleep Talk| Snore| Substitute| Swagger| 
+| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 
-| [Vanillish][10]| [Vanilluxe][11]| [Bergmite][12]| [Avalugg][13]| 
-##Biomes Found in
+| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
+| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
 [2]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus

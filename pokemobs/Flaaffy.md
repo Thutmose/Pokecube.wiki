@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Mareep][2]<- | ->[Ampharos][1] |
-#Flaaffy
+| [[Mareep|2]]<- | ->[[Ampharos|1]] |
+# Flaaffy
  | 
 --- | ---
 | Type: Electric
 Number: 180| 
 
 ![][3]![][4]
-##Description
+## Description
 Flaaffy is a Electric Pokemob. 
-Flaaffy evolves into [Ampharos][5] at Level 30. Flaaffy evolves from [Mareep][6].
+Flaaffy evolves into [[Ampharos|5]] at Level 30. Flaaffy evolves from [[Mareep|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -30,31 +30,37 @@ Flaaffy evolves into [Ampharos][5] at Level 30. Flaaffy evolves from [Mareep][6]
 | 38| Discharge| 
 | 43| Cotton Guard| 
 | 47| Signal Beam| 
+| 52| Light Screen| 
 | 56| Thunder| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Rain Dance| Thunderbolt| 
-| Brick Break| Double Team| Facade| Rest| 
-| Attract| Round| Echoed Voice| Charge Beam| 
-| Flash| Volt Switch| Swagger| Substitute| 
-| Wild Charge| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Strength| Agility| Body Slam| 
-| Flatter| Iron Tail| Sand Attack| Screech| 
-##Compatible for Breeding
+| After You| Attract| Brick Break| Captivate| 
+| Charge Beam| Confide| Counter| Defense Curl| 
+| Double-Edge| Double Team| Dynamic Punch| Echoed Voice| 
+| Electroweb| Endure| Facade| Fire Punch| 
+| Flash| Fling| Focus Punch| Frustration| 
+| Headbutt| Heal Bell| Hidden Power| Iron Tail| 
+| Magnet Rise| Mega Kick| Mega Punch| Mimic| 
+| Natural Gift| Power-Up Punch| Protect| Rain Dance| 
+| Rest| Return| Rock Smash| Round| 
+| Safeguard| Secret Power| Seismic Toss| Shock Wave| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Swagger| Swift| Thunderbolt| Thunder Punch| 
+| Toxic| Volt Switch| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke][7]| [Slowbro][8]| [Mareep][9]| [Flaaffy][10]| 
-| [Ampharos][11]| [Girafarig][12]| [Stantler][13]| [Numel][14]| 
-| [Camerupt][15]| [Hippopotas][16]| [Hippowdon][17]| [Deerling][18]| 
-| [Sawsbuck][19]| 
-##Biomes Found in
+| [[Slowpoke|7]]| [[Slowbro|8]]| [[Mega Slowbro|9]]| [[Mareep|10]]| 
+| [[Flaaffy|11]]| [[Ampharos|12]]| [[Girafarig|13]]| [[Stantler|14]]| 
+| [[Numel|15]]| [[Camerupt|16]]| [[Hippopotas|17]]| [[Hippowdon|18]]| 
+| [[Hippowdon|19]]| [[Deerling|20]]| [[Sawsbuck|21]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
 [2]: https://github.com/Thutmose/Pokecube/wiki/Mareep
@@ -64,16 +70,18 @@ Flaaffy evolves into [Ampharos][5] at Level 30. Flaaffy evolves from [Mareep][6]
 [6]: https://github.com/Thutmose/Pokecube/wiki/Mareep
 [7]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
 [8]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[9]: https://github.com/Thutmose/Pokecube/wiki/Mareep
-[10]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
-[11]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
-[12]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
-[13]: https://github.com/Thutmose/Pokecube/wiki/Stantler
-[14]: https://github.com/Thutmose/Pokecube/wiki/Numel
-[15]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
-[16]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
-[17]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Deerling
-[19]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
-[20]: pokemobList
-[21]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
+[10]: https://github.com/Thutmose/Pokecube/wiki/Mareep
+[11]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
+[12]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
+[13]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
+[14]: https://github.com/Thutmose/Pokecube/wiki/Stantler
+[15]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[16]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[17]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[18]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[19]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon%20Female
+[20]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[21]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[22]: pokemobList
+[23]: Home

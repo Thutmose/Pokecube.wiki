@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Seadra][2]<- | ->[Seaking][1] |
-#Goldeen
+| [[Seadra|2]]<- | ->[[Seaking|1]] |
+# Goldeen
  | 
 --- | ---
 | Type: Water
 Number: 118| 
 
 ![][3]![][4]
-##Description
+## Description
 Goldeen is a Water Pokemob. 
-Goldeen evolves into [Seaking][5] at Level 33. 
-##Natural Moves List
+Goldeen evolves into [[Seaking|5]] at Level 33. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Peck| 
@@ -19,31 +19,37 @@ Goldeen evolves into [Seaking][5] at Level 33.
 | -| Water Sport| 
 | 5| Supersonic| 
 | 8| Horn Attack| 
+| 13| Flail| 
 | 16| Water Pulse| 
+| 21| Aqua Ring| 
 | 24| Fury Attack| 
 | 29| Agility| 
 | 32| Waterfall| 
 | 37| Horn Drill| 
+| 40| Soak| 
 | 45| Megahorn| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Double Team| Facade| 
-| Rest| Attract| Round| Scald| 
-| Poison Jab| Swagger| Substitute| Secret Power| 
-| Confide| Surf| Dive| Aqua Tail| 
-| Body Slam| Hydro Pump| Mud Shot| Mud Sport| 
-| Mud-Slap| Psybeam| Signal Beam| Skull Bash| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Blizzard| Bounce| 
+| Captivate| Confide| Dive| Double-Edge| 
+| Double Team| Drill Run| Endure| Facade| 
+| Frustration| Fury Cutter| Hail| Hidden Power| 
+| Ice Beam| Icy Wind| Knock Off| Mimic| 
+| Natural Gift| Poison Jab| Protect| Rain Dance| 
+| Rest| Return| Round| Scald| 
+| Secret Power| Signal Beam| Sleep Talk| Snore| 
+| Substitute| Surf| Swagger| Swift| 
+| Toxic| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Huntail][18]| [Gorebyss][19]| [Relicanth][20]| [Alomomola][21]| 
-| [Stunfisk][22]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Huntail|18]]| [[Gorebyss|19]]| [[Relicanth|20]]| [[Alomomola|21]]| 
+| [[Stunfisk|22]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -63,7 +69,7 @@ Goldeen evolves into [Seaking][5] at Level 33.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[List of Pokemobs][23]-------[Home][24]
+[[List of Pokemobs|23]]-------[[Home|24]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Seaking
 [2]: https://github.com/Thutmose/Pokecube/wiki/Seadra

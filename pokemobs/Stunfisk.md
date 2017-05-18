@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Beartic][2]<- | ->[Pawniard][1] |
-#Stunfisk
+| [[Beartic|2]]<- | ->[[Pawniard|1]] |
+# Stunfisk
  | 
 --- | ---
 | Type: Ground/Electric
 Number: 618| 
 
 ![][3]![][4]
-##Description
+## Description
 Stunfisk is a Ground/Electric Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Fissure| 
+| -| Flail| 
 | -| Tackle| 
 | -| Water Gun| 
 | -| Mud-Slap| 
@@ -22,34 +23,40 @@ Stunfisk is a Ground/Electric Pokemob.
 | 5| Bide| 
 | 9| Thunder Shock| 
 | 13| Mud Shot| 
+| 17| Camouflage| 
 | 21| Mud Bomb| 
 | 25| Discharge| 
+| 30| Endure| 
 | 35| Bounce| 
 | 40| Muddy Water| 
 | 45| Thunderbolt| 
 | 50| Revenge| 
+| 55| Flail| 
 | 61| Fissure| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Rain Dance| Thunder| 
-| Earthquake| Dig| Double Team| Sludge Wave| 
-| Sludge Bomb| Sandstorm| Rock Tomb| Facade| 
-| Rest| Attract| Round| Scald| 
-| Payback| Flash| Stone Edge| Thunder Wave| 
-| Bulldoze| Rock Slide| Infestation| Swagger| 
-| Substitute| Secret Power| Confide| Surf| 
-| Astonish| Curse| Earth Power| Shock Wave| 
-| Spark| Yawn| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bulldoze| Confide| 
+| Dig| Double Team| Earth Power| Earthquake| 
+| Electroweb| Endeavor| Facade| Flash| 
+| Foul Play| Frustration| Hidden Power| Infestation| 
+| Magnet Rise| Pain Split| Payback| Protect| 
+| Rain Dance| Rest| Return| Rock Slide| 
+| Rock Tomb| Round| Sandstorm| Scald| 
+| Secret Power| Shock Wave| Sleep Talk| Sludge Bomb| 
+| Sludge Wave| Snore| Spite| Stealth Rock| 
+| Stone Edge| Substitute| Surf| Swagger| 
+| Thunder| Thunder Wave| Toxic| Uproar| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 
-| [Lanturn][9]| [Qwilfish][10]| [Remoraid][11]| [Carvanha][12]| 
-| [Sharpedo][13]| [Barboach][14]| [Whiscash][15]| [Feebas][16]| 
-| [Huntail][17]| [Gorebyss][18]| [Relicanth][19]| [Alomomola][20]| 
-| [Stunfisk][21]| 
-##Biomes Found in
+| [[Goldeen|5]]| [[Seaking|6]]| [[Magikarp|7]]| [[Chinchou|8]]| 
+| [[Lanturn|9]]| [[Qwilfish|10]]| [[Remoraid|11]]| [[Carvanha|12]]| 
+| [[Sharpedo|13]]| [[Barboach|14]]| [[Whiscash|15]]| [[Feebas|16]]| 
+| [[Huntail|17]]| [[Gorebyss|18]]| [[Relicanth|19]]| [[Alomomola|20]]| 
+| [[Stunfisk|21]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -69,7 +76,7 @@ Stunfisk is a Ground/Electric Pokemob.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[List of Pokemobs][22]-------[Home][23]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pawniard
 [2]: https://github.com/Thutmose/Pokecube/wiki/Beartic

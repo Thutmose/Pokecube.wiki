@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Patrat][2]<- | ->[Munna][1] |
-#Watchog
+| [[Patrat|2]]<- | ->[[Purrloin|1]] |
+# Watchog
  | 
 --- | ---
 | Type: Normal
 Number: 505| 
 
 ![][3]![][4]
-##Description
+## Description
 Watchog is a Normal Pokemob. 
-Watchog evolves from [Patrat][5].
+Watchog evolves from [[Patrat|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Rototiller| 
 | -| Tackle| 
 | -| Leer| 
 | -| Bite| 
@@ -22,41 +23,50 @@ Watchog evolves from [Patrat][5].
 | 3| Leer| 
 | 6| Bite| 
 | 8| Bide| 
+| 11| Detect| 
 | 13| Sand Attack| 
 | 16| Crunch| 
 | 18| Hypnosis| 
 | 20| Confuse Ray| 
 | 22| Super Fang| 
+| 25| After You| 
+| 29| Psych Up| 
 | 32| Hyper Fang| 
+| 36| Mean Look| 
+| 39| Baton Pass| 
 | 43| Slam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Thunderbolt| Thunder| Dig| 
-| Shadow Ball| Double Team| Flamethrower| Facade| 
-| Rest| Attract| Round| Focus Blast| 
-| Retaliate| Giga Impact| Flash| Thunder Wave| 
-| Swords Dance| Dream Eater| Grass Knot| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Cut| Strength| Assurance| 
-| Iron Tail| Pursuit| Revenge| Screech| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Confide| Covet| 
+| Cut| Dig| Double Team| Dream Eater| 
+| Endeavor| Facade| Fire Punch| Flamethrower| 
+| Flash| Fling| Focus Blast| Focus Punch| 
+| Frustration| Giga Impact| Grass Knot| Gunk Shot| 
+| Helping Hand| Hidden Power| Hyper Beam| Ice Punch| 
+| Iron Tail| Knock Off| Last Resort| Light Screen| 
+| Power-Up Punch| Protect| Rain Dance| Rest| 
+| Retaliate| Return| Rock Smash| Round| 
+| Secret Power| Seed Bomb| Shadow Ball| Shock Wave| 
+| Signal Beam| Sleep Talk| Snore| Strength| 
+| Substitute| Sunny Day| Swagger| Swords Dance| 
+| Thunder| Thunderbolt| Thunder Punch| Thunder Wave| 
+| Toxic| Work Up| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
-| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
-| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
-| [Patrat][18]| [Watchog][19]| 
-##Biomes Found in
+| [[Quilava|6]]| [[Typhlosion|7]]| [[Furret|8]]| [[Sneasel|9]]| 
+| [[Zigzagoon|10]]| [[Linoone|11]]| [[Buizel|12]]| [[Floatzel|13]]| 
+| [[Weavile|14]]| [[Oshawott|15]]| [[Dewott|16]]| [[Samurott|17]]| 
+| [[Patrat|18]]| [[Watchog|19]]| [[Sentret|20]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|21]]-------[[Home|22]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Munna
+[1]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
 [2]: https://github.com/Thutmose/Pokecube/wiki/Patrat
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Watchog.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WatchogS.png
@@ -75,5 +85,6 @@ Watchog evolves from [Patrat][5].
 [17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
 [18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
 [19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[21]: pokemobList
+[22]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Gligar][2]<- | ->[Snubbull][1] |
-#Steelix
+| [[Gligar|2]]<- | ->[[Snubbull|1]] |
+# Steelix
  | 
 --- | ---
 | Type: Steel/Ground
 Number: 208| 
 
 ![][3]![][4]
-##Description
+## Description
 Steelix is a Steel/Ground Pokemob. 
-Steelix evolves from [Onix][5].
+Steelix evolves from [[Onix|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Thunder Fang| 
@@ -40,22 +40,27 @@ Steelix evolves from [Onix][5].
 | 46| Stone Edge| 
 | 49| Double-Edge| 
 | 52| Sandstorm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Earthquake| Double Team| Facade| 
-| Rest| Attract| Round| Explosion| 
-| Payback| Giga Impact| Rock Polish| Bulldoze| 
-| Dragon Tail| Swagger| Substitute| Flash Cannon| 
-| Rock Smash| Secret Power| Dark Pulse| Confide| 
-| Cut| Strength| Defense Curl| Rock Blast| 
-| Rock Climb| Rollout| 
-##Compatible for Breeding
+| Ancient Power| Aqua Tail| Attract| Block| 
+| Body Slam| Bulldoze| Captivate| Confide| 
+| Cut| Dark Pulse| Double Team| Dragon Pulse| 
+| Dragon Tail| Earth Power| Earthquake| Endure| 
+| Explosion| Facade| Flash Cannon| Frustration| 
+| Giga Impact| Headbutt| Hidden Power| Hyper Beam| 
+| Iron Head| Magnet Rise| Mimic| Mud-Slap| 
+| Natural Gift| Nature Power| Payback| Protect| 
+| Psych Up| Rest| Return| Roar| 
+| Rock Polish| Rock Smash| Round| Secret Power| 
+| Self-Destruct| Sleep Talk| Snore| Strength| 
+| Substitute| Sunny Day| Swagger| Taunt| 
+| Torment| Toxic| Twister| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Onix][6]| [Steelix][7]| 
-##Biomes Found in
+| [[Onix|6]]| [[Steelix|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -74,14 +79,14 @@ Steelix evolves from [Onix][5].
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Steelix
 | |
 | --- |
 | Type: Steel/Ground |
 ![][8]![][9]
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
 [2]: https://github.com/Thutmose/Pokecube/wiki/Gligar

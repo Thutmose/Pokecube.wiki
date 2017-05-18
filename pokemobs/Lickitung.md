@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Hitmonchan][2]<- | ->[Koffing][1] |
-#Lickitung
+| [[Hitmonchan|2]]<- | ->[[Koffing|1]] |
+# Lickitung
  | 
 --- | ---
 | Type: Normal
 Number: 108| 
 
 ![][3]![][4]
-##Description
+## Description
 Lickitung is a Normal Pokemob. 
-Lickitung evolves into [Lickilicky][5] when leveled up and knows Rollout.
-##Natural Moves List
+Lickitung evolves into [[Lickilicky|5]] when given a Air. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Lick| 
@@ -20,40 +20,49 @@ Lickitung evolves into [Lickilicky][5] when leveled up and knows Rollout.
 | 13| Knock Off| 
 | 17| Wrap| 
 | 21| Stomp| 
+| 25| Disable| 
 | 29| Slam| 
 | 33| Rollout| 
 | 37| Chip Away| 
+| 41| Me First| 
+| 45| Refresh| 
 | 49| Screech| 
 | 53| Power Whip| 
-##TM or Egg Moves List
+| 57| Wring Out| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Earthquake| Dig| 
-| Shadow Ball| Brick Break| Double Team| Flamethrower| 
-| Sandstorm| Fire Blast| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Incinerate| Retaliate| Giga Impact| Swords Dance| 
-| Bulldoze| Rock Slide| Dragon Tail| Dream Eater| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Strength| Amnesia| Belch| Belly Drum| 
-| Body Slam| Curse| Hammer Arm| Magnitude| 
-| Muddy Water| Smelling Salts| Snore| Zen Headbutt| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bind| Blizzard| 
+| Brick Break| Bulldoze| Captivate| Confide| 
+| Counter| Cut| Dig| Double-Edge| 
+| Double Team| Dragon Tail| Dream Eater| Dynamic Punch| 
+| Earthquake| Endure| Facade| Fire Blast| 
+| Fire Punch| Flamethrower| Fling| Focus Punch| 
+| Frustration| Giga Impact| Headbutt| Hidden Power| 
+| Hyper Beam| Ice Beam| Ice Punch| Icy Wind| 
+| Incinerate| Iron Tail| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Nightmare| 
+| Power-Up Punch| Protect| Psych Up| Rain Dance| 
+| Rest| Retaliate| Return| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Sandstorm| 
+| Secret Power| Seismic Toss| Shadow Ball| Shock Wave| 
+| Sleep Talk| Snore| Solar Beam| Strength| 
+| Substitute| Sunny Day| Surf| Swagger| 
+| Swords Dance| Thief| Thunder| Thunderbolt| 
+| Thunder Punch| Toxic| Water Pulse| Whirlpool| 
+| Work Up| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Lickitung][6]| [Lickilicky][7]| 
-##Biomes Found in
+| [[Lickitung|6]]| [[Lickilicky|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Birch Forest Hills| Extreme Hills M| Savanna Plateau M| 
-| Flower Forest| Roofed Forest M| Birch Forest M| Taiga M| 
-| Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
-| DesertHills| Extreme Hills+ M| 
+| Birch Forest Hills| Savanna Plateau M| Flower Forest| Redwood Taiga Hills M| 
+| Birch Forest M| Extreme Hills| ForestHills| Mesa Plateau F M| 
+| JungleEdge M| DesertHills| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Koffing
 [2]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan

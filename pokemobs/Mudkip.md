@@ -1,53 +1,58 @@
 | | | 
 | --- | --- | 
-| [Blaziken][2]<- | ->[Marshtomp][1] |
-#Mudkip
+| [[Blaziken|2]]<- | ->[[Marshtomp|1]] |
+# Mudkip
  | 
 --- | ---
 | Type: Water
 Number: 258| 
 
 ![][3]![][4]
-##Description
+## Description
 Mudkip is a Water Pokemob. 
-Mudkip evolves into [Marshtomp][5] at Level 16. 
-##Natural Moves List
+Mudkip evolves into [[Marshtomp|5]] at Level 16. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
 | -| Growl| 
 | 4| Water Gun| 
 | 9| Mud-Slap| 
+| 12| Foresight| 
 | 17| Bide| 
 | 20| Mud Sport| 
 | 25| Rock Throw| 
+| 28| Protect| 
 | 33| Whirlpool| 
 | 36| Take Down| 
 | 41| Hydro Pump| 
-##TM or Egg Moves List
+| 44| Endeavor| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Dig| Double Team| 
-| Sludge Wave| Rock Tomb| Facade| Rest| 
-| Attract| Round| Echoed Voice| Scald| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Surf| Strength| 
-| Waterfall| Dive| Ancient Power| Avalanche| 
-| Bite| Counter| Curse| Double-Edge| 
-| Ice Ball| Mirror Coat| Mud Bomb| Sludge| 
-| Stomp| Uproar| Yawn| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Blizzard| Body Slam| 
+| Captivate| Confide| Defense Curl| Dig| 
+| Dive| Double Team| Earth Power| Echoed Voice| 
+| Endure| Facade| Frustration| Hail| 
+| Headbutt| Hidden Power| Ice Beam| Icy Wind| 
+| Iron Tail| Low Kick| Mimic| Natural Gift| 
+| Rain Dance| Rest| Return| Rock Slide| 
+| Rock Smash| Rock Tomb| Rollout| Round| 
+| Scald| Secret Power| Sleep Talk| Sludge Wave| 
+| Snore| Strength| Substitute| Superpower| 
+| Surf| Swagger| Toxic| Uproar| 
+| Waterfall| Water Pledge| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 
-| [Swampert][10]| 
-##Biomes Found in
+| [[Wooper|6]]| [[Quagsire|7]]| [[Mudkip|8]]| [[Marshtomp|9]]| 
+| [[Mega Swampert|10]]| [[Swampert|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
 [2]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
@@ -58,6 +63,7 @@ Mudkip evolves into [Marshtomp][5] at Level 16.
 [7]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
 [8]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
 [9]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
-[10]: https://github.com/Thutmose/Pokecube/wiki/Swampert
-[11]: pokemobList
-[12]: Home
+[10]: https://github.com/Thutmose/Pokecube/wiki/Swampert%20Mega
+[11]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[12]: pokemobList
+[13]: Home

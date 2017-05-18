@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Cubone][2]<- | ->[Hitmonlee][1] |
-#Marowak
+| [[Cubone|2]]<- | ->[[Hitmonlee|1]] |
+# Marowak
  | 
 --- | ---
 | Type: Ground
 Number: 105| 
 
 ![][3]![][4]
-##Description
+## Description
 Marowak is a Ground Pokemob. 
-Marowak evolves from [Cubone][5].
+Marowak evolves from [[Cubone|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Growl| 
@@ -28,33 +28,49 @@ Marowak evolves from [Cubone][5].
 | 23| Rage| 
 | 27| False Swipe| 
 | 33| Thrash| 
+| 37| Fling| 
 | 43| Bone Rush| 
+| 49| Endeavor| 
 | 53| Double-Edge| 
 | 59| Retaliate| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Hyper Beam| Smack Down| Earthquake| 
-| Dig| Brick Break| Double Team| Flamethrower| 
-| Sandstorm| Fire Blast| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Round| Echoed Voice| Focus Blast| Incinerate| 
-| Giga Impact| Stone Edge| Swords Dance| Bulldoze| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Strength| 
-| Ancient Power| Belly Drum| Chip Away| Double Kick| 
-| Iron Head| Perish Song| Screech| Skull Bash| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Body Slam| 
+| Brick Break| Bulldoze| Captivate| Confide| 
+| Counter| Dig| Double Team| Dynamic Punch| 
+| Earth Power| Earthquake| Echoed Voice| Facade| 
+| Fire Blast| Fire Punch| Flamethrower| Focus Blast| 
+| Focus Punch| Frustration| Fury Cutter| Giga Impact| 
+| Hidden Power| Hyper Beam| Ice Beam| Icy Wind| 
+| Incinerate| Iron Defense| Iron Head| Iron Tail| 
+| Knock Off| Low Kick| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Outrage| 
+| Power-Up Punch| Protect| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Sandstorm| Secret Power| Seismic Toss| Sleep Talk| 
+| Smack Down| Snore| Stealth Rock| Stone Edge| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Swords Dance| Thief| Thunder Punch| Toxic| 
+| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cubone][6]| [Marowak][7]| 
-##Biomes Found in
+| [[Cubone|6]]| [[Marowak|7]]| [[Marowak|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Cave| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Roofed Forest M| Extreme Hills| Birch Forest Hills M| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Jungle M| Cave| 
+## Alternate Formes
+##Marowak
+| |
+| --- |
+| Type: Fire/Ghost |
+![][9]![][10]
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
 [2]: https://github.com/Thutmose/Pokecube/wiki/Cubone
@@ -63,5 +79,8 @@ Marowak evolves from [Cubone][5].
 [5]: https://github.com/Thutmose/Pokecube/wiki/Cubone
 [6]: https://github.com/Thutmose/Pokecube/wiki/Cubone
 [7]: https://github.com/Thutmose/Pokecube/wiki/Marowak
-[8]: pokemobList
-[9]: Home
+[8]: https://github.com/Thutmose/Pokecube/wiki/Marowak%20Alola
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak%20Alola.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak%20AlolaS.png
+[11]: pokemobList
+[12]: Home

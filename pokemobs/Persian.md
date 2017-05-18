@@ -1,21 +1,22 @@
 | | | 
 | --- | --- | 
-| [Meowth][2]<- | ->[Psyduck][1] |
-#Persian
+| [[Meowth|2]]<- | ->[[Psyduck|1]] |
+# Persian
  | 
 --- | ---
 | Type: Normal
 Number: 053| 
 
 ![][3]![][4]
-##Description
+## Description
 Persian is a Normal Pokemob. 
-Persian evolves from [Meowth][5].
+Persian evolves from [[Meowth|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Play Rough| 
+| -| Switcheroo| 
 | -| Scratch| 
 | -| Growl| 
 | -| Bite| 
@@ -25,6 +26,7 @@ Persian evolves from [Meowth][5].
 | 14| Fury Swipes| 
 | 17| Screech| 
 | 22| Feint Attack| 
+| 25| Taunt| 
 | 28| Swift| 
 | 32| Power Gem| 
 | 37| Slash| 
@@ -33,26 +35,33 @@ Persian evolves from [Meowth][5].
 | 56| Captivate| 
 | 61| Night Slash| 
 | 65| Feint| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hidden Power| 
-| Sunny Day| Hyper Beam| Rain Dance| Thunderbolt| 
-| Thunder| Dig| Shadow Ball| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Round| Echoed Voice| Shadow Claw| 
-| Payback| Retaliate| Giga Impact| Flash| 
-| Dream Eater| Swagger| U-turn| Substitute| 
-| Secret Power| Dark Pulse| Confide| Cut| 
-| Amnesia| Charm| Foul Play| Hypnosis| 
-| Iron Tail| Last Resort| Tail Whip| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Confide| 
+| Covet| Cut| Dark Pulse| Defense Curl| 
+| Dig| Double-Edge| Double Team| Dream Eater| 
+| Echoed Voice| Embargo| Endure| Facade| 
+| Flash| Foul Play| Frustration| Giga Impact| 
+| Gunk Shot| Headbutt| Hidden Power| Hone Claws| 
+| Hyper Beam| Hyper Voice| Icy Wind| Iron Tail| 
+| Knock Off| Last Resort| Mimic| Mud-Slap| 
+| Natural Gift| Nightmare| Payback| Protect| 
+| Psych Up| Rain Dance| Rest| Retaliate| 
+| Return| Roar| Round| Secret Power| 
+| Seed Bomb| Shadow Ball| Shadow Claw| Shock Wave| 
+| Sleep Talk| Snatch| Snore| Spite| 
+| Substitute| Sunny Day| Swagger| Thief| 
+| Thunder| Thunderbolt| Torment| Toxic| 
+| Uproar| U-turn| Water Pulse| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Meowth][6]| [Persian][7]| [Abra][8]| [Mew][9]| 
-| [Skitty][10]| [Delcatty][11]| [Absol][12]| [Shinx][13]| 
-| [Luxio][14]| [Luxray][15]| 
-##Biomes Found in
+| [[Meowth|6]]| [[Meowth|7]]| [[Persian|8]]| [[Persian|9]]| 
+| [[Abra|10]]| [[Mew|11]]| [[Skitty|12]]| [[Delcatty|13]]| 
+| [[Absol|14]]| [[Shinx|15]]| [[Luxio|16]]| [[Luxray|17]]| 
+| [[Purrloin|18]]| [[Liepard|19]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -71,23 +80,35 @@ Persian evolves from [Meowth][5].
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Village| 
+## Alternate Formes
+##Persian
+| |
+| --- |
+| Type: Dark |
+![][20]![][21]
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Psyduck
 [2]: https://github.com/Thutmose/Pokecube/wiki/Meowth
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Persian.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PersianS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Meowth
-[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth
-[7]: https://github.com/Thutmose/Pokecube/wiki/Persian
-[8]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[9]: https://github.com/Thutmose/Pokecube/wiki/Mew
-[10]: https://github.com/Thutmose/Pokecube/wiki/Skitty
-[11]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
-[12]: https://github.com/Thutmose/Pokecube/wiki/Absol
-[13]: https://github.com/Thutmose/Pokecube/wiki/Shinx
-[14]: https://github.com/Thutmose/Pokecube/wiki/Luxio
-[15]: https://github.com/Thutmose/Pokecube/wiki/Luxray
-[16]: pokemobList
-[17]: Home
+[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth%20Alola
+[7]: https://github.com/Thutmose/Pokecube/wiki/Meowth
+[8]: https://github.com/Thutmose/Pokecube/wiki/Persian%20Alola
+[9]: https://github.com/Thutmose/Pokecube/wiki/Persian
+[10]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[11]: https://github.com/Thutmose/Pokecube/wiki/Mew
+[12]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[13]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[14]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[15]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[16]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[17]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[18]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
+[19]: https://github.com/Thutmose/Pokecube/wiki/Liepard
+[20]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Persian%20Alola.png
+[21]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Persian%20AlolaS.png
+[22]: pokemobList
+[23]: Home

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Magneton][2]<- | ->[Doduo][1] |
-#Farfetch'd
+| [[Magneton|2]]<- | ->[[Doduo|1]] |
+# Farfetch'd
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 083| 
 
 ![][3]![][4]
-##Description
+## Description
 Farfetch'd is a Normal/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Brave Bird| 
@@ -33,30 +33,35 @@ Farfetch'd is a Normal/Flying Pokemob.
 | 45| False Swipe| 
 | 49| Air Slash| 
 | 55| Brave Bird| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Roost| 
-| Double Team| Facade| Rest| Attract| 
-| Thief| Round| Steel Wing| Retaliate| 
-| Swagger| U-turn| Substitute| Secret Power| 
-| Confide| Cut| Fly| Covet| 
-| Curse| Gust| Leaf Blade| Mirror Move| 
-| Mud-Slap| Quick Attack| Revenge| 
-##Compatible for Breeding
+| Attract| Body Slam| Captivate| Confide| 
+| Covet| Cut| Defog| Double-Edge| 
+| Double Team| Endure| Facade| Fly| 
+| Frustration| Headbutt| Heat Wave| Helping Hand| 
+| Hidden Power| Iron Tail| Last Resort| Mimic| 
+| Natural Gift| Ominous Wind| Pluck| Protect| 
+| Psych Up| Rest| Retaliate| Return| 
+| Roost| Round| Secret Power| Sky Attack| 
+| Sleep Talk| Snore| Steel Wing| Substitute| 
+| Sunny Day| Swagger| Swift| Tailwind| 
+| Thief| Toxic| Twister| Uproar| 
+| U-turn| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 
-| [Fearow][9]| [Psyduck][10]| [Golduck][11]| [Farfetch'd][12]| 
-| [Doduo][13]| [Dodrio][14]| [Aerodactyl][15]| [Hoothoot][16]| 
-| [Noctowl][17]| [Natu][18]| [Xatu][19]| [Delibird][20]| 
-| [Skarmory][21]| [Torchic][22]| [Combusken][23]| [Blaziken][24]| 
-| [Taillow][25]| [Swellow][26]| [Wingull][27]| [Pelipper][28]| 
-| [Swablu][29]| [Piplup][30]| [Prinplup][31]| [Empoleon][32]| 
-| [Starly][33]| [Staravia][34]| [Staraptor][35]| [Honchkrow][36]| 
-| [Pidove][37]| [Tranquill][38]| [Unfezant][39]| [Sigilyph][40]| 
-| [Fletchling][41]| [Fletchinder][42]| [Talonflame][43]| 
-##Biomes Found in
+| [[Pidgey|5]]| [[Pidgeotto|6]]| [[Pidgeot|7]]| [[Spearow|8]]| 
+| [[Fearow|9]]| [[Psyduck|10]]| [[Golduck|11]]| [[Farfetch'd|12]]| 
+| [[Doduo|13]]| [[Dodrio|14]]| [[Aerodactyl|15]]| [[Hoothoot|16]]| 
+| [[Noctowl|17]]| [[Natu|18]]| [[Xatu|19]]| [[Delibird|20]]| 
+| [[Skarmory|21]]| [[Torchic|22]]| [[Combusken|23]]| [[Blaziken|24]]| 
+| [[Taillow|25]]| [[Swellow|26]]| [[Wingull|27]]| [[Pelipper|28]]| 
+| [[Swablu|29]]| [[Piplup|30]]| [[Prinplup|31]]| [[Empoleon|32]]| 
+| [[Starly|33]]| [[Staravia|34]]| [[Staraptor|35]]| [[Honchkrow|36]]| 
+| [[Pidove|37]]| [[Tranquill|38]]| [[Unfezant|39]]| [[Sigilyph|40]]| 
+| [[Fletchling|41]]| [[Fletchinder|42]]| [[Talonflame|43]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -76,7 +81,7 @@ Farfetch'd is a Normal/Flying Pokemob.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[List of Pokemobs][44]-------[Home][45]
+[[List of Pokemobs|44]]-------[[Home|45]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Doduo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Magneton

@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Electrike][2]<- | ->[Plusle][1] |
-#Manectric
+| [[Electrike|2]]<- | ->[[Plusle|1]] |
+# Manectric
  | 
 --- | ---
 | Type: Electric
 Number: 310| 
 
 ![][3]![][4]
-##Description
+## Description
 Manectric is a Electric Pokemob. 
-Manectric evolves from [Electrike][5].
+Manectric evolves from [[Electrike|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Electric Terrain| 
 | -| Fire Fang| 
 | -| Tackle| 
 | -| Thunder Wave| 
@@ -24,6 +25,7 @@ Manectric evolves from [Electrike][5].
 | 7| Howl| 
 | 10| Quick Attack| 
 | 13| Spark| 
+| 16| Odor Sleuth| 
 | 19| Thunder Fang| 
 | 24| Bite| 
 | 30| Discharge| 
@@ -31,35 +33,38 @@ Manectric evolves from [Electrike][5].
 | 42| Wild Charge| 
 | 48| Charge| 
 | 54| Thunder| 
-##TM or Egg Moves List
+| 60| Electric Terrain| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Hyper Beam| Rain Dance| 
-| Thunderbolt| Double Team| Flamethrower| Facade| 
-| Rest| Attract| Thief| Round| 
-| Overheat| Charge Beam| Giga Impact| Flash| 
-| Volt Switch| Swagger| Substitute| Secret Power| 
-| Snarl| Confide| Strength| Crunch| 
-| Curse| Electro Ball| Flame Burst| Headbutt| 
-| Ice Fang| Shock Wave| Swift| Uproar| 
-##Compatible for Breeding
+| Attract| Body Slam| Captivate| Charge Beam| 
+| Confide| Double-Edge| Double Team| Endure| 
+| Facade| Flamethrower| Flash| Frustration| 
+| Giga Impact| Hidden Power| Hyper Beam| Iron Tail| 
+| Light Screen| Magnet Rise| Mimic| Mud-Slap| 
+| Natural Gift| Overheat| Protect| Rain Dance| 
+| Rest| Return| Round| Secret Power| 
+| Shock Wave| Signal Beam| Sleep Talk| Snarl| 
+| Snore| Strength| Substitute| Swagger| 
+| Thief| Thunderbolt| Toxic| Uproar| 
+| Volt Switch| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
-| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
-##Biomes Found in
+| [[Growlithe|6]]| [[Arcanine|7]]| [[Houndour|8]]| [[Houndoom|9]]| 
+| [[Poochyena|10]]| [[Mightyena|11]]| [[Electrike|12]]| [[Manectric|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
-##Alternate Formes
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
+## Alternate Formes
 ##Mega Manectric
 | |
 | --- |
 | Type: Electric |
 ![][14]![][15]
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Plusle
 [2]: https://github.com/Thutmose/Pokecube/wiki/Electrike

@@ -1,19 +1,20 @@
 | | | 
 | --- | --- | 
-| [Chansey][2]<- | ->[Kangaskhan][1] |
-#Tangela
+| [[Chansey|2]]<- | ->[[Kangaskhan|1]] |
+# Tangela
  | 
 --- | ---
 | Type: Grass
 Number: 114| 
 
 ![][3]![][4]
-##Description
+## Description
 Tangela is a Grass Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Ingrain| 
 | -| Constrict| 
 | 4| Sleep Powder| 
 | 7| Vine Whip| 
@@ -24,41 +25,49 @@ Tangela is a Grass Pokemob.
 | 23| Mega Drain| 
 | 27| Knock Off| 
 | 30| Stun Spore| 
+| 33| Natural Gift| 
 | 36| Giga Drain| 
 | 38| Ancient Power| 
 | 41| Slam| 
 | 44| Tickle| 
+| 46| Wring Out| 
+| 48| Grassy Terrain| 
 | 50| Power Whip| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Solar Beam| Double Team| Sludge Bomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Energy Ball| Giga Impact| Flash| Swords Dance| 
-| Infestation| Grass Knot| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Cut| 
-| Amnesia| Confusion| Leaf Storm| Leech Seed| 
-##Compatible for Breeding
+| Attract| Body Slam| Bullet Seed| Captivate| 
+| Confide| Cut| Double-Edge| Double Team| 
+| Endeavor| Endure| Energy Ball| Facade| 
+| Flash| Frustration| Giga Impact| Grass Knot| 
+| Headbutt| Hidden Power| Hyper Beam| Infestation| 
+| Mimic| Pain Split| Protect| Psych Up| 
+| Reflect| Rest| Return| Rock Smash| 
+| Round| Secret Power| Seed Bomb| Shock Wave| 
+| Sleep Talk| Sludge Bomb| Snore| Solar Beam| 
+| Substitute| Sunny Day| Swagger| Swords Dance| 
+| Synthesis| Thief| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][5]| [Ivysaur][6]| [Venusaur][7]| [Vileplume][8]| 
-| [Bellsprout][9]| [Weepinbell][10]| [Victreebel][11]| [Exeggcute][12]| 
-| [Exeggutor][13]| [Tangela][14]| [Bellossom][15]| [Sunkern][16]| 
-| [Sunflora][17]| [Pineco][18]| [Forretress][19]| [Treecko][20]| 
-| [Grovyle][21]| [Sceptile][22]| [Lotad][23]| [Lombre][24]| 
-| [Ludicolo][25]| [Seedot][26]| [Nuzleaf][27]| [Shiftry][28]| 
-| [Roselia][29]| [Tropius][30]| [Budew][31]| [Roserade][32]| 
-| [Cherubi][33]| [Cherrim][34]| [Snover][35]| [Abomasnow][36]| 
-| [Petilil][37]| [Lilligant][38]| [Ferroseed][39]| [Ferrothorn][40]| 
-| [Chespin][41]| [Quilladin][42]| [Chesnaught][43]| [Phantump][44]| 
-| [Trevenant][45]| 
-##Biomes Found in
+| [[Bulbasaur|5]]| [[Ivysaur|6]]| [[Venusaur|7]]| [[Vileplume|8]]| 
+| [[Bellsprout|9]]| [[Weepinbell|10]]| [[Victreebel|11]]| [[Exeggcute|12]]| 
+| [[Exeggutor|13]]| [[Tangela|14]]| [[Bellossom|15]]| [[Sunkern|16]]| 
+| [[Sunflora|17]]| [[Pineco|18]]| [[Forretress|19]]| [[Treecko|20]]| 
+| [[Grovyle|21]]| [[Mega Sceptile|22]]| [[Sceptile|23]]| [[Lotad|24]]| 
+| [[Lombre|25]]| [[Ludicolo|26]]| [[Seedot|27]]| [[Nuzleaf|28]]| 
+| [[Shiftry|29]]| [[Roselia|30]]| [[Tropius|31]]| [[Budew|32]]| 
+| [[Roserade|33]]| [[Cherubi|34]]| [[Cherrim|35]]| [[Snover|36]]| 
+| [[Abomasnow|37]]| [[Petilil|38]]| [[Lilligant|39]]| [[Ferroseed|40]]| 
+| [[Ferrothorn|41]]| [[Chespin|42]]| [[Quilladin|43]]| [[Chesnaught|44]]| 
+| [[Phantump|45]]| [[Trevenant|46]]| [[Gloom|47]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| JungleHills| Jungle| Jungle M| JungleEdge| 
+| JungleHills| JungleEdge M| Jungle| Jungle M| 
+| JungleEdge| 
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|48]]-------[[Home|49]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Kangaskhan
 [2]: https://github.com/Thutmose/Pokecube/wiki/Chansey
@@ -81,29 +90,31 @@ Tangela is a Grass Pokemob.
 [19]: https://github.com/Thutmose/Pokecube/wiki/Forretress
 [20]: https://github.com/Thutmose/Pokecube/wiki/Treecko
 [21]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[22]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[23]: https://github.com/Thutmose/Pokecube/wiki/Lotad
-[24]: https://github.com/Thutmose/Pokecube/wiki/Lombre
-[25]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
-[26]: https://github.com/Thutmose/Pokecube/wiki/Seedot
-[27]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
-[28]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
-[29]: https://github.com/Thutmose/Pokecube/wiki/Roselia
-[30]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[31]: https://github.com/Thutmose/Pokecube/wiki/Budew
-[32]: https://github.com/Thutmose/Pokecube/wiki/Roserade
-[33]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
-[34]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
-[35]: https://github.com/Thutmose/Pokecube/wiki/Snover
-[36]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
-[37]: https://github.com/Thutmose/Pokecube/wiki/Petilil
-[38]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
-[39]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
-[40]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
-[41]: https://github.com/Thutmose/Pokecube/wiki/Chespin
-[42]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
-[43]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
-[44]: https://github.com/Thutmose/Pokecube/wiki/Phantump
-[45]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
-[46]: pokemobList
-[47]: Home
+[22]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
+[23]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[24]: https://github.com/Thutmose/Pokecube/wiki/Lotad
+[25]: https://github.com/Thutmose/Pokecube/wiki/Lombre
+[26]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
+[27]: https://github.com/Thutmose/Pokecube/wiki/Seedot
+[28]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
+[29]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
+[30]: https://github.com/Thutmose/Pokecube/wiki/Roselia
+[31]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[32]: https://github.com/Thutmose/Pokecube/wiki/Budew
+[33]: https://github.com/Thutmose/Pokecube/wiki/Roserade
+[34]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
+[35]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[36]: https://github.com/Thutmose/Pokecube/wiki/Snover
+[37]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
+[38]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[39]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
+[40]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[41]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
+[42]: https://github.com/Thutmose/Pokecube/wiki/Chespin
+[43]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
+[44]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
+[45]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[46]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
+[47]: https://github.com/Thutmose/Pokecube/wiki/Gloom
+[48]: pokemobList
+[49]: Home

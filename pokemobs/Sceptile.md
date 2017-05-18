@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Grovyle][2]<- | ->[Torchic][1] |
-#Sceptile
+| [[Grovyle|2]]<- | ->[[Torchic|1]] |
+# Sceptile
  | 
 --- | ---
 | Type: Grass
 Number: 254| 
 
 ![][3]![][4]
-##Description
+## Description
 Sceptile is a Grass Pokemob. 
-Sceptile evolves from [Grovyle][5].
+Sceptile evolves from [[Grovyle|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Leaf Storm| 
@@ -30,57 +30,66 @@ Sceptile evolves from [Grovyle][5].
 | 28| Agility| 
 | 33| Slam| 
 | 36| Dual Chop| 
+| 39| Detect| 
 | 45| X-Scissor| 
 | 51| False Swipe| 
+| 57| Quick Guard| 
 | 63| Leaf Storm| 
 | 69| Screech| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Hidden Power| Sunny Day| Hyper Beam| Solar Beam| 
-| Earthquake| Dig| Brick Break| Double Team| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Low Sweep| Round| Focus Blast| 
-| Energy Ball| Acrobatics| Giga Impact| Flash| 
-| Swords Dance| Bulldoze| Rock Slide| Grass Knot| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Strength| 
-| Bullet Seed| Crunch| Crush Claw| Double Kick| 
-| Dragon Breath| Grass Whistle| Leech Seed| Magical Leaf| 
-| Mud Sport| Razor Wind| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Attract| Body Slam| 
+| Brick Break| Bulldoze| Captivate| Confide| 
+| Counter| Cut| Dig| Double-Edge| 
+| Double Team| Dragon Claw| Dragon Pulse| Drain Punch| 
+| Dynamic Punch| Earthquake| Endeavor| Endure| 
+| Energy Ball| Facade| Flash| Fling| 
+| Focus Blast| Focus Punch| Frenzy Plant| Frustration| 
+| Giga Drain| Giga Impact| Grass Knot| Grass Pledge| 
+| Headbutt| Hidden Power| Hone Claws| Hyper Beam| 
+| Iron Tail| Low Kick| Low Sweep| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Nature Power| 
+| Outrage| Power-Up Punch| Protect| Rest| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Safeguard| Secret Power| 
+| Seed Bomb| Seismic Toss| Sleep Talk| Snore| 
+| Solar Beam| Strength| Substitute| Sunny Day| 
+| Swagger| Swift| Swords Dance| Synthesis| 
+| Thunder Punch| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Charmander][9]| 
-| [Charmeleon][10]| [Charizard][11]| [Vileplume][12]| [Bellsprout][13]| 
-| [Weepinbell][14]| [Victreebel][15]| [Slowpoke][16]| [Slowbro][17]| 
-| [Exeggcute][18]| [Exeggutor][19]| [Tangela][20]| [Bellossom][21]| 
-| [Sunkern][22]| [Sunflora][23]| [Pineco][24]| [Forretress][25]| 
-| [Treecko][26]| [Grovyle][27]| [Sceptile][28]| [Lotad][29]| 
-| [Lombre][30]| [Ludicolo][31]| [Seedot][32]| [Nuzleaf][33]| 
-| [Shiftry][34]| [Roselia][35]| [Tropius][36]| [Budew][37]| 
-| [Roserade][38]| [Cherubi][39]| [Cherrim][40]| [Snover][41]| 
-| [Abomasnow][42]| [Petilil][43]| [Lilligant][44]| [Ferroseed][45]| 
-| [Ferrothorn][46]| [Chespin][47]| [Quilladin][48]| [Chesnaught][49]| 
-| [Phantump][50]| [Trevenant][51]| 
-##Biomes Found in
+| [[Bulbasaur|6]]| [[Ivysaur|7]]| [[Venusaur|8]]| [[Charmander|9]]| 
+| [[Charmeleon|10]]| [[Charizard|11]]| [[Vileplume|12]]| [[Bellsprout|13]]| 
+| [[Weepinbell|14]]| [[Victreebel|15]]| [[Slowpoke|16]]| [[Slowbro|17]]| 
+| [[Mega Slowbro|18]]| [[Exeggcute|19]]| [[Exeggutor|20]]| [[Tangela|21]]| 
+| [[Bellossom|22]]| [[Sunkern|23]]| [[Sunflora|24]]| [[Pineco|25]]| 
+| [[Forretress|26]]| [[Treecko|27]]| [[Grovyle|28]]| [[Mega Sceptile|29]]| 
+| [[Sceptile|30]]| [[Lotad|31]]| [[Lombre|32]]| [[Ludicolo|33]]| 
+| [[Seedot|34]]| [[Nuzleaf|35]]| [[Shiftry|36]]| [[Roselia|37]]| 
+| [[Tropius|38]]| [[Budew|39]]| [[Roserade|40]]| [[Cherubi|41]]| 
+| [[Cherrim|42]]| [[Snover|43]]| [[Abomasnow|44]]| [[Petilil|45]]| 
+| [[Lilligant|46]]| [[Ferroseed|47]]| [[Ferrothorn|48]]| [[Chespin|49]]| 
+| [[Quilladin|50]]| [[Chesnaught|51]]| [[Phantump|52]]| [[Trevenant|53]]| 
+| [[Gloom|54]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Sceptile
 | |
 | --- |
 | Type: Grass |
-![][52]![][53]
+![][55]![][56]
 
-[List of Pokemobs][54]-------[Home][55]
+[[List of Pokemobs|57]]-------[[Home|58]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Torchic
 [2]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
@@ -99,41 +108,44 @@ Sceptile evolves from [Grovyle][5].
 [15]: https://github.com/Thutmose/Pokecube/wiki/Victreebel
 [16]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
 [17]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[18]: https://github.com/Thutmose/Pokecube/wiki/Exeggcute
-[19]: https://github.com/Thutmose/Pokecube/wiki/Exeggutor
-[20]: https://github.com/Thutmose/Pokecube/wiki/Tangela
-[21]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
-[22]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
-[23]: https://github.com/Thutmose/Pokecube/wiki/Sunflora
-[24]: https://github.com/Thutmose/Pokecube/wiki/Pineco
-[25]: https://github.com/Thutmose/Pokecube/wiki/Forretress
-[26]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[27]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[28]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[29]: https://github.com/Thutmose/Pokecube/wiki/Lotad
-[30]: https://github.com/Thutmose/Pokecube/wiki/Lombre
-[31]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
-[32]: https://github.com/Thutmose/Pokecube/wiki/Seedot
-[33]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
-[34]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
-[35]: https://github.com/Thutmose/Pokecube/wiki/Roselia
-[36]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[37]: https://github.com/Thutmose/Pokecube/wiki/Budew
-[38]: https://github.com/Thutmose/Pokecube/wiki/Roserade
-[39]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
-[40]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
-[41]: https://github.com/Thutmose/Pokecube/wiki/Snover
-[42]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
-[43]: https://github.com/Thutmose/Pokecube/wiki/Petilil
-[44]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
-[45]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
-[46]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
-[47]: https://github.com/Thutmose/Pokecube/wiki/Chespin
-[48]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
-[49]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
-[50]: https://github.com/Thutmose/Pokecube/wiki/Phantump
-[51]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
-[52]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sceptile%20Mega.png
-[53]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sceptile%20MegaS.png
-[54]: pokemobList
-[55]: Home
+[18]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
+[19]: https://github.com/Thutmose/Pokecube/wiki/Exeggcute
+[20]: https://github.com/Thutmose/Pokecube/wiki/Exeggutor
+[21]: https://github.com/Thutmose/Pokecube/wiki/Tangela
+[22]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
+[23]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
+[24]: https://github.com/Thutmose/Pokecube/wiki/Sunflora
+[25]: https://github.com/Thutmose/Pokecube/wiki/Pineco
+[26]: https://github.com/Thutmose/Pokecube/wiki/Forretress
+[27]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[28]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[29]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
+[30]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[31]: https://github.com/Thutmose/Pokecube/wiki/Lotad
+[32]: https://github.com/Thutmose/Pokecube/wiki/Lombre
+[33]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
+[34]: https://github.com/Thutmose/Pokecube/wiki/Seedot
+[35]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
+[36]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
+[37]: https://github.com/Thutmose/Pokecube/wiki/Roselia
+[38]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[39]: https://github.com/Thutmose/Pokecube/wiki/Budew
+[40]: https://github.com/Thutmose/Pokecube/wiki/Roserade
+[41]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
+[42]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[43]: https://github.com/Thutmose/Pokecube/wiki/Snover
+[44]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
+[45]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[46]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
+[47]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[48]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
+[49]: https://github.com/Thutmose/Pokecube/wiki/Chespin
+[50]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
+[51]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
+[52]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[53]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
+[54]: https://github.com/Thutmose/Pokecube/wiki/Gloom
+[55]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sceptile%20Mega.png
+[56]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sceptile%20MegaS.png
+[57]: pokemobList
+[58]: Home

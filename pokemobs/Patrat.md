@@ -1,54 +1,60 @@
 | | | 
 | --- | --- | 
-| [Samurott][2]<- | ->[Watchog][1] |
-#Patrat
+| [[Samurott|2]]<- | ->[[Watchog|1]] |
+# Patrat
  | 
 --- | ---
 | Type: Normal
 Number: 504| 
 
 ![][3]![][4]
-##Description
+## Description
 Patrat is a Normal Pokemob. 
-Patrat evolves into [Watchog][5] at Level 20. 
-##Natural Moves List
+Patrat evolves into [[Watchog|5]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
 | 3| Leer| 
 | 6| Bite| 
 | 8| Bide| 
+| 11| Detect| 
 | 13| Sand Attack| 
 | 16| Crunch| 
 | 18| Hypnosis| 
 | 21| Super Fang| 
+| 23| After You| 
 | 26| Work Up| 
 | 28| Hyper Fang| 
+| 31| Mean Look| 
+| 33| Baton Pass| 
 | 36| Slam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Thunderbolt| Dig| Shadow Ball| Double Team| 
-| Facade| Rest| Attract| Round| 
-| Retaliate| Swords Dance| Grass Knot| Swagger| 
-| Substitute| Secret Power| Confide| Cut| 
-| Assurance| Iron Tail| Pursuit| Revenge| 
-| Screech| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Confide| Covet| 
+| Cut| Dig| Double Team| Endeavor| 
+| Facade| Fling| Frustration| Grass Knot| 
+| Gunk Shot| Helping Hand| Hidden Power| Iron Tail| 
+| Last Resort| Low Kick| Protect| Rain Dance| 
+| Rest| Retaliate| Return| Round| 
+| Secret Power| Seed Bomb| Shadow Ball| Shock Wave| 
+| Sleep Talk| Snore| Substitute| Sunny Day| 
+| Swagger| Swords Dance| Thunderbolt| Toxic| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
-| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
-| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
-| [Patrat][18]| [Watchog][19]| 
-##Biomes Found in
+| [[Quilava|6]]| [[Typhlosion|7]]| [[Sentret|8]]| [[Furret|9]]| 
+| [[Sneasel|10]]| [[Zigzagoon|11]]| [[Linoone|12]]| [[Buizel|13]]| 
+| [[Floatzel|14]]| [[Weavile|15]]| [[Oshawott|16]]| [[Dewott|17]]| 
+| [[Samurott|18]]| [[Patrat|19]]| [[Watchog|20]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|21]]-------[[Home|22]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Watchog
 [2]: https://github.com/Thutmose/Pokecube/wiki/Samurott
@@ -57,17 +63,18 @@ Patrat evolves into [Watchog][5] at Level 20.
 [5]: https://github.com/Thutmose/Pokecube/wiki/Watchog
 [6]: https://github.com/Thutmose/Pokecube/wiki/Quilava
 [7]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[8]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[10]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[12]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[13]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[15]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[16]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[8]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[9]: https://github.com/Thutmose/Pokecube/wiki/Furret
+[10]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
+[11]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
+[12]: https://github.com/Thutmose/Pokecube/wiki/Linoone
+[13]: https://github.com/Thutmose/Pokecube/wiki/Buizel
+[14]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
+[15]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[16]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[17]: https://github.com/Thutmose/Pokecube/wiki/Dewott
+[18]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[19]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[20]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[21]: pokemobList
+[22]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Seel][2]<- | ->[Grimer][1] |
-#Dewgong
+| [[Seel|2]]<- | ->[[Grimer|1]] |
+# Dewgong
  | 
 --- | ---
 | Type: Water/Ice
 Number: 087| 
 
 ![][3]![][4]
-##Description
+## Description
 Dewgong is a Water/Ice Pokemob. 
-Dewgong evolves from [Seel][5].
+Dewgong evolves from [[Seel|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Headbutt| 
@@ -22,38 +22,44 @@ Dewgong evolves from [Seel][5].
 | 3| Growl| 
 | 7| Signal Beam| 
 | 11| Icy Wind| 
+| 13| Encore| 
 | 17| Ice Shard| 
 | 21| Rest| 
+| 23| Aqua Ring| 
 | 27| Aurora Beam| 
 | 31| Aqua Jet| 
 | 33| Brine| 
+| 34| Sheer Cold| 
 | 39| Take Down| 
 | 45| Dive| 
 | 49| Aqua Tail| 
 | 55| Ice Beam| 
+| 61| Safeguard| 
 | 65| Hail| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Blizzard| Hyper Beam| 
-| Rain Dance| Double Team| Facade| Attract| 
-| Thief| Round| Echoed Voice| Giga Impact| 
-| Frost Breath| Swagger| Substitute| Secret Power| 
-| Confide| Surf| Waterfall| Belch| 
-| Fake Out| Horn Drill| Icicle Spear| Iron Tail| 
-| Lick| Perish Song| Slam| Water Pulse| 
-##Compatible for Breeding
+| Attract| Avalanche| Blizzard| Body Slam| 
+| Captivate| Confide| Double-Edge| Double Team| 
+| Drill Run| Echoed Voice| Endure| Facade| 
+| Fling| Frost Breath| Frustration| Giga Impact| 
+| Hidden Power| Hyper Beam| Iron Tail| Mimic| 
+| Natural Gift| Protect| Rain Dance| Return| 
+| Round| Secret Power| Sleep Talk| Snore| 
+| Substitute| Surf| Swagger| Thief| 
+| Toxic| Waterfall| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 
-| [Walrein][10]| 
-##Biomes Found in
+| [[Seel|6]]| [[Dewgong|7]]| [[Spheal|8]]| [[Sealeo|9]]| 
+| [[Walrein|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Grimer
 [2]: https://github.com/Thutmose/Pokecube/wiki/Seel

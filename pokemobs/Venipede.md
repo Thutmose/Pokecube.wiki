@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Seismitoad][2]<- | ->[Whirlipede][1] |
-#Venipede
+| [[Seismitoad|2]]<- | ->[[Whirlipede|1]] |
+# Venipede
  | 
 --- | ---
 | Type: Bug/Poison
 Number: 543| 
 
 ![][3]![][4]
-##Description
+## Description
 Venipede is a Bug/Poison Pokemob. 
-Venipede evolves into [Whirlipede][5] at Level 22. 
-##Natural Moves List
+Venipede evolves into [[Whirlipede|5]] at Level 22. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Defense Curl| 
@@ -19,6 +19,7 @@ Venipede evolves into [Whirlipede][5] at Level 22.
 | 5| Poison Sting| 
 | 8| Screech| 
 | 12| Pursuit| 
+| 15| Protect| 
 | 19| Poison Tail| 
 | 22| Bug Bite| 
 | 26| Venoshock| 
@@ -28,28 +29,30 @@ Venipede evolves into [Whirlipede][5] at Level 22.
 | 38| Venoshock| 
 | 40| Rock Climb| 
 | 43| Double-Edge| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hidden Power| Sunny Day| Solar Beam| Double Team| 
-| Sludge Bomb| Facade| Rest| Attract| 
-| Round| Payback| Gyro Ball| Struggle Bug| 
-| Infestation| Poison Jab| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Pin Missile| 
-| Spikes| Take Down| Toxic Spikes| Twineedle| 
-##Compatible for Breeding
+| Attract| Confide| Double Team| Endeavor| 
+| Facade| Frustration| Gyro Ball| Hidden Power| 
+| Infestation| Iron Defense| Payback| Poison Jab| 
+| Rest| Return| Rock Smash| Round| 
+| Secret Power| Signal Beam| Sleep Talk| Sludge Bomb| 
+| Snore| Solar Beam| Struggle Bug| Substitute| 
+| Sunny Day| Swagger| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Venipede][6]| [Whirlipede][7]| [Scolipede][8]| 
-##Biomes Found in
+| [[Venipede|6]]| [[Whirlipede|7]]| [[Scolipede|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| JungleHills| Taiga M| 
-| ForestHills| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| 
-| Jungle| Birch Forest| Jungle M| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| JungleHills| 
+| ForestHills| Birch Forest Hills M| Roofed Forest| JungleEdge M| 
+| Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
+| JungleEdge| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
 [2]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad

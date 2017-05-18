@@ -1,51 +1,61 @@
 | | | 
 | --- | --- | 
-| [Slowking][2]<- | ->[Unown][1] |
-#Misdreavus
+| [[Slowking|2]]<- | ->[[Unown|1]] |
+# Misdreavus
  | 
 --- | ---
 | Type: Ghost
 Number: 200| 
 
 ![][3]![][4]
-##Description
+## Description
 Misdreavus is a Ghost Pokemob. 
-Misdreavus evolves into [Mismagius][5] when given a Dusk Stone. 
-##Natural Moves List
+Misdreavus evolves into [[Mismagius|5]] when given a Dusk Stone. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Growl| 
 | -| Psywave| 
+| 5| Spite| 
 | 10| Astonish| 
 | 14| Confuse Ray| 
+| 19| Mean Look| 
 | 23| Hex| 
 | 28| Psybeam| 
+| 32| Pain Split| 
 | 37| Payback| 
 | 41| Shadow Ball| 
 | 46| Perish Song| 
+| 50| Grudge| 
 | 55| Power Gem| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Rain Dance| Thunderbolt| Thunder| Psychic| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Echoed Voice| 
-| Charge Beam| Will-O-Wisp| Flash| Thunder Wave| 
-| Dream Eater| Swagger| Substitute| Secret Power| 
-| Dark Pulse| Dazzling Gleam| Confide| Curse| 
-| Memento| Nasty Plot| Ominous Wind| Screech| 
-| Shadow Sneak| Sucker Punch| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Calm Mind| Captivate| 
+| Charge Beam| Confide| Dark Pulse| Dazzling Gleam| 
+| Defense Curl| Double-Edge| Double Team| Dream Eater| 
+| Echoed Voice| Embargo| Endure| Facade| 
+| Flash| Foul Play| Frustration| Headbutt| 
+| Heal Bell| Hidden Power| Hyper Voice| Icy Wind| 
+| Magic Coat| Magic Room| Mimic| Natural Gift| 
+| Nightmare| Protect| Psychic| Psych Up| 
+| Rain Dance| Rest| Return| Round| 
+| Secret Power| Shock Wave| Skill Swap| Sleep Talk| 
+| Snatch| Snore| Substitute| Sunny Day| 
+| Swagger| Swift| Taunt| Telekinesis| 
+| Thief| Thunder| Thunderbolt| Thunder Wave| 
+| Torment| Toxic| Trick| Trick Room| 
+| Uproar| Will-O-Wisp| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Misdreavus][6]| [Mismagius][7]| 
-##Biomes Found in
+| [[Misdreavus|6]]| [[Mismagius|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| 
+| Roofed Forest M| Roofed Forest| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Unown
 [2]: https://github.com/Thutmose/Pokecube/wiki/Slowking

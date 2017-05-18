@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Swablu][2]<- | ->[Lunatone][1] |
-#Altaria
+| [[Swablu|2]]<- | ->[[Lunatone|1]] |
+# Altaria
  | 
 --- | ---
 | Type: Dragon/Flying
 Number: 334| 
 
 ![][3]![][4]
-##Description
+## Description
 Altaria is a Dragon/Flying Pokemob. 
-Altaria evolves from [Swablu][5].
+Altaria evolves from [[Swablu|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sky Attack| 
@@ -24,9 +24,13 @@ Altaria evolves from [Swablu][5].
 | 3| Astonish| 
 | 5| Sing| 
 | 7| Fury Attack| 
+| 9| Safeguard| 
 | 11| Disarming Voice| 
+| 14| Mist| 
 | 17| Round| 
+| 20| Natural Gift| 
 | 23| Take Down| 
+| 26| Refresh| 
 | 30| Dragon Dance| 
 | 34| Cotton Guard| 
 | 35| Dragon Breath| 
@@ -34,46 +38,52 @@ Altaria evolves from [Swablu][5].
 | 46| Perish Song| 
 | 52| Moonblast| 
 | 59| Sky Attack| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Hidden Power| Sunny Day| Ice Beam| Hyper Beam| 
-| Rain Dance| Roost| Solar Beam| Earthquake| 
-| Double Team| Flamethrower| Fire Blast| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Echoed Voice| Steel Wing| Incinerate| Giga Impact| 
-| Bulldoze| Dream Eater| Swagger| Substitute| 
-| Rock Smash| Secret Power| Dazzling Gleam| Confide| 
-| Fly| Agility| Dragon Rush| Hyper Voice| 
-| Pursuit| Rage| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Attract| Body Slam| 
+| Bulldoze| Captivate| Confide| Dazzling Gleam| 
+| Double-Edge| Double Team| Draco Meteor| Dragon Claw| 
+| Dream Eater| Earthquake| Echoed Voice| Endure| 
+| Facade| Fire Blast| Flamethrower| Fly| 
+| Frustration| Giga Impact| Heal Bell| Heat Wave| 
+| Hidden Power| Hone Claws| Hyper Beam| Hyper Voice| 
+| Ice Beam| Incinerate| Iron Tail| Mimic| 
+| Mud-Slap| Ominous Wind| Outrage| Protect| 
+| Psych Up| Rain Dance| Rest| Return| 
+| Roar| Rock Smash| Roost| Secret Power| 
+| Sleep Talk| Snore| Solar Beam| Steel Wing| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Tailwind| Thief| Toxic| Twister| 
+| Uproar| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
-| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
-| [Flygon][14]| [Swablu][15]| [Altaria][16]| [Milotic][17]| 
-| [Bagon][18]| [Shelgon][19]| [Salamence][20]| [Gible][21]| 
-| [Gabite][22]| [Garchomp][23]| [Axew][24]| [Fraxure][25]| 
-| [Haxorus][26]| [Deino][27]| [Zweilous][28]| [Hydreigon][29]| 
-| [Sliggoo][30]| [Goodra][31]| 
-##Biomes Found in
+| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
+| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
+| [[Flygon|14]]| [[Swablu|15]]| [[Mega Altaria|16]]| [[Altaria|17]]| 
+| [[Feebas|18]]| [[Milotic|19]]| [[Bagon|20]]| [[Shelgon|21]]| 
+| [[Mega Salamence|22]]| [[Salamence|23]]| [[Gible|24]]| [[Gabite|25]]| 
+| [[Garchomp|26]]| [[Axew|27]]| [[Fraxure|28]]| [[Haxorus|29]]| 
+| [[Deino|30]]| [[Zweilous|31]]| [[Hydreigon|32]]| [[Sliggoo|33]]| 
+| [[Goodra|34]]| [[Vibrava|35]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Altaria
 | |
 | --- |
 | Type: Dragon/Flying |
-![][32]![][33]
+![][36]![][37]
 
-[List of Pokemobs][34]-------[Home][35]
+[[List of Pokemobs|38]]-------[[Home|39]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Lunatone
 [2]: https://github.com/Thutmose/Pokecube/wiki/Swablu
@@ -90,23 +100,27 @@ Altaria evolves from [Swablu][5].
 [13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
 [14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
 [15]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[22]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[23]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[24]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[25]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[26]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[27]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[28]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[29]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[30]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[31]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Altaria%20Mega.png
-[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Altaria%20MegaS.png
-[34]: pokemobList
-[35]: Home
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[17]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[18]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[19]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[20]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[21]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[22]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[23]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[24]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[25]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[26]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[27]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[28]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[29]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[30]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[31]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[32]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[33]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[34]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[35]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[36]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Altaria%20Mega.png
+[37]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Altaria%20MegaS.png
+[38]: pokemobList
+[39]: Home

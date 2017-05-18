@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Suicune][2]<- | ->[Pupitar][1] |
-#Larvitar
+| [[Suicune|2]]<- | ->[[Pupitar|1]] |
+# Larvitar
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 246| 
 
 ![][3]![][4]
-##Description
+## Description
 Larvitar is a Rock/Ground Pokemob. 
-Larvitar evolves into [Pupitar][5] at Level 30. 
-##Natural Moves List
+Larvitar evolves into [[Pupitar|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Bite| 
@@ -28,29 +28,34 @@ Larvitar evolves into [Pupitar][5] at Level 30.
 | 46| Earthquake| 
 | 50| Stone Edge| 
 | 55| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Smack Down| Dig| Brick Break| Double Team| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Retaliate| Rock Polish| Bulldoze| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Snarl| Power-Up Punch| Confide| Ancient Power| 
-| Assurance| Curse| Dragon Dance| Focus Energy| 
-| Iron Defense| Iron Head| Iron Tail| Outrage| 
-| Pursuit| Stealth Rock| Stomp| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulldoze| 
+| Captivate| Confide| Dig| Double-Edge| 
+| Double Team| Earth Power| Endure| Facade| 
+| Frustration| Headbutt| Hidden Power| Iron Defense| 
+| Iron Head| Iron Tail| Mimic| Mud-Slap| 
+| Natural Gift| Outrage| Power-Up Punch| Protect| 
+| Rain Dance| Rest| Retaliate| Return| 
+| Rock Polish| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Sleep Talk| Smack Down| Snarl| 
+| Snore| Spite| Stealth Rock| Substitute| 
+| Sunny Day| Superpower| Swagger| Taunt| 
+| Torment| Toxic| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Larvitar][6]| [Pupitar][7]| [Tyranitar][8]| 
-##Biomes Found in
+| [[Larvitar|6]]| [[Pupitar|7]]| [[Tyranitar|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Cave| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
+| Mesa Plateau M| Jungle M| Cave| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
 [2]: https://github.com/Thutmose/Pokecube/wiki/Suicune

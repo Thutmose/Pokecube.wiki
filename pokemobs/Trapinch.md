@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Spinda][2]<- | ->[Vibrava][1] |
-#Trapinch
+| [[Grumpig|2]]<- | ->[[Vibrava|1]] |
+# Trapinch
  | 
 --- | ---
 | Type: Ground
 Number: 328| 
 
 ![][3]![][4]
-##Description
+## Description
 Trapinch is a Ground Pokemob. 
-Trapinch evolves into [Vibrava][5] at Level 35. 
-##Natural Moves List
+Trapinch evolves into [[Vibrava|5]] at Level 35. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sand Attack| 
@@ -31,39 +31,42 @@ Trapinch evolves into [Vibrava][5] at Level 35.
 | 40| Superpower| 
 | 43| Hyper Beam| 
 | 47| Fissure| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Solar Beam| 
-| Double Team| Rock Tomb| Facade| Rest| 
-| Attract| Round| Struggle Bug| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Strength| Bug Bite| Focus Energy| Fury Cutter| 
-| Gust| Mud Shot| Quick Attack| Signal Beam| 
-##Compatible for Breeding
+| Attract| Body Slam| Bug Bite| Captivate| 
+| Confide| Double-Edge| Double Team| Facade| 
+| Frustration| Giga Drain| Headbutt| Hidden Power| 
+| Mimic| Natural Gift| Protect| Rest| 
+| Return| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Signal Beam| Sleep Talk| Snore| 
+| Solar Beam| Strength| Struggle Bug| Substitute| 
+| Sunny Day| Swagger| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Flygon][34]| [Burmy][35]| [Wormadam][36]| [Mothim][37]| 
-| [Combee][38]| [Vespiquen][39]| [Yanmega][40]| [Dwebble][41]| 
-| [Crustle][42]| [Durant][43]| [Larvesta][44]| [Volcarona][45]| 
-| [Genesect][46]| [Scatterbug][47]| [Spewpa][48]| [Vivillon][49]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Flygon|34]]| [[Burmy|35]]| [[Wormadam|36]]| [[Mothim|37]]| 
+| [[Combee|38]]| [[Vespiquen|39]]| [[Yanmega|40]]| [[Dwebble|41]]| 
+| [[Crustle|42]]| [[Durant|43]]| [[Larvesta|44]]| [[Volcarona|45]]| 
+| [[Genesect|46]]| [[Scatterbug|47]]| [[Spewpa|48]]| [[Vivillon|49]]| 
+| [[Venonat|50]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][50]-------[Home][51]
+[[List of Pokemobs|51]]-------[[Home|52]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[2]: https://github.com/Thutmose/Pokecube/wiki/Spinda
+[2]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Trapinch.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TrapinchS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
@@ -111,5 +114,6 @@ Trapinch evolves into [Vibrava][5] at Level 35.
 [47]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [48]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [49]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[50]: pokemobList
-[51]: Home
+[50]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[51]: pokemobList
+[52]: Home

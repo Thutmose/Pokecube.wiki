@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Froakie][2]<- | ->[Greninja][1] |
-#Frogadier
+| [[Froakie|2]]<- | ->[[Greninja|1]] |
+# Frogadier
  | 
 --- | ---
 | Type: Water
 Number: 657| 
 
 ![][3]![][4]
-##Description
+## Description
 Frogadier is a Water Pokemob. 
-Frogadier evolves into [Greninja][5] at Level 36. Frogadier evolves from [Froakie][6].
+Frogadier evolves into [[Greninja|5]] at Level 36. Frogadier evolves from [[Froakie|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Pound| 
@@ -23,34 +23,38 @@ Frogadier evolves into [Greninja][5] at Level 36. Frogadier evolves from [Froaki
 | 14| Water Pulse| 
 | 20| Smokescreen| 
 | 23| Round| 
+| 28| Fling| 
 | 33| Smack Down| 
 | 38| Substitute| 
 | 44| Bounce| 
 | 48| Double Team| 
 | 55| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Ice Beam| Blizzard| 
-| Rain Dance| Dig| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Echoed Voice| Scald| Acrobatics| Rock Slide| 
-| Grass Knot| Swagger| U-turn| Rock Smash| 
-| Secret Power| Dark Pulse| Power-Up Punch| Confide| 
-| Cut| Surf| Strength| Waterfall| 
-| Dive| Mud Sport| Toxic Spikes| Water Sport| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Attract| Blizzard| 
+| Confide| Cut| Dark Pulse| Dig| 
+| Dive| Echoed Voice| Facade| Frustration| 
+| Grass Knot| Gunk Shot| Hidden Power| Ice Beam| 
+| Ice Punch| Icy Wind| Low Kick| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Role Play| 
+| Scald| Secret Power| Sleep Talk| Snatch| 
+| Snore| Spite| Strength| Surf| 
+| Swagger| Taunt| Thief| Toxic| 
+| U-turn| Waterfall| Water Pledge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][7]| [Ivysaur][8]| [Venusaur][9]| [Politoed][10]| 
-| [Croagunk][11]| [Toxicroak][12]| [Froakie][13]| [Frogadier][14]| 
-| [Greninja][15]| 
-##Biomes Found in
+| [[Bulbasaur|7]]| [[Ivysaur|8]]| [[Venusaur|9]]| [[Politoed|10]]| 
+| [[Croagunk|11]]| [[Toxicroak|12]]| [[Froakie|13]]| [[Frogadier|14]]| 
+| [[Greninja|15]]| [[Poliwhirl|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Greninja
 [2]: https://github.com/Thutmose/Pokecube/wiki/Froakie
@@ -67,5 +71,6 @@ Frogadier evolves into [Greninja][5] at Level 36. Frogadier evolves from [Froaki
 [13]: https://github.com/Thutmose/Pokecube/wiki/Froakie
 [14]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
 [15]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[16]: pokemobList
-[17]: Home
+[16]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[17]: pokemobList
+[18]: Home

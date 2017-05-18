@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Delphox][2]<- | ->[Frogadier][1] |
-#Froakie
+| [[Delphox|2]]<- | ->[[Frogadier|1]] |
+# Froakie
  | 
 --- | ---
 | Type: Water
 Number: 656| 
 
 ![][3]![][4]
-##Description
+## Description
 Froakie is a Water Pokemob. 
-Froakie evolves into [Frogadier][5] at Level 16. 
-##Natural Moves List
+Froakie evolves into [[Frogadier|5]] at Level 16. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Pound| 
@@ -22,34 +22,37 @@ Froakie evolves into [Frogadier][5] at Level 16.
 | 14| Water Pulse| 
 | 18| Smokescreen| 
 | 21| Round| 
+| 25| Fling| 
 | 29| Smack Down| 
 | 35| Substitute| 
 | 39| Bounce| 
 | 43| Double Team| 
 | 48| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Ice Beam| Blizzard| 
-| Rain Dance| Dig| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Echoed Voice| Scald| Acrobatics| Rock Slide| 
-| Grass Knot| Swagger| U-turn| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Cut| 
-| Surf| Strength| Waterfall| Dive| 
-| Mud Sport| Toxic Spikes| Water Sport| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Attract| Blizzard| 
+| Confide| Cut| Dig| Dive| 
+| Echoed Voice| Facade| Frustration| Grass Knot| 
+| Hidden Power| Ice Beam| Icy Wind| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Role Play| 
+| Scald| Secret Power| Sleep Talk| Snatch| 
+| Snore| Spite| Strength| Surf| 
+| Swagger| Taunt| Thief| Toxic| 
+| U-turn| Waterfall| Water Pledge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 
-| [Croagunk][10]| [Toxicroak][11]| [Froakie][12]| [Frogadier][13]| 
-| [Greninja][14]| 
-##Biomes Found in
+| [[Bulbasaur|6]]| [[Ivysaur|7]]| [[Venusaur|8]]| [[Politoed|9]]| 
+| [[Croagunk|10]]| [[Toxicroak|11]]| [[Froakie|12]]| [[Frogadier|13]]| 
+| [[Greninja|14]]| [[Poliwhirl|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
 [2]: https://github.com/Thutmose/Pokecube/wiki/Delphox
@@ -65,5 +68,6 @@ Froakie evolves into [Frogadier][5] at Level 16.
 [12]: https://github.com/Thutmose/Pokecube/wiki/Froakie
 [13]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
 [14]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[15]: pokemobList
-[16]: Home
+[15]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[16]: pokemobList
+[17]: Home

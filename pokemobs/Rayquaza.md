@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Groudon][2]<- | ->[Jirachi][1] |
-#Rayquaza
+| [[Groudon|2]]<- | ->[[Jirachi|1]] |
+# Rayquaza
  | 
 --- | ---
 | Type: Dragon/Flying
 Number: 384| 
 
 ![][3]![][4]
-##Description
+## Description
 Rayquaza is a Dragon/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Twister| 
@@ -27,37 +27,45 @@ Rayquaza is a Dragon/Flying Pokemob.
 | 75| Hyper Voice| 
 | 80| Outrage| 
 | 90| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Bulk Up| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Rain Dance| Solar Beam| Thunderbolt| 
-| Thunder| Earthquake| Brick Break| Double Team| 
-| Flamethrower| Sandstorm| Fire Blast| Rock Tomb| 
-| Aerial Ace| Facade| Round| Echoed Voice| 
-| Overheat| Focus Blast| Energy Ball| Sky Drop| 
-| Incinerate| Shadow Claw| Giga Impact| Stone Edge| 
-| Thunder Wave| Gyro Ball| Swords Dance| Bulldoze| 
-| Rock Slide| Dragon Tail| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Strength| Waterfall| Dive| Dragon Ascent| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Avalanche| Bind| 
+| Blizzard| Body Slam| Brick Break| Bulk Up| 
+| Bulldoze| Celebrate| Confide| Dive| 
+| Double-Edge| Double Team| Draco Meteor| Dragon Ascent| 
+| Dragon Claw| Dragon Tail| Earth Power| Earthquake| 
+| Echoed Voice| Endure| Energy Ball| Facade| 
+| Fire Blast| Flamethrower| Fling| Focus Blast| 
+| Frustration| Fury Cutter| Giga Impact| Gyro Ball| 
+| Headbutt| Hidden Power| Hone Claws| Ice Beam| 
+| Icy Wind| Incinerate| Iron Head| Iron Tail| 
+| Mimic| Mud-Slap| Natural Gift| Overheat| 
+| Protect| Psych Up| Rain Dance| Return| 
+| Roar| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Secret Power| Shadow Claw| 
+| Shock Wave| Sky Drop| Sleep Talk| Snore| 
+| Solar Beam| Stone Edge| Strength| Substitute| 
+| Sunny Day| Surf| Swagger| Swift| 
+| Swords Dance| Tailwind| Thunder| Thunderbolt| 
+| Thunder Wave| Toxic| Uproar| Waterfall| 
+| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rayquaza][5]| 
-##Biomes Found in
+| [[Rayquaza|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Sky| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Rayquaza
 | |
 | --- |
 | Type: Dragon/Flying |
 ![][6]![][7]
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Jirachi
 [2]: https://github.com/Thutmose/Pokecube/wiki/Groudon

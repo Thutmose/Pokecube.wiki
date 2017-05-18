@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Hydreigon][2]<- | ->[Volcarona][1] |
-#Larvesta
+| [[Hydreigon|2]]<- | ->[[Volcarona|1]] |
+# Larvesta
  | 
 --- | ---
 | Type: Bug/Fire
 Number: 636| 
 
 ![][3]![][4]
-##Description
+## Description
 Larvesta is a Bug/Fire Pokemob. 
-Larvesta evolves into [Volcarona][5] at Level 59. 
-##Natural Moves List
+Larvesta evolves into [[Volcarona|5]] at Level 59. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Ember| 
@@ -26,37 +26,39 @@ Larvesta evolves into [Volcarona][5] at Level 59.
 | 80| Amnesia| 
 | 90| Thrash| 
 | 100| Flare Blitz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Solar Beam| Psychic| Double Team| Flamethrower| 
-| Fire Blast| Facade| Rest| Round| 
-| Overheat| Incinerate| Will-O-Wisp| Acrobatics| 
-| Struggle Bug| Swagger| U-turn| Substitute| 
-| Wild Charge| Secret Power| Confide| Harden| 
-| Zen Headbutt| 
-##Compatible for Breeding
+| Acrobatics| Calm Mind| Confide| Double Team| 
+| Facade| Fire Blast| Flamethrower| Frustration| 
+| Giga Drain| Heat Wave| Hidden Power| Incinerate| 
+| Light Screen| Magnet Rise| Overheat| Protect| 
+| Psychic| Rest| Return| Round| 
+| Safeguard| Secret Power| Signal Beam| Sleep Talk| 
+| Snore| Solar Beam| Struggle Bug| Substitute| 
+| Sunny Day| Swagger| Toxic| U-turn| 
+| Wild Charge| Will-O-Wisp| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Burmy][34]| [Wormadam][35]| [Mothim][36]| [Combee][37]| 
-| [Vespiquen][38]| [Yanmega][39]| [Dwebble][40]| [Crustle][41]| 
-| [Durant][42]| [Larvesta][43]| [Volcarona][44]| [Genesect][45]| 
-| [Scatterbug][46]| [Spewpa][47]| [Vivillon][48]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| [[Combee|37]]| 
+| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| [[Crustle|41]]| 
+| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| [[Genesect|45]]| 
+| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| [[Venonat|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][49]-------[Home][50]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
 [2]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
@@ -106,5 +108,6 @@ Larvesta evolves into [Volcarona][5] at Level 59.
 [46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[49]: pokemobList
-[50]: Home
+[49]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[50]: pokemobList
+[51]: Home

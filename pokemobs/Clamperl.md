@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Walrein][2]<- | ->[Huntail][1] |
-#Clamperl
+| [[Walrein|2]]<- | ->[[Huntail|1]] |
+# Clamperl
  | 
 --- | ---
 | Type: Water
 Number: 366| 
 
 ![][3]![][4]
-##Description
+## Description
 Clamperl is a Water Pokemob. 
-Clamperl evolves into [Huntail][5] after being traded. Clamperl evolves into [Gorebyss][6] after being traded. 
-##Natural Moves List
+Clamperl evolves into [[Huntail|5]] when given a Flint. Clamperl evolves into [[Gorebyss|6]] when given a Feather. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Clamp| 
@@ -19,27 +19,28 @@ Clamperl evolves into [Huntail][5] after being traded. Clamperl evolves into [Go
 | -| Whirlpool| 
 | -| Iron Defense| 
 | 50| Shell Smash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Double Team| Facade| 
-| Rest| Attract| Round| Scald| 
-| Swagger| Substitute| Secret Power| Confide| 
-| Surf| Waterfall| Dive| Body Slam| 
-| Brine| Confuse Ray| Mud Sport| Muddy Water| 
-| Supersonic| Water Pulse| 
-##Compatible for Breeding
+| Attract| Blizzard| Captivate| Confide| 
+| Dive| Double-Edge| Double Team| Facade| 
+| Frustration| Hail| Hidden Power| Ice Beam| 
+| Icy Wind| Mimic| Natural Gift| Protect| 
+| Rain Dance| Rest| Return| Round| 
+| Scald| Secret Power| Sleep Talk| Snore| 
+| Substitute| Surf| Swagger| Toxic| 
+| Waterfall| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Shellder][7]| [Cloyster][8]| [Clamperl][9]| [Huntail][10]| 
-| [Gorebyss][11]| 
-##Biomes Found in
+| [[Shellder|7]]| [[Cloyster|8]]| [[Clamperl|9]]| [[Huntail|10]]| 
+| [[Gorebyss|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Huntail
 [2]: https://github.com/Thutmose/Pokecube/wiki/Walrein

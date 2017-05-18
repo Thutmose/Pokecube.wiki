@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Slugma][2]<- | ->[Swinub][1] |
-#Magcargo
+| [[Slugma|2]]<- | ->[[Swinub|1]] |
+# Magcargo
  | 
 --- | ---
 | Type: Fire/Rock
 Number: 219| 
 
 ![][3]![][4]
-##Description
+## Description
 Magcargo is a Fire/Rock Pokemob. 
-Magcargo evolves from [Slugma][5].
+Magcargo evolves from [[Slugma|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Earth Power| 
@@ -35,29 +35,32 @@ Magcargo evolves from [Slugma][5].
 | 47| Recover| 
 | 54| Flamethrower| 
 | 58| Earth Power| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Solar Beam| Smack Down| Earthquake| Double Team| 
-| Sandstorm| Fire Blast| Rock Tomb| Facade| 
-| Flame Charge| Rest| Attract| Round| 
-| Overheat| Will-O-Wisp| Explosion| Giga Impact| 
-| Rock Polish| Stone Edge| Gyro Ball| Bulldoze| 
-| Infestation| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Strength| Acid Armor| 
-| Curse| Heat Wave| Inferno| Memento| 
-| Rollout| Smokescreen| 
-##Compatible for Breeding
+| After You| Attract| Bulldoze| Captivate| 
+| Confide| Defense Curl| Double-Edge| Double Team| 
+| Earthquake| Endure| Explosion| Facade| 
+| Fire Blast| Flame Charge| Frustration| Giga Impact| 
+| Gyro Ball| Heat Wave| Hidden Power| Hyper Beam| 
+| Infestation| Iron Defense| Light Screen| Mimic| 
+| Mud-Slap| Natural Gift| Nature Power| Overheat| 
+| Pain Split| Protect| Reflect| Rest| 
+| Return| Rock Polish| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Secret Power| Self-Destruct| 
+| Sleep Talk| Smack Down| Snore| Solar Beam| 
+| Stealth Rock| Stone Edge| Strength| Substitute| 
+| Sunny Day| Swagger| Toxic| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slugma][6]| [Magcargo][7]| 
-##Biomes Found in
+| [[Slugma|6]]| [[Magcargo|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Swinub
 [2]: https://github.com/Thutmose/Pokecube/wiki/Slugma

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Gengar][2]<- | ->[Drowzee][1] |
-#Onix
+| [[Gengar|2]]<- | ->[[Drowzee|1]] |
+# Onix
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 095| 
 
 ![][3]![][4]
-##Description
+## Description
 Onix is a Rock/Ground Pokemob. 
-Onix evolves into [Steelix][5] when given a MetalCoat. 
-##Natural Moves List
+Onix evolves into [[Steelix|5]] when given a MetalCoat. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Mud Sport| 
@@ -36,21 +36,25 @@ Onix evolves into [Steelix][5] when given a MetalCoat.
 | 46| Stone Edge| 
 | 49| Double-Edge| 
 | 52| Sandstorm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Earthquake| Double Team| Facade| Rest| 
-| Attract| Round| Explosion| Payback| 
-| Bulldoze| Dragon Tail| Swagger| Substitute| 
-| Flash Cannon| Rock Smash| Secret Power| Confide| 
-| Strength| Defense Curl| Rock Blast| Rock Climb| 
-| Rollout| 
-##Compatible for Breeding
+| Ancient Power| Attract| Block| Body Slam| 
+| Bulldoze| Captivate| Confide| Double Team| 
+| Dragon Pulse| Dragon Tail| Earth Power| Earthquake| 
+| Endure| Explosion| Facade| Flash Cannon| 
+| Frustration| Headbutt| Hidden Power| Iron Head| 
+| Mimic| Mud-Slap| Natural Gift| Nature Power| 
+| Payback| Protect| Psych Up| Rest| 
+| Return| Roar| Rock Smash| Round| 
+| Secret Power| Self-Destruct| Sleep Talk| Snore| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Taunt| Torment| Toxic| Twister| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Onix][6]| [Steelix][7]| 
-##Biomes Found in
+| [[Onix|6]]| [[Steelix|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -70,7 +74,7 @@ Onix evolves into [Steelix][5] when given a MetalCoat.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Drowzee
 [2]: https://github.com/Thutmose/Pokecube/wiki/Gengar

@@ -1,21 +1,26 @@
 | | | 
 | --- | --- | 
-| [Yamask][2]<- | ->[Zorua][1] |
-#Cofagrigus
+| [[Yamask|2]]<- | ->[[Zorua|1]] |
+# Cofagrigus
  | 
 --- | ---
 | Type: Ghost
 Number: 563| 
 
 ![][3]![][4]
-##Description
+## Description
 Cofagrigus is a Ghost Pokemob. 
-Cofagrigus evolves from [Yamask][5].
+Cofagrigus evolves from [[Yamask|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Astonish| 
+| -| Protect| 
+| -| Disable| 
+| -| Haze| 
+| 5| Disable| 
+| 9| Haze| 
 | 13| Night Shade| 
 | 17| Hex| 
 | 21| Will-O-Wisp| 
@@ -25,27 +30,35 @@ Cofagrigus evolves from [Yamask][5].
 | 33| Guard Split| 
 | 34| Scary Face| 
 | 39| Shadow Ball| 
-##TM or Egg Moves List
+| 45| Grudge| 
+| 51| Mean Look| 
+| 57| Destiny Bond| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Hyper Beam| 
-| Rain Dance| Psychic| Double Team| Facade| 
-| Rest| Attract| Thief| Round| 
-| Energy Ball| Payback| Giga Impact| Flash| 
-| Infestation| Dream Eater| Grass Knot| Swagger| 
-| Substitute| Secret Power| Dark Pulse| Confide| 
-| Fake Tears| Memento| Nasty Plot| Toxic Spikes| 
-##Compatible for Breeding
+| After You| Attract| Block| Calm Mind| 
+| Confide| Dark Pulse| Double Team| Dream Eater| 
+| Embargo| Energy Ball| Facade| Flash| 
+| Frustration| Giga Impact| Grass Knot| Hidden Power| 
+| Hyper Beam| Infestation| Iron Defense| Knock Off| 
+| Magic Coat| Pain Split| Payback| Psychic| 
+| Psych Up| Rain Dance| Rest| Return| 
+| Role Play| Round| Safeguard| Secret Power| 
+| Shock Wave| Skill Swap| Sleep Talk| Snatch| 
+| Snore| Spite| Substitute| Swagger| 
+| Telekinesis| Thief| Toxic| Trick| 
+| Trick Room| Wonder Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Yamask][6]| [Cofagrigus][7]| 
-##Biomes Found in
+| [[Yamask|6]]| [[Cofagrigus|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Hell| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Hell| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Zorua
 [2]: https://github.com/Thutmose/Pokecube/wiki/Yamask

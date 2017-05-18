@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Ariados][2]<- | ->[Chinchou][1] |
-#Crobat
+| [[Ariados|2]]<- | ->[[Chinchou|1]] |
+# Crobat
  | 
 --- | ---
 | Type: Poison/Flying
 Number: 169| 
 
 ![][3]![][4]
-##Description
+## Description
 Crobat is a Poison/Flying Pokemob. 
-Crobat evolves from [Golbat][5].
+Crobat evolves from [[Golbat|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Cross Poison| 
@@ -29,33 +29,39 @@ Crobat evolves from [Golbat][5].
 | 19| Air Cutter| 
 | 24| Swift| 
 | 27| Poison Fang| 
+| 32| Mean Look| 
 | 35| Acrobatics| 
+| 40| Haze| 
 | 43| Venoshock| 
 | 48| Air Slash| 
-##TM or Egg Moves List
+| 51| Quick Guard| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Roost| Shadow Ball| Double Team| 
-| Sludge Bomb| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Steel Wing| 
-| Payback| Giga Impact| X-Scissor| Swagger| 
-| U-turn| Substitute| Secret Power| Dark Pulse| 
-| Confide| Fly| Brave Bird| Curse| 
-| Defog| Feint Attack| Giga Drain| Gust| 
-| Hypnosis| Nasty Plot| Pursuit| Quick Attack| 
-| Venom Drench| Whirlwind| Zen Headbutt| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Captivate| Confide| 
+| Dark Pulse| Double-Edge| Double Team| Endure| 
+| Facade| Fly| Frustration| Giga Drain| 
+| Giga Impact| Heat Wave| Hidden Power| Hyper Beam| 
+| Mimic| Natural Gift| Ominous Wind| Payback| 
+| Pluck| Protect| Rain Dance| Rest| 
+| Return| Roost| Round| Secret Power| 
+| Shadow Ball| Sky Attack| Sleep Talk| Sludge Bomb| 
+| Snatch| Snore| Steel Wing| Substitute| 
+| Sunny Day| Super Fang| Swagger| Tailwind| 
+| Taunt| Thief| Torment| Toxic| 
+| Twister| Uproar| U-turn| X-Scissor| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 
-| [Swoobat][10]| [Noibat][11]| [Noivern][12]| 
-##Biomes Found in
+| [[Zubat|6]]| [[Golbat|7]]| [[Crobat|8]]| [[Woobat|9]]| 
+| [[Swoobat|10]]| [[Noibat|11]]| [[Noivern|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ariados

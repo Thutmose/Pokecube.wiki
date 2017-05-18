@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Kabutops][2]<- | ->[Snorlax][1] |
-#Aerodactyl
+| [[Kabutops|2]]<- | ->[[Snorlax|1]] |
+# Aerodactyl
  | 
 --- | ---
 | Type: Rock/Flying
 Number: 142| 
 
 ![][3]![][4]
-##Description
+## Description
 Aerodactyl is a Rock/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Iron Head| 
@@ -32,40 +32,45 @@ Aerodactyl is a Rock/Flying Pokemob.
 | 65| Hyper Beam| 
 | 73| Rock Slide| 
 | 81| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Toxic| Hidden Power| 
-| Sunny Day| Rain Dance| Roost| Smack Down| 
-| Earthquake| Double Team| Flamethrower| Sandstorm| 
-| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Thief| Round| 
-| Steel Wing| Incinerate| Payback| Rock Polish| 
-| Stone Edge| Bulldoze| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Fly| 
-| Strength| Assurance| Curse| Dragon Breath| 
-| Pursuit| Whirlwind| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Aqua Tail| Attract| 
+| Bulldoze| Captivate| Confide| Defog| 
+| Double-Edge| Double Team| Dragon Claw| Dragon Pulse| 
+| Earth Power| Earthquake| Endure| Facade| 
+| Fire Blast| Flamethrower| Fly| Frustration| 
+| Headbutt| Heat Wave| Hidden Power| Hone Claws| 
+| Incinerate| Iron Tail| Mimic| Natural Gift| 
+| Ominous Wind| Payback| Protect| Rain Dance| 
+| Rest| Return| Rock Polish| Rock Smash| 
+| Rock Tomb| Roost| Round| Sandstorm| 
+| Secret Power| Sky Attack| Sleep Talk| Smack Down| 
+| Snore| Stealth Rock| Steel Wing| Stone Edge| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Swift| Tailwind| Taunt| Thief| 
+| Torment| Toxic| Twister| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 
-| [Fearow][9]| [Psyduck][10]| [Golduck][11]| [Farfetch'd][12]| 
-| [Doduo][13]| [Dodrio][14]| [Aerodactyl][15]| [Hoothoot][16]| 
-| [Noctowl][17]| [Natu][18]| [Xatu][19]| [Delibird][20]| 
-| [Skarmory][21]| [Torchic][22]| [Combusken][23]| [Blaziken][24]| 
-| [Taillow][25]| [Swellow][26]| [Wingull][27]| [Pelipper][28]| 
-| [Swablu][29]| [Piplup][30]| [Prinplup][31]| [Empoleon][32]| 
-| [Starly][33]| [Staravia][34]| [Staraptor][35]| [Honchkrow][36]| 
-| [Pidove][37]| [Tranquill][38]| [Unfezant][39]| [Sigilyph][40]| 
-| [Fletchling][41]| [Fletchinder][42]| [Talonflame][43]| 
-##Alternate Formes
+| [[Pidgey|5]]| [[Pidgeotto|6]]| [[Pidgeot|7]]| [[Spearow|8]]| 
+| [[Fearow|9]]| [[Psyduck|10]]| [[Golduck|11]]| [[Farfetch'd|12]]| 
+| [[Doduo|13]]| [[Dodrio|14]]| [[Aerodactyl|15]]| [[Hoothoot|16]]| 
+| [[Noctowl|17]]| [[Natu|18]]| [[Xatu|19]]| [[Delibird|20]]| 
+| [[Skarmory|21]]| [[Torchic|22]]| [[Combusken|23]]| [[Blaziken|24]]| 
+| [[Taillow|25]]| [[Swellow|26]]| [[Wingull|27]]| [[Pelipper|28]]| 
+| [[Swablu|29]]| [[Piplup|30]]| [[Prinplup|31]]| [[Empoleon|32]]| 
+| [[Starly|33]]| [[Staravia|34]]| [[Staraptor|35]]| [[Honchkrow|36]]| 
+| [[Pidove|37]]| [[Tranquill|38]]| [[Unfezant|39]]| [[Sigilyph|40]]| 
+| [[Fletchling|41]]| [[Fletchinder|42]]| [[Talonflame|43]]| 
+## Alternate Formes
 ##Mega Aerodactyl
 | |
 | --- |
 | Type: Rock/Flying |
 ![][44]![][45]
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|46]]-------[[Home|47]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Snorlax
 [2]: https://github.com/Thutmose/Pokecube/wiki/Kabutops

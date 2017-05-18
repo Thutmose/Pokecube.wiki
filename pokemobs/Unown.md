@@ -1,25 +1,25 @@
 | | | 
 | --- | --- | 
-| [Misdreavus][2]<- | ->[Wobbuffet][1] |
-#Unown
+| [[Misdreavus|2]]<- | ->[[Wobbuffet|1]] |
+# Unown
  | 
 --- | ---
 | Type: Psychic
 Number: 201| 
 
 ![][3]![][4]
-##Description
+## Description
 Unown is a Psychic Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hidden Power| 
-##Compatible for Breeding
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Unown][5]| 
-##Alternate Formes
+| [[Unown|5]]| 
+## Alternate Formes
 ##Unown
 | |
 | --- |
@@ -161,7 +161,7 @@ Unown is a Psychic Pokemob.
 | Type: Psychic |
 ![][60]![][61]
 
-[List of Pokemobs][62]-------[Home][63]
+[[List of Pokemobs|62]]-------[[Home|63]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Wobbuffet
 [2]: https://github.com/Thutmose/Pokecube/wiki/Misdreavus

@@ -1,67 +1,63 @@
 | | | 
 | --- | --- | 
-| [Burmy][2]<- | ->[Mothim][1] |
-#Wormadam
+| [[Burmy|2]]<- | ->[[Mothim|1]] |
+# Wormadam
  | 
 --- | ---
-| Type: Bug/Steel
+| Type: Bug/Ground
 Number: 413| 
 
 ![][3]![][4]
-##Description
-Wormadam is a Bug/Steel Pokemob. 
-Wormadam evolves from [Burmy][5].
+## Description
+Wormadam is a Bug/Ground Pokemob. 
+Wormadam evolves from [[Burmy|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
+| 10| Protect| 
 | 15| Bug Bite| 
 | 20| Hidden Power| 
 | 23| Confusion| 
-| 26| Razor Leaf| 
-| 29| Growth| 
+| 26| Mirror Shot| 
+| 29| Metal Sound| 
 | 32| Psybeam| 
 | 35| Captivate| 
+| 38| Flail| 
 | 41| Attract| 
 | 44| Psychic| 
-| 47| Leaf Storm| 
-##Compatible for Breeding
+| 47| Iron Head| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Burmy][34]| [Wormadam][35]| [Mothim][36]| [Combee][37]| 
-| [Vespiquen][38]| [Yanmega][39]| [Dwebble][40]| [Crustle][41]| 
-| [Durant][42]| [Larvesta][43]| [Volcarona][44]| [Genesect][45]| 
-| [Scatterbug][46]| [Spewpa][47]| [Vivillon][48]| 
-##Biomes Found in
+| Bullet Seed| Endure| Natural Gift| String Shot| 
+| Sucker Punch| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| [[Combee|37]]| 
+| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| [[Crustle|41]]| 
+| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| [[Genesect|45]]| 
+| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| [[Venonat|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| Cave| 
-##Alternate Formes
-##pkmn.Wormadam Trash.name
-| |
-| --- |
-| Type: Bug/Steel |
-![][49]![][50]
-##pkmn.Wormadam Sandy.name
-| |
-| --- |
-| Type: Bug/Ground |
-![][51]![][52]
 
-[List of Pokemobs][53]-------[Home][54]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Mothim
 [2]: https://github.com/Thutmose/Pokecube/wiki/Burmy
@@ -111,9 +107,6 @@ Wormadam evolves from [Burmy][5].
 [46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[49]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wormadam%20Trash.png
-[50]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wormadam%20TrashS.png
-[51]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wormadam%20Sandy.png
-[52]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wormadam%20SandyS.png
-[53]: pokemobList
-[54]: Home
+[49]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[50]: pokemobList
+[51]: Home

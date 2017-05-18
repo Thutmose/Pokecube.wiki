@@ -1,67 +1,74 @@
 | | | 
 | --- | --- | 
-| [Wormadam][2]<- | ->[Combee][1] |
-#Mothim
+| [[Wormadam|2]]<- | ->[[Combee|1]] |
+# Mothim
  | 
 --- | ---
 | Type: Bug/Flying
 Number: 414| 
 
 ![][3]![][4]
-##Description
+## Description
 Mothim is a Bug/Flying Pokemob. 
-Mothim evolves from [Burmy][5].
+Mothim evolves from [[Burmy|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
+| 10| Protect| 
 | 15| Bug Bite| 
 | 20| Hidden Power| 
 | 23| Confusion| 
 | 26| Gust| 
 | 29| Poison Powder| 
 | 32| Psybeam| 
+| 35| Camouflage| 
 | 38| Silver Wind| 
 | 41| Air Slash| 
 | 44| Psychic| 
 | 47| Bug Buzz| 
 | 50| Quiver Dance| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Sunny Day| Hyper Beam| 
-| Rain Dance| Roost| Solar Beam| Shadow Ball| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Energy Ball| 
-| Acrobatics| Giga Impact| Flash| Struggle Bug| 
-| Infestation| Dream Eater| Swagger| U-turn| 
-| Substitute| Secret Power| Confide| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Air Cutter| Attract| 
+| Captivate| Confide| Defog| Double Team| 
+| Dream Eater| Electroweb| Endure| Energy Ball| 
+| Facade| Flash| Frustration| Giga Drain| 
+| Giga Impact| Hyper Beam| Infestation| Mud-Slap| 
+| Natural Gift| Ominous Wind| Psych Up| Rain Dance| 
+| Rest| Return| Roost| Round| 
+| Safeguard| Secret Power| Shadow Ball| Signal Beam| 
+| Skill Swap| Sleep Talk| Snore| Solar Beam| 
+| String Shot| Struggle Bug| Substitute| Sunny Day| 
+| Swagger| Swift| Tailwind| Thief| 
+| Toxic| Twister| U-turn| Venoshock| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Burmy][34]| [Wormadam][35]| [Mothim][36]| [Combee][37]| 
-| [Vespiquen][38]| [Yanmega][39]| [Dwebble][40]| [Crustle][41]| 
-| [Durant][42]| [Larvesta][43]| [Volcarona][44]| [Genesect][45]| 
-| [Scatterbug][46]| [Spewpa][47]| [Vivillon][48]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| [[Combee|37]]| 
+| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| [[Crustle|41]]| 
+| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| [[Genesect|45]]| 
+| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| [[Venonat|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| Cave| 
 
-[List of Pokemobs][49]-------[Home][50]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Combee
 [2]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
@@ -111,5 +118,6 @@ Mothim evolves from [Burmy][5].
 [46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[49]: pokemobList
-[50]: Home
+[49]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[50]: pokemobList
+[51]: Home

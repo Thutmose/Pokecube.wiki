@@ -1,57 +1,65 @@
 | | | 
 | --- | --- | 
-| [Entei][2]<- | ->[Larvitar][1] |
-#Suicune
+| [[Entei|2]]<- | ->[[Larvitar|1]] |
+# Suicune
  | 
 --- | ---
 | Type: Water
 Number: 245| 
 
 ![][3]![][4]
-##Description
+## Description
 Suicune is a Water Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hydro Pump| 
 | -| Extrasensory| 
+| -| Tailwind| 
 | -| Bite| 
 | -| Leer| 
 | 8| Bubble Beam| 
 | 15| Rain Dance| 
 | 22| Gust| 
 | 29| Aurora Beam| 
+| 36| Mist| 
 | 43| Mirror Coat| 
 | 50| Ice Fang| 
+| 57| Tailwind| 
 | 64| Extrasensory| 
 | 71| Hydro Pump| 
 | 78| Calm Mind| 
 | 85| Blizzard| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Sunny Day| Ice Beam| Hyper Beam| Dig| 
-| Shadow Ball| Double Team| Sandstorm| Facade| 
-| Rest| Round| Scald| Giga Impact| 
-| Bulldoze| Swagger| Substitute| Rock Smash| 
-| Secret Power| Snarl| Confide| Cut| 
-| Surf| Waterfall| Dive| 
-##Compatible for Breeding
+| Avalanche| Body Slam| Brine| Bulldoze| 
+| Confide| Cut| Dig| Dive| 
+| Double-Edge| Double Team| Endure| Facade| 
+| Frustration| Giga Impact| Hail| Headbutt| 
+| Hidden Power| Hyper Beam| Ice Beam| Icy Wind| 
+| Iron Head| Iron Tail| Mimic| Mud-Slap| 
+| Natural Gift| Ominous Wind| Protect| Psych Up| 
+| Quash| Reflect| Rest| Return| 
+| Roar| Rock Smash| Round| Sandstorm| 
+| Scald| Secret Power| Shadow Ball| Signal Beam| 
+| Sleep Talk| Snarl| Snore| Substitute| 
+| Sunny Day| Surf| Swagger| Swift| 
+| Toxic| Waterfall| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Suicune][5]| 
-##Biomes Found in
+| [[Suicune|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| FrozenRiver| The Void| FrozenOcean| Plains| 
-| Cold Taiga M| Sunflower Plains| Ice Plains Spikes| Savanna Plateau| 
-| Cold Beach| Desert M| Ice Mountains| Ice Plains| 
-| Cold Taiga Hills| Cold Taiga| Mesa (Bryce)| Mesa Plateau M| 
+| FrozenRiver| FrozenOcean| Plains| Cold Taiga M| 
+| Sunflower Plains| Ice Plains Spikes| Savanna Plateau| Cold Beach| 
+| Ice Mountains| Ice Plains| Cold Taiga Hills| Cold Taiga| 
 | Savanna| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
 [2]: https://github.com/Thutmose/Pokecube/wiki/Entei

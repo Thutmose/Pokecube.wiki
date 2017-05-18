@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Grimer][2]<- | ->[Shellder][1] |
-#Muk
+| [[Grimer|2]]<- | ->[[Shellder|1]] |
+# Muk
  | 
 --- | ---
 | Type: Poison
 Number: 089| 
 
 ![][3]![][4]
-##Description
+## Description
 Muk is a Poison Pokemob. 
-Muk evolves from [Grimer][5].
+Muk evolves from [[Grimer|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Pound| 
@@ -21,9 +21,11 @@ Muk evolves from [Grimer][5].
 | -| Mud-Slap| 
 | 4| Harden| 
 | 7| Mud-Slap| 
+| 12| Disable| 
 | 15| Sludge| 
 | 18| Mud Bomb| 
 | 21| Minimize| 
+| 26| Fling| 
 | 29| Sludge Bomb| 
 | 32| Sludge Wave| 
 | 37| Screech| 
@@ -32,32 +34,36 @@ Muk evolves from [Grimer][5].
 | 46| Acid Armor| 
 | 52| Belch| 
 | 57| Memento| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Thunderbolt| Thunder| 
-| Dig| Shadow Ball| Brick Break| Double Team| 
-| Flamethrower| Fire Blast| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Focus Blast| Incinerate| Explosion| Payback| 
-| Giga Impact| Rock Slide| Infestation| Poison Jab| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Dark Pulse| Power-Up Punch| Confide| Strength| 
-| Acid Spray| Curse| Lick| Scary Face| 
-| Shadow Punch| Shadow Sneak| 
-##Compatible for Breeding
+| Attract| Block| Body Slam| Brick Break| 
+| Captivate| Confide| Dark Pulse| Dig| 
+| Double Team| Dynamic Punch| Endure| Explosion| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Focus Blast| Focus Punch| Frustration| Giga Drain| 
+| Giga Impact| Hidden Power| Hyper Beam| Ice Punch| 
+| Incinerate| Infestation| Mimic| Natural Gift| 
+| Pain Split| Payback| Poison Jab| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Self-Destruct| Shadow Ball| Shock Wave| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Sunny Day| Swagger| Taunt| Thief| 
+| Thunder| Thunderbolt| Thunder Punch| Torment| 
+| Toxic| Venoshock| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 
-| [Solosis][10]| [Duosion][11]| [Reuniclus][12]| [Goomy][13]| 
-| [Sliggoo][14]| 
-##Biomes Found in
+| [[Grimer|6]]| [[Muk|7]]| [[Gulpin|8]]| [[Swalot|9]]| 
+| [[Castform|10]]| [[Solosis|11]]| [[Duosion|12]]| [[Reuniclus|13]]| 
+| [[Goomy|14]]| [[Sliggoo|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Shellder
 [2]: https://github.com/Thutmose/Pokecube/wiki/Grimer
@@ -68,10 +74,11 @@ Muk evolves from [Grimer][5].
 [7]: https://github.com/Thutmose/Pokecube/wiki/Muk
 [8]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
 [9]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[10]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[11]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[12]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[13]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[14]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[15]: pokemobList
-[16]: Home
+[10]: https://github.com/Thutmose/Pokecube/wiki/Castform
+[11]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[12]: https://github.com/Thutmose/Pokecube/wiki/Duosion
+[13]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[14]: https://github.com/Thutmose/Pokecube/wiki/Goomy
+[15]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[16]: pokemobList
+[17]: Home

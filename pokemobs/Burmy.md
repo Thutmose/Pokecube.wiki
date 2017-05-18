@@ -1,47 +1,52 @@
 | | | 
 | --- | --- | 
-| [Bastiodon][2]<- | ->[Wormadam][1] |
-#Burmy
+| [[Bastiodon|2]]<- | ->[[Wormadam|1]] |
+# Burmy
  | 
 --- | ---
 | Type: Bug
 Number: 412| 
 
 ![][3]![][4]
-##Description
+## Description
 Burmy is a Bug Pokemob. 
-Burmy evolves into [Wormadam][5] at Level 20. Burmy evolves into [Mothim][6] at Level 20. 
-##Natural Moves List
+Burmy evolves into [[Wormadam|5]] at Level 20. Burmy evolves into [[Mothim|6]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Protect| 
 | 10| Tackle| 
 | 15| Bug Bite| 
 | 20| Hidden Power| 
-##Compatible for Breeding
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 
-| [Kakuna][11]| [Beedrill][12]| [Venomoth][13]| [Scyther][14]| 
-| [Pinsir][15]| [Ledyba][16]| [Ledian][17]| [Yanma][18]| 
-| [Pineco][19]| [Forretress][20]| [Scizor][21]| [Heracross][22]| 
-| [Wurmple][23]| [Silcoon][24]| [Beautifly][25]| [Cascoon][26]| 
-| [Dustox][27]| [Surskit][28]| [Masquerain][29]| [Nincada][30]| 
-| [Ninjask][31]| [Shedinja][32]| [Trapinch][33]| [Vibrava][34]| 
-| [Burmy][35]| [Wormadam][36]| [Mothim][37]| [Combee][38]| 
-| [Vespiquen][39]| [Yanmega][40]| [Dwebble][41]| [Crustle][42]| 
-| [Durant][43]| [Larvesta][44]| [Volcarona][45]| [Genesect][46]| 
-| [Scatterbug][47]| [Spewpa][48]| [Vivillon][49]| 
-##Biomes Found in
+| Electroweb| Snore| String Shot| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+| [[Caterpie|7]]| [[Metapod|8]]| [[Butterfree|9]]| [[Weedle|10]]| 
+| [[Kakuna|11]]| [[Beedrill|12]]| [[Venomoth|13]]| [[Scyther|14]]| 
+| [[Pinsir|15]]| [[Ledyba|16]]| [[Ledian|17]]| [[Yanma|18]]| 
+| [[Pineco|19]]| [[Forretress|20]]| [[Scizor|21]]| [[Heracross|22]]| 
+| [[Wurmple|23]]| [[Silcoon|24]]| [[Beautifly|25]]| [[Cascoon|26]]| 
+| [[Dustox|27]]| [[Surskit|28]]| [[Masquerain|29]]| [[Nincada|30]]| 
+| [[Ninjask|31]]| [[Shedinja|32]]| [[Trapinch|33]]| [[Vibrava|34]]| 
+| [[Burmy|35]]| [[Wormadam|36]]| [[Mothim|37]]| [[Combee|38]]| 
+| [[Vespiquen|39]]| [[Yanmega|40]]| [[Dwebble|41]]| [[Crustle|42]]| 
+| [[Durant|43]]| [[Larvesta|44]]| [[Volcarona|45]]| [[Genesect|46]]| 
+| [[Scatterbug|47]]| [[Spewpa|48]]| [[Vivillon|49]]| [[Venonat|50]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| Cave| 
 
-[List of Pokemobs][50]-------[Home][51]
+[[List of Pokemobs|51]]-------[[Home|52]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
 [2]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
@@ -92,5 +97,6 @@ Burmy evolves into [Wormadam][5] at Level 20. Burmy evolves into [Mothim][6] at 
 [47]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [48]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [49]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[50]: pokemobList
-[51]: Home
+[50]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[51]: pokemobList
+[52]: Home

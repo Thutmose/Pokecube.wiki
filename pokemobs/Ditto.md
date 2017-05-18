@@ -1,30 +1,30 @@
 | | | 
 | --- | --- | 
-| [Lapras][2]<- | ->[Eevee][1] |
-#Ditto
+| [[Lapras|2]]<- | ->[[Eevee|1]] |
+# Ditto
  | 
 --- | ---
 | Type: Normal
 Number: 132| 
 
 ![][3]![][4]
-##Description
+## Description
 Ditto is a Normal Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Transform| 
-##Compatible for Breeding
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ditto][5]| 
-##Biomes Found in
+| [[Ditto|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Eevee
 [2]: https://github.com/Thutmose/Pokecube/wiki/Lapras

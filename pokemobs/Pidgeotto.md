@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Pidgey][2]<- | ->[Pidgeot][1] |
-#Pidgeotto
+| [[Pidgey|2]]<- | ->[[Pidgeot|1]] |
+# Pidgeotto
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 017| 
 
 ![][3]![][4]
-##Description
+## Description
 Pidgeotto is a Normal/Flying Pokemob. 
-Pidgeotto evolves into [Pidgeot][5] at Level 36. Pidgeotto evolves from [Pidgey][6].
+Pidgeotto evolves into [[Pidgeot|5]] at Level 36. Pidgeotto evolves from [[Pidgey|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -23,41 +23,45 @@ Pidgeotto evolves into [Pidgeot][5] at Level 36. Pidgeotto evolves from [Pidgey]
 | 13| Quick Attack| 
 | 17| Whirlwind| 
 | 22| Twister| 
+| 27| Feather Dance| 
 | 32| Agility| 
 | 37| Wing Attack| 
 | 42| Roost| 
+| 47| Tailwind| 
 | 52| Mirror Move| 
 | 57| Air Slash| 
 | 62| Hurricane| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Steel Wing| 
-| Swagger| U-turn| Substitute| Secret Power| 
-| Confide| Fly| Air Cutter| Brave Bird| 
-| Defog| Feint Attack| Pursuit| Uproar| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Captivate| Confide| 
+| Double-Edge| Double Team| Endure| Facade| 
+| Fly| Frustration| Heat Wave| Hidden Power| 
+| Mimic| Mud-Slap| Natural Gift| Ominous Wind| 
+| Pluck| Protect| Rain Dance| Rest| 
+| Return| Round| Secret Power| Sky Attack| 
+| Sleep Talk| Snore| Steel Wing| Substitute| 
+| Sunny Day| Swagger| Swift| Thief| 
+| Toxic| Uproar| U-turn| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 
-| [Fearow][11]| [Psyduck][12]| [Golduck][13]| [Farfetch'd][14]| 
-| [Doduo][15]| [Dodrio][16]| [Aerodactyl][17]| [Hoothoot][18]| 
-| [Noctowl][19]| [Natu][20]| [Xatu][21]| [Delibird][22]| 
-| [Skarmory][23]| [Torchic][24]| [Combusken][25]| [Blaziken][26]| 
-| [Taillow][27]| [Swellow][28]| [Wingull][29]| [Pelipper][30]| 
-| [Swablu][31]| [Piplup][32]| [Prinplup][33]| [Empoleon][34]| 
-| [Starly][35]| [Staravia][36]| [Staraptor][37]| [Honchkrow][38]| 
-| [Pidove][39]| [Tranquill][40]| [Unfezant][41]| [Sigilyph][42]| 
-| [Fletchling][43]| [Fletchinder][44]| [Talonflame][45]| 
-##Biomes Found in
+| [[Pidgey|7]]| [[Pidgeotto|8]]| [[Pidgeot|9]]| [[Spearow|10]]| 
+| [[Fearow|11]]| [[Psyduck|12]]| [[Golduck|13]]| [[Farfetch'd|14]]| 
+| [[Doduo|15]]| [[Dodrio|16]]| [[Aerodactyl|17]]| [[Hoothoot|18]]| 
+| [[Noctowl|19]]| [[Natu|20]]| [[Xatu|21]]| [[Delibird|22]]| 
+| [[Skarmory|23]]| [[Torchic|24]]| [[Combusken|25]]| [[Blaziken|26]]| 
+| [[Taillow|27]]| [[Swellow|28]]| [[Wingull|29]]| [[Pelipper|30]]| 
+| [[Swablu|31]]| [[Piplup|32]]| [[Prinplup|33]]| [[Empoleon|34]]| 
+| [[Starly|35]]| [[Staravia|36]]| [[Staraptor|37]]| [[Honchkrow|38]]| 
+| [[Pidove|39]]| [[Tranquill|40]]| [[Unfezant|41]]| [[Sigilyph|42]]| 
+| [[Fletchling|43]]| [[Fletchinder|44]]| [[Talonflame|45]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|46]]-------[[Home|47]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pidgeot
 [2]: https://github.com/Thutmose/Pokecube/wiki/Pidgey

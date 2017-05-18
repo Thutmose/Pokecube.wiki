@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Cradily][2]<- | ->[Armaldo][1] |
-#Anorith
+| [[Cradily|2]]<- | ->[[Armaldo|1]] |
+# Anorith
  | 
 --- | ---
 | Type: Rock/Bug
 Number: 347| 
 
 ![][3]![][4]
-##Description
+## Description
 Anorith is a Rock/Bug Pokemob. 
-Anorith evolves into [Armaldo][5] at Level 40. 
-##Natural Moves List
+Anorith evolves into [[Armaldo|5]] at Level 40. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -27,25 +27,28 @@ Anorith evolves into [Armaldo][5] at Level 40.
 | 34| Slash| 
 | 39| Crush Claw| 
 | 44| X-Scissor| 
+| 49| Protect| 
 | 55| Rock Blast| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Dig| Brick Break| Double Team| Sandstorm| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Round| False Swipe| Rock Polish| 
-| Swords Dance| Struggle Bug| Rock Slide| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Cut| Aqua Jet| Cross Poison| Curse| 
-| Iron Defense| Knock Off| Rapid Spin| Sand Attack| 
-| Screech| Water Pulse| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Brick Break| 
+| Captivate| Confide| Cut| Dig| 
+| Double-Edge| Double Team| Earth Power| Endure| 
+| Facade| False Swipe| Frustration| Headbutt| 
+| Hidden Power| Hone Claws| Iron Defense| Knock Off| 
+| Mimic| Mud-Slap| Natural Gift| Rest| 
+| Return| Rock Polish| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Sandstorm| Secret Power| 
+| Sleep Talk| Snore| Stealth Rock| String Shot| 
+| Struggle Bug| Substitute| Sunny Day| Swagger| 
+| Swords Dance| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto][6]| [Kabutops][7]| [Anorith][8]| [Armaldo][9]| 
+| [[Kabuto|6]]| [[Kabutops|7]]| [[Anorith|8]]| [[Armaldo|9]]| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Armaldo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Cradily

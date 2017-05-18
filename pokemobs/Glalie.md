@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Snorunt][2]<- | ->[Spheal][1] |
-#Glalie
+| [[Snorunt|2]]<- | ->[[Spheal|1]] |
+# Glalie
  | 
 --- | ---
 | Type: Ice
 Number: 362| 
 
 ![][3]![][4]
-##Description
+## Description
 Glalie is a Ice Pokemob. 
-Glalie evolves from [Snorunt][5].
+Glalie evolves from [[Snorunt|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Sheer Cold| 
 | -| Powder Snow| 
 | -| Leer| 
 | -| Double Team| 
@@ -25,41 +26,46 @@ Glalie evolves from [Snorunt][5].
 | 19| Bite| 
 | 23| Ice Fang| 
 | 28| Headbutt| 
+| 32| Protect| 
 | 37| Frost Breath| 
 | 41| Crunch| 
 | 42| Freeze-Dry| 
 | 48| Blizzard| 
 | 54| Hail| 
-##TM or Egg Moves List
+| 61| Sheer Cold| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Ice Beam| Hyper Beam| 
-| Rain Dance| Earthquake| Shadow Ball| Facade| 
-| Rest| Attract| Round| Explosion| 
-| Payback| Giga Impact| Flash| Gyro Ball| 
-| Bulldoze| Swagger| Substitute| Secret Power| 
-| Dark Pulse| Confide| Avalanche| Bide| 
-| Fake Tears| Hex| Rollout| Spikes| 
-| Weather Ball| 
-##Compatible for Breeding
+| Attract| Block| Body Slam| Bulldoze| 
+| Captivate| Confide| Dark Pulse| Defense Curl| 
+| Double-Edge| Earthquake| Endure| Explosion| 
+| Facade| Flash| Frustration| Giga Impact| 
+| Gyro Ball| Hidden Power| Hyper Beam| Ice Beam| 
+| Iron Head| Light Screen| Mimic| Natural Gift| 
+| Payback| Rain Dance| Rest| Return| 
+| Round| Safeguard| Secret Power| Self-Destruct| 
+| Shadow Ball| Signal Beam| Sleep Talk| Snore| 
+| Spite| Substitute| Super Fang| Swagger| 
+| Taunt| Torment| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 
-| [Vanillish][10]| [Vanilluxe][11]| [Bergmite][12]| [Avalugg][13]| 
-##Biomes Found in
+| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
+| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Glalie
 | |
 | --- |
 | Type: Ice |
 ![][14]![][15]
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Spheal
 [2]: https://github.com/Thutmose/Pokecube/wiki/Snorunt

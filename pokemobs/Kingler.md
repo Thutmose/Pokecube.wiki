@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Krabby][2]<- | ->[Voltorb][1] |
-#Kingler
+| [[Krabby|2]]<- | ->[[Voltorb|1]] |
+# Kingler
  | 
 --- | ---
 | Type: Water
 Number: 099| 
 
 ![][3]![][4]
-##Description
+## Description
 Kingler is a Water Pokemob. 
-Kingler evolves from [Krabby][5].
+Kingler evolves from [[Krabby|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Wide Guard| 
 | -| Mud Sport| 
 | -| Bubble| 
 | -| Vice Grip| 
@@ -26,29 +27,35 @@ Kingler evolves from [Krabby][5].
 | 19| Mud Shot| 
 | 21| Metal Claw| 
 | 25| Stomp| 
+| 32| Protect| 
 | 37| Guillotine| 
 | 44| Slam| 
 | 51| Brine| 
 | 56| Crabhammer| 
-##TM or Egg Moves List
+| 63| Flail| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Dig| Brick Break| Double Team| Rock Tomb| 
-| Facade| Rest| Attract| Thief| 
-| Round| False Swipe| Scald| Giga Impact| 
-| Swords Dance| Rock Slide| X-Scissor| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Cut| Surf| Strength| Dive| 
-| Agility| Amnesia| Ancient Power| Bide| 
-| Chip Away| Knock Off| Tickle| 
-##Compatible for Breeding
+| Attract| Blizzard| Body Slam| Brick Break| 
+| Captivate| Confide| Cut| Dig| 
+| Dive| Double-Edge| Double Team| Facade| 
+| False Swipe| Fling| Frustration| Fury Cutter| 
+| Giga Impact| Hail| Hidden Power| Hone Claws| 
+| Hyper Beam| Ice Beam| Icy Wind| Iron Defense| 
+| Knock Off| Mimic| Mud-Slap| Natural Gift| 
+| Quash| Rain Dance| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Scald| Secret Power| Sleep Talk| Snore| 
+| Strength| Substitute| Superpower| Surf| 
+| Swagger| Swords Dance| Thief| Toxic| 
+| Water Pulse| Whirlpool| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowbro][6]| [Krabby][7]| [Kingler][8]| [Corphish][9]| 
-| [Crawdaunt][10]| [Dwebble][11]| [Crustle][12]| 
-##Biomes Found in
+| [[Slowbro|6]]| [[Mega Slowbro|7]]| [[Krabby|8]]| [[Kingler|9]]| 
+| [[Corphish|10]]| [[Crawdaunt|11]]| [[Dwebble|12]]| [[Crustle|13]]| 
+| [[Slowpoke|14]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -68,7 +75,7 @@ Kingler evolves from [Krabby][5].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Voltorb
 [2]: https://github.com/Thutmose/Pokecube/wiki/Krabby
@@ -76,11 +83,13 @@ Kingler evolves from [Krabby][5].
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KinglerS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Krabby
 [6]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[7]: https://github.com/Thutmose/Pokecube/wiki/Krabby
-[8]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[9]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[10]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[12]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[13]: pokemobList
-[14]: Home
+[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
+[8]: https://github.com/Thutmose/Pokecube/wiki/Krabby
+[9]: https://github.com/Thutmose/Pokecube/wiki/Kingler
+[10]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[11]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
+[12]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[13]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[14]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[15]: pokemobList
+[16]: Home

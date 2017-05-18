@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Greninja][2]<- | ->[Diggersby][1] |
-#Bunnelby
+| [[Greninja|2]]<- | ->[[Diggersby|1]] |
+# Bunnelby
  | 
 --- | ---
 | Type: Normal
 Number: 659| 
 
 ![][3]![][4]
-##Description
+## Description
 Bunnelby is a Normal Pokemob. 
-Bunnelby evolves into [Diggersby][5] at Level 20. 
-##Natural Moves List
+Bunnelby evolves into [[Diggersby|5]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -23,35 +23,39 @@ Bunnelby evolves into [Diggersby][5] at Level 20.
 | 15| Take Down| 
 | 18| Mud Shot| 
 | 20| Double Kick| 
+| 25| Odor Sleuth| 
+| 29| Flail| 
 | 33| Dig| 
 | 38| Bounce| 
 | 42| Super Fang| 
 | 47| Facade| 
 | 49| Earthquake| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Bulk Up| Hidden Power| Smack Down| 
-| Brick Break| Double Team| Sludge Bomb| Sandstorm| 
-| Rock Tomb| Rest| Attract| Thief| 
-| Round| Payback| Stone Edge| Bulldoze| 
-| Rock Slide| Grass Knot| Swagger| U-turn| 
-| Substitute| Wild Charge| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Strength| Defense Curl| Rollout| Spikes| 
-##Compatible for Breeding
+| Attract| Brick Break| Bulk Up| Bulldoze| 
+| Confide| Cut| Double Team| Endeavor| 
+| Fling| Frustration| Grass Knot| Hidden Power| 
+| Iron Head| Iron Tail| Last Resort| Nature Power| 
+| Payback| Power-Up Punch| Protect| Recycle| 
+| Rest| Return| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Sandstorm| Secret Power| 
+| Sleep Talk| Sludge Bomb| Smack Down| Snore| 
+| Stone Edge| Strength| Substitute| Surf| 
+| Swagger| Thief| Torment| Toxic| 
+| U-turn| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pikachu][6]| [Raichu][7]| [Pichu][8]| [Bunnelby][9]| 
-| [Diggersby][10]| 
-##Biomes Found in
+| [[Pikachu|6]]| [[Raichu|7]]| [[Raichu|8]]| [[Pichu|9]]| 
+| [[Bunnelby|10]]| [[Diggersby|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 | Cave| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
 [2]: https://github.com/Thutmose/Pokecube/wiki/Greninja
@@ -60,8 +64,9 @@ Bunnelby evolves into [Diggersby][5] at Level 20.
 [5]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
 [6]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
 [7]: https://github.com/Thutmose/Pokecube/wiki/Raichu
-[8]: https://github.com/Thutmose/Pokecube/wiki/Pichu
-[9]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
-[10]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
-[11]: pokemobList
-[12]: Home
+[8]: https://github.com/Thutmose/Pokecube/wiki/Raichu%20Alola
+[9]: https://github.com/Thutmose/Pokecube/wiki/Pichu
+[10]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
+[11]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
+[12]: pokemobList
+[13]: Home

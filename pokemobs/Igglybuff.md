@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Cleffa][2]<- | ->[Togepi][1] |
-#Igglybuff
+| [[Cleffa|2]]<- | ->[[Togepi|1]] |
+# Igglybuff
  | 
 --- | ---
 | Type: Normal/Fairy
 Number: 174| 
 
 ![][3]![][4]
-##Description
+## Description
 Igglybuff is a Normal/Fairy Pokemob. 
-Igglybuff evolves into [Jigglypuff][5] when leveled up when Happy. 
-##Natural Moves List
+Igglybuff evolves into [[Jigglypuff|5]] when given a Air. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sing| 
@@ -19,25 +19,34 @@ Igglybuff evolves into [Jigglypuff][5] when leveled up when Happy.
 | 3| Defense Curl| 
 | 5| Pound| 
 | 9| Sweet Kiss| 
-##TM or Egg Moves List
+| 11| Copycat| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Solar Beam| Dig| Psychic| Shadow Ball| 
-| Double Team| Flamethrower| Fire Blast| Facade| 
-| Rest| Attract| Round| Echoed Voice| 
-| Incinerate| Flash| Thunder Wave| Dream Eater| 
-| Grass Knot| Swagger| Substitute| Wild Charge| 
-| Secret Power| Confide| Captivate| Covet| 
-| Fake Tears| Feint Attack| Heal Pulse| Last Resort| 
-| Perish Song| Present| Wish| 
-##Compatible for Breeding
+| Attract| Body Slam| Bounce| Confide| 
+| Counter| Covet| Dig| Double-Edge| 
+| Double Team| Dream Eater| Echoed Voice| Endeavor| 
+| Endure| Facade| Fire Blast| Flamethrower| 
+| Flash| Fling| Frustration| Grass Knot| 
+| Gravity| Headbutt| Heal Bell| Helping Hand| 
+| Hidden Power| Hyper Voice| Icy Wind| Incinerate| 
+| Last Resort| Light Screen| Magic Coat| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Nightmare| Pain Split| Protect| Psychic| 
+| Psych Up| Rain Dance| Recycle| Reflect| 
+| Rest| Return| Role Play| Rollout| 
+| Round| Safeguard| Secret Power| Seismic Toss| 
+| Shadow Ball| Shock Wave| Sleep Talk| Snore| 
+| Solar Beam| Substitute| Sunny Day| Swagger| 
+| Thunder Wave| Toxic| Uproar| Water Pulse| 
+| Wild Charge| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 
-| [Drifblim][10]| 
+| [[Jigglypuff|6]]| [[Wigglytuff|7]]| [[Igglybuff|8]]| [[Drifloon|9]]| 
+| [[Drifblim|10]]| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Togepi
 [2]: https://github.com/Thutmose/Pokecube/wiki/Cleffa

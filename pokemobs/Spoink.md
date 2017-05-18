@@ -1,23 +1,26 @@
 | | | 
 | --- | --- | 
-| [Torkoal][2]<- | ->[Grumpig][1] |
-#Spoink
+| [[Torkoal|2]]<- | ->[[Grumpig|1]] |
+# Spoink
  | 
 --- | ---
 | Type: Psychic
 Number: 325| 
 
 ![][3]![][4]
-##Description
+## Description
 Spoink is a Psychic Pokemob. 
-Spoink evolves into [Grumpig][5] at Level 32. 
-##Natural Moves List
+Spoink evolves into [[Grumpig|5]] at Level 32. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Splash| 
 | 7| Psywave| 
+| 10| Odor Sleuth| 
 | 14| Psybeam| 
+| 15| Psych Up| 
 | 18| Confuse Ray| 
+| 21| Magic Coat| 
 | 26| Zen Headbutt| 
 | 29| Power Gem| 
 | 29| Rest| 
@@ -26,29 +29,36 @@ Spoink evolves into [Grumpig][5] at Level 32.
 | 40| Payback| 
 | 44| Psychic| 
 | 50| Bounce| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Rain Dance| Shadow Ball| Double Team| Facade| 
-| Attract| Thief| Round| Charge Beam| 
-| Flash| Thunder Wave| Dream Eater| Grass Knot| 
-| Swagger| Substitute| Secret Power| Confide| 
-| Amnesia| Extrasensory| Future Sight| Mirror Coat| 
-| Whirlwind| 
-##Compatible for Breeding
+| Attract| Body Slam| Calm Mind| Captivate| 
+| Charge Beam| Confide| Covet| Double-Edge| 
+| Double Team| Dream Eater| Facade| Flash| 
+| Frustration| Grass Knot| Headbutt| Heal Bell| 
+| Hidden Power| Icy Wind| Iron Tail| Light Screen| 
+| Mimic| Natural Gift| Protect| Rain Dance| 
+| Recycle| Reflect| Return| Role Play| 
+| Round| Secret Power| Shadow Ball| Shock Wave| 
+| Signal Beam| Skill Swap| Sleep Talk| Snatch| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Taunt| Telekinesis| Thief| Thunder Wave| 
+| Torment| Toxic| Trick| Trick Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 
-| [Spoink][10]| [Grumpig][11]| [Mamoswine][12]| [Tepig][13]| 
-| [Pignite][14]| [Emboar][15]| 
-##Biomes Found in
+| [[Mankey|6]]| [[Primeape|7]]| [[Swinub|8]]| [[Piloswine|9]]| 
+| [[Spoink|10]]| [[Grumpig|11]]| [[Mamoswine|12]]| [[Tepig|13]]| 
+| [[Pignite|14]]| [[Emboar|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Hell| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Roofed Forest M| Extreme Hills| Birch Forest Hills M| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Hell| Jungle M| 
 | Cave| 
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
 [2]: https://github.com/Thutmose/Pokecube/wiki/Torkoal

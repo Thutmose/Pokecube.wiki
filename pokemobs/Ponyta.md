@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Golem][2]<- | ->[Rapidash][1] |
-#Ponyta
+| [[Golem|2]]<- | ->[[Rapidash|1]] |
+# Ponyta
  | 
 --- | ---
 | Type: Fire
 Number: 077| 
 
 ![][3]![][4]
-##Description
+## Description
 Ponyta is a Fire Pokemob. 
-Ponyta evolves into [Rapidash][5] at Level 40. 
-##Natural Moves List
+Ponyta evolves into [[Rapidash|5]] at Level 40. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Growl| 
@@ -28,27 +28,28 @@ Ponyta evolves into [Rapidash][5] at Level 40.
 | 41| Fire Blast| 
 | 45| Bounce| 
 | 49| Flare Blitz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Solar Beam| 
-| Double Team| Flamethrower| Facade| Rest| 
-| Attract| Round| Echoed Voice| Overheat| 
-| Incinerate| Will-O-Wisp| Swagger| Substitute| 
-| Wild Charge| Secret Power| Confide| Strength| 
-| Captivate| Charm| Double Kick| Double-Edge| 
-| Horn Drill| Hypnosis| Low Kick| Thrash| 
-##Compatible for Breeding
+| Attract| Body Slam| Confide| Double Team| 
+| Echoed Voice| Endure| Facade| Flamethrower| 
+| Frustration| Headbutt| Heat Wave| Hidden Power| 
+| Incinerate| Iron Tail| Low Kick| Mimic| 
+| Natural Gift| Overheat| Protect| Rest| 
+| Return| Round| Secret Power| Sleep Talk| 
+| Snore| Solar Beam| Strength| Substitute| 
+| Sunny Day| Swagger| Swift| Toxic| 
+| Wild Charge| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ponyta][6]| [Rapidash][7]| 
-##Biomes Found in
+| [[Ponyta|6]]| [[Rapidash|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Rapidash
 [2]: https://github.com/Thutmose/Pokecube/wiki/Golem

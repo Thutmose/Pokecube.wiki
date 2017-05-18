@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Staravia][2]<- | ->[Bidoof][1] |
-#Staraptor
+| [[Staravia|2]]<- | ->[[Bidoof|1]] |
+# Staraptor
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 398| 
 
 ![][3]![][4]
-##Description
+## Description
 Staraptor is a Normal/Flying Pokemob. 
-Staraptor evolves from [Staravia][5].
+Staraptor evolves from [[Staravia|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -22,43 +22,47 @@ Staraptor evolves from [Staravia][5].
 | 5| Quick Attack| 
 | 9| Wing Attack| 
 | 13| Double Team| 
+| 18| Endeavor| 
 | 23| Whirlwind| 
 | 28| Aerial Ace| 
 | 33| Take Down| 
 | 34| Close Combat| 
 | 41| Agility| 
 | 49| Brave Bird| 
-##TM or Egg Moves List
+| 57| Final Gambit| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Roost| Facade| Rest| 
-| Attract| Thief| Round| Echoed Voice| 
-| Steel Wing| Retaliate| Giga Impact| Swagger| 
-| U-turn| Substitute| Secret Power| Confide| 
-| Fly| Astonish| Double-Edge| Fury Attack| 
-| Mirror Move| Pursuit| Revenge| Sand Attack| 
-| Uproar| 
-##Compatible for Breeding
+| Air Cutter| Attract| Captivate| Confide| 
+| Defog| Echoed Voice| Endure| Facade| 
+| Fly| Frustration| Giga Impact| Heat Wave| 
+| Hidden Power| Hyper Beam| Mud-Slap| Natural Gift| 
+| Ominous Wind| Pluck| Protect| Rain Dance| 
+| Rest| Retaliate| Return| Roost| 
+| Round| Secret Power| Sky Attack| Sleep Talk| 
+| Snore| Steel Wing| Substitute| Sunny Day| 
+| Swagger| Swift| Tailwind| Thief| 
+| Toxic| Twister| Uproar| U-turn| 
+| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Delibird][21]| 
-| [Skarmory][22]| [Torchic][23]| [Combusken][24]| [Blaziken][25]| 
-| [Taillow][26]| [Swellow][27]| [Wingull][28]| [Pelipper][29]| 
-| [Swablu][30]| [Piplup][31]| [Prinplup][32]| [Empoleon][33]| 
-| [Starly][34]| [Staravia][35]| [Staraptor][36]| [Honchkrow][37]| 
-| [Pidove][38]| [Tranquill][39]| [Unfezant][40]| [Sigilyph][41]| 
-| [Fletchling][42]| [Fletchinder][43]| [Talonflame][44]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Aerodactyl|16]]| [[Hoothoot|17]]| 
+| [[Noctowl|18]]| [[Natu|19]]| [[Xatu|20]]| [[Delibird|21]]| 
+| [[Skarmory|22]]| [[Torchic|23]]| [[Combusken|24]]| [[Blaziken|25]]| 
+| [[Taillow|26]]| [[Swellow|27]]| [[Wingull|28]]| [[Pelipper|29]]| 
+| [[Swablu|30]]| [[Piplup|31]]| [[Prinplup|32]]| [[Empoleon|33]]| 
+| [[Starly|34]]| [[Staravia|35]]| [[Staraptor|36]]| [[Honchkrow|37]]| 
+| [[Pidove|38]]| [[Tranquill|39]]| [[Unfezant|40]]| [[Sigilyph|41]]| 
+| [[Fletchling|42]]| [[Fletchinder|43]]| [[Talonflame|44]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][45]-------[Home][46]
+[[List of Pokemobs|45]]-------[[Home|46]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
 [2]: https://github.com/Thutmose/Pokecube/wiki/Staravia

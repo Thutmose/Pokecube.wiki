@@ -1,22 +1,25 @@
 | | | 
 | --- | --- | 
-| [Weavile][2]<- | ->[Lickilicky][1] |
-#Magnezone
+| [[Weavile|2]]<- | ->[[Lickilicky|1]] |
+# Magnezone
  | 
 --- | ---
 | Type: Electric/Steel
 Number: 462| 
 
 ![][3]![][4]
-##Description
+## Description
 Magnezone is a Electric/Steel Pokemob. 
-Magnezone evolves from [Magneton][5].
+Magnezone evolves from [[Magneton|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Zap Cannon| 
+| -| Magnetic Flux| 
 | -| Mirror Coat| 
+| -| Barrier| 
+| -| Electric Terrain| 
 | -| Tackle| 
 | -| Supersonic| 
 | -| Thunder Shock| 
@@ -33,27 +36,34 @@ Magnezone evolves from [Magneton][5].
 | 33| Flash Cannon| 
 | 39| Screech| 
 | 43| Discharge| 
+| 49| Lock-On| 
+| 53| Magnet Rise| 
 | 59| Gyro Ball| 
 | 63| Zap Cannon| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Thunderbolt| Thunder| Double Team| 
-| Facade| Rest| Round| Charge Beam| 
-| Explosion| Giga Impact| Flash| Volt Switch| 
-| Swagger| Substitute| Wild Charge| Secret Power| 
-| Confide| 
-##Compatible for Breeding
+| Charge Beam| Confide| Double Team| Electroweb| 
+| Endure| Explosion| Facade| Flash| 
+| Frustration| Giga Impact| Gravity| Headbutt| 
+| Hidden Power| Hyper Beam| Iron Defense| Iron Head| 
+| Light Screen| Magic Coat| Natural Gift| Protect| 
+| Psych Up| Rain Dance| Recycle| Reflect| 
+| Rest| Return| Rollout| Round| 
+| Secret Power| Shock Wave| Signal Beam| Sleep Talk| 
+| Snore| Substitute| Sunny Day| Swagger| 
+| Swift| Thunder| Thunderbolt| Toxic| 
+| Volt Switch| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magnemite][6]| [Magneton][7]| [Magnezone][8]| 
-##Biomes Found in
+| [[Magnemite|6]]| [[Magneton|7]]| [[Magnezone|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Lickilicky
 [2]: https://github.com/Thutmose/Pokecube/wiki/Weavile

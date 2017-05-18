@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Pachirisu][2]<- | ->[Floatzel][1] |
-#Buizel
+| [[Pachirisu|2]]<- | ->[[Floatzel|1]] |
+# Buizel
  | 
 --- | ---
 | Type: Water
 Number: 418| 
 
 ![][3]![][4]
-##Description
+## Description
 Buizel is a Water Pokemob. 
-Buizel evolves into [Floatzel][5] at Level 26. 
-##Natural Moves List
+Buizel evolves into [[Floatzel|5]] at Level 26. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sonic Boom| 
@@ -28,26 +28,28 @@ Buizel evolves into [Floatzel][5] at Level 26.
 | 38| Aqua Tail| 
 | 41| Agility| 
 | 45| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Bulk Up| Hidden Power| 
-| Ice Beam| Blizzard| Rain Dance| Dig| 
-| Brick Break| Double Team| Rock Tomb| Facade| 
-| Rest| Attract| Round| Echoed Voice| 
-| Scald| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Surf| 
-| Strength| Waterfall| Dive| Double Slap| 
-| Fury Cutter| Fury Swipes| Headbutt| Mud-Slap| 
-| Slash| Tail Slap| 
-##Compatible for Breeding
+| Attract| Blizzard| Brick Break| Brine| 
+| Bulk Up| Captivate| Confide| Dig| 
+| Dive| Double Team| Echoed Voice| Endure| 
+| Facade| Focus Punch| Frustration| Hail| 
+| Hidden Power| Ice Beam| Ice Punch| Icy Wind| 
+| Iron Tail| Natural Gift| Power-Up Punch| Protect| 
+| Rain Dance| Rest| Return| Rock Smash| 
+| Rock Tomb| Round| Scald| Secret Power| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Surf| Swagger| Toxic| Waterfall| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
-| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
-| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
-| [Patrat][18]| [Watchog][19]| 
-##Biomes Found in
+| [[Quilava|6]]| [[Typhlosion|7]]| [[Sentret|8]]| [[Furret|9]]| 
+| [[Sneasel|10]]| [[Zigzagoon|11]]| [[Linoone|12]]| [[Buizel|13]]| 
+| [[Floatzel|14]]| [[Weavile|15]]| [[Oshawott|16]]| [[Dewott|17]]| 
+| [[Samurott|18]]| [[Patrat|19]]| [[Watchog|20]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| Swampland M| 
@@ -56,15 +58,15 @@ Buizel evolves into [Floatzel][5] at Level 26.
 | Redwood Taiga Hills M| Roofed Forest M| Sunflower Plains| Ocean| 
 | Birch Forest M| MushroomIslandShore| Savanna Plateau| Stone Beach| 
 | Swampland| Desert| JungleHills| Mesa Plateau| 
-| Taiga M| Extreme Hills| ForestHills| Desert M| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
-| Deep Ocean| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| 
-| Mesa| Mesa (Bryce)| Jungle| Mesa Plateau M| 
-| Birch Forest| MushroomIsland| Hell| Savanna| 
-| Mesa Plateau F| Beach| Jungle M| JungleEdge| 
-| Lake| Cave| 
+| Extreme Hills| ForestHills| Desert M| Birch Forest Hills M| 
+| Mesa Plateau F M| Roofed Forest| JungleEdge M| Deep Ocean| 
+| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| Mesa| 
+| Mesa (Bryce)| Jungle| Mesa Plateau M| Birch Forest| 
+| MushroomIsland| Hell| Savanna| Mesa Plateau F| 
+| Beach| Jungle M| JungleEdge| Lake| 
+| Cave| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|21]]-------[[Home|22]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
 [2]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
@@ -73,17 +75,18 @@ Buizel evolves into [Floatzel][5] at Level 26.
 [5]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
 [6]: https://github.com/Thutmose/Pokecube/wiki/Quilava
 [7]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[8]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[10]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[12]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[13]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[15]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[16]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[8]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[9]: https://github.com/Thutmose/Pokecube/wiki/Furret
+[10]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
+[11]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
+[12]: https://github.com/Thutmose/Pokecube/wiki/Linoone
+[13]: https://github.com/Thutmose/Pokecube/wiki/Buizel
+[14]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
+[15]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[16]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[17]: https://github.com/Thutmose/Pokecube/wiki/Dewott
+[18]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[19]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[20]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[21]: pokemobList
+[22]: Home

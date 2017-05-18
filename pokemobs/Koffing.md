@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Lickitung][2]<- | ->[Weezing][1] |
-#Koffing
+| [[Lickitung|2]]<- | ->[[Weezing|1]] |
+# Koffing
  | 
 --- | ---
 | Type: Poison
 Number: 109| 
 
 ![][3]![][4]
-##Description
+## Description
 Koffing is a Poison Pokemob. 
-Koffing evolves into [Weezing][5] at Level 35. 
-##Natural Moves List
+Koffing evolves into [[Weezing|5]] at Level 35. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Poison Gas| 
@@ -22,32 +22,37 @@ Koffing evolves into [Weezing][5] at Level 35.
 | 15| Clear Smog| 
 | 18| Sludge| 
 | 23| Self-Destruct| 
+| 26| Haze| 
 | 29| Gyro Ball| 
 | 34| Sludge Bomb| 
 | 37| Explosion| 
+| 40| Destiny Bond| 
 | 42| Belch| 
 | 45| Memento| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Rain Dance| Thunderbolt| Thunder| Shadow Ball| 
-| Double Team| Flamethrower| Fire Blast| Facade| 
-| Rest| Attract| Thief| Round| 
-| Incinerate| Will-O-Wisp| Payback| Flash| 
-| Infestation| Swagger| Substitute| Secret Power| 
-| Dark Pulse| Confide| Curse| Psybeam| 
-| Psywave| Screech| Toxic Spikes| 
-##Compatible for Breeding
+| Attract| Captivate| Confide| Dark Pulse| 
+| Double Team| Endure| Facade| Fire Blast| 
+| Flamethrower| Flash| Frustration| Hidden Power| 
+| Incinerate| Infestation| Mimic| Natural Gift| 
+| Pain Split| Payback| Protect| Rain Dance| 
+| Rest| Return| Rollout| Round| 
+| Secret Power| Shadow Ball| Shock Wave| Sleep Talk| 
+| Snore| Spite| Substitute| Sunny Day| 
+| Swagger| Taunt| Thief| Thunder| 
+| Thunderbolt| Torment| Toxic| Uproar| 
+| Venoshock| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Koffing][6]| [Weezing][7]| 
-##Biomes Found in
+| [[Koffing|6]]| [[Weezing|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Weezing
 [2]: https://github.com/Thutmose/Pokecube/wiki/Lickitung

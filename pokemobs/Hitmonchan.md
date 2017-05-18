@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Hitmonlee][2]<- | ->[Lickitung][1] |
-#Hitmonchan
+| [[Hitmonlee|2]]<- | ->[[Lickitung|1]] |
+# Hitmonchan
  | 
 --- | ---
 | Type: Fighting
 Number: 107| 
 
 ![][3]![][4]
-##Description
+## Description
 Hitmonchan is a Fighting Pokemob. 
-Hitmonchan evolves from [Tyrogue][5].
+Hitmonchan evolves from [[Tyrogue|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Close Combat| 
@@ -26,37 +26,45 @@ Hitmonchan evolves from [Tyrogue][5].
 | 16| Bullet Punch| 
 | 21| Feint| 
 | 26| Vacuum Wave| 
+| 31| Quick Guard| 
 | 36| Thunder Punch| 
 | 36| Ice Punch| 
 | 36| Fire Punch| 
 | 41| Sky Uppercut| 
 | 46| Mega Punch| 
+| 50| Detect| 
 | 56| Focus Punch| 
 | 61| Counter| 
 | 66| Close Combat| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Bulk Up| Hidden Power| Sunny Day| 
-| Rain Dance| Earthquake| Brick Break| Double Team| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Thief| Low Sweep| Round| Focus Blast| 
-| Retaliate| Stone Edge| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Strength| High Jump Kick| 
-| Rapid Spin| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulk Up| 
+| Bulldoze| Captivate| Confide| Covet| 
+| Double-Edge| Double Team| Drain Punch| Dynamic Punch| 
+| Earthquake| Facade| Fling| Focus Blast| 
+| Frustration| Headbutt| Helping Hand| Hidden Power| 
+| Low Kick| Low Sweep| Mega Kick| Metronome| 
+| Mimic| Mud-Slap| Natural Gift| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Retaliate| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Role Play| Round| Secret Power| Seismic Toss| 
+| Sleep Talk| Snore| Stone Edge| Strength| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Thief| Toxic| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Machop][6]| [Machoke][7]| [Machamp][8]| [Hitmonlee][9]| 
-| [Hitmonchan][10]| [Blaziken][11]| [Breloom][12]| [Tyrogue][13]| 
-| [Hitmontop][14]| 
-##Biomes Found in
+| [[Machop|6]]| [[Machoke|7]]| [[Machamp|8]]| [[Hitmonlee|9]]| 
+| [[Hitmonchan|10]]| [[Blaziken|11]]| [[Breloom|12]]| [[Makuhita|13]]| 
+| [[Hariyama|14]]| [[Meditite|15]]| [[Meditite|16]]| [[Medicham|17]]| 
+| [[Tyrogue|18]]| [[Hitmontop|19]]| [[Shroomish|20]]| [[Combusken|21]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Lickitung
 [2]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
@@ -70,7 +78,14 @@ Hitmonchan evolves from [Tyrogue][5].
 [10]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
 [11]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
 [12]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[13]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[14]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
-[15]: pokemobList
-[16]: Home
+[13]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
+[14]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
+[15]: https://github.com/Thutmose/Pokecube/wiki/Meditite
+[16]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
+[17]: https://github.com/Thutmose/Pokecube/wiki/Medicham
+[18]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[19]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
+[20]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[21]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[22]: pokemobList
+[23]: Home

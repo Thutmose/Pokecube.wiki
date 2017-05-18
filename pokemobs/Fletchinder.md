@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Fletchling][2]<- | ->[Talonflame][1] |
-#Fletchinder
+| [[Fletchling|2]]<- | ->[[Talonflame|1]] |
+# Fletchinder
  | 
 --- | ---
 | Type: Fire/Flying
 Number: 662| 
 
 ![][3]![][4]
-##Description
+## Description
 Fletchinder is a Fire/Flying Pokemob. 
-Fletchinder evolves into [Talonflame][5] at Level 35. Fletchinder evolves from [Fletchling][6].
+Fletchinder evolves into [[Talonflame|5]] at Level 35. Fletchinder evolves from [[Fletchling|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -20,43 +20,49 @@ Fletchinder evolves into [Talonflame][5] at Level 35. Fletchinder evolves from [
 | 6| Quick Attack| 
 | 10| Peck| 
 | 13| Agility| 
+| 16| Flail| 
 | 17| Ember| 
 | 25| Roost| 
 | 27| Razor Wind| 
+| 31| Natural Gift| 
 | 38| Flame Charge| 
 | 42| Acrobatics| 
+| 46| Me First| 
+| 51| Tailwind| 
 | 55| Steel Wing| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Double Team| 
-| Flamethrower| Fire Blast| Aerial Ace| Facade| 
-| Rest| Attract| Thief| Round| 
-| Overheat| Incinerate| Will-O-Wisp| Swords Dance| 
-| Swagger| U-turn| Substitute| Secret Power| 
-| Confide| Fly| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Confide| Double Team| 
+| Facade| Fire Blast| Flamethrower| Fly| 
+| Frustration| Heat Wave| Hidden Power| Incinerate| 
+| Overheat| Protect| Rest| Return| 
+| Round| Secret Power| Sleep Talk| Snatch| 
+| Snore| Substitute| Sunny Day| Swagger| 
+| Swords Dance| Taunt| Thief| Toxic| 
+| U-turn| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 
-| [Fearow][11]| [Psyduck][12]| [Golduck][13]| [Farfetch'd][14]| 
-| [Doduo][15]| [Dodrio][16]| [Aerodactyl][17]| [Hoothoot][18]| 
-| [Noctowl][19]| [Natu][20]| [Xatu][21]| [Delibird][22]| 
-| [Skarmory][23]| [Torchic][24]| [Combusken][25]| [Blaziken][26]| 
-| [Taillow][27]| [Swellow][28]| [Wingull][29]| [Pelipper][30]| 
-| [Swablu][31]| [Piplup][32]| [Prinplup][33]| [Empoleon][34]| 
-| [Starly][35]| [Staravia][36]| [Staraptor][37]| [Honchkrow][38]| 
-| [Pidove][39]| [Tranquill][40]| [Unfezant][41]| [Sigilyph][42]| 
-| [Fletchling][43]| [Fletchinder][44]| [Talonflame][45]| 
-##Biomes Found in
+| [[Pidgey|7]]| [[Pidgeotto|8]]| [[Pidgeot|9]]| [[Spearow|10]]| 
+| [[Fearow|11]]| [[Psyduck|12]]| [[Golduck|13]]| [[Farfetch'd|14]]| 
+| [[Doduo|15]]| [[Dodrio|16]]| [[Aerodactyl|17]]| [[Hoothoot|18]]| 
+| [[Noctowl|19]]| [[Natu|20]]| [[Xatu|21]]| [[Delibird|22]]| 
+| [[Skarmory|23]]| [[Torchic|24]]| [[Combusken|25]]| [[Blaziken|26]]| 
+| [[Taillow|27]]| [[Swellow|28]]| [[Wingull|29]]| [[Pelipper|30]]| 
+| [[Swablu|31]]| [[Piplup|32]]| [[Prinplup|33]]| [[Empoleon|34]]| 
+| [[Starly|35]]| [[Staravia|36]]| [[Staraptor|37]]| [[Honchkrow|38]]| 
+| [[Pidove|39]]| [[Tranquill|40]]| [[Unfezant|41]]| [[Sigilyph|42]]| 
+| [[Fletchling|43]]| [[Fletchinder|44]]| [[Talonflame|45]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
-| Birch Forest| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
+| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
+| JungleEdge| 
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|46]]-------[[Home|47]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
 [2]: https://github.com/Thutmose/Pokecube/wiki/Fletchling

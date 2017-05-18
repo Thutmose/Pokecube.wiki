@@ -1,52 +1,65 @@
 | | | 
 | --- | --- | 
-| [Solosis][2]<- | ->[Reuniclus][1] |
-#Duosion
+| [[Solosis|2]]<- | ->[[Reuniclus|1]] |
+# Duosion
  | 
 --- | ---
 | Type: Psychic
 Number: 578| 
 
 ![][3]![][4]
-##Description
+## Description
 Duosion is a Psychic Pokemob. 
-Duosion evolves into [Reuniclus][5] at Level 41. Duosion evolves from [Solosis][6].
+Duosion evolves into [[Reuniclus|5]] at Level 41. Duosion evolves from [[Solosis|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Psywave| 
+| -| Reflect| 
 | -| Rollout| 
+| -| Snatch| 
+| 3| Reflect| 
 | 7| Rollout| 
+| 10| Snatch| 
 | 14| Hidden Power| 
+| 16| Light Screen| 
 | 19| Charm| 
 | 24| Recover| 
 | 25| Psyshock| 
+| 28| Endeavor| 
 | 31| Future Sight| 
+| 34| Pain Split| 
 | 39| Psychic| 
-##TM or Egg Moves List
+| 43| Skill Swap| 
+| 50| Heal Block| 
+| 53| Wonder Room| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Rain Dance| Thunder| 
-| Shadow Ball| Double Team| Rock Tomb| Facade| 
-| Rest| Attract| Round| Energy Ball| 
-| Explosion| Flash| Thunder Wave| Gyro Ball| 
-| Rock Slide| Infestation| Dream Eater| Swagger| 
-| Substitute| Flash Cannon| Secret Power| Confide| 
-| Acid Armor| Astonish| Confuse Ray| Night Shade| 
-##Compatible for Breeding
+| After You| Attract| Calm Mind| Confide| 
+| Double Team| Dream Eater| Embargo| Energy Ball| 
+| Explosion| Facade| Flash| Flash Cannon| 
+| Frustration| Gravity| Gyro Ball| Helping Hand| 
+| Infestation| Iron Defense| Magic Coat| Protect| 
+| Psych Up| Rain Dance| Rest| Return| 
+| Rock Slide| Rock Tomb| Role Play| Round| 
+| Safeguard| Secret Power| Shadow Ball| Shock Wave| 
+| Signal Beam| Sleep Talk| Snore| Substitute| 
+| Swagger| Telekinesis| Thunder| Thunder Wave| 
+| Toxic| Trick| Trick Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer][7]| [Muk][8]| [Gulpin][9]| [Swalot][10]| 
-| [Solosis][11]| [Duosion][12]| [Reuniclus][13]| [Goomy][14]| 
-| [Sliggoo][15]| 
-##Biomes Found in
+| [[Grimer|7]]| [[Muk|8]]| [[Gulpin|9]]| [[Swalot|10]]| 
+| [[Castform|11]]| [[Solosis|12]]| [[Duosion|13]]| [[Reuniclus|14]]| 
+| [[Goomy|15]]| [[Sliggoo|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
 [2]: https://github.com/Thutmose/Pokecube/wiki/Solosis
@@ -58,10 +71,11 @@ Duosion evolves into [Reuniclus][5] at Level 41. Duosion evolves from [Solosis][
 [8]: https://github.com/Thutmose/Pokecube/wiki/Muk
 [9]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
 [10]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[11]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[12]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[13]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[14]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[16]: pokemobList
-[17]: Home
+[11]: https://github.com/Thutmose/Pokecube/wiki/Castform
+[12]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[13]: https://github.com/Thutmose/Pokecube/wiki/Duosion
+[14]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[15]: https://github.com/Thutmose/Pokecube/wiki/Goomy
+[16]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[17]: pokemobList
+[18]: Home

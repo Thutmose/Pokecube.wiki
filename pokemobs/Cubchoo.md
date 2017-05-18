@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Haxorus][2]<- | ->[Beartic][1] |
-#Cubchoo
+| [[Haxorus|2]]<- | ->[[Beartic|1]] |
+# Cubchoo
  | 
 --- | ---
 | Type: Ice
 Number: 613| 
 
 ![][3]![][4]
-##Description
+## Description
 Cubchoo is a Ice Pokemob. 
-Cubchoo evolves into [Beartic][5] at Level 37. 
-##Natural Moves List
+Cubchoo evolves into [[Beartic|5]] at Level 37. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Growl| 
@@ -21,35 +21,40 @@ Cubchoo evolves into [Beartic][5] at Level 37.
 | 15| Play Nice| 
 | 17| Fury Swipes| 
 | 21| Brine| 
+| 25| Endure| 
 | 29| Charm| 
 | 33| Slash| 
+| 36| Flail| 
 | 41| Rest| 
 | 45| Blizzard| 
 | 49| Hail| 
 | 53| Thrash| 
-##TM or Egg Moves List
+| 57| Sheer Cold| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Ice Beam| 
-| Rain Dance| Dig| Double Team| Rock Tomb| 
-| Aerial Ace| Facade| Attract| Round| 
-| Echoed Voice| Shadow Claw| Frost Breath| Grass Knot| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Strength| Assurance| Avalanche| Focus Punch| 
-| Ice Punch| Night Slash| Play Rough| Yawn| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Confide| Covet| 
+| Cut| Dig| Double Team| Echoed Voice| 
+| Facade| Fling| Focus Punch| Frost Breath| 
+| Frustration| Grass Knot| Hidden Power| Hone Claws| 
+| Ice Beam| Ice Punch| Low Kick| Power-Up Punch| 
+| Protect| Rain Dance| Return| Rock Smash| 
+| Rock Tomb| Round| Secret Power| Shadow Claw| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Superpower| Surf| Swagger| Toxic| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Teddiursa][6]| [Ursaring][7]| [Cubchoo][8]| [Beartic][9]| 
-##Biomes Found in
+| [[Teddiursa|6]]| [[Ursaring|7]]| [[Cubchoo|8]]| [[Beartic|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Beartic
 [2]: https://github.com/Thutmose/Pokecube/wiki/Haxorus

@@ -1,29 +1,32 @@
 | | | 
 | --- | --- | 
-| [Absol][2]<- | ->[Snorunt][1] |
-#Wynaut
+| [[Absol|2]]<- | ->[[Snorunt|1]] |
+# Wynaut
  | 
 --- | ---
 | Type: Psychic
 Number: 360| 
 
 ![][3]![][4]
-##Description
+## Description
 Wynaut is a Psychic Pokemob. 
-Wynaut evolves into [Wobbuffet][5] at Level 15. 
-##Natural Moves List
+Wynaut evolves into [[Wobbuffet|5]] at Level 15. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Splash| 
 | -| Charm| 
+| -| Encore| 
 | 15| Counter| 
 | 15| Mirror Coat| 
-##Compatible for Breeding
+| 15| Safeguard| 
+| 15| Destiny Bond| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wobbuffet][6]| [Wynaut][7]| 
+| [[Wobbuffet|6]]| [[Wynaut|7]]| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
 [2]: https://github.com/Thutmose/Pokecube/wiki/Absol

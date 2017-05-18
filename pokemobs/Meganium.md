@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Bayleef][2]<- | ->[Cyndaquil][1] |
-#Meganium
+| [[Bayleef|2]]<- | ->[[Cyndaquil|1]] |
+# Meganium
  | 
 --- | ---
 | Type: Grass
 Number: 154| 
 
 ![][3]![][4]
-##Description
+## Description
 Meganium is a Grass Pokemob. 
-Meganium evolves from [Bayleef][5].
+Meganium evolves from [[Bayleef|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Petal Blizzard| 
@@ -22,38 +22,48 @@ Meganium evolves from [Bayleef][5].
 | -| Poison Powder| 
 | 6| Razor Leaf| 
 | 9| Poison Powder| 
+| 12| Synthesis| 
+| 18| Reflect| 
 | 22| Magical Leaf| 
+| 26| Natural Gift| 
 | 32| Petal Dance| 
 | 34| Sweet Scent| 
+| 40| Light Screen| 
 | 46| Body Slam| 
+| 54| Safeguard| 
+| 60| Aromatherapy| 
 | 66| Solar Beam| 
 | 70| Petal Blizzard| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Earthquake| Double Team| Facade| Rest| 
-| Attract| Round| Echoed Voice| Energy Ball| 
-| Giga Impact| Flash| Swords Dance| Bulldoze| 
-| Dragon Tail| Grass Knot| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Cut| 
-| Strength| Ancient Power| Counter| Grass Whistle| 
-| Heal Pulse| Leaf Storm| Leech Seed| Vine Whip| 
-##Compatible for Breeding
+| Attract| Bulldoze| Bullet Seed| Captivate| 
+| Confide| Cut| Double-Edge| Double Team| 
+| Dragon Tail| Earthquake| Echoed Voice| Endure| 
+| Energy Ball| Facade| Flash| Frenzy Plant| 
+| Frustration| Fury Cutter| Giga Drain| Giga Impact| 
+| Grass Knot| Grass Pledge| Headbutt| Hidden Power| 
+| Hyper Beam| Iron Tail| Magic Coat| Mimic| 
+| Mud-Slap| Nature Power| Outrage| Protect| 
+| Rest| Return| Rock Smash| Round| 
+| Secret Power| Seed Bomb| Sleep Talk| Snore| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Swords Dance| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chikorita][6]| [Bayleef][7]| [Meganium][8]| 
-##Biomes Found in
+| [[Chikorita|6]]| [[Bayleef|7]]| [[Meganium|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
 [2]: https://github.com/Thutmose/Pokecube/wiki/Bayleef

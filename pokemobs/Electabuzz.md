@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Jynx][2]<- | ->[Magmar][1] |
-#Electabuzz
+| [[Jynx|2]]<- | ->[[Magmar|1]] |
+# Electabuzz
  | 
 --- | ---
 | Type: Electric
 Number: 125| 
 
 ![][3]![][4]
-##Description
+## Description
 Electabuzz is a Electric Pokemob. 
-Electabuzz evolves from [Elekid][5].
+Electabuzz evolves from [[Elekid|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Quick Attack| 
@@ -24,33 +24,39 @@ Electabuzz evolves from [Elekid][5].
 | 15| Shock Wave| 
 | 19| Thunder Wave| 
 | 22| Electro Ball| 
+| 26| Light Screen| 
 | 29| Thunder Punch| 
 | 36| Discharge| 
 | 42| Screech| 
 | 49| Thunderbolt| 
 | 55| Thunder| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Hyper Beam| Rain Dance| 
-| Psychic| Brick Break| Double Team| Facade| 
-| Rest| Attract| Thief| Low Sweep| 
-| Round| Focus Blast| Charge Beam| Giga Impact| 
-| Flash| Volt Switch| Swagger| Substitute| 
-| Wild Charge| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Strength| Cross Chop| Dynamic Punch| 
-| Feint| Fire Punch| Focus Punch| Hammer Arm| 
-| Ice Punch| Karate Chop| Meditate| Rolling Kick| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Captivate| 
+| Charge Beam| Confide| Counter| Covet| 
+| Double-Edge| Double Team| Dual Chop| Electroweb| 
+| Endure| Facade| Fire Punch| Flash| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Headbutt| Helping Hand| Hidden Power| 
+| Hyper Beam| Ice Punch| Iron Tail| Low Sweep| 
+| Magnet Rise| Mega Kick| Mega Punch| Mimic| 
+| Mud-Slap| Natural Gift| Power-Up Punch| Protect| 
+| Psychic| Rain Dance| Rest| Return| 
+| Rock Smash| Round| Secret Power| Seismic Toss| 
+| Signal Beam| Sleep Talk| Snore| Strength| 
+| Substitute| Swagger| Thief| Toxic| 
+| Volt Switch| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Electabuzz][6]| [Zapdos][7]| [Elekid][8]| 
-##Biomes Found in
+| [[Electabuzz|6]]| [[Zapdos|7]]| [[Elekid|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Magmar
 [2]: https://github.com/Thutmose/Pokecube/wiki/Jynx

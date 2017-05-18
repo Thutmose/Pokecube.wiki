@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Phanpy][2]<- | ->[Porygon2][1] |
-#Donphan
+| [[Phanpy|2]]<- | ->[[Porygon2|1]] |
+# Donphan
  | 
 --- | ---
 | Type: Ground
 Number: 232| 
 
 ![][3]![][4]
-##Description
+## Description
 Donphan is a Ground Pokemob. 
-Donphan evolves from [Phanpy][5].
+Donphan evolves from [[Phanpy|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Fire Fang| 
@@ -31,29 +31,31 @@ Donphan evolves from [Phanpy][5].
 | 37| Scary Face| 
 | 43| Earthquake| 
 | 50| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Double Team| Sandstorm| Rock Tomb| 
-| Facade| Rest| Attract| Round| 
-| Echoed Voice| Rock Polish| Stone Edge| Gyro Ball| 
-| Rock Slide| Poison Jab| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Strength| 
-| Ancient Power| Body Slam| Counter| Fissure| 
-| Focus Energy| Head Smash| Ice Shard| Mud-Slap| 
-| Play Rough| Snore| 
-##Compatible for Breeding
+| Attract| Block| Bounce| Captivate| 
+| Confide| Double-Edge| Double Team| Earth Power| 
+| Echoed Voice| Endeavor| Endure| Facade| 
+| Frustration| Gunk Shot| Gyro Ball| Headbutt| 
+| Hidden Power| Hyper Beam| Hyper Voice| Iron Defense| 
+| Iron Tail| Last Resort| Mimic| Natural Gift| 
+| Poison Jab| Protect| Rest| Return| 
+| Roar| Rock Polish| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Sandstorm| Secret Power| 
+| Seed Bomb| Sleep Talk| Snore| Stealth Rock| 
+| Stone Edge| Strength| Substitute| Sunny Day| 
+| Superpower| Swagger| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Phanpy][6]| [Donphan][7]| [Tyranitar][8]| 
-##Biomes Found in
+| [[Phanpy|6]]| [[Donphan|7]]| [[Tyranitar|8]]| [[Pupitar|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Porygon2
 [2]: https://github.com/Thutmose/Pokecube/wiki/Phanpy
@@ -63,5 +65,6 @@ Donphan evolves from [Phanpy][5].
 [6]: https://github.com/Thutmose/Pokecube/wiki/Phanpy
 [7]: https://github.com/Thutmose/Pokecube/wiki/Donphan
 [8]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
-[9]: pokemobList
-[10]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[10]: pokemobList
+[11]: Home

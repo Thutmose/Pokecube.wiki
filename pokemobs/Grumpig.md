@@ -1,26 +1,30 @@
 | | | 
 | --- | --- | 
-| [Spoink][2]<- | ->[Spinda][1] |
-#Grumpig
+| [[Spoink|2]]<- | ->[[Trapinch|1]] |
+# Grumpig
  | 
 --- | ---
 | Type: Psychic
 Number: 326| 
 
 ![][3]![][4]
-##Description
+## Description
 Grumpig is a Psychic Pokemob. 
-Grumpig evolves from [Spoink][5].
+Grumpig evolves from [[Spoink|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Splash| 
 | -| Psywave| 
+| -| Odor Sleuth| 
 | -| Psybeam| 
 | 7| Psywave| 
+| 10| Odor Sleuth| 
 | 14| Psybeam| 
+| 15| Psych Up| 
 | 18| Confuse Ray| 
+| 21| Magic Coat| 
 | 26| Zen Headbutt| 
 | 29| Power Gem| 
 | 32| Teeter Dance| 
@@ -30,32 +34,43 @@ Grumpig evolves from [Spoink][5].
 | 46| Payback| 
 | 52| Psychic| 
 | 60| Bounce| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Shadow Ball| Brick Break| 
-| Double Team| Facade| Attract| Thief| 
-| Round| Focus Blast| Energy Ball| Charge Beam| 
-| Giga Impact| Flash| Thunder Wave| Bulldoze| 
-| Dream Eater| Grass Knot| Swagger| Substitute| 
-| Secret Power| Power-Up Punch| Confide| Amnesia| 
-| Extrasensory| Future Sight| Mirror Coat| Whirlwind| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulldoze| 
+| Calm Mind| Captivate| Charge Beam| Confide| 
+| Counter| Covet| Double-Edge| Double Team| 
+| Drain Punch| Dream Eater| Dynamic Punch| Energy Ball| 
+| Facade| Fire Punch| Flash| Fling| 
+| Focus Blast| Focus Punch| Frustration| Giga Impact| 
+| Grass Knot| Headbutt| Heal Bell| Hidden Power| 
+| Hyper Beam| Ice Punch| Icy Wind| Iron Tail| 
+| Light Screen| Mega Kick| Mega Punch| Mimic| 
+| Mud-Slap| Natural Gift| Power-Up Punch| Protect| 
+| Rain Dance| Recycle| Reflect| Return| 
+| Role Play| Round| Secret Power| Seismic Toss| 
+| Shadow Ball| Shock Wave| Signal Beam| Skill Swap| 
+| Sleep Talk| Snatch| Substitute| Sunny Day| 
+| Swagger| Swift| Taunt| Telekinesis| 
+| Thief| Thunder Punch| Thunder Wave| Torment| 
+| Toxic| Trick| Trick Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey][6]| [Primeape][7]| [Swinub][8]| [Piloswine][9]| 
-| [Spoink][10]| [Grumpig][11]| [Mamoswine][12]| [Tepig][13]| 
-| [Pignite][14]| [Emboar][15]| 
-##Biomes Found in
+| [[Mankey|6]]| [[Primeape|7]]| [[Swinub|8]]| [[Piloswine|9]]| 
+| [[Spoink|10]]| [[Grumpig|11]]| [[Mamoswine|12]]| [[Tepig|13]]| 
+| [[Pignite|14]]| [[Emboar|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Hell| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Roofed Forest M| Extreme Hills| Birch Forest Hills M| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Hell| Jungle M| 
 | Cave| 
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Spinda
+[1]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
 [2]: https://github.com/Thutmose/Pokecube/wiki/Spoink
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grumpig.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrumpigS.png

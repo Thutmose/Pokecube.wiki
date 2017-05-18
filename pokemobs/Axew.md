@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Chandelure][2]<- | ->[Fraxure][1] |
-#Axew
+| [[Chandelure|2]]<- | ->[[Fraxure|1]] |
+# Axew
  | 
 --- | ---
 | Type: Dragon
 Number: 610| 
 
 ![][3]![][4]
-##Description
+## Description
 Axew is a Dragon Pokemob. 
-Axew evolves into [Fraxure][5] at Level 38. 
-##Natural Moves List
+Axew evolves into [[Fraxure|5]] at Level 38. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -24,38 +24,42 @@ Axew evolves into [Fraxure][5] at Level 38.
 | 24| False Swipe| 
 | 28| Dragon Claw| 
 | 32| Dragon Dance| 
+| 36| Taunt| 
 | 41| Dragon Pulse| 
 | 46| Swords Dance| 
 | 50| Guillotine| 
 | 56| Outrage| 
 | 61| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hidden Power| 
-| Sunny Day| Rain Dance| Dig| Double Team| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Round| Incinerate| Payback| 
-| X-Scissor| Poison Jab| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Cut| 
-| Strength| Counter| Focus Energy| Harden| 
-| Iron Tail| Night Slash| Razor Wind| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Confide| 
+| Cut| Dig| Double Team| Draco Meteor| 
+| Endeavor| Facade| Fling| Frustration| 
+| Hidden Power| Hone Claws| Incinerate| Iron Tail| 
+| Payback| Poison Jab| Protect| Rain Dance| 
+| Rest| Return| Roar| Rock Smash| 
+| Rock Tomb| Round| Secret Power| Shock Wave| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Sunny Day| Superpower| Swagger| Toxic| 
+| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charizard][6]| [Horsea][7]| [Seadra][8]| [Gyarados][9]| 
-| [Dratini][10]| [Dragonair][11]| [Dragonite][12]| [Kingdra][13]| 
-| [Flygon][14]| [Altaria][15]| [Milotic][16]| [Bagon][17]| 
-| [Shelgon][18]| [Salamence][19]| [Gible][20]| [Gabite][21]| 
-| [Garchomp][22]| [Axew][23]| [Fraxure][24]| [Haxorus][25]| 
-| [Deino][26]| [Zweilous][27]| [Hydreigon][28]| [Sliggoo][29]| 
-| [Goodra][30]| 
-##Biomes Found in
+| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
+| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
+| [[Flygon|14]]| [[Altaria|15]]| [[Mega Altaria|16]]| [[Feebas|17]]| 
+| [[Milotic|18]]| [[Bagon|19]]| [[Shelgon|20]]| [[Salamence|21]]| 
+| [[Mega Salamence|22]]| [[Gible|23]]| [[Gabite|24]]| [[Garchomp|25]]| 
+| [[Axew|26]]| [[Fraxure|27]]| [[Haxorus|28]]| [[Deino|29]]| 
+| [[Zweilous|30]]| [[Hydreigon|31]]| [[Sliggoo|32]]| [[Goodra|33]]| 
+| [[Vibrava|34]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[List of Pokemobs][31]-------[Home][32]
+[[List of Pokemobs|35]]-------[[Home|36]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
 [2]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
@@ -72,20 +76,24 @@ Axew evolves into [Fraxure][5] at Level 38.
 [13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
 [14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
 [15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[16]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[17]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[22]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[23]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[24]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[25]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[26]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[27]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[28]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[29]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[30]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[31]: pokemobList
-[32]: Home
+[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[17]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[18]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[19]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[20]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[22]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[23]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[24]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[25]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[26]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[27]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[28]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[29]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[30]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[31]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[32]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[33]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[34]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[35]: pokemobList
+[36]: Home

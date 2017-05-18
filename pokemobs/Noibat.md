@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Avalugg][2]<- | ->[Noivern][1] |
-#Noibat
+| [[Avalugg|2]]<- | ->[[Noivern|1]] |
+# Noibat
  | 
 --- | ---
 | Type: Flying/Dragon
 Number: 714| 
 
 ![][3]![][4]
-##Description
+## Description
 Noibat is a Flying/Dragon Pokemob. 
-Noibat evolves into [Noivern][5] at Level 48. 
-##Natural Moves List
+Noibat evolves into [[Noivern|5]] at Level 48. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Screech| 
@@ -25,32 +25,37 @@ Noibat evolves into [Noivern][5] at Level 48.
 | 23| Air Cutter| 
 | 27| Roost| 
 | 31| Razor Wind| 
+| 35| Tailwind| 
 | 40| Whirlwind| 
 | 43| Super Fang| 
 | 48| Air Slash| 
 | 58| Hurricane| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Solar Beam| 
-| Psychic| Shadow Ball| Brick Break| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Round| Echoed Voice| Steel Wing| 
-| Acrobatics| Shadow Claw| X-Scissor| Dream Eater| 
-| Swagger| U-turn| Substitute| Wild Charge| 
-| Secret Power| Dark Pulse| Confide| Cut| 
-| Fly| Outrage| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Attract| Brick Break| 
+| Confide| Cut| Dark Pulse| Double Team| 
+| Draco Meteor| Dragon Pulse| Dream Eater| Echoed Voice| 
+| Facade| Fly| Frustration| Heat Wave| 
+| Hidden Power| Hyper Voice| Iron Tail| Outrage| 
+| Protect| Psychic| Rest| Return| 
+| Round| Secret Power| Shadow Ball| Shadow Claw| 
+| Sky Attack| Sleep Talk| Snatch| Snore| 
+| Solar Beam| Steel Wing| Substitute| Sunny Day| 
+| Swagger| Taunt| Thief| Torment| 
+| Toxic| Uproar| U-turn| Water Pulse| 
+| Wild Charge| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat][6]| [Golbat][7]| [Crobat][8]| [Woobat][9]| 
-| [Swoobat][10]| [Noibat][11]| [Noivern][12]| 
-##Biomes Found in
+| [[Zubat|6]]| [[Golbat|7]]| [[Crobat|8]]| [[Woobat|9]]| 
+| [[Swoobat|10]]| [[Noibat|11]]| [[Noivern|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Noivern
 [2]: https://github.com/Thutmose/Pokecube/wiki/Avalugg

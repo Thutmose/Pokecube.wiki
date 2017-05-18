@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Glalie][2]<- | ->[Sealeo][1] |
-#Spheal
+| [[Glalie|2]]<- | ->[[Sealeo|1]] |
+# Spheal
  | 
 --- | ---
 | Type: Ice/Water
 Number: 363| 
 
 ![][3]![][4]
-##Description
+## Description
 Spheal is a Ice/Water Pokemob. 
-Spheal evolves into [Sealeo][5] at Level 32. 
-##Natural Moves List
+Spheal evolves into [[Sealeo|5]] at Level 32. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Defense Curl| 
@@ -19,6 +19,7 @@ Spheal evolves into [Sealeo][5] at Level 32.
 | -| Growl| 
 | -| Water Gun| 
 | 5| Rollout| 
+| 9| Encore| 
 | 13| Ice Ball| 
 | 17| Brine| 
 | 21| Aurora Beam| 
@@ -27,29 +28,33 @@ Spheal evolves into [Sealeo][5] at Level 32.
 | 31| Snore| 
 | 36| Hail| 
 | 41| Blizzard| 
-##TM or Egg Moves List
+| 46| Sheer Cold| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Ice Beam| Rain Dance| 
-| Earthquake| Double Team| Rock Tomb| Facade| 
-| Attract| Round| Echoed Voice| Bulldoze| 
-| Frost Breath| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Strength| Waterfall| Dive| Belly Drum| 
-| Curse| Fissure| Signal Beam| Water Pulse| 
-| Water Sport| Yawn| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bulldoze| Captivate| 
+| Confide| Dive| Double-Edge| Double Team| 
+| Earthquake| Echoed Voice| Endure| Facade| 
+| Frost Breath| Frustration| Headbutt| Hidden Power| 
+| Ice Beam| Icy Wind| Iron Tail| Mimic| 
+| Mud-Slap| Natural Gift| Protect| Rain Dance| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Secret Power| Signal Beam| Sleep Talk| 
+| Strength| Substitute| Super Fang| Surf| 
+| Swagger| Toxic| Waterfall| Water Pulse| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Seel][6]| [Dewgong][7]| [Spheal][8]| [Sealeo][9]| 
-| [Walrein][10]| 
-##Biomes Found in
+| [[Seel|6]]| [[Dewgong|7]]| [[Spheal|8]]| [[Sealeo|9]]| 
+| [[Walrein|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| Cave| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Glalie

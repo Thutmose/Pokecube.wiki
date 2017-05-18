@@ -1,26 +1,28 @@
 | | | 
 | --- | --- | 
-| [Lilligant][2]<- | ->[Krokorok][1] |
-#Sandile
+| [[Lilligant|2]]<- | ->[[Krokorok|1]] |
+# Sandile
  | 
 --- | ---
 | Type: Ground/Dark
 Number: 551| 
 
 ![][3]![][4]
-##Description
+## Description
 Sandile is a Ground/Dark Pokemob. 
-Sandile evolves into [Krokorok][5] at Level 29. 
-##Natural Moves List
+Sandile evolves into [[Krokorok|5]] at Level 29. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Leer| 
 | -| Rage| 
 | 4| Bite| 
 | 7| Sand Attack| 
+| 10| Torment| 
 | 13| Sand Tomb| 
 | 16| Assurance| 
 | 19| Mud-Slap| 
+| 22| Embargo| 
 | 25| Swagger| 
 | 28| Crunch| 
 | 31| Dig| 
@@ -29,29 +31,31 @@ Sandile evolves into [Krokorok][5] at Level 29.
 | 40| Sandstorm| 
 | 43| Earthquake| 
 | 46| Thrash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hidden Power| 
-| Double Team| Sludge Bomb| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Incinerate| Payback| Retaliate| Stone Edge| 
-| Bulldoze| Rock Slide| Substitute| Secret Power| 
-| Snarl| Dark Pulse| Confide| Cut| 
-| Counter| Double-Edge| Fire Fang| Focus Energy| 
-| Pursuit| Rock Climb| Thunder Fang| Uproar| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bulldoze| Confide| 
+| Cut| Dark Pulse| Double Team| Earth Power| 
+| Facade| Frustration| Hidden Power| Hone Claws| 
+| Incinerate| Iron Tail| Payback| Protect| 
+| Rest| Retaliate| Return| Roar| 
+| Rock Slide| Rock Tomb| Round| Secret Power| 
+| Sleep Talk| Sludge Bomb| Snarl| Snatch| 
+| Snore| Spite| Stealth Rock| Stone Edge| 
+| Substitute| Taunt| Thief| Toxic| 
+| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 
-| [Krokorok][10]| [Krookodile][11]| 
-##Biomes Found in
+| [[Totodile|6]]| [[Croconaw|7]]| [[Feraligatr|8]]| [[Sandile|9]]| 
+| [[Krokorok|10]]| [[Krookodile|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
 [2]: https://github.com/Thutmose/Pokecube/wiki/Lilligant

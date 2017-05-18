@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Ursaring][2]<- | ->[Magcargo][1] |
-#Slugma
+| [[Ursaring|2]]<- | ->[[Magcargo|1]] |
+# Slugma
  | 
 --- | ---
 | Type: Fire
 Number: 218| 
 
 ![][3]![][4]
-##Description
+## Description
 Slugma is a Fire Pokemob. 
-Slugma evolves into [Magcargo][5] at Level 38. 
-##Natural Moves List
+Slugma evolves into [[Magcargo|5]] at Level 38. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Yawn| 
@@ -30,26 +30,29 @@ Slugma evolves into [Magcargo][5] at Level 38.
 | 43| Recover| 
 | 48| Flamethrower| 
 | 50| Earth Power| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Double Team| 
-| Fire Blast| Rock Tomb| Facade| Flame Charge| 
-| Rest| Attract| Round| Overheat| 
-| Will-O-Wisp| Infestation| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Acid Armor| 
-| Curse| Heat Wave| Inferno| Memento| 
-| Rollout| Smokescreen| 
-##Compatible for Breeding
+| After You| Attract| Captivate| Confide| 
+| Defense Curl| Double-Edge| Double Team| Endure| 
+| Facade| Fire Blast| Flame Charge| Frustration| 
+| Heat Wave| Hidden Power| Infestation| Iron Defense| 
+| Light Screen| Mimic| Mud-Slap| Natural Gift| 
+| Nature Power| Overheat| Pain Split| Protect| 
+| Reflect| Rest| Return| Rock Smash| 
+| Rock Tomb| Round| Secret Power| Self-Destruct| 
+| Sleep Talk| Snore| Substitute| Sunny Day| 
+| Swagger| Toxic| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slugma][6]| [Magcargo][7]| 
-##Biomes Found in
+| [[Slugma|6]]| [[Magcargo|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Magcargo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ursaring

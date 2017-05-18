@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Marshtomp][2]<- | ->[Poochyena][1] |
-#Swampert
+| [[Marshtomp|2]]<- | ->[[Poochyena|1]] |
+# Swampert
  | 
 --- | ---
 | Type: Water/Ground
 Number: 260| 
 
 ![][3]![][4]
-##Description
+## Description
 Swampert is a Water/Ground Pokemob. 
-Swampert evolves from [Marshtomp][5].
+Swampert evolves from [[Marshtomp|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hammer Arm| 
@@ -22,46 +22,53 @@ Swampert evolves from [Marshtomp][5].
 | -| Mud-Slap| 
 | 4| Water Gun| 
 | 9| Mud-Slap| 
+| 12| Foresight| 
 | 16| Mud Shot| 
 | 18| Bide| 
 | 22| Mud Bomb| 
 | 28| Rock Slide| 
+| 32| Protect| 
 | 39| Muddy Water| 
 | 44| Take Down| 
 | 51| Earthquake| 
+| 56| Endeavor| 
 | 63| Hammer Arm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Dig| Brick Break| Double Team| Sludge Wave| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Echoed Voice| Focus Blast| Scald| 
-| Giga Impact| Stone Edge| Bulldoze| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Surf| Strength| Waterfall| 
-| Dive| Ancient Power| Avalanche| Bite| 
-| Counter| Curse| Double-Edge| Ice Ball| 
-| Mirror Coat| Sludge| Stomp| Uproar| 
-| Whirlpool| Yawn| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Blizzard| Body Slam| 
+| Brick Break| Bulldoze| Captivate| Confide| 
+| Defense Curl| Dig| Dive| Double Team| 
+| Dynamic Punch| Earth Power| Echoed Voice| Endure| 
+| Facade| Fling| Focus Blast| Focus Punch| 
+| Frustration| Giga Impact| Hail| Headbutt| 
+| Hidden Power| Hydro Cannon| Hyper Beam| Ice Beam| 
+| Ice Punch| Icy Wind| Iron Tail| Low Kick| 
+| Mega Kick| Mega Punch| Mimic| Natural Gift| 
+| Outrage| Power-Up Punch| Rain Dance| Rest| 
+| Return| Roar| Rock Smash| Rock Tomb| 
+| Rollout| Round| Scald| Secret Power| 
+| Seismic Toss| Sleep Talk| Sludge Wave| Snore| 
+| Stealth Rock| Stone Edge| Strength| Substitute| 
+| Superpower| Surf| Swagger| Toxic| 
+| Uproar| Waterfall| Water Pledge| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 
-| [Swampert][10]| 
-##Biomes Found in
+| [[Wooper|6]]| [[Quagsire|7]]| [[Mudkip|8]]| [[Marshtomp|9]]| 
+| [[Swampert|10]]| [[Mega Swampert|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Swampert
 | |
 | --- |
 | Type: Water/Ground |
-![][11]![][12]
+![][12]![][13]
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
 [2]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
@@ -73,7 +80,8 @@ Swampert evolves from [Marshtomp][5].
 [8]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
 [9]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
 [10]: https://github.com/Thutmose/Pokecube/wiki/Swampert
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert%20Mega.png
-[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert%20MegaS.png
-[13]: pokemobList
-[14]: Home
+[11]: https://github.com/Thutmose/Pokecube/wiki/Swampert%20Mega
+[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert%20Mega.png
+[13]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swampert%20MegaS.png
+[14]: pokemobList
+[15]: Home

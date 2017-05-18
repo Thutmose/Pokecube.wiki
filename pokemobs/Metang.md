@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Beldum][2]<- | ->[Metagross][1] |
-#Metang
+| [[Beldum|2]]<- | ->[[Metagross|1]] |
+# Metang
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 375| 
 
 ![][3]![][4]
-##Description
+## Description
 Metang is a Steel/Psychic Pokemob. 
-Metang evolves into [Metagross][5] at Level 45. Metang evolves from [Beldum][6].
+Metang evolves into [[Metagross|5]] at Level 45. Metang evolves from [[Beldum|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Magnet Rise| 
 | -| Take Down| 
 | -| Confusion| 
 | -| Metal Claw| 
@@ -22,6 +23,7 @@ Metang evolves into [Metagross][5] at Level 45. Metang evolves from [Beldum][6].
 | 20| Metal Claw| 
 | 23| Pursuit| 
 | 26| Bullet Punch| 
+| 29| Miracle Eye| 
 | 32| Zen Headbutt| 
 | 35| Scary Face| 
 | 38| Psychic| 
@@ -29,33 +31,39 @@ Metang evolves into [Metagross][5] at Level 45. Metang evolves from [Beldum][6].
 | 44| Meteor Mash| 
 | 47| Iron Defense| 
 | 50| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Psyshock| Toxic| Hidden Power| 
-| Sunny Day| Rain Dance| Earthquake| Shadow Ball| 
-| Brick Break| Double Team| Sludge Bomb| Sandstorm| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Round| Explosion| Rock Polish| Flash| 
-| Gyro Ball| Bulldoze| Rock Slide| Grass Knot| 
-| Swagger| Substitute| Flash Cannon| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Cut| 
-| Strength| 
-##Compatible for Breeding
+| Aerial Ace| Body Slam| Brick Break| Bulldoze| 
+| Confide| Cut| Defense Curl| Double-Edge| 
+| Double Team| Dynamic Punch| Earthquake| Endure| 
+| Explosion| Facade| Flash| Flash Cannon| 
+| Frustration| Fury Cutter| Grass Knot| Gravity| 
+| Gyro Ball| Headbutt| Hidden Power| Hone Claws| 
+| Ice Punch| Icy Wind| Iron Head| Light Screen| 
+| Mimic| Mud-Slap| Natural Gift| Power-Up Punch| 
+| Protect| Psych Up| Psyshock| Rain Dance| 
+| Reflect| Rest| Return| Rock Polish| 
+| Rock Slide| Rock Smash| Rock Tomb| Rollout| 
+| Round| Sandstorm| Secret Power| Self-Destruct| 
+| Shadow Ball| Signal Beam| Sleep Talk| Sludge Bomb| 
+| Snore| Stealth Rock| Strength| Substitute| 
+| Sunny Day| Swagger| Swift| Telekinesis| 
+| Thunder Punch| Toxic| Trick| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Beldum][7]| [Metang][8]| [Metagross][9]| 
-##Biomes Found in
+| [[Metang|7]]| [[Mega Metagross|8]]| [[Metagross|9]]| [[Beldum|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Birch Forest Hills| Extreme Hills M| Savanna Plateau M| 
-| Flower Forest| Cold Taiga M| Roofed Forest M| Birch Forest M| 
-| Ice Plains Spikes| Mega Taiga Hills| JungleHills| Taiga M| 
-| Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
-| TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
-| Jungle M| Meteor Area| Cave| 
+| Birch Forest Hills| Swampland M| Savanna Plateau M| Flower Forest| 
+| Redwood Taiga Hills M| Birch Forest M| Ice Plains Spikes| Mega Taiga Hills| 
+| JungleHills| Extreme Hills| ForestHills| Mesa Plateau F M| 
+| JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
+| Meteor Area| Cave| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Metagross
 [2]: https://github.com/Thutmose/Pokecube/wiki/Beldum
@@ -63,8 +71,9 @@ Metang evolves into [Metagross][5] at Level 45. Metang evolves from [Beldum][6].
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetangS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Metagross
 [6]: https://github.com/Thutmose/Pokecube/wiki/Beldum
-[7]: https://github.com/Thutmose/Pokecube/wiki/Beldum
-[8]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[7]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[8]: https://github.com/Thutmose/Pokecube/wiki/Metagross%20Mega
 [9]: https://github.com/Thutmose/Pokecube/wiki/Metagross
-[10]: pokemobList
-[11]: Home
+[10]: https://github.com/Thutmose/Pokecube/wiki/Beldum
+[11]: pokemobList
+[12]: Home

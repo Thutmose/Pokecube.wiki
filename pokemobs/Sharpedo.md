@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Carvanha][2]<- | ->[Wailmer][1] |
-#Sharpedo
+| [[Carvanha|2]]<- | ->[[Wailmer|1]] |
+# Sharpedo
  | 
 --- | ---
 | Type: Water/Dark
 Number: 319| 
 
 ![][3]![][4]
-##Description
+## Description
 Sharpedo is a Water/Dark Pokemob. 
-Sharpedo evolves from [Carvanha][5].
+Sharpedo evolves from [[Carvanha|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Night Slash| 
@@ -34,40 +34,45 @@ Sharpedo evolves from [Carvanha][5].
 | 40| Crunch| 
 | 45| Agility| 
 | 51| Skull Bash| 
+| 56| Taunt| 
 | 62| Night Slash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Earthquake| Double Team| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Scald| Payback| Retaliate| Giga Impact| 
-| Bulldoze| Poison Jab| Substitute| Rock Smash| 
-| Secret Power| Snarl| Dark Pulse| Confide| 
-| Surf| Strength| Waterfall| Dive| 
-| Ancient Power| Brine| Double-Edge| Hydro Pump| 
-| Swift| Thrash| 
-##Compatible for Breeding
+| Attract| Avalanche| Blizzard| Bounce| 
+| Bulldoze| Captivate| Confide| Dark Pulse| 
+| Dive| Double Team| Earthquake| Endure| 
+| Facade| Frustration| Fury Cutter| Giga Impact| 
+| Hail| Hidden Power| Hyper Beam| Ice Beam| 
+| Icy Wind| Mimic| Mud-Slap| Natural Gift| 
+| Payback| Poison Jab| Protect| Rain Dance| 
+| Rest| Retaliate| Return| Roar| 
+| Rock Smash| Rock Tomb| Round| Scald| 
+| Secret Power| Sleep Talk| Snarl| Snore| 
+| Spite| Strength| Substitute| Super Fang| 
+| Surf| Thief| Torment| Toxic| 
+| Uproar| Waterfall| Water Pulse| Whirlpool| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Huntail][18]| [Gorebyss][19]| [Relicanth][20]| [Alomomola][21]| 
-| [Stunfisk][22]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Huntail|18]]| [[Gorebyss|19]]| [[Relicanth|20]]| [[Alomomola|21]]| 
+| [[Stunfisk|22]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Sharpedo
 | |
 | --- |
 | Type: Water/Dark |
 ![][23]![][24]
 
-[List of Pokemobs][25]-------[Home][26]
+[[List of Pokemobs|25]]-------[[Home|26]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
 [2]: https://github.com/Thutmose/Pokecube/wiki/Carvanha

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Wynaut][2]<- | ->[Glalie][1] |
-#Snorunt
+| [[Wynaut|2]]<- | ->[[Glalie|1]] |
+# Snorunt
  | 
 --- | ---
 | Type: Ice
 Number: 361| 
 
 ![][3]![][4]
-##Description
+## Description
 Snorunt is a Ice Pokemob. 
-Snorunt evolves into [Glalie][5] at Level 42. Snorunt evolves into [Froslass][6] when female and given a Dawn Stone. 
-##Natural Moves List
+Snorunt evolves into [[Glalie|5]] at Level 42. Snorunt evolves into [[Froslass|6]] when female and given a Dawn Stone. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Powder Snow| 
@@ -22,32 +22,35 @@ Snorunt evolves into [Glalie][5] at Level 42. Snorunt evolves into [Froslass][6]
 | 19| Bite| 
 | 23| Ice Fang| 
 | 28| Headbutt| 
+| 32| Protect| 
 | 37| Frost Breath| 
 | 41| Crunch| 
 | 46| Blizzard| 
 | 50| Hail| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Ice Beam| Rain Dance| 
-| Shadow Ball| Facade| Rest| Attract| 
-| Round| Flash| Swagger| Substitute| 
-| Secret Power| Confide| Avalanche| Bide| 
-| Fake Tears| Hex| Rollout| Spikes| 
-| Weather Ball| 
-##Compatible for Breeding
+| Attract| Block| Body Slam| Captivate| 
+| Confide| Double-Edge| Endure| Facade| 
+| Flash| Frustration| Hidden Power| Ice Beam| 
+| Light Screen| Mimic| Natural Gift| Rain Dance| 
+| Rest| Return| Round| Safeguard| 
+| Secret Power| Shadow Ball| Sleep Talk| Snore| 
+| Spite| Substitute| Swagger| Toxic| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt][7]| [Glalie][8]| [Froslass][9]| [Vanillite][10]| 
-| [Vanillish][11]| [Vanilluxe][12]| [Bergmite][13]| [Avalugg][14]| 
-##Biomes Found in
+| [[Snorunt|7]]| [[Glalie|8]]| [[Froslass|9]]| [[Vanillite|10]]| 
+| [[Vanillish|11]]| [[Vanilluxe|12]]| [[Bergmite|13]]| [[Avalugg|14]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Glalie
 [2]: https://github.com/Thutmose/Pokecube/wiki/Wynaut

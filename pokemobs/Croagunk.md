@@ -1,22 +1,23 @@
 | | | 
 | --- | --- | 
-| [Drapion][2]<- | ->[Toxicroak][1] |
-#Croagunk
+| [[Drapion|2]]<- | ->[[Toxicroak|1]] |
+# Croagunk
  | 
 --- | ---
 | Type: Poison/Fighting
 Number: 453| 
 
 ![][3]![][4]
-##Description
+## Description
 Croagunk is a Poison/Fighting Pokemob. 
-Croagunk evolves into [Toxicroak][5] at Level 37. 
-##Natural Moves List
+Croagunk evolves into [[Toxicroak|5]] at Level 37. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Astonish| 
 | 3| Mud-Slap| 
 | 8| Poison Sting| 
+| 10| Taunt| 
 | 15| Pursuit| 
 | 17| Feint Attack| 
 | 22| Revenge| 
@@ -29,33 +30,37 @@ Croagunk evolves into [Toxicroak][5] at Level 37.
 | 45| Sludge Bomb| 
 | 47| Belch| 
 | 50| Flatter| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Bulk Up| Hidden Power| Sunny Day| 
-| Rain Dance| Earthquake| Dig| Shadow Ball| 
-| Brick Break| Double Team| Sludge Wave| Rock Tomb| 
-| Facade| Rest| Attract| Thief| 
-| Low Sweep| Round| Focus Blast| Payback| 
-| Retaliate| Bulldoze| Rock Slide| X-Scissor| 
-| Substitute| Rock Smash| Secret Power| Dark Pulse| 
-| Power-Up Punch| Confide| Strength| Acupressure| 
-| Bullet Punch| Counter| Cross Chop| Drain Punch| 
-| Dynamic Punch| Fake Out| Feint| Headbutt| 
-| Meditate| Smelling Salts| Vacuum Wave| Wake-Up Slap| 
-##Compatible for Breeding
+| Attract| Bounce| Brick Break| Bulk Up| 
+| Bulldoze| Captivate| Confide| Dark Pulse| 
+| Dig| Double Team| Drain Punch| Dual Chop| 
+| Earthquake| Embargo| Endure| Facade| 
+| Fling| Focus Blast| Focus Punch| Foul Play| 
+| Frustration| Fury Cutter| Gunk Shot| Helping Hand| 
+| Hidden Power| Ice Punch| Icy Wind| Knock Off| 
+| Low Kick| Low Sweep| Natural Gift| Payback| 
+| Power-Up Punch| Protect| Rain Dance| Rest| 
+| Retaliate| Return| Rock Slide| Rock Smash| 
+| Rock Tomb| Role Play| Round| Secret Power| 
+| Shadow Ball| Sleep Talk| Sludge Wave| Snatch| 
+| Snore| Spite| Strength| Substitute| 
+| Sunny Day| Super Fang| Thief| Thunder Punch| 
+| Torment| Toxic| Work Up| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][6]| [Ivysaur][7]| [Venusaur][8]| [Politoed][9]| 
-| [Croagunk][10]| [Toxicroak][11]| [Froakie][12]| [Frogadier][13]| 
-| [Greninja][14]| 
-##Biomes Found in
+| [[Bulbasaur|6]]| [[Ivysaur|7]]| [[Venusaur|8]]| [[Politoed|9]]| 
+| [[Croagunk|10]]| [[Toxicroak|11]]| [[Froakie|12]]| [[Frogadier|13]]| 
+| [[Greninja|14]]| [[Poliwhirl|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Swampland M| Swampland| JungleHills| Jungle| 
-| Jungle M| JungleEdge| Cave| 
+| Swampland M| Swampland| JungleHills| JungleEdge M| 
+| Jungle| Jungle M| JungleEdge| Cave| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
 [2]: https://github.com/Thutmose/Pokecube/wiki/Drapion
@@ -71,5 +76,6 @@ Croagunk evolves into [Toxicroak][5] at Level 37.
 [12]: https://github.com/Thutmose/Pokecube/wiki/Froakie
 [13]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
 [14]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[15]: pokemobList
-[16]: Home
+[15]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[16]: pokemobList
+[17]: Home

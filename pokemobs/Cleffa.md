@@ -1,44 +1,53 @@
 | | | 
 | --- | --- | 
-| [Pichu][2]<- | ->[Igglybuff][1] |
-#Cleffa
+| [[Pichu|2]]<- | ->[[Igglybuff|1]] |
+# Cleffa
  | 
 --- | ---
 | Type: Fairy
 Number: 173| 
 
 ![][3]![][4]
-##Description
+## Description
 Cleffa is a Fairy Pokemob. 
-Cleffa evolves into [Clefairy][5] when leveled up when Happy. 
-##Natural Moves List
+Cleffa evolves into [[Clefairy|5]] when given a Air. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Pound| 
 | -| Charm| 
+| 4| Encore| 
 | 7| Sing| 
 | 10| Sweet Kiss| 
+| 13| Copycat| 
 | 16| Magical Leaf| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Toxic| Hidden Power| Sunny Day| 
-| Rain Dance| Solar Beam| Dig| Psychic| 
-| Shadow Ball| Double Team| Flamethrower| Fire Blast| 
-| Facade| Rest| Attract| Round| 
-| Echoed Voice| Incinerate| Flash| Thunder Wave| 
-| Dream Eater| Grass Knot| Swagger| Substitute| 
-| Secret Power| Confide| Amnesia| Belly Drum| 
-| Covet| Fake Tears| Heal Pulse| Metronome| 
-| Present| Splash| Stored Power| Tickle| 
-| Wish| 
-##Compatible for Breeding
+| After You| Attract| Body Slam| Captivate| 
+| Confide| Counter| Covet| Defense Curl| 
+| Dig| Double-Edge| Double Team| Dream Eater| 
+| Echoed Voice| Endeavor| Endure| Facade| 
+| Fire Blast| Flamethrower| Flash| Fling| 
+| Frustration| Grass Knot| Gravity| Headbutt| 
+| Helping Hand| Hidden Power| Hyper Voice| Icy Wind| 
+| Incinerate| Iron Tail| Last Resort| Light Screen| 
+| Magic Coat| Mega Kick| Mega Punch| Mud-Slap| 
+| Natural Gift| Nightmare| Protect| Psychic| 
+| Psych Up| Psyshock| Rain Dance| Recycle| 
+| Reflect| Rest| Return| Role Play| 
+| Rollout| Round| Safeguard| Secret Power| 
+| Seismic Toss| Shadow Ball| Shock Wave| Signal Beam| 
+| Sleep Talk| Snore| Soft-Boiled| Solar Beam| 
+| Substitute| Sunny Day| Swagger| Telekinesis| 
+| Thunder Wave| Toxic| Trick| Uproar| 
+| Water Pulse| Wonder Room| Work Up| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Clefairy][6]| [Clefable][7]| [Staryu][8]| [Cleffa][9]| 
-| [Snubbull][10]| [Granbull][11]| 
+| [[Clefairy|6]]| [[Clefable|7]]| [[Staryu|8]]| [[Cleffa|9]]| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
 [2]: https://github.com/Thutmose/Pokecube/wiki/Pichu
@@ -49,7 +58,5 @@ Cleffa evolves into [Clefairy][5] when leveled up when Happy.
 [7]: https://github.com/Thutmose/Pokecube/wiki/Clefable
 [8]: https://github.com/Thutmose/Pokecube/wiki/Staryu
 [9]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
-[10]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
-[11]: https://github.com/Thutmose/Pokecube/wiki/Granbull
-[12]: pokemobList
-[13]: Home
+[10]: pokemobList
+[11]: Home

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Typhlosion][2]<- | ->[Croconaw][1] |
-#Totodile
+| [[Typhlosion|2]]<- | ->[[Croconaw|1]] |
+# Totodile
  | 
 --- | ---
 | Type: Water
 Number: 158| 
 
 ![][3]![][4]
-##Description
+## Description
 Totodile is a Water Pokemob. 
-Totodile evolves into [Croconaw][5] at Level 18. 
-##Natural Moves List
+Totodile evolves into [[Croconaw|5]] at Level 18. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -21,6 +21,7 @@ Totodile evolves into [Croconaw][5] at Level 18.
 | 13| Bite| 
 | 15| Scary Face| 
 | 20| Ice Fang| 
+| 22| Flail| 
 | 27| Crunch| 
 | 29| Chip Away| 
 | 34| Slash| 
@@ -29,30 +30,35 @@ Totodile evolves into [Croconaw][5] at Level 18.
 | 43| Aqua Tail| 
 | 48| Superpower| 
 | 50| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Toxic| Hail| 
-| Hidden Power| Ice Beam| Blizzard| Rain Dance| 
-| Dig| Brick Break| Double Team| Rock Tomb| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Round| Scald| Shadow Claw| Swords Dance| 
-| Rock Slide| Swagger| Substitute| Secret Power| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Waterfall| Dive| Ancient Power| Aqua Jet| 
-| Dragon Dance| Fake Tears| Flatter| Ice Punch| 
-| Metal Claw| Mud Sport| Water Pulse| Water Sport| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Block| 
+| Body Slam| Brick Break| Captivate| Confide| 
+| Counter| Cut| Dig| Dive| 
+| Double-Edge| Double Team| Dragon Claw| Dynamic Punch| 
+| Endure| Facade| Fling| Focus Punch| 
+| Frustration| Hail| Headbutt| Hidden Power| 
+| Hone Claws| Ice Beam| Ice Punch| Icy Wind| 
+| Iron Tail| Low Kick| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Slide| Rock Tomb| Round| Scald| 
+| Secret Power| Seismic Toss| Shadow Claw| Sleep Talk| 
+| Snore| Spite| Substitute| Surf| 
+| Swagger| Swords Dance| Toxic| Uproar| 
+| Waterfall| Water Pledge| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 
-| [Krokorok][10]| [Krookodile][11]| 
-##Biomes Found in
+| [[Totodile|6]]| [[Croconaw|7]]| [[Feraligatr|8]]| [[Sandile|9]]| 
+| [[Krokorok|10]]| [[Krookodile|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
 [2]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion

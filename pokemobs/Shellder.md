@@ -1,23 +1,24 @@
 | | | 
 | --- | --- | 
-| [Muk][2]<- | ->[Cloyster][1] |
-#Shellder
+| [[Muk|2]]<- | ->[[Cloyster|1]] |
+# Shellder
  | 
 --- | ---
 | Type: Water
 Number: 090| 
 
 ![][3]![][4]
-##Description
+## Description
 Shellder is a Water Pokemob. 
-Shellder evolves into [Cloyster][5] when given a Water Stone. 
-##Natural Moves List
+Shellder evolves into [[Cloyster|5]] when given a Water Stone. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
 | 4| Withdraw| 
 | 8| Supersonic| 
 | 13| Icicle Spear| 
+| 16| Protect| 
 | 20| Leer| 
 | 25| Clamp| 
 | 28| Ice Shard| 
@@ -29,27 +30,28 @@ Shellder evolves into [Cloyster][5] when given a Water Stone.
 | 52| Ice Beam| 
 | 56| Shell Smash| 
 | 61| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Blizzard| 
-| Rain Dance| Double Team| Facade| Rest| 
-| Attract| Round| Explosion| Payback| 
-| Swagger| Substitute| Secret Power| Confide| 
-| Surf| Dive| Avalanche| Bubble Beam| 
-| Mud Shot| Rapid Spin| Rock Blast| Screech| 
-| Take Down| Twineedle| Water Pulse| 
-##Compatible for Breeding
+| Attract| Blizzard| Captivate| Confide| 
+| Dive| Double-Edge| Double Team| Endure| 
+| Explosion| Facade| Frustration| Hail| 
+| Hidden Power| Icy Wind| Mimic| Natural Gift| 
+| Payback| Rain Dance| Rest| Return| 
+| Round| Secret Power| Self-Destruct| Sleep Talk| 
+| Snore| Substitute| Surf| Swagger| 
+| Swift| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Shellder][6]| [Cloyster][7]| [Clamperl][8]| 
-##Biomes Found in
+| [[Shellder|6]]| [[Cloyster|7]]| [[Clamperl|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
 [2]: https://github.com/Thutmose/Pokecube/wiki/Muk

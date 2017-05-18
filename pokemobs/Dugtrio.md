@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Diglett][2]<- | ->[Meowth][1] |
-#Dugtrio
+| [[Diglett|2]]<- | ->[[Meowth|1]] |
+# Dugtrio
  | 
 --- | ---
 | Type: Ground
 Number: 051| 
 
 ![][3]![][4]
-##Description
+## Description
 Dugtrio is a Ground Pokemob. 
-Dugtrio evolves from [Diglett][5].
+Dugtrio evolves from [[Diglett|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Rototiller| 
 | -| Night Slash| 
 | -| Tri Attack| 
 | -| Scratch| 
@@ -33,23 +34,24 @@ Dugtrio evolves from [Diglett][5].
 | 45| Slash| 
 | 50| Earthquake| 
 | 57| Fissure| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Double Team| Sludge Wave| Sludge Bomb| 
-| Sandstorm| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Thief| Round| 
-| Echoed Voice| Shadow Claw| Giga Impact| Stone Edge| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Confide| Cut| Ancient Power| 
-| Feint Attack| Headbutt| Memento| Pursuit| 
-| Screech| Uproar| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Captivate| 
+| Confide| Cut| Double-Edge| Double Team| 
+| Echoed Voice| Facade| Frustration| Giga Impact| 
+| Hidden Power| Hone Claws| Hyper Beam| Mimic| 
+| Natural Gift| Protect| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Sandstorm| Secret Power| Shadow Claw| Sleep Talk| 
+| Sludge Bomb| Sludge Wave| Snore| Stealth Rock| 
+| Stone Edge| Substitute| Sunny Day| Swagger| 
+| Thief| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Diglett][6]| [Dugtrio][7]| 
-##Biomes Found in
+| [[Diglett|6]]| [[Diglett|7]]| [[Dugtrio|8]]| [[Dugtrio|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -68,15 +70,25 @@ Dugtrio evolves from [Diglett][5].
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
+## Alternate Formes
+##Dugtrio
+| |
+| --- |
+| Type: Ground/Steel |
+![][10]![][11]
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Meowth
 [2]: https://github.com/Thutmose/Pokecube/wiki/Diglett
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Diglett
-[6]: https://github.com/Thutmose/Pokecube/wiki/Diglett
-[7]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
-[8]: pokemobList
-[9]: Home
+[6]: https://github.com/Thutmose/Pokecube/wiki/Diglett%20Alola
+[7]: https://github.com/Thutmose/Pokecube/wiki/Diglett
+[8]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio%20Alola
+[9]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio%20Alola.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio%20AlolaS.png
+[12]: pokemobList
+[13]: Home

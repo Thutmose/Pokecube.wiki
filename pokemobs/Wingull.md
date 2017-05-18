@@ -1,23 +1,24 @@
 | | | 
 | --- | --- | 
-| [Swellow][2]<- | ->[Pelipper][1] |
-#Wingull
+| [[Swellow|2]]<- | ->[[Pelipper|1]] |
+# Wingull
  | 
 --- | ---
 | Type: Water/Flying
 Number: 278| 
 
 ![][3]![][4]
-##Description
+## Description
 Wingull is a Water/Flying Pokemob. 
-Wingull evolves into [Pelipper][5] at Level 25. 
-##Natural Moves List
+Wingull evolves into [[Pelipper|5]] at Level 25. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Growl| 
 | -| Water Gun| 
 | 5| Supersonic| 
 | 8| Wing Attack| 
+| 12| Mist| 
 | 15| Water Pulse| 
 | 19| Quick Attack| 
 | 22| Air Cutter| 
@@ -27,36 +28,40 @@ Wingull evolves into [Pelipper][5] at Level 25.
 | 36| Agility| 
 | 40| Air Slash| 
 | 43| Hurricane| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Double Team| Facade| 
-| Rest| Attract| Thief| Round| 
-| Echoed Voice| Steel Wing| Scald| Swagger| 
-| U-turn| Substitute| Secret Power| Confide| 
-| Fly| Brine| Gust| Knock Off| 
-| Twister| Water Sport| 
-##Compatible for Breeding
+| Attract| Blizzard| Captivate| Confide| 
+| Defog| Double-Edge| Double Team| Echoed Voice| 
+| Endure| Facade| Fly| Frustration| 
+| Hail| Hidden Power| Ice Beam| Icy Wind| 
+| Knock Off| Mimic| Mud-Slap| Natural Gift| 
+| Ominous Wind| Pluck| Protect| Rain Dance| 
+| Rest| Return| Round| Scald| 
+| Secret Power| Shock Wave| Sky Attack| Sleep Talk| 
+| Snore| Steel Wing| Substitute| Swagger| 
+| Swift| Tailwind| Thief| Toxic| 
+| Uproar| U-turn| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Delibird][21]| 
-| [Skarmory][22]| [Torchic][23]| [Combusken][24]| [Blaziken][25]| 
-| [Taillow][26]| [Swellow][27]| [Wingull][28]| [Pelipper][29]| 
-| [Swablu][30]| [Piplup][31]| [Prinplup][32]| [Empoleon][33]| 
-| [Starly][34]| [Staravia][35]| [Staraptor][36]| [Honchkrow][37]| 
-| [Pidove][38]| [Tranquill][39]| [Unfezant][40]| [Sigilyph][41]| 
-| [Fletchling][42]| [Fletchinder][43]| [Talonflame][44]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Aerodactyl|16]]| [[Hoothoot|17]]| 
+| [[Noctowl|18]]| [[Natu|19]]| [[Xatu|20]]| [[Delibird|21]]| 
+| [[Skarmory|22]]| [[Torchic|23]]| [[Combusken|24]]| [[Blaziken|25]]| 
+| [[Taillow|26]]| [[Swellow|27]]| [[Wingull|28]]| [[Pelipper|29]]| 
+| [[Swablu|30]]| [[Piplup|31]]| [[Prinplup|32]]| [[Empoleon|33]]| 
+| [[Starly|34]]| [[Staravia|35]]| [[Staraptor|36]]| [[Honchkrow|37]]| 
+| [[Pidove|38]]| [[Tranquill|39]]| [[Unfezant|40]]| [[Sigilyph|41]]| 
+| [[Fletchling|42]]| [[Fletchinder|43]]| [[Talonflame|44]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Ocean| MushroomIslandShore| Stone Beach| Deep Ocean| 
 | Beach| 
 
-[List of Pokemobs][45]-------[Home][46]
+[[List of Pokemobs|45]]-------[[Home|46]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
 [2]: https://github.com/Thutmose/Pokecube/wiki/Swellow

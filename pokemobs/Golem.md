@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Graveler][2]<- | ->[Ponyta][1] |
-#Golem
+| [[Graveler|2]]<- | ->[[Ponyta|1]] |
+# Golem
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 076| 
 
 ![][3]![][4]
-##Description
+## Description
 Golem is a Rock/Ground Pokemob. 
-Golem evolves from [Graveler][5].
+Golem evolves from [[Graveler|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Heavy Slam| 
 | -| Tackle| 
 | -| Defense Curl| 
 | -| Mud Sport| 
@@ -33,23 +34,32 @@ Golem evolves from [Graveler][5].
 | 44| Explosion| 
 | 50| Double-Edge| 
 | 54| Stone Edge| 
-##TM or Egg Moves List
+| 60| Heavy Slam| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Dig| Brick Break| Double Team| 
-| Flamethrower| Sandstorm| Fire Blast| Rock Tomb| 
-| Facade| Rest| Attract| Round| 
-| Focus Blast| Incinerate| Giga Impact| Gyro Ball| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Strength| 
-| Autotomize| Curse| Focus Punch| Hammer Arm| 
-| Mega Punch| Rock Climb| 
-##Compatible for Breeding
+| Ancient Power| Attract| Block| Body Slam| 
+| Brick Break| Captivate| Confide| Counter| 
+| Dig| Double Team| Dynamic Punch| Earth Power| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Fury Cutter| Giga Impact| Gyro Ball| Headbutt| 
+| Hidden Power| Hyper Beam| Incinerate| Iron Defense| 
+| Iron Head| Mega Kick| Metronome| Mimic| 
+| Mud-Slap| Natural Gift| Nature Power| Power-Up Punch| 
+| Protect| Rest| Return| Roar| 
+| Rock Slide| Rock Smash| Rock Tomb| Rollout| 
+| Round| Sandstorm| Secret Power| Seismic Toss| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Sucker Punch| Sunny Day| Superpower| Swagger| 
+| Thunder Punch| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude][6]| [Graveler][7]| [Golem][8]| [Shuckle][9]| 
-##Biomes Found in
+| [[Geodude|6]]| [[Geodude|7]]| [[Graveler|8]]| [[Graveler|9]]| 
+| [[Golem|10]]| [[Golem|11]]| [[Shuckle|12]]| [[Nosepass|13]]| 
+| [[Probopass|14]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -68,17 +78,30 @@ Golem evolves from [Graveler][5].
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
+## Alternate Formes
+##Golem
+| |
+| --- |
+| Type: Rock/Electric |
+![][15]![][16]
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Ponyta
 [2]: https://github.com/Thutmose/Pokecube/wiki/Graveler
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[7]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[8]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[9]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[10]: pokemobList
-[11]: Home
+[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
+[7]: https://github.com/Thutmose/Pokecube/wiki/Geodude
+[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[9]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
+[10]: https://github.com/Thutmose/Pokecube/wiki/Golem
+[11]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
+[12]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
+[13]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
+[14]: https://github.com/Thutmose/Pokecube/wiki/Probopass
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem%20Alola.png
+[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem%20AlolaS.png
+[17]: pokemobList
+[18]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Larvitar][2]<- | ->[Tyranitar][1] |
-#Pupitar
+| [[Larvitar|2]]<- | ->[[Tyranitar|1]] |
+# Pupitar
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 247| 
 
 ![][3]![][4]
-##Description
+## Description
 Pupitar is a Rock/Ground Pokemob. 
-Pupitar evolves into [Tyranitar][5] at Level 55. Pupitar evolves from [Larvitar][6].
+Pupitar evolves into [[Tyranitar|5]] at Level 55. Pupitar evolves from [[Larvitar|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Bite| 
@@ -31,29 +31,34 @@ Pupitar evolves into [Tyranitar][5] at Level 55. Pupitar evolves from [Larvitar]
 | 54| Earthquake| 
 | 60| Stone Edge| 
 | 67| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Smack Down| Dig| Brick Break| Double Team| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Retaliate| Rock Polish| Bulldoze| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Snarl| Power-Up Punch| Confide| Ancient Power| 
-| Assurance| Curse| Dragon Dance| Focus Energy| 
-| Iron Defense| Iron Head| Iron Tail| Outrage| 
-| Pursuit| Stealth Rock| Stomp| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulldoze| 
+| Captivate| Confide| Dig| Double-Edge| 
+| Double Team| Earth Power| Endure| Facade| 
+| Frustration| Headbutt| Hidden Power| Iron Defense| 
+| Iron Head| Iron Tail| Mimic| Mud-Slap| 
+| Natural Gift| Outrage| Power-Up Punch| Protect| 
+| Rain Dance| Rest| Retaliate| Return| 
+| Rock Polish| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Sleep Talk| Smack Down| Snarl| 
+| Snore| Spite| Stealth Rock| Substitute| 
+| Sunny Day| Superpower| Swagger| Taunt| 
+| Torment| Toxic| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Larvitar][7]| [Pupitar][8]| [Tyranitar][9]| 
-##Biomes Found in
+| [[Donphan|7]]| [[Larvitar|8]]| [[Pupitar|9]]| [[Tyranitar|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Cave| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
+| Mesa Plateau M| Jungle M| Cave| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
 [2]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
@@ -61,8 +66,9 @@ Pupitar evolves into [Tyranitar][5] at Level 55. Pupitar evolves from [Larvitar]
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
 [6]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
-[7]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
-[8]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
-[9]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
-[10]: pokemobList
-[11]: Home
+[7]: https://github.com/Thutmose/Pokecube/wiki/Donphan
+[8]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
+[9]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
+[10]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
+[11]: pokemobList
+[12]: Home

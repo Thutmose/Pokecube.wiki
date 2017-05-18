@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Cacturne][2]<- | ->[Altaria][1] |
-#Swablu
+| [[Cacturne|2]]<- | ->[[Altaria|1]] |
+# Swablu
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 333| 
 
 ![][3]![][4]
-##Description
+## Description
 Swablu is a Normal/Flying Pokemob. 
-Swablu evolves into [Altaria][5] at Level 35. 
-##Natural Moves List
+Swablu evolves into [[Altaria|5]] at Level 35. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Peck| 
@@ -19,48 +19,58 @@ Swablu evolves into [Altaria][5] at Level 35.
 | 3| Astonish| 
 | 5| Sing| 
 | 7| Fury Attack| 
+| 9| Safeguard| 
 | 11| Disarming Voice| 
+| 14| Mist| 
 | 17| Round| 
+| 20| Natural Gift| 
 | 23| Take Down| 
+| 26| Refresh| 
 | 30| Mirror Move| 
 | 34| Cotton Guard| 
 | 38| Dragon Pulse| 
 | 42| Perish Song| 
 | 46| Moonblast| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Ice Beam| 
-| Rain Dance| Roost| Solar Beam| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Echoed Voice| Steel Wing| Dream Eater| 
-| Swagger| Substitute| Secret Power| Dazzling Gleam| 
-| Confide| Fly| Agility| Dragon Rush| 
-| Hyper Voice| Pursuit| Rage| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Attract| Body Slam| 
+| Captivate| Confide| Dazzling Gleam| Double-Edge| 
+| Double Team| Dream Eater| Echoed Voice| Endure| 
+| Facade| Fly| Frustration| Heal Bell| 
+| Heat Wave| Hidden Power| Hyper Voice| Ice Beam| 
+| Mimic| Mud-Slap| Ominous Wind| Outrage| 
+| Pluck| Protect| Psych Up| Rain Dance| 
+| Rest| Return| Roost| Secret Power| 
+| Sky Attack| Sleep Talk| Snore| Solar Beam| 
+| Steel Wing| Substitute| Sunny Day| Swagger| 
+| Swift| Tailwind| Thief| Toxic| 
+| Twister| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Delibird][21]| 
-| [Skarmory][22]| [Torchic][23]| [Combusken][24]| [Blaziken][25]| 
-| [Taillow][26]| [Swellow][27]| [Wingull][28]| [Pelipper][29]| 
-| [Swablu][30]| [Altaria][31]| [Piplup][32]| [Prinplup][33]| 
-| [Empoleon][34]| [Starly][35]| [Staravia][36]| [Staraptor][37]| 
-| [Honchkrow][38]| [Pidove][39]| [Tranquill][40]| [Unfezant][41]| 
-| [Sigilyph][42]| [Fletchling][43]| [Fletchinder][44]| [Talonflame][45]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Seadra|16]]| [[Aerodactyl|17]]| 
+| [[Dratini|18]]| [[Hoothoot|19]]| [[Noctowl|20]]| [[Natu|21]]| 
+| [[Xatu|22]]| [[Delibird|23]]| [[Skarmory|24]]| [[Torchic|25]]| 
+| [[Combusken|26]]| [[Blaziken|27]]| [[Taillow|28]]| [[Swellow|29]]| 
+| [[Wingull|30]]| [[Pelipper|31]]| [[Swablu|32]]| [[Altaria|33]]| 
+| [[Piplup|34]]| [[Prinplup|35]]| [[Empoleon|36]]| [[Starly|37]]| 
+| [[Staravia|38]]| [[Staraptor|39]]| [[Honchkrow|40]]| [[Pidove|41]]| 
+| [[Tranquill|42]]| [[Unfezant|43]]| [[Sigilyph|44]]| [[Fletchling|45]]| 
+| [[Fletchinder|46]]| [[Talonflame|47]]| [[Horsea|48]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][46]-------[Home][47]
+[[List of Pokemobs|49]]-------[[Home|50]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Altaria
 [2]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
@@ -77,35 +87,38 @@ Swablu evolves into [Altaria][5] at Level 35.
 [13]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd
 [14]: https://github.com/Thutmose/Pokecube/wiki/Doduo
 [15]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
-[16]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
-[17]: https://github.com/Thutmose/Pokecube/wiki/Hoothoot
-[18]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
-[19]: https://github.com/Thutmose/Pokecube/wiki/Natu
-[20]: https://github.com/Thutmose/Pokecube/wiki/Xatu
-[21]: https://github.com/Thutmose/Pokecube/wiki/Delibird
-[22]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
-[23]: https://github.com/Thutmose/Pokecube/wiki/Torchic
-[24]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[25]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[26]: https://github.com/Thutmose/Pokecube/wiki/Taillow
-[27]: https://github.com/Thutmose/Pokecube/wiki/Swellow
-[28]: https://github.com/Thutmose/Pokecube/wiki/Wingull
-[29]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
-[30]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[31]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[32]: https://github.com/Thutmose/Pokecube/wiki/Piplup
-[33]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
-[34]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
-[35]: https://github.com/Thutmose/Pokecube/wiki/Starly
-[36]: https://github.com/Thutmose/Pokecube/wiki/Staravia
-[37]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
-[38]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
-[39]: https://github.com/Thutmose/Pokecube/wiki/Pidove
-[40]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
-[41]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
-[42]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
-[43]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
-[44]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
-[45]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
-[46]: pokemobList
-[47]: Home
+[16]: https://github.com/Thutmose/Pokecube/wiki/Seadra
+[17]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
+[18]: https://github.com/Thutmose/Pokecube/wiki/Dratini
+[19]: https://github.com/Thutmose/Pokecube/wiki/Hoothoot
+[20]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
+[21]: https://github.com/Thutmose/Pokecube/wiki/Natu
+[22]: https://github.com/Thutmose/Pokecube/wiki/Xatu
+[23]: https://github.com/Thutmose/Pokecube/wiki/Delibird
+[24]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
+[25]: https://github.com/Thutmose/Pokecube/wiki/Torchic
+[26]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[27]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[28]: https://github.com/Thutmose/Pokecube/wiki/Taillow
+[29]: https://github.com/Thutmose/Pokecube/wiki/Swellow
+[30]: https://github.com/Thutmose/Pokecube/wiki/Wingull
+[31]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
+[32]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[33]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[34]: https://github.com/Thutmose/Pokecube/wiki/Piplup
+[35]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
+[36]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
+[37]: https://github.com/Thutmose/Pokecube/wiki/Starly
+[38]: https://github.com/Thutmose/Pokecube/wiki/Staravia
+[39]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
+[40]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[41]: https://github.com/Thutmose/Pokecube/wiki/Pidove
+[42]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
+[43]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
+[44]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
+[45]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
+[46]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
+[47]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
+[48]: https://github.com/Thutmose/Pokecube/wiki/Horsea
+[49]: pokemobList
+[50]: Home

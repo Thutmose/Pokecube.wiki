@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Scolipede][2]<- | ->[Whimsicott][1] |
-#Cottonee
+| [[Scolipede|2]]<- | ->[[Whimsicott|1]] |
+# Cottonee
  | 
 --- | ---
 | Type: Grass/Fairy
 Number: 546| 
 
 ![][3]![][4]
-##Description
+## Description
 Cottonee is a Grass/Fairy Pokemob. 
-Cottonee evolves into [Whimsicott][5] when given a Sun Stone. 
-##Natural Moves List
+Cottonee evolves into [[Whimsicott|5]] when given a Sun Stone. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Absorb| 
@@ -25,32 +25,36 @@ Cottonee evolves into [Whimsicott][5] when given a Sun Stone.
 | 22| Poison Powder| 
 | 26| Giga Drain| 
 | 28| Charm| 
+| 31| Helping Hand| 
 | 35| Energy Ball| 
 | 37| Cotton Guard| 
 | 40| Sunny Day| 
+| 44| Endeavor| 
 | 46| Solar Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Double Team| Facade| 
-| Rest| Attract| Round| Flash| 
-| Dream Eater| Grass Knot| Swagger| Substitute| 
-| Secret Power| Dazzling Gleam| Confide| Captivate| 
-| Fake Tears| Grass Whistle| Memento| Tickle| 
-##Compatible for Breeding
+| Attract| Confide| Covet| Dazzling Gleam| 
+| Double Team| Dream Eater| Facade| Flash| 
+| Frustration| Grass Knot| Hidden Power| Knock Off| 
+| Nature Power| Protect| Rest| Return| 
+| Round| Safeguard| Secret Power| Seed Bomb| 
+| Sleep Talk| Snore| Substitute| Swagger| 
+| Tailwind| Taunt| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Hoppip][6]| [Skiploom][7]| [Jumpluff][8]| [Cottonee][9]| 
-| [Whimsicott][10]| 
-##Biomes Found in
+| [[Hoppip|6]]| [[Skiploom|7]]| [[Jumpluff|8]]| [[Cottonee|9]]| 
+| [[Whimsicott|10]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
 [2]: https://github.com/Thutmose/Pokecube/wiki/Scolipede

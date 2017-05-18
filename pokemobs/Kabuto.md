@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Omastar][2]<- | ->[Kabutops][1] |
-#Kabuto
+| [[Omastar|2]]<- | ->[[Kabutops|1]] |
+# Kabuto
  | 
 --- | ---
 | Type: Rock/Water
 Number: 140| 
 
 ![][3]![][4]
-##Description
+## Description
 Kabuto is a Rock/Water Pokemob. 
-Kabuto evolves into [Kabutops][5] at Level 40. 
-##Natural Moves List
+Kabuto evolves into [[Kabutops|5]] at Level 40. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -20,28 +20,34 @@ Kabuto evolves into [Kabutops][5] at Level 40.
 | 11| Leer| 
 | 16| Mud Shot| 
 | 21| Sand Attack| 
+| 26| Endure| 
 | 31| Aqua Jet| 
 | 36| Mega Drain| 
 | 41| Metal Sound| 
 | 46| Ancient Power| 
-##TM or Egg Moves List
+| 50| Wring Out| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Rain Dance| Smack Down| 
-| Dig| Double Team| Sandstorm| Rock Tomb| 
-| Facade| Rest| Attract| Thief| 
-| Round| Scald| Rock Polish| Rock Slide| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Surf| Waterfall| Aurora Beam| 
-| Bubble Beam| Confuse Ray| Giga Drain| Icy Wind| 
-| Knock Off| Rapid Spin| Screech| Take Down| 
-##Compatible for Breeding
+| Attract| Blizzard| Body Slam| Brine| 
+| Captivate| Confide| Dig| Double-Edge| 
+| Double Team| Earth Power| Facade| Frustration| 
+| Giga Drain| Hail| Headbutt| Hidden Power| 
+| Hone Claws| Ice Beam| Icy Wind| Iron Defense| 
+| Knock Off| Mimic| Mud-Slap| Natural Gift| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Polish| Rock Slide| Rock Smash| Rock Tomb| 
+| Rollout| Round| Sandstorm| Scald| 
+| Secret Power| Sleep Talk| Smack Down| Snore| 
+| Stealth Rock| Substitute| Surf| Swagger| 
+| Thief| Toxic| Waterfall| Water Pulse| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kabuto][6]| [Kabutops][7]| [Anorith][8]| [Armaldo][9]| 
+| [[Kabuto|6]]| [[Kabutops|7]]| [[Anorith|8]]| [[Armaldo|9]]| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Kabutops
 [2]: https://github.com/Thutmose/Pokecube/wiki/Omastar

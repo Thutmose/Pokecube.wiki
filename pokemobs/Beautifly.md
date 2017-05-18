@@ -1,24 +1,25 @@
 | | | 
 | --- | --- | 
-| [Silcoon][2]<- | ->[Cascoon][1] |
-#Beautifly
+| [[Silcoon|2]]<- | ->[[Cascoon|1]] |
+# Beautifly
  | 
 --- | ---
 | Type: Bug/Flying
 Number: 267| 
 
 ![][3]![][4]
-##Description
+## Description
 Beautifly is a Bug/Flying Pokemob. 
-Beautifly evolves from [Silcoon][5].
+Beautifly evolves from [[Silcoon|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Gust| 
 | 10| Gust| 
 | 12| Absorb| 
 | 15| Stun Spore| 
+| 17| Morning Sun| 
 | 20| Air Cutter| 
 | 22| Mega Drain| 
 | 25| Silver Wind| 
@@ -28,39 +29,45 @@ Beautifly evolves from [Silcoon][5].
 | 35| Bug Buzz| 
 | 37| Rage| 
 | 40| Quiver Dance| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Hyper Beam| Roost| Solar Beam| Psychic| 
-| Shadow Ball| Double Team| Aerial Ace| Facade| 
-| Rest| Thief| Round| Energy Ball| 
-| Acrobatics| Giga Impact| Flash| Struggle Bug| 
-| Infestation| Swagger| U-turn| Substitute| 
-| Secret Power| Confide| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Bug Bite| Captivate| 
+| Confide| Defog| Double-Edge| Double Team| 
+| Electroweb| Endure| Energy Ball| Facade| 
+| Flash| Frustration| Giga Impact| Hidden Power| 
+| Hyper Beam| Infestation| Mimic| Natural Gift| 
+| Ominous Wind| Protect| Psychic| Rest| 
+| Return| Roost| Round| Safeguard| 
+| Secret Power| Shadow Ball| Signal Beam| Sleep Talk| 
+| Snore| Solar Beam| String Shot| Struggle Bug| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Tailwind| Thief| Toxic| Twister| 
+| U-turn| Venoshock| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Burmy][34]| [Wormadam][35]| [Mothim][36]| [Combee][37]| 
-| [Vespiquen][38]| [Yanmega][39]| [Dwebble][40]| [Crustle][41]| 
-| [Durant][42]| [Larvesta][43]| [Volcarona][44]| [Genesect][45]| 
-| [Scatterbug][46]| [Spewpa][47]| [Vivillon][48]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| [[Combee|37]]| 
+| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| [[Crustle|41]]| 
+| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| [[Genesect|45]]| 
+| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| [[Venonat|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Birch Forest Hills| Forest| Flower Forest| Redwood Taiga Hills M| 
-| Birch Forest M| Swampland| JungleHills| Taiga M| 
-| ForestHills| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| 
-| Jungle| Birch Forest| Jungle M| JungleEdge| 
+| Birch Forest Hills| Swampland M| Forest| Flower Forest| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| Swampland| 
+| JungleHills| ForestHills| Birch Forest Hills M| Roofed Forest| 
+| Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
+| JungleEdge| 
 
-[List of Pokemobs][49]-------[Home][50]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Cascoon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Silcoon
@@ -110,5 +117,6 @@ Beautifly evolves from [Silcoon][5].
 [46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[49]: pokemobList
-[50]: Home
+[49]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[50]: pokemobList
+[51]: Home

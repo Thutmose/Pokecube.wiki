@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Tentacruel][2]<- | ->[Graveler][1] |
-#Geodude
+| [[Tentacruel|2]]<- | ->[[Graveler|1]] |
+# Geodude
  | 
 --- | ---
 | Type: Rock/Ground
 Number: 074| 
 
 ![][3]![][4]
-##Description
+## Description
 Geodude is a Rock/Ground Pokemob. 
-Geodude evolves into [Graveler][5] at Level 25. 
-##Natural Moves List
+Geodude evolves into [[Graveler|5]] at Level 25. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -30,22 +30,29 @@ Geodude evolves into [Graveler][5] at Level 25.
 | 36| Explosion| 
 | 40| Double-Edge| 
 | 42| Stone Edge| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Dig| 
-| Brick Break| Double Team| Flamethrower| Sandstorm| 
-| Fire Blast| Rock Tomb| Facade| Rest| 
-| Attract| Round| Incinerate| Gyro Ball| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Strength| 
-| Autotomize| Curse| Focus Punch| Hammer Arm| 
-| Mega Punch| Rock Climb| 
-##Compatible for Breeding
+| Ancient Power| Attract| Block| Body Slam| 
+| Brick Break| Captivate| Confide| Counter| 
+| Dig| Double Team| Dynamic Punch| Earth Power| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Fling| Focus Punch| Frustration| Gyro Ball| 
+| Headbutt| Hidden Power| Incinerate| Iron Defense| 
+| Metronome| Mimic| Mud-Slap| Natural Gift| 
+| Nature Power| Power-Up Punch| Protect| Rest| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Secret Power| Seismic Toss| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Sucker Punch| Sunny Day| Superpower| Swagger| 
+| Thunder Punch| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Geodude][6]| [Graveler][7]| [Golem][8]| [Shuckle][9]| 
-##Biomes Found in
+| [[Geodude|6]]| [[Geodude|7]]| [[Graveler|8]]| [[Graveler|9]]| 
+| [[Golem|10]]| [[Golem|11]]| [[Shuckle|12]]| [[Nosepass|13]]| 
+| [[Probopass|14]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -64,17 +71,30 @@ Geodude evolves into [Graveler][5] at Level 25.
 | Mega Taiga| Birch Forest| MushroomIsland| Hell| 
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
+## Alternate Formes
+##Geodude
+| |
+| --- |
+| Type: Rock/Electric |
+![][15]![][16]
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Graveler
 [2]: https://github.com/Thutmose/Pokecube/wiki/Tentacruel
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[7]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[8]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[9]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[10]: pokemobList
-[11]: Home
+[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
+[7]: https://github.com/Thutmose/Pokecube/wiki/Geodude
+[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler
+[9]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
+[10]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
+[11]: https://github.com/Thutmose/Pokecube/wiki/Golem
+[12]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
+[13]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
+[14]: https://github.com/Thutmose/Pokecube/wiki/Probopass
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude%20Alola.png
+[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude%20AlolaS.png
+[17]: pokemobList
+[18]: Home

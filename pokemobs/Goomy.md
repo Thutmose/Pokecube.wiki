@@ -1,49 +1,52 @@
 | | | 
 | --- | --- | 
-| [Carbink][2]<- | ->[Sliggoo][1] |
-#Goomy
+| [[Carbink|2]]<- | ->[[Sliggoo|1]] |
+# Goomy
  | 
 --- | ---
 | Type: Dragon
 Number: 704| 
 
 ![][3]![][4]
-##Description
+## Description
 Goomy is a Dragon Pokemob. 
-Goomy evolves into [Sliggoo][5] at Level 40. 
-##Natural Moves List
+Goomy evolves into [[Sliggoo|5]] at Level 40. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
 | -| Bubble| 
 | 5| Absorb| 
+| 9| Protect| 
 | 13| Bide| 
 | 18| Dragon Breath| 
 | 25| Rain Dance| 
+| 28| Flail| 
 | 32| Body Slam| 
 | 38| Muddy Water| 
 | 42| Dragon Pulse| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Thunderbolt| 
-| Double Team| Sludge Wave| Sludge Bomb| Facade| 
-| Rest| Attract| Round| Rock Slide| 
-| Infestation| Swagger| Substitute| Secret Power| 
-| Confide| Acid Armor| Counter| Curse| 
-| Iron Tail| Poison Tail| 
-##Compatible for Breeding
+| Attract| Confide| Double Team| Draco Meteor| 
+| Facade| Frustration| Hidden Power| Infestation| 
+| Iron Tail| Outrage| Rest| Return| 
+| Rock Slide| Round| Secret Power| Shock Wave| 
+| Sleep Talk| Sludge Bomb| Sludge Wave| Snore| 
+| Substitute| Sunny Day| Swagger| Thunderbolt| 
+| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Grimer][6]| [Muk][7]| [Gulpin][8]| [Swalot][9]| 
-| [Solosis][10]| [Duosion][11]| [Reuniclus][12]| [Goomy][13]| 
-| [Sliggoo][14]| [Goodra][15]| 
-##Biomes Found in
+| [[Grimer|6]]| [[Muk|7]]| [[Gulpin|8]]| [[Swalot|9]]| 
+| [[Castform|10]]| [[Solosis|11]]| [[Duosion|12]]| [[Reuniclus|13]]| 
+| [[Goomy|14]]| [[Sliggoo|15]]| [[Goodra|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
 [2]: https://github.com/Thutmose/Pokecube/wiki/Carbink
@@ -54,11 +57,12 @@ Goomy evolves into [Sliggoo][5] at Level 40.
 [7]: https://github.com/Thutmose/Pokecube/wiki/Muk
 [8]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
 [9]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[10]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[11]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[12]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[13]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[14]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[15]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[16]: pokemobList
-[17]: Home
+[10]: https://github.com/Thutmose/Pokecube/wiki/Castform
+[11]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[12]: https://github.com/Thutmose/Pokecube/wiki/Duosion
+[13]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[14]: https://github.com/Thutmose/Pokecube/wiki/Goomy
+[15]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[16]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[17]: pokemobList
+[18]: Home

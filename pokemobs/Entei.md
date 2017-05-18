@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Raikou][2]<- | ->[Suicune][1] |
-#Entei
+| [[Raikou|2]]<- | ->[[Suicune|1]] |
+# Entei
  | 
 --- | ---
 | Type: Fire
 Number: 244| 
 
 ![][3]![][4]
-##Description
+## Description
 Entei is a Fire Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Sacred Fire| 
+| -| Eruption| 
 | -| Extrasensory| 
 | -| Lava Plume| 
 | -| Bite| 
@@ -30,28 +31,33 @@ Entei is a Fire Pokemob.
 | 64| Extrasensory| 
 | 71| Fire Blast| 
 | 78| Calm Mind| 
-##TM or Egg Moves List
+| 85| Eruption| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Solar Beam| Dig| Shadow Ball| 
-| Double Team| Sandstorm| Facade| Flame Charge| 
-| Rest| Round| Overheat| Incinerate| 
-| Will-O-Wisp| Giga Impact| Flash| Stone Edge| 
-| Bulldoze| Substitute| Rock Smash| Secret Power| 
-| Snarl| Confide| Cut| Strength| 
-##Compatible for Breeding
+| Body Slam| Bulldoze| Confide| Cut| 
+| Dig| Double-Edge| Double Team| Endure| 
+| Facade| Flame Charge| Flash| Frustration| 
+| Giga Impact| Headbutt| Heat Wave| Hidden Power| 
+| Hyper Beam| Incinerate| Iron Head| Iron Tail| 
+| Mimic| Mud-Slap| Natural Gift| Overheat| 
+| Protect| Psych Up| Quash| Rain Dance| 
+| Reflect| Rest| Return| Rock Smash| 
+| Round| Sandstorm| Secret Power| Shadow Ball| 
+| Sleep Talk| Snarl| Snore| Solar Beam| 
+| Stone Edge| Strength| Substitute| Sunny Day| 
+| Swift| Toxic| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Entei][5]| 
-##Biomes Found in
+| [[Entei|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Hell| 
+| Plains| Sunflower Plains| Savanna Plateau| Hell| 
 | Savanna| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Suicune
 [2]: https://github.com/Thutmose/Pokecube/wiki/Raikou

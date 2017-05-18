@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Trevenant][2]<- | ->[Avalugg][1] |
-#Bergmite
+| [[Trevenant|2]]<- | ->[[Avalugg|1]] |
+# Bergmite
  | 
 --- | ---
 | Type: Ice
 Number: 712| 
 
 ![][3]![][4]
-##Description
+## Description
 Bergmite is a Ice Pokemob. 
-Bergmite evolves into [Avalugg][5] at Level 37. 
-##Natural Moves List
+Bergmite evolves into [[Avalugg|5]] at Level 37. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -29,27 +29,29 @@ Bergmite evolves into [Avalugg][5] at Level 37.
 | 43| Blizzard| 
 | 47| Recover| 
 | 49| Double-Edge| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Rain Dance| Double Team| Rock Tomb| Facade| 
-| Rest| Attract| Round| Rock Polish| 
-| Flash| Stone Edge| Gyro Ball| Frost Breath| 
-| Rock Slide| Swagger| Substitute| Flash Cannon| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Strength| Mirror Coat| 
-##Compatible for Breeding
+| After You| Attract| Confide| Double Team| 
+| Facade| Flash| Flash Cannon| Frost Breath| 
+| Frustration| Gyro Ball| Hail| Hidden Power| 
+| Ice Beam| Iron Defense| Protect| Rain Dance| 
+| Rest| Return| Rock Polish| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Safeguard| 
+| Secret Power| Sleep Talk| Snore| Stone Edge| 
+| Strength| Substitute| Surf| Swagger| 
+| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 
-| [Vanillish][10]| [Vanilluxe][11]| [Bergmite][12]| [Avalugg][13]| 
-##Biomes Found in
+| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
+| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Ice Mountains| 
+| Cold Taiga M| Taiga M| Ice Mountains| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
 [2]: https://github.com/Thutmose/Pokecube/wiki/Trevenant

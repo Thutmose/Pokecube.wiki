@@ -1,48 +1,54 @@
 | | | 
 | --- | --- | 
-| [Rampardos][2]<- | ->[Bastiodon][1] |
-#Shieldon
+| [[Rampardos|2]]<- | ->[[Bastiodon|1]] |
+# Shieldon
  | 
 --- | ---
 | Type: Rock/Steel
 Number: 410| 
 
 ![][3]![][4]
-##Description
+## Description
 Shieldon is a Rock/Steel Pokemob. 
-Shieldon evolves into [Bastiodon][5] at Level 30. 
-##Natural Moves List
+Shieldon evolves into [[Bastiodon|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
+| -| Protect| 
+| 6| Taunt| 
 | 10| Metal Sound| 
 | 15| Take Down| 
 | 19| Iron Defense| 
 | 24| Swagger| 
 | 28| Ancient Power| 
+| 33| Endure| 
+| 37| Metal Burst| 
 | 42| Iron Head| 
-##TM or Egg Moves List
+| 46| Heavy Slam| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Rain Dance| Smack Down| 
-| Thunderbolt| Thunder| Earthquake| Dig| 
-| Double Team| Flamethrower| Sandstorm| Fire Blast| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Incinerate| Rock Polish| Stone Edge| 
-| Bulldoze| Rock Slide| Substitute| Flash Cannon| 
-| Rock Smash| Secret Power| Confide| Strength| 
-| Body Slam| Counter| Curse| Double-Edge| 
-| Fissure| Focus Energy| Guard Split| Headbutt| 
-| Rock Blast| Scary Face| Screech| Stealth Rock| 
-##Compatible for Breeding
+| Attract| Blizzard| Bulldoze| Captivate| 
+| Confide| Dig| Double Team| Earth Power| 
+| Earthquake| Facade| Fire Blast| Flamethrower| 
+| Flash Cannon| Frustration| Hidden Power| Ice Beam| 
+| Incinerate| Iron Tail| Magnet Rise| Mud-Slap| 
+| Natural Gift| Rain Dance| Rest| Return| 
+| Roar| Rock Polish| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Sandstorm| Secret Power| 
+| Shock Wave| Sleep Talk| Smack Down| Snore| 
+| Stealth Rock| Stone Edge| Strength| Substitute| 
+| Sunny Day| Thunder| Thunderbolt| Torment| 
+| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Rampardos

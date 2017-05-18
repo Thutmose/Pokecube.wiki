@@ -1,21 +1,22 @@
 | | | 
 | --- | --- | 
-| [Magnemite][2]<- | ->[Farfetch'd][1] |
-#Magneton
+| [[Magnemite|2]]<- | ->[[Farfetch'd|1]] |
+# Magneton
  | 
 --- | ---
 | Type: Electric/Steel
 Number: 082| 
 
 ![][3]![][4]
-##Description
+## Description
 Magneton is a Electric/Steel Pokemob. 
-Magneton evolves from [Magnemite][6].
+Magneton evolves into [[Magnezone|5]] when given a Air. Magneton evolves from [[Magnemite|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Zap Cannon| 
+| -| Electric Terrain| 
 | -| Tackle| 
 | -| Supersonic| 
 | -| Thunder Shock| 
@@ -33,27 +34,34 @@ Magneton evolves from [Magnemite][6].
 | 33| Flash Cannon| 
 | 39| Screech| 
 | 43| Discharge| 
+| 49| Lock-On| 
+| 53| Magnet Rise| 
 | 59| Gyro Ball| 
 | 63| Zap Cannon| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Thunderbolt| Thunder| Double Team| 
-| Facade| Rest| Round| Charge Beam| 
-| Explosion| Giga Impact| Flash| Volt Switch| 
-| Swagger| Substitute| Wild Charge| Secret Power| 
-| Confide| 
-##Compatible for Breeding
+| Charge Beam| Confide| Double-Edge| Double Team| 
+| Electroweb| Endure| Explosion| Facade| 
+| Flash| Frustration| Giga Impact| Gravity| 
+| Hidden Power| Hyper Beam| Iron Defense| Light Screen| 
+| Magic Coat| Mimic| Natural Gift| Protect| 
+| Psych Up| Rain Dance| Recycle| Reflect| 
+| Rest| Return| Rollout| Round| 
+| Secret Power| Shock Wave| Signal Beam| Sleep Talk| 
+| Snore| Substitute| Sunny Day| Swagger| 
+| Swift| Thunder| Thunderbolt| Toxic| 
+| Volt Switch| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magnemite][7]| [Magneton][8]| [Magnezone][9]| 
-##Biomes Found in
+| [[Magnemite|7]]| [[Magneton|8]]| [[Magnezone|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd
 [2]: https://github.com/Thutmose/Pokecube/wiki/Magnemite

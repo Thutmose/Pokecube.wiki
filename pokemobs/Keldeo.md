@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Kyurem][2]<- | ->[Meloetta][1] |
-#Keldeo
+| [[Kyurem|2]]<- | ->[[Meloetta|1]] |
+# Keldeo
  | 
 --- | ---
 | Type: Water/Fighting
 Number: 647| 
 
 ![][3]![][4]
-##Description
+## Description
 Keldeo is a Water/Fighting Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Aqua Jet| 
@@ -19,35 +19,39 @@ Keldeo is a Water/Fighting Pokemob.
 | 7| Double Kick| 
 | 13| Bubble Beam| 
 | 19| Take Down| 
+| 25| Helping Hand| 
 | 31| Retaliate| 
 | 37| Aqua Tail| 
 | 43| Sacred Sword| 
 | 49| Swords Dance| 
+| 55| Quick Guard| 
 | 61| Work Up| 
 | 67| Hydro Pump| 
 | 73| Close Combat| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Roar| Toxic| Hail| 
-| Hidden Power| Hyper Beam| Rain Dance| Double Team| 
-| Aerial Ace| Facade| Rest| Round| 
-| Focus Blast| False Swipe| Scald| Giga Impact| 
-| Stone Edge| X-Scissor| Poison Jab| Swagger| 
-| Substitute| Rock Smash| Secret Power| Confide| 
-| Cut| Surf| Strength| 
-##Compatible for Breeding
+| Aerial Ace| Calm Mind| Confide| Cut| 
+| Double Team| Facade| False Swipe| Focus Blast| 
+| Frustration| Giga Impact| Hail| Hidden Power| 
+| Hyper Beam| Poison Jab| Protect| Psych Up| 
+| Rain Dance| Reflect| Rest| Return| 
+| Roar| Rock Smash| Round| Safeguard| 
+| Scald| Secret Power| Secret Sword| Sleep Talk| 
+| Stone Edge| Strength| Substitute| Surf| 
+| Swagger| Taunt| Toxic| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Keldeo][5]| 
-##Alternate Formes
-##pkmn.Keldeo Resolute.name
+| [[Keldeo|5]]| 
+## Alternate Formes
+##Keldeo
 | |
 | --- |
 | Type: Water/Fighting |
 ![][6]![][7]
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Meloetta%20Aria
 [2]: https://github.com/Thutmose/Pokecube/wiki/Kyurem

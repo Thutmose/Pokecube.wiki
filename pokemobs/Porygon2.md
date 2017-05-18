@@ -1,51 +1,63 @@
 | | | 
 | --- | --- | 
-| [Donphan][2]<- | ->[Stantler][1] |
-#Porygon2
+| [[Donphan|2]]<- | ->[[Stantler|1]] |
+# Porygon2
  | 
 --- | ---
 | Type: Normal
 Number: 233| 
 
 ![][3]![][4]
-##Description
+## Description
 Porygon2 is a Normal Pokemob. 
-Porygon2 evolves into [Porygon-Z][5] when given a Dubious disc. Porygon2 evolves from [Porygon][6].
+Porygon2 evolves into [[Porygon-Z|5]] when given a Dubious disc. Porygon2 evolves from [[Porygon|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Zap Cannon| 
+| -| Magic Coat| 
+| -| Conversion 2| 
 | -| Tackle| 
 | -| Defense Curl| 
 | 7| Psybeam| 
 | 12| Agility| 
 | 18| Recover| 
+| 23| Magnet Rise| 
 | 29| Signal Beam| 
+| 34| Recycle| 
 | 40| Discharge| 
+| 45| Lock-On| 
 | 50| Tri Attack| 
+| 56| Magic Coat| 
 | 62| Zap Cannon| 
 | 67| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Psychic| Shadow Ball| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Thief| Round| Charge Beam| Giga Impact| 
-| Flash| Thunder Wave| Dream Eater| Swagger| 
-| Substitute| Secret Power| Confide| 
-##Compatible for Breeding
+| Aerial Ace| Blizzard| Charge Beam| Confide| 
+| Double-Edge| Double Team| Dream Eater| Electroweb| 
+| Endure| Facade| Flash| Foul Play| 
+| Frustration| Giga Impact| Gravity| Hidden Power| 
+| Ice Beam| Icy Wind| Iron Tail| Last Resort| 
+| Mimic| Natural Gift| Nightmare| Pain Split| 
+| Protect| Psychic| Psych Up| Psyshock| 
+| Rain Dance| Rest| Return| Round| 
+| Secret Power| Shadow Ball| Shock Wave| Sleep Talk| 
+| Snore| Solar Beam| Substitute| Sunny Day| 
+| Swagger| Swift| Thief| Thunder| 
+| Thunderbolt| Thunder Wave| Toxic| Trick| 
+| Trick Room| Wonder Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Porygon][7]| [Porygon2][8]| [Porygon-Z][9]| 
-##Biomes Found in
+| [[Porygon|7]]| [[Porygon2|8]]| [[Porygon-Z|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Stantler
 [2]: https://github.com/Thutmose/Pokecube/wiki/Donphan

@@ -1,26 +1,28 @@
 | | | 
 | --- | --- | 
-| [Alomomola][2]<- | ->[Galvantula][1] |
-#Joltik
+| [[Alomomola|2]]<- | ->[[Galvantula|1]] |
+# Joltik
  | 
 --- | ---
 | Type: Bug/Electric
 Number: 595| 
 
 ![][3]![][4]
-##Description
+## Description
 Joltik is a Bug/Electric Pokemob. 
-Joltik evolves into [Galvantula][5] at Level 36. 
-##Natural Moves List
+Joltik evolves into [[Galvantula|5]] at Level 36. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| String Shot| 
 | -| Leech Life| 
+| -| Spider Web| 
 | 4| Thunder Wave| 
 | 7| Screech| 
 | 12| Fury Cutter| 
 | 15| Electroweb| 
 | 18| Bug Bite| 
+| 23| Gastro Acid| 
 | 26| Slash| 
 | 29| Electro Ball| 
 | 34| Signal Beam| 
@@ -28,29 +30,30 @@ Joltik evolves into [Galvantula][5] at Level 36.
 | 40| Sucker Punch| 
 | 45| Discharge| 
 | 48| Bug Buzz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Rain Dance| Thunderbolt| 
-| Double Team| Facade| Rest| Attract| 
-| Thief| Round| Energy Ball| Charge Beam| 
-| Flash| Volt Switch| Struggle Bug| X-Scissor| 
-| Infestation| Poison Jab| Swagger| Substitute| 
-| Wild Charge| Secret Power| Confide| Cut| 
-| Cross Poison| Feint Attack| Pin Missile| Poison Sting| 
-| Pursuit| Rock Climb| 
-##Compatible for Breeding
+| Attract| Bounce| Charge Beam| Confide| 
+| Cut| Double Team| Energy Ball| Facade| 
+| Flash| Frustration| Giga Drain| Hidden Power| 
+| Infestation| Light Screen| Magnet Rise| Poison Jab| 
+| Protect| Rain Dance| Rest| Return| 
+| Round| Secret Power| Shock Wave| Sleep Talk| 
+| Snore| Struggle Bug| Substitute| Swagger| 
+| Thief| Thunderbolt| Toxic| Volt Switch| 
+| Wild Charge| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Paras][6]| [Parasect][7]| [Venonat][8]| [Spinarak][9]| 
-| [Ariados][10]| [Gligar][11]| [Skorupi][12]| [Drapion][13]| 
-| [Gliscor][14]| [Joltik][15]| [Galvantula][16]| 
-##Biomes Found in
+| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
+| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
+| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| Cave| 
 
-[List of Pokemobs][17]-------[Home][18]
+[[List of Pokemobs|17]]-------[[Home|18]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
 [2]: https://github.com/Thutmose/Pokecube/wiki/Alomomola

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Rhyhorn][2]<- | ->[Chansey][1] |
-#Rhydon
+| [[Rhyhorn|2]]<- | ->[[Chansey|1]] |
+# Rhydon
  | 
 --- | ---
 | Type: Ground/Rock
 Number: 112| 
 
 ![][3]![][4]
-##Description
+## Description
 Rhydon is a Ground/Rock Pokemob. 
-Rhydon evolves from [Rhyhorn][5].
+Rhydon evolves from [[Rhyhorn|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Horn Drill| 
@@ -34,34 +34,43 @@ Rhydon evolves from [Rhyhorn][5].
 | 48| Earthquake| 
 | 55| Megahorn| 
 | 62| Horn Drill| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Thunderbolt| Thunder| Dig| Brick Break| 
-| Double Team| Flamethrower| Sandstorm| Fire Blast| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Thief| Round| Focus Blast| Incinerate| 
-| Shadow Claw| Payback| Giga Impact| Rock Polish| 
-| Swords Dance| Rock Slide| Dragon Tail| Poison Jab| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Strength| Counter| Crunch| Crush Claw| 
-| Curse| Dragon Rush| Fire Fang| Guard Split| 
-| Ice Fang| Iron Tail| Magnitude| Rock Climb| 
-| Skull Bash| Thunder Fang| 
-##Compatible for Breeding
+| Ancient Power| Aqua Tail| Attract| Avalanche| 
+| Blizzard| Block| Body Slam| Brick Break| 
+| Captivate| Confide| Cut| Dig| 
+| Double-Edge| Double Team| Dragon Pulse| Dragon Tail| 
+| Dynamic Punch| Earth Power| Endeavor| Endure| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Fury Cutter| Giga Impact| Headbutt| Hidden Power| 
+| Hyper Beam| Ice Beam| Ice Punch| Icy Wind| 
+| Incinerate| Iron Tail| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Outrage| 
+| Payback| Poison Jab| Power-Up Punch| Protect| 
+| Rain Dance| Rest| Return| Roar| 
+| Rock Polish| Rock Slide| Rock Smash| Rock Tomb| 
+| Rollout| Round| Sandstorm| Secret Power| 
+| Seismic Toss| Shadow Claw| Shock Wave| Sleep Talk| 
+| Snore| Spite| Stealth Rock| Strength| 
+| Substitute| Sunny Day| Superpower| Surf| 
+| Swagger| Swords Dance| Thief| Thunder| 
+| Thunderbolt| Thunder Punch| Toxic| Uproar| 
+| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Nidoqueen][6]| [Nidoking][7]| [Rhyhorn][8]| [Rhydon][9]| 
-##Biomes Found in
+| [[Nidoqueen|6]]| [[Nidoking|7]]| [[Rhydon|8]]| [[Rhyhorn|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Cave| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
+| Mesa Plateau M| Jungle M| Cave| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Chansey
 [2]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
@@ -70,7 +79,7 @@ Rhydon evolves from [Rhyhorn][5].
 [5]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
 [6]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
 [7]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
-[9]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
+[8]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
+[9]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
 [10]: pokemobList
 [11]: Home

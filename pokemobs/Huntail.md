@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Clamperl][2]<- | ->[Gorebyss][1] |
-#Huntail
+| [[Clamperl|2]]<- | ->[[Gorebyss|1]] |
+# Huntail
  | 
 --- | ---
 | Type: Water
 Number: 367| 
 
 ![][3]![][4]
-##Description
+## Description
 Huntail is a Water Pokemob. 
-Huntail evolves from [Clamperl][5].
+Huntail evolves from [[Clamperl|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Whirlpool| 
@@ -25,34 +25,38 @@ Huntail evolves from [Clamperl][5].
 | 19| Brine| 
 | 23| Sucker Punch| 
 | 26| Dive| 
+| 29| Baton Pass| 
 | 34| Crunch| 
 | 39| Aqua Tail| 
 | 45| Coil| 
 | 50| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Double Team| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Scald| Giga Impact| Infestation| 
-| Swagger| Substitute| Secret Power| Confide| 
-| Surf| Waterfall| Body Slam| Confuse Ray| 
-| Mud Sport| Muddy Water| Supersonic| 
-##Compatible for Breeding
+| Attract| Bind| Blizzard| Bounce| 
+| Captivate| Confide| Double-Edge| Double Team| 
+| Facade| Frustration| Giga Impact| Hail| 
+| Hidden Power| Hyper Beam| Ice Beam| Icy Wind| 
+| Infestation| Mimic| Mud-Slap| Natural Gift| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Tomb| Round| Scald| Secret Power| 
+| Sleep Talk| Snatch| Snore| Substitute| 
+| Super Fang| Surf| Swagger| Swift| 
+| Toxic| Waterfall| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Clamperl][18]| [Huntail][19]| [Gorebyss][20]| [Relicanth][21]| 
-| [Alomomola][22]| [Stunfisk][23]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Clamperl|18]]| [[Huntail|19]]| [[Gorebyss|20]]| [[Relicanth|21]]| 
+| [[Alomomola|22]]| [[Stunfisk|23]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 
-[List of Pokemobs][24]-------[Home][25]
+[[List of Pokemobs|24]]-------[[Home|25]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
 [2]: https://github.com/Thutmose/Pokecube/wiki/Clamperl

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Kyogre][2]<- | ->[Rayquaza][1] |
-#Groudon
+| [[Kyogre|2]]<- | ->[[Rayquaza|1]] |
+# Groudon
  | 
 --- | ---
 | Type: Ground
 Number: 383| 
 
 ![][3]![][4]
-##Description
+## Description
 Groudon is a Ground Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Ancient Power| 
@@ -27,42 +27,52 @@ Groudon is a Ground Pokemob.
 | 65| Fissure| 
 | 75| Fire Blast| 
 | 80| Hammer Arm| 
-##TM or Egg Moves List
+| 90| Eruption| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Hidden Power| Sunny Day| Hyper Beam| Smack Down| 
-| Thunderbolt| Thunder| Dig| Brick Break| 
-| Double Team| Flamethrower| Sandstorm| Rock Tomb| 
-| Aerial Ace| Facade| Round| Overheat| 
-| Focus Blast| Incinerate| Shadow Claw| Giga Impact| 
-| Rock Polish| Stone Edge| Thunder Wave| Swords Dance| 
-| Bulldoze| Rock Slide| Dragon Tail| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Cut| Strength| 
-##Compatible for Breeding
+| Aerial Ace| Block| Body Slam| Brick Break| 
+| Bulldoze| Confide| Counter| Cut| 
+| Defense Curl| Dig| Double-Edge| Double Team| 
+| Dragon Claw| Dragon Pulse| Dragon Tail| Dynamic Punch| 
+| Endure| Facade| Fire Punch| Flamethrower| 
+| Fling| Focus Blast| Frustration| Fury Cutter| 
+| Giga Impact| Headbutt| Hidden Power| Hone Claws| 
+| Hyper Beam| Incinerate| Iron Head| Iron Tail| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Overheat| Power-Up Punch| Protect| 
+| Psych Up| Return| Roar| Rock Polish| 
+| Rock Slide| Rock Smash| Rock Tomb| Rollout| 
+| Round| Safeguard| Sandstorm| Secret Power| 
+| Seismic Toss| Shadow Claw| Shock Wave| Sleep Talk| 
+| Smack Down| Snore| Stealth Rock| Stone Edge| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Swift| Swords Dance| Thunder| Thunderbolt| 
+| Thunder Punch| Thunder Wave| Toxic| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Groudon][5]| 
-##Biomes Found in
+| [[Primal Groudon|5]]| [[Groudon|6]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| Cave| 
-##Alternate Formes
+## Alternate Formes
 ##Primal Groudon
 | |
 | --- |
 | Type: Ground |
-![][6]![][7]
+![][7]![][8]
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Rayquaza
 [2]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GroudonS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Groudon
-[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon%20Primal.png
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon%20PrimalS.png
-[8]: pokemobList
-[9]: Home
+[5]: https://github.com/Thutmose/Pokecube/wiki/Groudon%20Primal
+[6]: https://github.com/Thutmose/Pokecube/wiki/Groudon
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon%20Primal.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Groudon%20PrimalS.png
+[9]: pokemobList
+[10]: Home

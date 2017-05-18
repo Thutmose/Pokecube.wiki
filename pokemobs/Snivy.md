@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Victini][2]<- | ->[Servine][1] |
-#Snivy
+| [[Victini|2]]<- | ->[[Servine|1]] |
+# Snivy
  | 
 --- | ---
 | Type: Grass
 Number: 495| 
 
 ![][3]![][4]
-##Description
+## Description
 Snivy is a Grass Pokemob. 
-Snivy evolves into [Servine][5] at Level 17. 
-##Natural Moves List
+Snivy evolves into [[Servine|5]] at Level 17. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -26,33 +26,38 @@ Snivy evolves into [Servine][5] at Level 17.
 | 28| Leaf Blade| 
 | 31| Coil| 
 | 34| Giga Drain| 
+| 37| Wring Out| 
+| 40| Gastro Acid| 
 | 43| Leaf Storm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Solar Beam| Double Team| Aerial Ace| Facade| 
-| Rest| Attract| Round| Energy Ball| 
-| Flash| Swords Dance| Grass Knot| Swagger| 
-| Substitute| Secret Power| Confide| Cut| 
-| Captivate| Glare| Iron Tail| Magical Leaf| 
-| Mirror Coat| Pursuit| Sweet Scent| Twister| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Bind| 
+| Calm Mind| Confide| Cut| Double Team| 
+| Energy Ball| Facade| Flash| Frustration| 
+| Grass Knot| Grass Pledge| Hidden Power| Iron Tail| 
+| Knock Off| Light Screen| Nature Power| Protect| 
+| Reflect| Rest| Return| Round| 
+| Safeguard| Secret Power| Seed Bomb| Sleep Talk| 
+| Snatch| Snore| Solar Beam| Substitute| 
+| Sunny Day| Swagger| Swords Dance| Synthesis| 
+| Taunt| Torment| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 
-| [Servine][10]| [Serperior][11]| 
-##Biomes Found in
+| [[Ekans|6]]| [[Arbok|7]]| [[Dunsparce|8]]| [[Snivy|9]]| 
+| [[Servine|10]]| [[Serperior|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Servine
 [2]: https://github.com/Thutmose/Pokecube/wiki/Victini

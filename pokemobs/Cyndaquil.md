@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Meganium][2]<- | ->[Quilava][1] |
-#Cyndaquil
+| [[Meganium|2]]<- | ->[[Quilava|1]] |
+# Cyndaquil
  | 
 --- | ---
 | Type: Fire
 Number: 155| 
 
 ![][3]![][4]
-##Description
+## Description
 Cyndaquil is a Fire Pokemob. 
-Cyndaquil evolves into [Quilava][5] at Level 14. 
-##Natural Moves List
+Cyndaquil evolves into [[Quilava|5]] at Level 14. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -28,39 +28,42 @@ Cyndaquil evolves into [Quilava][5] at Level 14.
 | 46| Inferno| 
 | 49| Rollout| 
 | 55| Double-Edge| 
-##TM or Egg Moves List
+| 58| Eruption| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Dig| 
-| Double Team| Fire Blast| Aerial Ace| Facade| 
-| Rest| Attract| Round| Overheat| 
-| Incinerate| Will-O-Wisp| Swagger| Substitute| 
-| Wild Charge| Secret Power| Confide| Cut| 
-| Covet| Crush Claw| Double Kick| Extrasensory| 
-| Flame Burst| Flare Blitz| Fury Swipes| Howl| 
-| Thrash| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Captivate| 
+| Confide| Covet| Cut| Dig| 
+| Double Team| Endure| Facade| Fire Blast| 
+| Fire Pledge| Frustration| Headbutt| Heat Wave| 
+| Hidden Power| Incinerate| Mimic| Mud-Slap| 
+| Natural Gift| Nature Power| Overheat| Protect| 
+| Rest| Return| Round| Secret Power| 
+| Sleep Talk| Snore| Substitute| Sunny Day| 
+| Swagger| Toxic| Wild Charge| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rattata][6]| [Raticate][7]| [Pikachu][8]| [Raichu][9]| 
-| [Sandshrew][10]| [Sandslash][11]| [NidoranF][12]| [Nidorina][13]| 
-| [Nidoqueen][14]| [NidoranM][15]| [Nidorino][16]| [Nidoking][17]| 
-| [Cyndaquil][18]| [Quilava][19]| [Typhlosion][20]| [Sentret][21]| 
-| [Pichu][22]| [Marill][23]| [Azumarill][24]| [Whismur][25]| 
-| [Loudred][26]| [Exploud][27]| [Azurill][28]| [Plusle][29]| 
-| [Minun][30]| [Bidoof][31]| [Bibarel][32]| [Pachirisu][33]| 
-| [Emolga][34]| [Dedenne][35]| 
-##Biomes Found in
+| [[Rattata|6]]| [[Rattata|7]]| [[Raticate|8]]| [[Raticate|9]]| 
+| [[Pikachu|10]]| [[Raichu|11]]| [[Raichu|12]]| [[Sandshrew|13]]| 
+| [[Sandshrew|14]]| [[Sandslash|15]]| [[Sandslash|16]]| [[NidoranF|17]]| 
+| [[Nidorina|18]]| [[Nidoqueen|19]]| [[NidoranM|20]]| [[Nidorino|21]]| 
+| [[Nidoking|22]]| [[Cyndaquil|23]]| [[Quilava|24]]| [[Typhlosion|25]]| 
+| [[Sentret|26]]| [[Pichu|27]]| [[Marill|28]]| [[Azumarill|29]]| 
+| [[Whismur|30]]| [[Loudred|31]]| [[Exploud|32]]| [[Azurill|33]]| 
+| [[Plusle|34]]| [[Minun|35]]| [[Bidoof|36]]| [[Bibarel|37]]| 
+| [[Pachirisu|38]]| [[Emolga|39]]| [[Dedenne|40]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][36]-------[Home][37]
+[[List of Pokemobs|41]]-------[[Home|42]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Quilava
 [2]: https://github.com/Thutmose/Pokecube/wiki/Meganium
@@ -68,34 +71,39 @@ Cyndaquil evolves into [Quilava][5] at Level 14.
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CyndaquilS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Quilava
 [6]: https://github.com/Thutmose/Pokecube/wiki/Rattata
-[7]: https://github.com/Thutmose/Pokecube/wiki/Raticate
-[8]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
-[9]: https://github.com/Thutmose/Pokecube/wiki/Raichu
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew
-[11]: https://github.com/Thutmose/Pokecube/wiki/Sandslash
-[12]: https://github.com/Thutmose/Pokecube/wiki/NidoranF
-[13]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
-[14]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
-[15]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
-[16]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
-[17]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
-[18]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[19]: https://github.com/Thutmose/Pokecube/wiki/Quilava
-[20]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[21]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[22]: https://github.com/Thutmose/Pokecube/wiki/Pichu
-[23]: https://github.com/Thutmose/Pokecube/wiki/Marill
-[24]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
-[25]: https://github.com/Thutmose/Pokecube/wiki/Whismur
-[26]: https://github.com/Thutmose/Pokecube/wiki/Loudred
-[27]: https://github.com/Thutmose/Pokecube/wiki/Exploud
-[28]: https://github.com/Thutmose/Pokecube/wiki/Azurill
-[29]: https://github.com/Thutmose/Pokecube/wiki/Plusle
-[30]: https://github.com/Thutmose/Pokecube/wiki/Minun
-[31]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
-[32]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
-[33]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
-[34]: https://github.com/Thutmose/Pokecube/wiki/Emolga
-[35]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
-[36]: pokemobList
-[37]: Home
+[7]: https://github.com/Thutmose/Pokecube/wiki/Rattata%20Alola
+[8]: https://github.com/Thutmose/Pokecube/wiki/Raticate
+[9]: https://github.com/Thutmose/Pokecube/wiki/Raticate%20Alola
+[10]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
+[11]: https://github.com/Thutmose/Pokecube/wiki/Raichu%20Alola
+[12]: https://github.com/Thutmose/Pokecube/wiki/Raichu
+[13]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew%20Alola
+[14]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew
+[15]: https://github.com/Thutmose/Pokecube/wiki/Sandslash
+[16]: https://github.com/Thutmose/Pokecube/wiki/Sandslash%20Alola
+[17]: https://github.com/Thutmose/Pokecube/wiki/NidoranF
+[18]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
+[19]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
+[20]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
+[21]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
+[22]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
+[23]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
+[24]: https://github.com/Thutmose/Pokecube/wiki/Quilava
+[25]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
+[26]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[27]: https://github.com/Thutmose/Pokecube/wiki/Pichu
+[28]: https://github.com/Thutmose/Pokecube/wiki/Marill
+[29]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
+[30]: https://github.com/Thutmose/Pokecube/wiki/Whismur
+[31]: https://github.com/Thutmose/Pokecube/wiki/Loudred
+[32]: https://github.com/Thutmose/Pokecube/wiki/Exploud
+[33]: https://github.com/Thutmose/Pokecube/wiki/Azurill
+[34]: https://github.com/Thutmose/Pokecube/wiki/Plusle
+[35]: https://github.com/Thutmose/Pokecube/wiki/Minun
+[36]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
+[37]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
+[38]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
+[39]: https://github.com/Thutmose/Pokecube/wiki/Emolga
+[40]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
+[41]: pokemobList
+[42]: Home

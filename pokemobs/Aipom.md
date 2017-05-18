@@ -1,56 +1,68 @@
 | | | 
 | --- | --- | 
-| [Jumpluff][2]<- | ->[Sunkern][1] |
-#Aipom
+| [[Jumpluff|2]]<- | ->[[Sunkern|1]] |
+# Aipom
  | 
 --- | ---
 | Type: Normal
 Number: 190| 
 
 ![][3]![][4]
-##Description
+## Description
 Aipom is a Normal Pokemob. 
-Aipom evolves into [Ambipom][5] when leveled up and knows Double Hit.
-##Natural Moves List
+Aipom evolves into [[Ambipom|5]] when given a Air. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
 | -| Tail Whip| 
 | 4| Sand Attack| 
 | 8| Astonish| 
+| 11| Baton Pass| 
 | 15| Tickle| 
 | 18| Fury Swipes| 
 | 22| Swift| 
 | 25| Screech| 
 | 29| Agility| 
 | 32| Double Hit| 
+| 36| Fling| 
 | 39| Nasty Plot| 
 | 43| Last Resort| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Rain Dance| Solar Beam| Thunderbolt| Thunder| 
-| Dig| Shadow Ball| Brick Break| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Low Sweep| Round| Acrobatics| 
-| Shadow Claw| Payback| Retaliate| Thunder Wave| 
-| Dream Eater| Grass Knot| Swagger| U-turn| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Cut| Strength| Bounce| 
-| Counter| Covet| Double Slap| Fake Out| 
-| Pursuit| Revenge| Slam| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Attract| Body Slam| 
+| Bounce| Brick Break| Captivate| Confide| 
+| Covet| Cut| Defense Curl| Dig| 
+| Double-Edge| Double Team| Dream Eater| Dynamic Punch| 
+| Endure| Facade| Fire Punch| Focus Punch| 
+| Foul Play| Frustration| Fury Cutter| Grass Knot| 
+| Gunk Shot| Headbutt| Hidden Power| Hone Claws| 
+| Ice Punch| Iron Tail| Knock Off| Low Kick| 
+| Low Sweep| Mega Kick| Mega Punch| Metronome| 
+| Mimic| Mud-Slap| Natural Gift| Nightmare| 
+| Payback| Power-Up Punch| Protect| Rain Dance| 
+| Rest| Retaliate| Return| Rock Smash| 
+| Role Play| Round| Secret Power| Seed Bomb| 
+| Seismic Toss| Shadow Ball| Shadow Claw| Shock Wave| 
+| Sleep Talk| Snatch| Snore| Solar Beam| 
+| Spite| Strength| Substitute| Sunny Day| 
+| Swagger| Taunt| Thief| Thunder| 
+| Thunderbolt| Thunder Punch| Thunder Wave| Toxic| 
+| Uproar| U-turn| Water Pulse| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Mankey][6]| [Primeape][7]| [Aipom][8]| [Chimchar][9]| 
-| [Monferno][10]| [Infernape][11]| [Ambipom][12]| 
-##Biomes Found in
+| [[Mankey|6]]| [[Primeape|7]]| [[Aipom|8]]| [[Slakoth|9]]| 
+| [[Vigoroth|10]]| [[Slaking|11]]| [[Chimchar|12]]| [[Monferno|13]]| 
+| [[Infernape|14]]| [[Ambipom|15]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| JungleHills| Jungle| Jungle M| JungleEdge| 
+| JungleHills| JungleEdge M| Jungle| Jungle M| 
+| JungleEdge| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
 [2]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
@@ -60,9 +72,12 @@ Aipom evolves into [Ambipom][5] when leveled up and knows Double Hit.
 [6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
 [7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
 [8]: https://github.com/Thutmose/Pokecube/wiki/Aipom
-[9]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
-[10]: https://github.com/Thutmose/Pokecube/wiki/Monferno
-[11]: https://github.com/Thutmose/Pokecube/wiki/Infernape
-[12]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
-[13]: pokemobList
-[14]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
+[10]: https://github.com/Thutmose/Pokecube/wiki/Vigoroth
+[11]: https://github.com/Thutmose/Pokecube/wiki/Slaking
+[12]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[13]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[14]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[15]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[16]: pokemobList
+[17]: Home

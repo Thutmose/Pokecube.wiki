@@ -1,24 +1,26 @@
 | | | 
 | --- | --- | 
-| [Furret][2]<- | ->[Noctowl][1] |
-#Hoothoot
+| [[Furret|2]]<- | ->[[Noctowl|1]] |
+# Hoothoot
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 163| 
 
 ![][3]![][4]
-##Description
+## Description
 Hoothoot is a Normal/Flying Pokemob. 
-Hoothoot evolves into [Noctowl][5] at Level 20. 
-##Natural Moves List
+Hoothoot evolves into [[Noctowl|5]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
 | -| Growl| 
+| -| Foresight| 
 | 5| Hypnosis| 
 | 9| Peck| 
 | 13| Uproar| 
+| 17| Reflect| 
 | 21| Confusion| 
 | 25| Echoed Voice| 
 | 29| Take Down| 
@@ -26,44 +28,50 @@ Hoothoot evolves into [Noctowl][5] at Level 20.
 | 37| Zen Headbutt| 
 | 41| Synchronoise| 
 | 45| Extrasensory| 
+| 49| Psycho Shift| 
 | 53| Roost| 
 | 57| Dream Eater| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Psychic| Shadow Ball| Double Team| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Round| Steel Wing| Swagger| Substitute| 
-| Secret Power| Confide| Fly| Agility| 
-| Defog| Feint Attack| Mirror Move| Night Shade| 
-| Sky Attack| Supersonic| Whirlwind| Wing Attack| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Attract| Captivate| 
+| Confide| Double-Edge| Double Team| Endure| 
+| Facade| Fly| Frustration| Heat Wave| 
+| Hidden Power| Hyper Voice| Magic Coat| Mimic| 
+| Mud-Slap| Natural Gift| Nightmare| Ominous Wind| 
+| Pluck| Protect| Psychic| Psych Up| 
+| Rain Dance| Recycle| Rest| Return| 
+| Round| Secret Power| Shadow Ball| Silver Wind| 
+| Sky Attack| Sleep Talk| Snore| Steel Wing| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Tailwind| Thief| Toxic| Twister| 
+| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Delibird][21]| 
-| [Skarmory][22]| [Torchic][23]| [Combusken][24]| [Blaziken][25]| 
-| [Taillow][26]| [Swellow][27]| [Wingull][28]| [Pelipper][29]| 
-| [Swablu][30]| [Piplup][31]| [Prinplup][32]| [Empoleon][33]| 
-| [Starly][34]| [Staravia][35]| [Staraptor][36]| [Honchkrow][37]| 
-| [Pidove][38]| [Tranquill][39]| [Unfezant][40]| [Sigilyph][41]| 
-| [Fletchling][42]| [Fletchinder][43]| [Talonflame][44]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Aerodactyl|16]]| [[Hoothoot|17]]| 
+| [[Noctowl|18]]| [[Natu|19]]| [[Xatu|20]]| [[Delibird|21]]| 
+| [[Skarmory|22]]| [[Torchic|23]]| [[Combusken|24]]| [[Blaziken|25]]| 
+| [[Taillow|26]]| [[Swellow|27]]| [[Wingull|28]]| [[Pelipper|29]]| 
+| [[Swablu|30]]| [[Piplup|31]]| [[Prinplup|32]]| [[Empoleon|33]]| 
+| [[Starly|34]]| [[Staravia|35]]| [[Staraptor|36]]| [[Honchkrow|37]]| 
+| [[Pidove|38]]| [[Tranquill|39]]| [[Unfezant|40]]| [[Sigilyph|41]]| 
+| [[Fletchling|42]]| [[Fletchinder|43]]| [[Talonflame|44]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Birch Forest Hills| Forest| Extreme Hills M| 
-| Savanna Plateau M| Extreme Hills+| Flower Forest| Cold Taiga M| 
-| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| Ice Plains Spikes| 
-| Mega Taiga Hills| JungleHills| Taiga M| Extreme Hills| 
-| ForestHills| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| 
-| JungleEdge M| TaigaHills| Cold Taiga Hills| Cold Taiga| 
-| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| Mega Taiga| 
-| Birch Forest| Taiga| Jungle M| JungleEdge| 
+| Birch Forest Hills| Swampland M| Forest| Savanna Plateau M| 
+| Extreme Hills+| Flower Forest| Cold Taiga M| Redwood Taiga Hills M| 
+| Roofed Forest M| Birch Forest M| Ice Plains Spikes| Mega Taiga Hills| 
+| JungleHills| Taiga M| Extreme Hills| ForestHills| 
+| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
+| TaigaHills| Cold Taiga Hills| Cold Taiga| DesertHills| 
+| Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
+| JungleEdge| 
 
-[List of Pokemobs][45]-------[Home][46]
+[[List of Pokemobs|45]]-------[[Home|46]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
 [2]: https://github.com/Thutmose/Pokecube/wiki/Furret

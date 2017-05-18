@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Solrock][2]<- | ->[Whiscash][1] |
-#Barboach
+| [[Solrock|2]]<- | ->[[Whiscash|1]] |
+# Barboach
  | 
 --- | ---
 | Type: Water/Ground
 Number: 339| 
 
 ![][3]![][4]
-##Description
+## Description
 Barboach is a Water/Ground Pokemob. 
-Barboach evolves into [Whiscash][5] at Level 30. 
-##Natural Moves List
+Barboach evolves into [[Whiscash|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Mud-Slap| 
@@ -29,26 +29,27 @@ Barboach evolves into [Whiscash][5] at Level 30.
 | 35| Muddy Water| 
 | 39| Future Sight| 
 | 44| Fissure| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Double Team| Sandstorm| 
-| Rock Tomb| Facade| Attract| Round| 
-| Scald| Bulldoze| Swagger| Substitute| 
-| Secret Power| Confide| Surf| Waterfall| 
-| Dive| Dragon Dance| Earth Power| Hydro Pump| 
-| Mud Shot| Spark| Take Down| Thrash| 
-| Whirlpool| 
-##Compatible for Breeding
+| Attract| Blizzard| Bounce| Bulldoze| 
+| Captivate| Confide| Dive| Double-Edge| 
+| Double Team| Earth Power| Endure| Facade| 
+| Frustration| Hail| Headbutt| Hidden Power| 
+| Ice Beam| Icy Wind| Mimic| Natural Gift| 
+| Protect| Rain Dance| Return| Rock Tomb| 
+| Round| Sandstorm| Scald| Secret Power| 
+| Sleep Talk| Substitute| Surf| Swagger| 
+| Toxic| Waterfall| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][6]| [Seaking][7]| [Magikarp][8]| [Chinchou][9]| 
-| [Lanturn][10]| [Qwilfish][11]| [Remoraid][12]| [Carvanha][13]| 
-| [Sharpedo][14]| [Barboach][15]| [Whiscash][16]| [Feebas][17]| 
-| [Huntail][18]| [Gorebyss][19]| [Relicanth][20]| [Alomomola][21]| 
-| [Stunfisk][22]| 
-##Biomes Found in
+| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
+| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
+| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
+| [[Huntail|18]]| [[Gorebyss|19]]| [[Relicanth|20]]| [[Alomomola|21]]| 
+| [[Stunfisk|22]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -68,7 +69,7 @@ Barboach evolves into [Whiscash][5] at Level 30.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[List of Pokemobs][23]-------[Home][24]
+[[List of Pokemobs|23]]-------[[Home|24]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
 [2]: https://github.com/Thutmose/Pokecube/wiki/Solrock

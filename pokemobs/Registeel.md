@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Regice][2]<- | ->[Latias][1] |
-#Registeel
+| [[Regice|2]]<- | ->[[Latias|1]] |
+# Registeel
  | 
 --- | ---
 | Type: Steel
 Number: 379| 
 
 ![][3]![][4]
-##Description
+## Description
 Registeel is a Steel Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Explosion| 
@@ -29,30 +29,40 @@ Registeel is a Steel Pokemob.
 | 43| Iron Head| 
 | 43| Flash Cannon| 
 | 49| Hammer Arm| 
+| 55| Lock-On| 
 | 55| Zap Cannon| 
 | 61| Superpower| 
 | 67| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Rain Dance| Thunderbolt| Thunder| Earthquake| 
-| Brick Break| Double Team| Sandstorm| Rock Tomb| 
-| Aerial Ace| Facade| Rest| Round| 
-| Focus Blast| Shadow Claw| Giga Impact| Rock Polish| 
-| Thunder Wave| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Strength| 
-##Compatible for Breeding
+| Aerial Ace| Block| Body Slam| Brick Break| 
+| Confide| Counter| Defense Curl| Double-Edge| 
+| Double Team| Dynamic Punch| Earthquake| Endure| 
+| Facade| Fling| Focus Blast| Focus Punch| 
+| Frustration| Giga Impact| Gravity| Headbutt| 
+| Hidden Power| Hone Claws| Ice Punch| Magnet Rise| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Power-Up Punch| Protect| Psych Up| 
+| Rain Dance| Rest| Return| Rock Polish| 
+| Rock Slide| Rock Smash| Rock Tomb| Rollout| 
+| Round| Safeguard| Sandstorm| Secret Power| 
+| Seismic Toss| Self-Destruct| Shadow Claw| Shock Wave| 
+| Sleep Talk| Snore| Stealth Rock| Strength| 
+| Substitute| Sunny Day| Swagger| Thunder| 
+| Thunderbolt| Thunder Punch| Thunder Wave| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Registeel][5]| 
-##Biomes Found in
+| [[Registeel|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Roofed Forest M| Extreme Hills| Birch Forest Hills M| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Jungle M| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Latias
 [2]: https://github.com/Thutmose/Pokecube/wiki/Regice

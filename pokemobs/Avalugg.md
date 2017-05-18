@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Bergmite][2]<- | ->[Noibat][1] |
-#Avalugg
+| [[Bergmite|2]]<- | ->[[Noibat|1]] |
+# Avalugg
  | 
 --- | ---
 | Type: Ice
 Number: 713| 
 
 ![][3]![][4]
-##Description
+## Description
 Avalugg is a Ice Pokemob. 
-Avalugg evolves from [Bergmite][5].
+Avalugg evolves from [[Bergmite|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Iron Defense| 
@@ -35,28 +35,31 @@ Avalugg evolves from [Bergmite][5].
 | 56| Double-Edge| 
 | 60| Skull Bash| 
 | 65| Crunch| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Ice Beam| Hyper Beam| Rain Dance| Earthquake| 
-| Double Team| Rock Tomb| Facade| Rest| 
-| Attract| Round| Giga Impact| Rock Polish| 
-| Flash| Stone Edge| Gyro Ball| Bulldoze| 
-| Frost Breath| Rock Slide| Swagger| Substitute| 
-| Flash Cannon| Rock Smash| Secret Power| Confide| 
-| Surf| Strength| Mirror Coat| 
-##Compatible for Breeding
+| After You| Attract| Block| Bulldoze| 
+| Confide| Double Team| Earthquake| Facade| 
+| Flash| Flash Cannon| Frost Breath| Frustration| 
+| Giga Impact| Gyro Ball| Hail| Hidden Power| 
+| Hyper Beam| Ice Beam| Iron Head| Protect| 
+| Rain Dance| Rest| Return| Roar| 
+| Rock Polish| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Safeguard| Secret Power| Sleep Talk| 
+| Snore| Stone Edge| Strength| Substitute| 
+| Superpower| Surf| Swagger| Toxic| 
+| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Snorunt][6]| [Glalie][7]| [Froslass][8]| [Vanillite][9]| 
-| [Vanillish][10]| [Vanilluxe][11]| [Bergmite][12]| [Avalugg][13]| 
-##Biomes Found in
+| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
+| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Ice Mountains| 
+| Cold Taiga M| Taiga M| Ice Mountains| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Noibat
 [2]: https://github.com/Thutmose/Pokecube/wiki/Bergmite

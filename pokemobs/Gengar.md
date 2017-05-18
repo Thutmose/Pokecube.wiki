@@ -1,22 +1,25 @@
 | | | 
 | --- | --- | 
-| [Haunter][2]<- | ->[Onix][1] |
-#Gengar
+| [[Haunter|2]]<- | ->[[Onix|1]] |
+# Gengar
  | 
 --- | ---
 | Type: Ghost/Poison
 Number: 094| 
 
 ![][3]![][4]
-##Description
+## Description
 Gengar is a Ghost/Poison Pokemob. 
-Gengar evolves from [Haunter][5].
+Gengar evolves from [[Haunter|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hypnosis| 
 | -| Lick| 
+| -| Spite| 
+| 5| Spite| 
+| 8| Mean Look| 
 | 12| Curse| 
 | 15| Night Shade| 
 | 19| Confuse Ray| 
@@ -26,38 +29,49 @@ Gengar evolves from [Haunter][5].
 | 33| Shadow Ball| 
 | 39| Dream Eater| 
 | 44| Dark Pulse| 
+| 50| Destiny Bond| 
 | 55| Hex| 
-##TM or Egg Moves List
+| 61| Nightmare| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Thunderbolt| Thunder| 
-| Psychic| Brick Break| Double Team| Sludge Bomb| 
-| Facade| Rest| Attract| Thief| 
-| Round| Focus Blast| Energy Ball| Will-O-Wisp| 
-| Explosion| Shadow Claw| Giga Impact| Infestation| 
-| Poison Jab| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Dazzling Gleam| Confide| 
-| Strength| Astonish| Clear Smog| Fire Punch| 
-| Ice Punch| Perish Song| Psywave| Scary Face| 
-| Smog| Thunder Punch| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Captivate| 
+| Confide| Counter| Dazzling Gleam| Double-Edge| 
+| Double Team| Drain Punch| Dynamic Punch| Embargo| 
+| Endure| Energy Ball| Explosion| Facade| 
+| Fire Punch| Fling| Focus Blast| Focus Punch| 
+| Foul Play| Frustration| Giga Drain| Giga Impact| 
+| Headbutt| Hidden Power| Hyper Beam| Ice Punch| 
+| Icy Wind| Infestation| Knock Off| Mega Kick| 
+| Mega Punch| Metronome| Mimic| Natural Gift| 
+| Ominous Wind| Pain Split| Poison Jab| Power-Up Punch| 
+| Protect| Psychic| Psych Up| Rain Dance| 
+| Rest| Return| Rock Smash| Role Play| 
+| Round| Secret Power| Seismic Toss| Self-Destruct| 
+| Shadow Claw| Skill Swap| Sleep Talk| Sludge Bomb| 
+| Sludge Wave| Snatch| Snore| Strength| 
+| Substitute| Sunny Day| Swagger| Taunt| 
+| Telekinesis| Thief| Thunder| Thunderbolt| 
+| Thunder Punch| Torment| Toxic| Trick| 
+| Trick Room| Uproar| Venoshock| Will-O-Wisp| 
+| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly][6]| [Haunter][7]| [Gengar][8]| [Duskull][9]| 
-| [Dusclops][10]| [Mismagius][11]| [Spiritomb][12]| [Dusknoir][13]| 
-##Biomes Found in
+| [[Gastly|6]]| [[Haunter|7]]| [[Gengar|8]]| [[Duskull|9]]| 
+| [[Dusclops|10]]| [[Mismagius|11]]| [[Spiritomb|12]]| [[Dusknoir|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| Hell| 
-##Alternate Formes
+| Roofed Forest M| Roofed Forest| Hell| 
+## Alternate Formes
 ##Mega Gengar
 | |
 | --- |
 | Type: Ghost/Poison |
 ![][14]![][15]
 
-[List of Pokemobs][16]-------[Home][17]
+[[List of Pokemobs|16]]-------[[Home|17]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Onix
 [2]: https://github.com/Thutmose/Pokecube/wiki/Haunter

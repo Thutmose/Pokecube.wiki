@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Zubat][2]<- | ->[Oddish][1] |
-#Golbat
+| [[Zubat|2]]<- | ->[[Oddish|1]] |
+# Golbat
  | 
 --- | ---
 | Type: Poison/Flying
 Number: 042| 
 
 ![][3]![][4]
-##Description
+## Description
 Golbat is a Poison/Flying Pokemob. 
-Golbat evolves into [Crobat][5] when leveled up when Happy. Golbat evolves from [Zubat][6].
+Golbat evolves into [[Crobat|5]] when given a Air. Golbat evolves from [[Zubat|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Screech| 
@@ -28,33 +28,38 @@ Golbat evolves into [Crobat][5] when leveled up when Happy. Golbat evolves from 
 | 19| Air Cutter| 
 | 24| Swift| 
 | 27| Poison Fang| 
+| 32| Mean Look| 
 | 35| Acrobatics| 
+| 40| Haze| 
 | 43| Venoshock| 
 | 48| Air Slash| 
-##TM or Egg Moves List
+| 51| Quick Guard| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Roost| Shadow Ball| Double Team| 
-| Sludge Bomb| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Steel Wing| 
-| Payback| Giga Impact| Swagger| U-turn| 
-| Substitute| Secret Power| Confide| Fly| 
-| Brave Bird| Curse| Defog| Feint Attack| 
-| Giga Drain| Gust| Hypnosis| Nasty Plot| 
-| Pursuit| Quick Attack| Venom Drench| Whirlwind| 
-| Zen Headbutt| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Captivate| Confide| 
+| Double-Edge| Double Team| Endure| Facade| 
+| Fly| Frustration| Giga Drain| Giga Impact| 
+| Heat Wave| Hidden Power| Hyper Beam| Mimic| 
+| Natural Gift| Ominous Wind| Payback| Pluck| 
+| Protect| Rain Dance| Rest| Return| 
+| Roost| Round| Secret Power| Shadow Ball| 
+| Sleep Talk| Sludge Bomb| Snatch| Snore| 
+| Steel Wing| Substitute| Sunny Day| Super Fang| 
+| Swagger| Tailwind| Taunt| Thief| 
+| Torment| Toxic| Twister| Uproar| 
+| U-turn| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Zubat][7]| [Golbat][8]| [Crobat][9]| [Woobat][10]| 
-| [Swoobat][11]| [Noibat][12]| [Noivern][13]| 
-##Biomes Found in
+| [[Zubat|7]]| [[Golbat|8]]| [[Crobat|9]]| [[Woobat|10]]| 
+| [[Swoobat|11]]| [[Noibat|12]]| [[Noivern|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Oddish
 [2]: https://github.com/Thutmose/Pokecube/wiki/Zubat

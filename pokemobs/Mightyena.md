@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Poochyena][2]<- | ->[Zigzagoon][1] |
-#Mightyena
+| [[Poochyena|2]]<- | ->[[Zigzagoon|1]] |
+# Mightyena
  | 
 --- | ---
 | Type: Dark
 Number: 262| 
 
 ![][3]![][4]
-##Description
+## Description
 Mightyena is a Dark Pokemob. 
-Mightyena evolves from [Poochyena][5].
+Mightyena evolves from [[Poochyena|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Crunch| 
@@ -24,39 +24,46 @@ Mightyena evolves from [Poochyena][5].
 | 4| Howl| 
 | 7| Sand Attack| 
 | 10| Bite| 
+| 13| Odor Sleuth| 
 | 16| Roar| 
 | 18| Snarl| 
 | 20| Swagger| 
 | 24| Assurance| 
 | 28| Scary Face| 
+| 32| Embargo| 
+| 36| Taunt| 
 | 40| Take Down| 
 | 44| Crunch| 
 | 48| Sucker Punch| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Dig| Shadow Ball| Double Team| 
-| Facade| Rest| Attract| Round| 
-| Incinerate| Payback| Retaliate| Giga Impact| 
-| Substitute| Rock Smash| Secret Power| Dark Pulse| 
-| Confide| Strength| Astonish| Covet| 
-| Fire Fang| Ice Fang| Leer| Play Rough| 
-| Poison Fang| Thunder Fang| Yawn| 
-##Compatible for Breeding
+| Attract| Body Slam| Captivate| Confide| 
+| Counter| Covet| Dark Pulse| Dig| 
+| Double-Edge| Double Team| Endure| Facade| 
+| Foul Play| Frustration| Giga Impact| Headbutt| 
+| Hidden Power| Hyper Beam| Hyper Voice| Incinerate| 
+| Iron Tail| Mimic| Mud-Slap| Natural Gift| 
+| Payback| Protect| Psych Up| Rain Dance| 
+| Rest| Retaliate| Return| Rock Smash| 
+| Round| Secret Power| Shadow Ball| Sleep Talk| 
+| Snatch| Snore| Spite| Strength| 
+| Substitute| Sunny Day| Super Fang| Torment| 
+| Toxic| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
-| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
-##Biomes Found in
+| [[Growlithe|6]]| [[Arcanine|7]]| [[Houndour|8]]| [[Houndoom|9]]| 
+| [[Poochyena|10]]| [[Mightyena|11]]| [[Electrike|12]]| [[Manectric|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
-| Birch Forest| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
+| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
+| JungleEdge| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Poochyena

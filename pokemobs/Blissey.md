@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Miltank][2]<- | ->[Raikou][1] |
-#Blissey
+| [[Miltank|2]]<- | ->[[Raikou|1]] |
+# Blissey
  | 
 --- | ---
 | Type: Normal
 Number: 242| 
 
 ![][3]![][4]
-##Description
+## Description
 Blissey is a Normal Pokemob. 
-Blissey evolves from [Chansey][5].
+Blissey evolves from [[Chansey|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Double-Edge| 
@@ -20,36 +20,50 @@ Blissey evolves from [Chansey][5].
 | -| Pound| 
 | -| Growl| 
 | 5| Tail Whip| 
+| 9| Refresh| 
 | 12| Double Slap| 
 | 16| Soft-Boiled| 
+| 20| Bestow| 
 | 23| Minimize| 
 | 27| Take Down| 
 | 31| Sing| 
+| 34| Fling| 
 | 38| Heal Pulse| 
 | 42| Egg Bomb| 
+| 46| Light Screen| 
+| 50| Healing Wish| 
 | 54| Double-Edge| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hail| Hidden Power| 
-| Sunny Day| Ice Beam| Blizzard| Hyper Beam| 
-| Rain Dance| Solar Beam| Thunderbolt| Thunder| 
-| Earthquake| Psychic| Shadow Ball| Brick Break| 
-| Double Team| Flamethrower| Sandstorm| Fire Blast| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Echoed Voice| Focus Blast| Charge Beam| 
-| Incinerate| Retaliate| Giga Impact| Flash| 
-| Thunder Wave| Bulldoze| Rock Slide| Dream Eater| 
-| Grass Knot| Swagger| Substitute| Wild Charge| 
-| Rock Smash| Secret Power| Power-Up Punch| Dazzling Gleam| 
-| Confide| Strength| Counter| Metronome| 
-| Mud Bomb| Present| Seismic Toss| 
-##Compatible for Breeding
+| Attract| Avalanche| Blizzard| Block| 
+| Body Slam| Brick Break| Bulldoze| Calm Mind| 
+| Captivate| Charge Beam| Confide| Covet| 
+| Dazzling Gleam| Double Team| Drain Punch| Dream Eater| 
+| Dynamic Punch| Earthquake| Echoed Voice| Endeavor| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Flash| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Grass Knot| Gravity| Hail| 
+| Headbutt| Heal Bell| Helping Hand| Hidden Power| 
+| Hyper Beam| Hyper Voice| Ice Beam| Ice Punch| 
+| Icy Wind| Incinerate| Iron Tail| Last Resort| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Power-Up Punch| Protect| Psychic| Psych Up| 
+| Rain Dance| Recycle| Rest| Retaliate| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Rollout| Round| Safeguard| Sandstorm| 
+| Secret Power| Shadow Ball| Shock Wave| Skill Swap| 
+| Sleep Talk| Snatch| Snore| Solar Beam| 
+| Stealth Rock| Strength| Substitute| Sunny Day| 
+| Swagger| Thunder| Thunderbolt| Thunder Punch| 
+| Thunder Wave| Toxic| Water Pulse| Wild Charge| 
+| Work Up| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Chansey][6]| [Togetic][7]| [Blissey][8]| [Happiny][9]| 
+| [[Chansey|6]]| [[Togetic|7]]| [[Blissey|8]]| [[Happiny|9]]| 
 
-[List of Pokemobs][10]-------[Home][11]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Raikou
 [2]: https://github.com/Thutmose/Pokecube/wiki/Miltank

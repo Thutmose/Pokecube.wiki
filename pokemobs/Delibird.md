@@ -1,53 +1,58 @@
 | | | 
 | --- | --- | 
-| [Octillery][2]<- | ->[Mantine][1] |
-#Delibird
+| [[Octillery|2]]<- | ->[[Mantine|1]] |
+# Delibird
  | 
 --- | ---
 | Type: Ice/Flying
 Number: 225| 
 
 ![][3]![][4]
-##Description
+## Description
 Delibird is a Ice/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Present| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Rain Dance| Brick Break| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Round| Frost Breath| Swagger| 
-| Substitute| Secret Power| Power-Up Punch| Confide| 
-| Fly| Aurora Beam| Fake Out| Freeze-Dry| 
-| Future Sight| Ice Ball| Ice Punch| Ice Shard| 
-| Icy Wind| Quick Attack| Rapid Spin| Spikes| 
-| Splash| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Avalanche| Blizzard| 
+| Body Slam| Bounce| Brick Break| Captivate| 
+| Confide| Counter| Defog| Double-Edge| 
+| Double Team| Endure| Facade| Fling| 
+| Fly| Focus Punch| Frost Breath| Frustration| 
+| Gunk Shot| Hail| Happy Hour| Headbutt| 
+| Hidden Power| Ice Beam| Ice Punch| Icy Wind| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Pluck| Power-Up Punch| Protect| 
+| Rain Dance| Recycle| Rest| Return| 
+| Rollout| Round| Secret Power| Seed Bomb| 
+| Seismic Toss| Signal Beam| Sky Attack| Sleep Talk| 
+| Snore| Substitute| Swagger| Swift| 
+| Thief| Toxic| Water Pulse| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 
-| [Fearow][9]| [Psyduck][10]| [Golduck][11]| [Farfetch'd][12]| 
-| [Doduo][13]| [Dodrio][14]| [Aerodactyl][15]| [Hoothoot][16]| 
-| [Noctowl][17]| [Natu][18]| [Xatu][19]| [Delibird][20]| 
-| [Skarmory][21]| [Torchic][22]| [Combusken][23]| [Blaziken][24]| 
-| [Taillow][25]| [Swellow][26]| [Wingull][27]| [Pelipper][28]| 
-| [Swablu][29]| [Piplup][30]| [Prinplup][31]| [Empoleon][32]| 
-| [Starly][33]| [Staravia][34]| [Staraptor][35]| [Honchkrow][36]| 
-| [Pidove][37]| [Tranquill][38]| [Unfezant][39]| [Sigilyph][40]| 
-| [Fletchling][41]| [Fletchinder][42]| [Talonflame][43]| 
-##Biomes Found in
+| [[Pidgey|5]]| [[Pidgeotto|6]]| [[Pidgeot|7]]| [[Spearow|8]]| 
+| [[Fearow|9]]| [[Psyduck|10]]| [[Golduck|11]]| [[Farfetch'd|12]]| 
+| [[Doduo|13]]| [[Dodrio|14]]| [[Aerodactyl|15]]| [[Hoothoot|16]]| 
+| [[Noctowl|17]]| [[Natu|18]]| [[Xatu|19]]| [[Delibird|20]]| 
+| [[Skarmory|21]]| [[Torchic|22]]| [[Combusken|23]]| [[Blaziken|24]]| 
+| [[Taillow|25]]| [[Swellow|26]]| [[Wingull|27]]| [[Pelipper|28]]| 
+| [[Swablu|29]]| [[Piplup|30]]| [[Prinplup|31]]| [[Empoleon|32]]| 
+| [[Starly|33]]| [[Staravia|34]]| [[Staraptor|35]]| [[Honchkrow|36]]| 
+| [[Pidove|37]]| [[Tranquill|38]]| [[Unfezant|39]]| [[Sigilyph|40]]| 
+| [[Fletchling|41]]| [[Fletchinder|42]]| [[Talonflame|43]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| Ice Plains Spikes| 
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[List of Pokemobs][44]-------[Home][45]
+[[List of Pokemobs|44]]-------[[Home|45]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Mantine
 [2]: https://github.com/Thutmose/Pokecube/wiki/Octillery

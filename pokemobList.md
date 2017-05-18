@@ -1,154 +1,162 @@
-#List of Pokemobs Currently in Pokecube
+# List of Pokemobs Currently in Pokecube
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][1]| [Ivysaur][2]| [Venusaur][3]| [Charmander][4]| 
-| [Charmeleon][5]| [Charizard][6]| [Squirtle][7]| [Wartortle][8]| 
-| [Blastoise][9]| [Caterpie][10]| [Metapod][11]| [Butterfree][12]| 
-| [Weedle][13]| [Kakuna][14]| [Beedrill][15]| [Pidgey][16]| 
-| [Pidgeotto][17]| [Pidgeot][18]| [Rattata][19]| [Raticate][20]| 
-| [Spearow][21]| [Fearow][22]| [Ekans][23]| [Arbok][24]| 
-| [Pikachu][25]| [Raichu][26]| [Sandshrew][27]| [Sandslash][28]| 
-| [NidoranF][29]| [Nidorina][30]| [Nidoqueen][31]| [NidoranM][32]| 
-| [Nidorino][33]| [Nidoking][34]| [Clefairy][35]| [Clefable][36]| 
-| [Vulpix][37]| [Ninetales][38]| [Jigglypuff][39]| [Wigglytuff][40]| 
-| [Zubat][41]| [Golbat][42]| [Oddish][43]| [Gloom][44]| 
-| [Vileplume][45]| [Paras][46]| [Parasect][47]| [Venonat][48]| 
-| [Venomoth][49]| [Diglett][50]| [Dugtrio][51]| [Meowth][52]| 
-| [Persian][53]| [Psyduck][54]| [Golduck][55]| [Mankey][56]| 
-| [Primeape][57]| [Growlithe][58]| [Arcanine][59]| [Poliwag][60]| 
-| [Poliwhirl][61]| [Poliwrath][62]| [Abra][63]| [Kadabra][64]| 
-| [Alakazam][65]| [Machop][66]| [Machoke][67]| [Machamp][68]| 
-| [Bellsprout][69]| [Weepinbell][70]| [Victreebel][71]| [Tentacool][72]| 
-| [Tentacruel][73]| [Geodude][74]| [Graveler][75]| [Golem][76]| 
-| [Ponyta][77]| [Rapidash][78]| [Slowpoke][79]| [Slowbro][80]| 
-| [Magnemite][81]| [Magneton][82]| [Farfetch'd][83]| [Doduo][84]| 
-| [Dodrio][85]| [Seel][86]| [Dewgong][87]| [Grimer][88]| 
-| [Muk][89]| [Shellder][90]| [Cloyster][91]| [Gastly][92]| 
-| [Haunter][93]| [Gengar][94]| [Onix][95]| [Drowzee][96]| 
-| [Hypno][97]| [Krabby][98]| [Kingler][99]| [Voltorb][100]| 
-| [Electrode][101]| [Exeggcute][102]| [Exeggutor][103]| [Cubone][104]| 
-| [Marowak][105]| [Hitmonlee][106]| [Hitmonchan][107]| [Lickitung][108]| 
-| [Koffing][109]| [Weezing][110]| [Rhyhorn][111]| [Rhydon][112]| 
-| [Chansey][113]| [Tangela][114]| [Kangaskhan][115]| [Horsea][116]| 
-| [Seadra][117]| [Goldeen][118]| [Seaking][119]| [Staryu][120]| 
-| [Starmie][121]| [Mr. Mime][122]| [Scyther][123]| [Jynx][124]| 
-| [Electabuzz][125]| [Magmar][126]| [Pinsir][127]| [Tauros][128]| 
-| [Magikarp][129]| [Gyarados][130]| [Lapras][131]| [Ditto][132]| 
-| [Eevee][133]| [Vaporeon][134]| [Jolteon][135]| [Flareon][136]| 
-| [Porygon][137]| [Omanyte][138]| [Omastar][139]| [Kabuto][140]| 
-| [Kabutops][141]| [Aerodactyl][142]| [Snorlax][143]| [Articuno][144]| 
-| [Zapdos][145]| [Moltres][146]| [Dratini][147]| [Dragonair][148]| 
-| [Dragonite][149]| [Mewtwo][150]| [Mew][151]| [Chikorita][152]| 
-| [Bayleef][153]| [Meganium][154]| [Cyndaquil][155]| [Quilava][156]| 
-| [Typhlosion][157]| [Totodile][158]| [Croconaw][159]| [Feraligatr][160]| 
-| [Sentret][161]| [Furret][162]| [Hoothoot][163]| [Noctowl][164]| 
-| [Ledyba][165]| [Ledian][166]| [Spinarak][167]| [Ariados][168]| 
-| [Crobat][169]| [Chinchou][170]| [Lanturn][171]| [Pichu][172]| 
-| [Cleffa][173]| [Igglybuff][174]| [Togepi][175]| [Togetic][176]| 
-| [Natu][177]| [Xatu][178]| [Mareep][179]| [Flaaffy][180]| 
-| [Ampharos][181]| [Bellossom][182]| [Marill][183]| [Azumarill][184]| 
-| [Sudowoodo][185]| [Politoed][186]| [Hoppip][187]| [Skiploom][188]| 
-| [Jumpluff][189]| [Aipom][190]| [Sunkern][191]| [Sunflora][192]| 
-| [Yanma][193]| [Wooper][194]| [Quagsire][195]| [Espeon][196]| 
-| [Umbreon][197]| [Murkrow][198]| [Slowking][199]| [Misdreavus][200]| 
-| [Unown][201]| [Wobbuffet][202]| [Girafarig][203]| [Pineco][204]| 
-| [Forretress][205]| [Dunsparce][206]| [Gligar][207]| [Steelix][208]| 
-| [Snubbull][209]| [Granbull][210]| [Qwilfish][211]| [Scizor][212]| 
-| [Shuckle][213]| [Heracross][214]| [Sneasel][215]| [Teddiursa][216]| 
-| [Ursaring][217]| [Slugma][218]| [Magcargo][219]| [Swinub][220]| 
-| [Piloswine][221]| [Corsola][222]| [Remoraid][223]| [Octillery][224]| 
-| [Delibird][225]| [Mantine][226]| [Skarmory][227]| [Houndour][228]| 
-| [Houndoom][229]| [Kingdra][230]| [Phanpy][231]| [Donphan][232]| 
-| [Porygon2][233]| [Stantler][234]| [Smeargle][235]| [Tyrogue][236]| 
-| [Hitmontop][237]| [Smoochum][238]| [Elekid][239]| [Magby][240]| 
-| [Miltank][241]| [Blissey][242]| [Raikou][243]| [Entei][244]| 
-| [Suicune][245]| [Larvitar][246]| [Pupitar][247]| [Tyranitar][248]| 
-| [Lugia][249]| [Ho-Oh][250]| [Celebi][251]| [Treecko][252]| 
-| [Grovyle][253]| [Sceptile][254]| [Torchic][255]| [Combusken][256]| 
-| [Blaziken][257]| [Mudkip][258]| [Marshtomp][259]| [Swampert][260]| 
-| [Poochyena][261]| [Mightyena][262]| [Zigzagoon][263]| [Linoone][264]| 
-| [Wurmple][265]| [Silcoon][266]| [Beautifly][267]| [Cascoon][268]| 
-| [Dustox][269]| [Lotad][270]| [Lombre][271]| [Ludicolo][272]| 
-| [Seedot][273]| [Nuzleaf][274]| [Shiftry][275]| [Taillow][276]| 
-| [Swellow][277]| [Wingull][278]| [Pelipper][279]| [Ralts][280]| 
-| [Kirlia][281]| [Gardevoir][282]| [Surskit][283]| [Masquerain][284]| 
-| [Shroomish][285]| [Breloom][286]| [Nincada][287]| [Ninjask][288]| 
-| [Shedinja][289]| [Whismur][290]| [Loudred][291]| [Exploud][292]| 
-| [Azurill][293]| [Skitty][294]| [Delcatty][295]| [Sableye][296]| 
-| [Mawile][297]| [Aron][298]| [Lairon][299]| [Aggron][300]| 
-| [Electrike][301]| [Manectric][302]| [Plusle][303]| [Minun][304]| 
-| [Roselia][305]| [Gulpin][306]| [Swalot][307]| [Carvanha][308]| 
-| [Sharpedo][309]| [Wailmer][310]| [Wailord][311]| [Numel][312]| 
-| [Camerupt][313]| [Torkoal][314]| [Spoink][315]| [Grumpig][316]| 
-| [Spinda][317]| [Trapinch][318]| [Vibrava][319]| [Flygon][320]| 
-| [Cacnea][321]| [Cacturne][322]| [Swablu][323]| [Altaria][324]| 
-| [Lunatone][325]| [Solrock][326]| [Barboach][327]| [Whiscash][328]| 
-| [Corphish][329]| [Crawdaunt][330]| [Baltoy][331]| [Claydol][332]| 
-| [Lileep][333]| [Cradily][334]| [Anorith][335]| [Armaldo][336]| 
-| [Feebas][337]| [Milotic][338]| [Shuppet][339]| [Banette][340]| 
-| [Duskull][341]| [Dusclops][342]| [Tropius][343]| [Chimecho][344]| 
-| [Absol][345]| [Wynaut][346]| [Snorunt][347]| [Glalie][348]| 
-| [Spheal][349]| [Sealeo][350]| [Walrein][351]| [Clamperl][352]| 
-| [Huntail][353]| [Gorebyss][354]| [Relicanth][355]| [Bagon][356]| 
-| [Shelgon][357]| [Salamence][358]| [Beldum][359]| [Metang][360]| 
-| [Metagross][361]| [Regirock][362]| [Regice][363]| [Registeel][364]| 
-| [Latias][365]| [Latios][366]| [Kyogre][367]| [Groudon][368]| 
-| [Rayquaza][369]| [Jirachi][370]| [Deoxys][371]| [Turtwig][372]| 
-| [Grotle][373]| [Torterra][374]| [Chimchar][375]| [Monferno][376]| 
-| [Infernape][377]| [Piplup][378]| [Prinplup][379]| [Empoleon][380]| 
-| [Starly][381]| [Staravia][382]| [Staraptor][383]| [Bidoof][384]| 
-| [Bibarel][385]| [Shinx][386]| [Luxio][387]| [Luxray][388]| 
-| [Budew][389]| [Roserade][390]| [Cranidos][391]| [Rampardos][392]| 
-| [Shieldon][393]| [Bastiodon][394]| [Burmy][395]| [Wormadam][396]| 
-| [Mothim][397]| [Combee][398]| [Vespiquen][399]| [Pachirisu][400]| 
-| [Buizel][401]| [Floatzel][402]| [Cherubi][403]| [Cherrim][404]| 
-| [Ambipom][405]| [Drifloon][406]| [Drifblim][407]| [Mismagius][408]| 
-| [Honchkrow][409]| [Chingling][410]| [Bronzor][411]| [Bronzong][412]| 
-| [Bonsly][413]| [Mime Jr.][414]| [Happiny][415]| [Spiritomb][416]| 
-| [Gible][417]| [Gabite][418]| [Garchomp][419]| [Munchlax][420]| 
-| [Riolu][421]| [Lucario][422]| [Hippopotas][423]| [Hippowdon][424]| 
-| [Skorupi][425]| [Drapion][426]| [Croagunk][427]| [Toxicroak][428]| 
-| [Mantyke][429]| [Snover][430]| [Abomasnow][431]| [Weavile][432]| 
-| [Magnezone][433]| [Lickilicky][434]| [Togekiss][435]| [Yanmega][436]| 
-| [Leafeon][437]| [Glaceon][438]| [Gliscor][439]| [Mamoswine][440]| 
-| [Porygon-Z][441]| [Gallade][442]| [Dusknoir][443]| [Froslass][444]| 
-| [Rotom][445]| [Uxie][446]| [Mesprit][447]| [Azelf][448]| 
-| [Dialga][449]| [Palkia][450]| [Regigigas][451]| [Giratina][452]| 
-| [Cresselia][453]| [Phione][454]| [Manaphy][455]| [Darkrai][456]| 
-| [Arceus][457]| [Victini][458]| [Snivy][459]| [Servine][460]| 
-| [Serperior][461]| [Tepig][462]| [Pignite][463]| [Emboar][464]| 
-| [Oshawott][465]| [Dewott][466]| [Samurott][467]| [Patrat][468]| 
-| [Watchog][469]| [Munna][470]| [Musharna][471]| [Pidove][472]| 
-| [Tranquill][473]| [Unfezant][474]| [Blitzle][475]| [Zebstrika][476]| 
-| [Woobat][477]| [Swoobat][478]| [Audino][479]| [Tympole][480]| 
-| [Palpitoad][481]| [Seismitoad][482]| [Venipede][483]| [Whirlipede][484]| 
-| [Scolipede][485]| [Cottonee][486]| [Whimsicott][487]| [Petilil][488]| 
-| [Lilligant][489]| [Sandile][490]| [Krokorok][491]| [Krookodile][492]| 
-| [Darumaka][493]| [Darmanitan][494]| [Maractus][495]| [Dwebble][496]| 
-| [Crustle][497]| [Sigilyph][498]| [Yamask][499]| [Cofagrigus][500]| 
-| [Zorua][501]| [Zoroark][502]| [Solosis][503]| [Duosion][504]| 
-| [Reuniclus][505]| [Vanillite][506]| [Vanillish][507]| [Vanilluxe][508]| 
-| [Deerling][509]| [Sawsbuck][510]| [Emolga][511]| [Foongus][512]| 
-| [Amoonguss][513]| [Alomomola][514]| [Joltik][515]| [Galvantula][516]| 
-| [Ferroseed][517]| [Ferrothorn][518]| [Klink][519]| [Klang][520]| 
-| [Klinklang][521]| [Tynamo][522]| [Eelektrik][523]| [Eelektross][524]| 
-| [Litwick][525]| [Lampent][526]| [Chandelure][527]| [Axew][528]| 
-| [Fraxure][529]| [Haxorus][530]| [Cubchoo][531]| [Beartic][532]| 
-| [Stunfisk][533]| [Pawniard][534]| [Bisharp][535]| [Durant][536]| 
-| [Deino][537]| [Zweilous][538]| [Hydreigon][539]| [Larvesta][540]| 
-| [Volcarona][541]| [Reshiram][542]| [Zekrom][543]| [Kyurem][544]| 
-| [Keldeo][545]| [Meloetta][546]| [Genesect][547]| [Chespin][548]| 
-| [Quilladin][549]| [Chesnaught][550]| [Fennekin][551]| [Braixen][552]| 
-| [Delphox][553]| [Froakie][554]| [Frogadier][555]| [Greninja][556]| 
-| [Bunnelby][557]| [Diggersby][558]| [Fletchling][559]| [Fletchinder][560]| 
-| [Talonflame][561]| [Scatterbug][562]| [Spewpa][563]| [Vivillon][564]| 
-| [Pancham][565]| [Pangoro][566]| [Inkay][567]| [Malamar][568]| 
-| [Tyrunt][569]| [Tyrantrum][570]| [Amaura][571]| [Aurorus][572]| 
-| [Sylveon][573]| [Dedenne][574]| [Carbink][575]| [Goomy][576]| 
-| [Sliggoo][577]| [Goodra][578]| [Klefki][579]| [Phantump][580]| 
-| [Trevenant][581]| [Bergmite][582]| [Avalugg][583]| [Noibat][584]| 
-| [Noivern][585]| [Xerneas][586]| [Yveltal][587]| [Zygarde][588]| 
-| [Diancie][589]| 
+| [[Bulbasaur|1]]| [[Ivysaur|2]]| [[Venusaur|3]]| [[Charmander|4]]| 
+| [[Charmeleon|5]]| [[Charizard|6]]| [[Squirtle|7]]| [[Wartortle|8]]| 
+| [[Blastoise|9]]| [[Caterpie|10]]| [[Metapod|11]]| [[Butterfree|12]]| 
+| [[Weedle|13]]| [[Kakuna|14]]| [[Beedrill|15]]| [[Pidgey|16]]| 
+| [[Pidgeotto|17]]| [[Pidgeot|18]]| [[Rattata|19]]| [[Raticate|20]]| 
+| [[Spearow|21]]| [[Fearow|22]]| [[Ekans|23]]| [[Arbok|24]]| 
+| [[Pikachu|25]]| [[Raichu|26]]| [[Sandshrew|27]]| [[Sandslash|28]]| 
+| [[NidoranF|29]]| [[Nidorina|30]]| [[Nidoqueen|31]]| [[NidoranM|32]]| 
+| [[Nidorino|33]]| [[Nidoking|34]]| [[Clefairy|35]]| [[Clefable|36]]| 
+| [[Vulpix|37]]| [[Ninetales|38]]| [[Jigglypuff|39]]| [[Wigglytuff|40]]| 
+| [[Zubat|41]]| [[Golbat|42]]| [[Oddish|43]]| [[Gloom|44]]| 
+| [[Vileplume|45]]| [[Paras|46]]| [[Parasect|47]]| [[Venonat|48]]| 
+| [[Venomoth|49]]| [[Diglett|50]]| [[Dugtrio|51]]| [[Meowth|52]]| 
+| [[Persian|53]]| [[Psyduck|54]]| [[Golduck|55]]| [[Mankey|56]]| 
+| [[Primeape|57]]| [[Growlithe|58]]| [[Arcanine|59]]| [[Poliwag|60]]| 
+| [[Poliwhirl|61]]| [[Poliwrath|62]]| [[Abra|63]]| [[Kadabra|64]]| 
+| [[Alakazam|65]]| [[Machop|66]]| [[Machoke|67]]| [[Machamp|68]]| 
+| [[Bellsprout|69]]| [[Weepinbell|70]]| [[Victreebel|71]]| [[Tentacool|72]]| 
+| [[Tentacruel|73]]| [[Geodude|74]]| [[Graveler|75]]| [[Golem|76]]| 
+| [[Ponyta|77]]| [[Rapidash|78]]| [[Slowpoke|79]]| [[Slowbro|80]]| 
+| [[Magnemite|81]]| [[Magneton|82]]| [[Farfetch'd|83]]| [[Doduo|84]]| 
+| [[Dodrio|85]]| [[Seel|86]]| [[Dewgong|87]]| [[Grimer|88]]| 
+| [[Muk|89]]| [[Shellder|90]]| [[Cloyster|91]]| [[Gastly|92]]| 
+| [[Haunter|93]]| [[Gengar|94]]| [[Onix|95]]| [[Drowzee|96]]| 
+| [[Hypno|97]]| [[Krabby|98]]| [[Kingler|99]]| [[Voltorb|100]]| 
+| [[Electrode|101]]| [[Exeggcute|102]]| [[Exeggutor|103]]| [[Cubone|104]]| 
+| [[Marowak|105]]| [[Hitmonlee|106]]| [[Hitmonchan|107]]| [[Lickitung|108]]| 
+| [[Koffing|109]]| [[Weezing|110]]| [[Rhyhorn|111]]| [[Rhydon|112]]| 
+| [[Chansey|113]]| [[Tangela|114]]| [[Kangaskhan|115]]| [[Horsea|116]]| 
+| [[Seadra|117]]| [[Goldeen|118]]| [[Seaking|119]]| [[Staryu|120]]| 
+| [[Starmie|121]]| [[Mr. Mime|122]]| [[Scyther|123]]| [[Jynx|124]]| 
+| [[Electabuzz|125]]| [[Magmar|126]]| [[Pinsir|127]]| [[Tauros|128]]| 
+| [[Magikarp|129]]| [[Gyarados|130]]| [[Lapras|131]]| [[Ditto|132]]| 
+| [[Eevee|133]]| [[Vaporeon|134]]| [[Jolteon|135]]| [[Flareon|136]]| 
+| [[Porygon|137]]| [[Omanyte|138]]| [[Omastar|139]]| [[Kabuto|140]]| 
+| [[Kabutops|141]]| [[Aerodactyl|142]]| [[Snorlax|143]]| [[Articuno|144]]| 
+| [[Zapdos|145]]| [[Moltres|146]]| [[Dratini|147]]| [[Dragonair|148]]| 
+| [[Dragonite|149]]| [[Mewtwo|150]]| [[Mew|151]]| [[Chikorita|152]]| 
+| [[Bayleef|153]]| [[Meganium|154]]| [[Cyndaquil|155]]| [[Quilava|156]]| 
+| [[Typhlosion|157]]| [[Totodile|158]]| [[Croconaw|159]]| [[Feraligatr|160]]| 
+| [[Sentret|161]]| [[Furret|162]]| [[Hoothoot|163]]| [[Noctowl|164]]| 
+| [[Ledyba|165]]| [[Ledian|166]]| [[Spinarak|167]]| [[Ariados|168]]| 
+| [[Crobat|169]]| [[Chinchou|170]]| [[Lanturn|171]]| [[Pichu|172]]| 
+| [[Cleffa|173]]| [[Igglybuff|174]]| [[Togepi|175]]| [[Togetic|176]]| 
+| [[Natu|177]]| [[Xatu|178]]| [[Mareep|179]]| [[Flaaffy|180]]| 
+| [[Ampharos|181]]| [[Bellossom|182]]| [[Marill|183]]| [[Azumarill|184]]| 
+| [[Sudowoodo|185]]| [[Politoed|186]]| [[Hoppip|187]]| [[Skiploom|188]]| 
+| [[Jumpluff|189]]| [[Aipom|190]]| [[Sunkern|191]]| [[Sunflora|192]]| 
+| [[Yanma|193]]| [[Wooper|194]]| [[Quagsire|195]]| [[Espeon|196]]| 
+| [[Umbreon|197]]| [[Murkrow|198]]| [[Slowking|199]]| [[Misdreavus|200]]| 
+| [[Unown|201]]| [[Wobbuffet|202]]| [[Girafarig|203]]| [[Pineco|204]]| 
+| [[Forretress|205]]| [[Dunsparce|206]]| [[Gligar|207]]| [[Steelix|208]]| 
+| [[Snubbull|209]]| [[Granbull|210]]| [[Qwilfish|211]]| [[Scizor|212]]| 
+| [[Shuckle|213]]| [[Heracross|214]]| [[Sneasel|215]]| [[Teddiursa|216]]| 
+| [[Ursaring|217]]| [[Slugma|218]]| [[Magcargo|219]]| [[Swinub|220]]| 
+| [[Piloswine|221]]| [[Corsola|222]]| [[Remoraid|223]]| [[Octillery|224]]| 
+| [[Delibird|225]]| [[Mantine|226]]| [[Skarmory|227]]| [[Houndour|228]]| 
+| [[Houndoom|229]]| [[Kingdra|230]]| [[Phanpy|231]]| [[Donphan|232]]| 
+| [[Porygon2|233]]| [[Stantler|234]]| [[Smeargle|235]]| [[Tyrogue|236]]| 
+| [[Hitmontop|237]]| [[Smoochum|238]]| [[Elekid|239]]| [[Magby|240]]| 
+| [[Miltank|241]]| [[Blissey|242]]| [[Raikou|243]]| [[Entei|244]]| 
+| [[Suicune|245]]| [[Larvitar|246]]| [[Pupitar|247]]| [[Tyranitar|248]]| 
+| [[Lugia|249]]| [[Ho-Oh|250]]| [[Celebi|251]]| [[Treecko|252]]| 
+| [[Grovyle|253]]| [[Sceptile|254]]| [[Torchic|255]]| [[Combusken|256]]| 
+| [[Blaziken|257]]| [[Mudkip|258]]| [[Marshtomp|259]]| [[Swampert|260]]| 
+| [[Poochyena|261]]| [[Mightyena|262]]| [[Zigzagoon|263]]| [[Linoone|264]]| 
+| [[Wurmple|265]]| [[Silcoon|266]]| [[Beautifly|267]]| [[Cascoon|268]]| 
+| [[Dustox|269]]| [[Lotad|270]]| [[Lombre|271]]| [[Ludicolo|272]]| 
+| [[Seedot|273]]| [[Nuzleaf|274]]| [[Shiftry|275]]| [[Taillow|276]]| 
+| [[Swellow|277]]| [[Wingull|278]]| [[Pelipper|279]]| [[Ralts|280]]| 
+| [[Kirlia|281]]| [[Gardevoir|282]]| [[Surskit|283]]| [[Masquerain|284]]| 
+| [[Shroomish|285]]| [[Breloom|286]]| [[Slakoth|287]]| [[Vigoroth|288]]| 
+| [[Slaking|289]]| [[Nincada|290]]| [[Ninjask|291]]| [[Shedinja|292]]| 
+| [[Whismur|293]]| [[Loudred|294]]| [[Exploud|295]]| [[Makuhita|296]]| 
+| [[Hariyama|297]]| [[Azurill|298]]| [[Nosepass|299]]| [[Skitty|300]]| 
+| [[Delcatty|301]]| [[Sableye|302]]| [[Mawile|303]]| [[Aron|304]]| 
+| [[Lairon|305]]| [[Aggron|306]]| [[Meditite|307]]| [[Medicham|308]]| 
+| [[Electrike|309]]| [[Manectric|310]]| [[Plusle|311]]| [[Minun|312]]| 
+| [[Roselia|313]]| [[Gulpin|314]]| [[Swalot|315]]| [[Carvanha|316]]| 
+| [[Sharpedo|317]]| [[Wailmer|318]]| [[Wailord|319]]| [[Numel|320]]| 
+| [[Camerupt|321]]| [[Torkoal|322]]| [[Spoink|323]]| [[Grumpig|324]]| 
+| [[Trapinch|325]]| [[Vibrava|326]]| [[Flygon|327]]| [[Cacnea|328]]| 
+| [[Cacturne|329]]| [[Swablu|330]]| [[Altaria|331]]| [[Lunatone|332]]| 
+| [[Solrock|333]]| [[Barboach|334]]| [[Whiscash|335]]| [[Corphish|336]]| 
+| [[Crawdaunt|337]]| [[Baltoy|338]]| [[Claydol|339]]| [[Lileep|340]]| 
+| [[Cradily|341]]| [[Anorith|342]]| [[Armaldo|343]]| [[Feebas|344]]| 
+| [[Milotic|345]]| [[Castform|346]]| [[Shuppet|347]]| [[Banette|348]]| 
+| [[Duskull|349]]| [[Dusclops|350]]| [[Tropius|351]]| [[Chimecho|352]]| 
+| [[Absol|353]]| [[Wynaut|354]]| [[Snorunt|355]]| [[Glalie|356]]| 
+| [[Spheal|357]]| [[Sealeo|358]]| [[Walrein|359]]| [[Clamperl|360]]| 
+| [[Huntail|361]]| [[Gorebyss|362]]| [[Relicanth|363]]| [[Bagon|364]]| 
+| [[Shelgon|365]]| [[Salamence|366]]| [[Beldum|367]]| [[Metang|368]]| 
+| [[Metagross|369]]| [[Regirock|370]]| [[Regice|371]]| [[Registeel|372]]| 
+| [[Latias|373]]| [[Latios|374]]| [[Kyogre|375]]| [[Groudon|376]]| 
+| [[Rayquaza|377]]| [[Jirachi|378]]| [[Deoxys|379]]| [[Turtwig|380]]| 
+| [[Grotle|381]]| [[Torterra|382]]| [[Chimchar|383]]| [[Monferno|384]]| 
+| [[Infernape|385]]| [[Piplup|386]]| [[Prinplup|387]]| [[Empoleon|388]]| 
+| [[Starly|389]]| [[Staravia|390]]| [[Staraptor|391]]| [[Bidoof|392]]| 
+| [[Bibarel|393]]| [[Shinx|394]]| [[Luxio|395]]| [[Luxray|396]]| 
+| [[Budew|397]]| [[Roserade|398]]| [[Cranidos|399]]| [[Rampardos|400]]| 
+| [[Shieldon|401]]| [[Bastiodon|402]]| [[Burmy|403]]| [[Wormadam|404]]| 
+| [[Mothim|405]]| [[Combee|406]]| [[Vespiquen|407]]| [[Pachirisu|408]]| 
+| [[Buizel|409]]| [[Floatzel|410]]| [[Cherubi|411]]| [[Cherrim|412]]| 
+| [[Ambipom|413]]| [[Drifloon|414]]| [[Drifblim|415]]| [[Mismagius|416]]| 
+| [[Honchkrow|417]]| [[Chingling|418]]| [[Bronzor|419]]| [[Bronzong|420]]| 
+| [[Bonsly|421]]| [[Mime Jr.|422]]| [[Happiny|423]]| [[Spiritomb|424]]| 
+| [[Gible|425]]| [[Gabite|426]]| [[Garchomp|427]]| [[Munchlax|428]]| 
+| [[Riolu|429]]| [[Lucario|430]]| [[Hippopotas|431]]| [[Hippowdon|432]]| 
+| [[Skorupi|433]]| [[Drapion|434]]| [[Croagunk|435]]| [[Toxicroak|436]]| 
+| [[Mantyke|437]]| [[Snover|438]]| [[Abomasnow|439]]| [[Weavile|440]]| 
+| [[Magnezone|441]]| [[Lickilicky|442]]| [[Togekiss|443]]| [[Yanmega|444]]| 
+| [[Leafeon|445]]| [[Glaceon|446]]| [[Gliscor|447]]| [[Mamoswine|448]]| 
+| [[Porygon-Z|449]]| [[Gallade|450]]| [[Probopass|451]]| [[Dusknoir|452]]| 
+| [[Froslass|453]]| [[Rotom|454]]| [[Uxie|455]]| [[Mesprit|456]]| 
+| [[Azelf|457]]| [[Dialga|458]]| [[Palkia|459]]| [[Regigigas|460]]| 
+| [[Giratina|461]]| [[Cresselia|462]]| [[Phione|463]]| [[Manaphy|464]]| 
+| [[Darkrai|465]]| [[Arceus|466]]| [[Victini|467]]| [[Snivy|468]]| 
+| [[Servine|469]]| [[Serperior|470]]| [[Tepig|471]]| [[Pignite|472]]| 
+| [[Emboar|473]]| [[Oshawott|474]]| [[Dewott|475]]| [[Samurott|476]]| 
+| [[Patrat|477]]| [[Watchog|478]]| [[Purrloin|479]]| [[Liepard|480]]| 
+| [[Munna|481]]| [[Musharna|482]]| [[Pidove|483]]| [[Tranquill|484]]| 
+| [[Unfezant|485]]| [[Blitzle|486]]| [[Zebstrika|487]]| [[Woobat|488]]| 
+| [[Swoobat|489]]| [[Audino|490]]| [[Tympole|491]]| [[Palpitoad|492]]| 
+| [[Seismitoad|493]]| [[Venipede|494]]| [[Whirlipede|495]]| [[Scolipede|496]]| 
+| [[Cottonee|497]]| [[Whimsicott|498]]| [[Petilil|499]]| [[Lilligant|500]]| 
+| [[Sandile|501]]| [[Krokorok|502]]| [[Krookodile|503]]| [[Darumaka|504]]| 
+| [[Darmanitan|505]]| [[Maractus|506]]| [[Dwebble|507]]| [[Crustle|508]]| 
+| [[Sigilyph|509]]| [[Yamask|510]]| [[Cofagrigus|511]]| [[Zorua|512]]| 
+| [[Zoroark|513]]| [[Solosis|514]]| [[Duosion|515]]| [[Reuniclus|516]]| 
+| [[Vanillite|517]]| [[Vanillish|518]]| [[Vanilluxe|519]]| [[Deerling|520]]| 
+| [[Sawsbuck|521]]| [[Emolga|522]]| [[Foongus|523]]| [[Amoonguss|524]]| 
+| [[Alomomola|525]]| [[Joltik|526]]| [[Galvantula|527]]| [[Ferroseed|528]]| 
+| [[Ferrothorn|529]]| [[Klink|530]]| [[Klang|531]]| [[Klinklang|532]]| 
+| [[Tynamo|533]]| [[Eelektrik|534]]| [[Eelektross|535]]| [[Litwick|536]]| 
+| [[Lampent|537]]| [[Chandelure|538]]| [[Axew|539]]| [[Fraxure|540]]| 
+| [[Haxorus|541]]| [[Cubchoo|542]]| [[Beartic|543]]| [[Stunfisk|544]]| 
+| [[Pawniard|545]]| [[Bisharp|546]]| [[Durant|547]]| [[Deino|548]]| 
+| [[Zweilous|549]]| [[Hydreigon|550]]| [[Larvesta|551]]| [[Volcarona|552]]| 
+| [[Reshiram|553]]| [[Zekrom|554]]| [[Kyurem|555]]| [[Keldeo|556]]| 
+| [[Meloetta|557]]| [[Genesect|558]]| [[Chespin|559]]| [[Quilladin|560]]| 
+| [[Chesnaught|561]]| [[Fennekin|562]]| [[Braixen|563]]| [[Delphox|564]]| 
+| [[Froakie|565]]| [[Frogadier|566]]| [[Greninja|567]]| [[Bunnelby|568]]| 
+| [[Diggersby|569]]| [[Fletchling|570]]| [[Fletchinder|571]]| [[Talonflame|572]]| 
+| [[Scatterbug|573]]| [[Spewpa|574]]| [[Vivillon|575]]| [[Pancham|576]]| 
+| [[Pangoro|577]]| [[Espurr|578]]| [[Meowstic|579]]| [[Inkay|580]]| 
+| [[Malamar|581]]| [[Tyrunt|582]]| [[Tyrantrum|583]]| [[Amaura|584]]| 
+| [[Aurorus|585]]| [[Sylveon|586]]| [[Dedenne|587]]| [[Carbink|588]]| 
+| [[Goomy|589]]| [[Sliggoo|590]]| [[Goodra|591]]| [[Klefki|592]]| 
+| [[Phantump|593]]| [[Trevenant|594]]| [[Bergmite|595]]| [[Avalugg|596]]| 
+| [[Noibat|597]]| [[Noivern|598]]| [[Xerneas|599]]| [[Yveltal|600]]| 
+| [[Zygarde|601]]| [[Diancie|602]]| [[Rowlet|603]]| [[Dartrix|604]]| 
+| [[Decidueye|605]]| [[Litten|606]]| [[Torracat|607]]| [[Incineroar|608]]| 
+| [[Popplio|609]]| [[Brionne|610]]| [[Primarina|611]]| [[Yungoos|612]]| 
+| [[Gumshoos|613]]| [[Grubbin|614]]| [[Charjabug|615]]| [[Vikavolt|616]]| 
+| [[Rockruff|617]]| [[Lycanroc|618]]| [[Sandygast|619]]| [[Palossand|620]]| 
+| [[Mimikyu|621]]| 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
 [3]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
@@ -435,306 +443,338 @@
 [284]: https://github.com/Thutmose/Pokecube/wiki/Masquerain
 [285]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
 [286]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[287]: https://github.com/Thutmose/Pokecube/wiki/Nincada
-[288]: https://github.com/Thutmose/Pokecube/wiki/Ninjask
-[289]: https://github.com/Thutmose/Pokecube/wiki/Shedinja
-[290]: https://github.com/Thutmose/Pokecube/wiki/Whismur
-[291]: https://github.com/Thutmose/Pokecube/wiki/Loudred
-[292]: https://github.com/Thutmose/Pokecube/wiki/Exploud
-[293]: https://github.com/Thutmose/Pokecube/wiki/Azurill
-[294]: https://github.com/Thutmose/Pokecube/wiki/Skitty
-[295]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
-[296]: https://github.com/Thutmose/Pokecube/wiki/Sableye
-[297]: https://github.com/Thutmose/Pokecube/wiki/Mawile
-[298]: https://github.com/Thutmose/Pokecube/wiki/Aron
-[299]: https://github.com/Thutmose/Pokecube/wiki/Lairon
-[300]: https://github.com/Thutmose/Pokecube/wiki/Aggron
-[301]: https://github.com/Thutmose/Pokecube/wiki/Electrike
-[302]: https://github.com/Thutmose/Pokecube/wiki/Manectric
-[303]: https://github.com/Thutmose/Pokecube/wiki/Plusle
-[304]: https://github.com/Thutmose/Pokecube/wiki/Minun
-[305]: https://github.com/Thutmose/Pokecube/wiki/Roselia
-[306]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
-[307]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[308]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
-[309]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
-[310]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
-[311]: https://github.com/Thutmose/Pokecube/wiki/Wailord
-[312]: https://github.com/Thutmose/Pokecube/wiki/Numel
-[313]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
-[314]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
-[315]: https://github.com/Thutmose/Pokecube/wiki/Spoink
-[316]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
-[317]: https://github.com/Thutmose/Pokecube/wiki/Spinda
-[318]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
-[319]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[320]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[321]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
-[322]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
-[323]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[324]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[325]: https://github.com/Thutmose/Pokecube/wiki/Lunatone
-[326]: https://github.com/Thutmose/Pokecube/wiki/Solrock
-[327]: https://github.com/Thutmose/Pokecube/wiki/Barboach
-[328]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
-[329]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[330]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
-[331]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
-[332]: https://github.com/Thutmose/Pokecube/wiki/Claydol
-[333]: https://github.com/Thutmose/Pokecube/wiki/Lileep
-[334]: https://github.com/Thutmose/Pokecube/wiki/Cradily
-[335]: https://github.com/Thutmose/Pokecube/wiki/Anorith
-[336]: https://github.com/Thutmose/Pokecube/wiki/Armaldo
-[337]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[338]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[339]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
-[340]: https://github.com/Thutmose/Pokecube/wiki/Banette
-[341]: https://github.com/Thutmose/Pokecube/wiki/Duskull
-[342]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
-[343]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[344]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
-[345]: https://github.com/Thutmose/Pokecube/wiki/Absol
-[346]: https://github.com/Thutmose/Pokecube/wiki/Wynaut
-[347]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
-[348]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[349]: https://github.com/Thutmose/Pokecube/wiki/Spheal
-[350]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
-[351]: https://github.com/Thutmose/Pokecube/wiki/Walrein
-[352]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
-[353]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[354]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[355]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
-[356]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[357]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[358]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[359]: https://github.com/Thutmose/Pokecube/wiki/Beldum
-[360]: https://github.com/Thutmose/Pokecube/wiki/Metang
-[361]: https://github.com/Thutmose/Pokecube/wiki/Metagross
-[362]: https://github.com/Thutmose/Pokecube/wiki/Regirock
-[363]: https://github.com/Thutmose/Pokecube/wiki/Regice
-[364]: https://github.com/Thutmose/Pokecube/wiki/Registeel
-[365]: https://github.com/Thutmose/Pokecube/wiki/Latias
-[366]: https://github.com/Thutmose/Pokecube/wiki/Latios
-[367]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
-[368]: https://github.com/Thutmose/Pokecube/wiki/Groudon
-[369]: https://github.com/Thutmose/Pokecube/wiki/Rayquaza
-[370]: https://github.com/Thutmose/Pokecube/wiki/Jirachi
-[371]: https://github.com/Thutmose/Pokecube/wiki/Deoxys
-[372]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[373]: https://github.com/Thutmose/Pokecube/wiki/Grotle
-[374]: https://github.com/Thutmose/Pokecube/wiki/Torterra
-[375]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
-[376]: https://github.com/Thutmose/Pokecube/wiki/Monferno
-[377]: https://github.com/Thutmose/Pokecube/wiki/Infernape
-[378]: https://github.com/Thutmose/Pokecube/wiki/Piplup
-[379]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
-[380]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
-[381]: https://github.com/Thutmose/Pokecube/wiki/Starly
-[382]: https://github.com/Thutmose/Pokecube/wiki/Staravia
-[383]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
-[384]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
-[385]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
-[386]: https://github.com/Thutmose/Pokecube/wiki/Shinx
-[387]: https://github.com/Thutmose/Pokecube/wiki/Luxio
-[388]: https://github.com/Thutmose/Pokecube/wiki/Luxray
-[389]: https://github.com/Thutmose/Pokecube/wiki/Budew
-[390]: https://github.com/Thutmose/Pokecube/wiki/Roserade
-[391]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[392]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[393]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[394]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[395]: https://github.com/Thutmose/Pokecube/wiki/Burmy
-[396]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
-[397]: https://github.com/Thutmose/Pokecube/wiki/Mothim
-[398]: https://github.com/Thutmose/Pokecube/wiki/Combee
-[399]: https://github.com/Thutmose/Pokecube/wiki/Vespiquen
-[400]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
-[401]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[402]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[403]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
-[404]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
-[405]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
-[406]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
-[407]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
-[408]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[409]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
-[410]: https://github.com/Thutmose/Pokecube/wiki/Chingling
-[411]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
-[412]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
-[413]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
-[414]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[415]: https://github.com/Thutmose/Pokecube/wiki/Happiny
-[416]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
-[417]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[418]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[419]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[420]: https://github.com/Thutmose/Pokecube/wiki/Munchlax
-[421]: https://github.com/Thutmose/Pokecube/wiki/Riolu
-[422]: https://github.com/Thutmose/Pokecube/wiki/Lucario
-[423]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
-[424]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
-[425]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
-[426]: https://github.com/Thutmose/Pokecube/wiki/Drapion
-[427]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
-[428]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
-[429]: https://github.com/Thutmose/Pokecube/wiki/Mantyke
-[430]: https://github.com/Thutmose/Pokecube/wiki/Snover
-[431]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
-[432]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[433]: https://github.com/Thutmose/Pokecube/wiki/Magnezone
-[434]: https://github.com/Thutmose/Pokecube/wiki/Lickilicky
-[435]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
-[436]: https://github.com/Thutmose/Pokecube/wiki/Yanmega
-[437]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
-[438]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
-[439]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
-[440]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
-[441]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
-[442]: https://github.com/Thutmose/Pokecube/wiki/Gallade
-[443]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[444]: https://github.com/Thutmose/Pokecube/wiki/Froslass
-[445]: https://github.com/Thutmose/Pokecube/wiki/Rotom
-[446]: https://github.com/Thutmose/Pokecube/wiki/Uxie
-[447]: https://github.com/Thutmose/Pokecube/wiki/Mesprit
-[448]: https://github.com/Thutmose/Pokecube/wiki/Azelf
-[449]: https://github.com/Thutmose/Pokecube/wiki/Dialga
-[450]: https://github.com/Thutmose/Pokecube/wiki/Palkia
-[451]: https://github.com/Thutmose/Pokecube/wiki/Regigigas
-[452]: https://github.com/Thutmose/Pokecube/wiki/Giratina
-[453]: https://github.com/Thutmose/Pokecube/wiki/Cresselia
-[454]: https://github.com/Thutmose/Pokecube/wiki/Phione
-[455]: https://github.com/Thutmose/Pokecube/wiki/Manaphy
-[456]: https://github.com/Thutmose/Pokecube/wiki/Darkrai
-[457]: https://github.com/Thutmose/Pokecube/wiki/Arceus
-[458]: https://github.com/Thutmose/Pokecube/wiki/Victini
-[459]: https://github.com/Thutmose/Pokecube/wiki/Snivy
-[460]: https://github.com/Thutmose/Pokecube/wiki/Servine
-[461]: https://github.com/Thutmose/Pokecube/wiki/Serperior
-[462]: https://github.com/Thutmose/Pokecube/wiki/Tepig
-[463]: https://github.com/Thutmose/Pokecube/wiki/Pignite
-[464]: https://github.com/Thutmose/Pokecube/wiki/Emboar
-[465]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[466]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[467]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[468]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[469]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[470]: https://github.com/Thutmose/Pokecube/wiki/Munna
-[471]: https://github.com/Thutmose/Pokecube/wiki/Musharna
-[472]: https://github.com/Thutmose/Pokecube/wiki/Pidove
-[473]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
-[474]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
-[475]: https://github.com/Thutmose/Pokecube/wiki/Blitzle
-[476]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika
-[477]: https://github.com/Thutmose/Pokecube/wiki/Woobat
-[478]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
-[479]: https://github.com/Thutmose/Pokecube/wiki/Audino
-[480]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[481]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[482]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[483]: https://github.com/Thutmose/Pokecube/wiki/Venipede
-[484]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
-[485]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
-[486]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
-[487]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
-[488]: https://github.com/Thutmose/Pokecube/wiki/Petilil
-[489]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
-[490]: https://github.com/Thutmose/Pokecube/wiki/Sandile
-[491]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
-[492]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
-[493]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
-[494]: https://github.com/Thutmose/Pokecube/wiki/Darmanitan
-[495]: https://github.com/Thutmose/Pokecube/wiki/Maractus
-[496]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[497]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[498]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
-[499]: https://github.com/Thutmose/Pokecube/wiki/Yamask
-[500]: https://github.com/Thutmose/Pokecube/wiki/Cofagrigus
-[501]: https://github.com/Thutmose/Pokecube/wiki/Zorua
-[502]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
-[503]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[504]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[505]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[506]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[507]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
-[508]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[509]: https://github.com/Thutmose/Pokecube/wiki/Deerling
-[510]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
-[511]: https://github.com/Thutmose/Pokecube/wiki/Emolga
-[512]: https://github.com/Thutmose/Pokecube/wiki/Foongus
-[513]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss
-[514]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
-[515]: https://github.com/Thutmose/Pokecube/wiki/Joltik
-[516]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
-[517]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
-[518]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
-[519]: https://github.com/Thutmose/Pokecube/wiki/Klink
-[520]: https://github.com/Thutmose/Pokecube/wiki/Klang
-[521]: https://github.com/Thutmose/Pokecube/wiki/Klinklang
-[522]: https://github.com/Thutmose/Pokecube/wiki/Tynamo
-[523]: https://github.com/Thutmose/Pokecube/wiki/Eelektrik
-[524]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
-[525]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[526]: https://github.com/Thutmose/Pokecube/wiki/Lampent
-[527]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
-[528]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[529]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[530]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[531]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
-[532]: https://github.com/Thutmose/Pokecube/wiki/Beartic
-[533]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[534]: https://github.com/Thutmose/Pokecube/wiki/Pawniard
-[535]: https://github.com/Thutmose/Pokecube/wiki/Bisharp
-[536]: https://github.com/Thutmose/Pokecube/wiki/Durant
-[537]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[538]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[539]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[540]: https://github.com/Thutmose/Pokecube/wiki/Larvesta
-[541]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
-[542]: https://github.com/Thutmose/Pokecube/wiki/Reshiram
-[543]: https://github.com/Thutmose/Pokecube/wiki/Zekrom
-[544]: https://github.com/Thutmose/Pokecube/wiki/Kyurem
-[545]: https://github.com/Thutmose/Pokecube/wiki/Keldeo
-[546]: https://github.com/Thutmose/Pokecube/wiki/Meloetta%20Aria
-[547]: https://github.com/Thutmose/Pokecube/wiki/Genesect
-[548]: https://github.com/Thutmose/Pokecube/wiki/Chespin
-[549]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
-[550]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
-[551]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
-[552]: https://github.com/Thutmose/Pokecube/wiki/Braixen
-[553]: https://github.com/Thutmose/Pokecube/wiki/Delphox
-[554]: https://github.com/Thutmose/Pokecube/wiki/Froakie
-[555]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
-[556]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[557]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
-[558]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
-[559]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
-[560]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
-[561]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
-[562]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
-[563]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
-[564]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[565]: https://github.com/Thutmose/Pokecube/wiki/Pancham
-[566]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
-[567]: https://github.com/Thutmose/Pokecube/wiki/Inkay
-[568]: https://github.com/Thutmose/Pokecube/wiki/Malamar
-[569]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[570]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
-[571]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[572]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
-[573]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
-[574]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
-[575]: https://github.com/Thutmose/Pokecube/wiki/Carbink
-[576]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[577]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[578]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[579]: https://github.com/Thutmose/Pokecube/wiki/Klefki
-[580]: https://github.com/Thutmose/Pokecube/wiki/Phantump
-[581]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
-[582]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[583]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[584]: https://github.com/Thutmose/Pokecube/wiki/Noibat
-[585]: https://github.com/Thutmose/Pokecube/wiki/Noivern
-[586]: https://github.com/Thutmose/Pokecube/wiki/Xerneas
-[587]: https://github.com/Thutmose/Pokecube/wiki/Yveltal
-[588]: https://github.com/Thutmose/Pokecube/wiki/Zygarde
-[589]: https://github.com/Thutmose/Pokecube/wiki/Diancie
+[287]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
+[288]: https://github.com/Thutmose/Pokecube/wiki/Vigoroth
+[289]: https://github.com/Thutmose/Pokecube/wiki/Slaking
+[290]: https://github.com/Thutmose/Pokecube/wiki/Nincada
+[291]: https://github.com/Thutmose/Pokecube/wiki/Ninjask
+[292]: https://github.com/Thutmose/Pokecube/wiki/Shedinja
+[293]: https://github.com/Thutmose/Pokecube/wiki/Whismur
+[294]: https://github.com/Thutmose/Pokecube/wiki/Loudred
+[295]: https://github.com/Thutmose/Pokecube/wiki/Exploud
+[296]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
+[297]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
+[298]: https://github.com/Thutmose/Pokecube/wiki/Azurill
+[299]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
+[300]: https://github.com/Thutmose/Pokecube/wiki/Skitty
+[301]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
+[302]: https://github.com/Thutmose/Pokecube/wiki/Sableye
+[303]: https://github.com/Thutmose/Pokecube/wiki/Mawile
+[304]: https://github.com/Thutmose/Pokecube/wiki/Aron
+[305]: https://github.com/Thutmose/Pokecube/wiki/Lairon
+[306]: https://github.com/Thutmose/Pokecube/wiki/Aggron
+[307]: https://github.com/Thutmose/Pokecube/wiki/Meditite
+[308]: https://github.com/Thutmose/Pokecube/wiki/Medicham
+[309]: https://github.com/Thutmose/Pokecube/wiki/Electrike
+[310]: https://github.com/Thutmose/Pokecube/wiki/Manectric
+[311]: https://github.com/Thutmose/Pokecube/wiki/Plusle
+[312]: https://github.com/Thutmose/Pokecube/wiki/Minun
+[313]: https://github.com/Thutmose/Pokecube/wiki/Roselia
+[314]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
+[315]: https://github.com/Thutmose/Pokecube/wiki/Swalot
+[316]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
+[317]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
+[318]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
+[319]: https://github.com/Thutmose/Pokecube/wiki/Wailord
+[320]: https://github.com/Thutmose/Pokecube/wiki/Numel
+[321]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
+[322]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
+[323]: https://github.com/Thutmose/Pokecube/wiki/Spoink
+[324]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
+[325]: https://github.com/Thutmose/Pokecube/wiki/Trapinch
+[326]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[327]: https://github.com/Thutmose/Pokecube/wiki/Flygon
+[328]: https://github.com/Thutmose/Pokecube/wiki/Cacnea
+[329]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
+[330]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[331]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[332]: https://github.com/Thutmose/Pokecube/wiki/Lunatone
+[333]: https://github.com/Thutmose/Pokecube/wiki/Solrock
+[334]: https://github.com/Thutmose/Pokecube/wiki/Barboach
+[335]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
+[336]: https://github.com/Thutmose/Pokecube/wiki/Corphish
+[337]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
+[338]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
+[339]: https://github.com/Thutmose/Pokecube/wiki/Claydol
+[340]: https://github.com/Thutmose/Pokecube/wiki/Lileep
+[341]: https://github.com/Thutmose/Pokecube/wiki/Cradily
+[342]: https://github.com/Thutmose/Pokecube/wiki/Anorith
+[343]: https://github.com/Thutmose/Pokecube/wiki/Armaldo
+[344]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[345]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[346]: https://github.com/Thutmose/Pokecube/wiki/Castform
+[347]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
+[348]: https://github.com/Thutmose/Pokecube/wiki/Banette
+[349]: https://github.com/Thutmose/Pokecube/wiki/Duskull
+[350]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
+[351]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[352]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
+[353]: https://github.com/Thutmose/Pokecube/wiki/Absol
+[354]: https://github.com/Thutmose/Pokecube/wiki/Wynaut
+[355]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
+[356]: https://github.com/Thutmose/Pokecube/wiki/Glalie
+[357]: https://github.com/Thutmose/Pokecube/wiki/Spheal
+[358]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
+[359]: https://github.com/Thutmose/Pokecube/wiki/Walrein
+[360]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
+[361]: https://github.com/Thutmose/Pokecube/wiki/Huntail
+[362]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
+[363]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
+[364]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[365]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[366]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[367]: https://github.com/Thutmose/Pokecube/wiki/Beldum
+[368]: https://github.com/Thutmose/Pokecube/wiki/Metang
+[369]: https://github.com/Thutmose/Pokecube/wiki/Metagross
+[370]: https://github.com/Thutmose/Pokecube/wiki/Regirock
+[371]: https://github.com/Thutmose/Pokecube/wiki/Regice
+[372]: https://github.com/Thutmose/Pokecube/wiki/Registeel
+[373]: https://github.com/Thutmose/Pokecube/wiki/Latias
+[374]: https://github.com/Thutmose/Pokecube/wiki/Latios
+[375]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
+[376]: https://github.com/Thutmose/Pokecube/wiki/Groudon
+[377]: https://github.com/Thutmose/Pokecube/wiki/Rayquaza
+[378]: https://github.com/Thutmose/Pokecube/wiki/Jirachi
+[379]: https://github.com/Thutmose/Pokecube/wiki/Deoxys
+[380]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
+[381]: https://github.com/Thutmose/Pokecube/wiki/Grotle
+[382]: https://github.com/Thutmose/Pokecube/wiki/Torterra
+[383]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
+[384]: https://github.com/Thutmose/Pokecube/wiki/Monferno
+[385]: https://github.com/Thutmose/Pokecube/wiki/Infernape
+[386]: https://github.com/Thutmose/Pokecube/wiki/Piplup
+[387]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
+[388]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
+[389]: https://github.com/Thutmose/Pokecube/wiki/Starly
+[390]: https://github.com/Thutmose/Pokecube/wiki/Staravia
+[391]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
+[392]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
+[393]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
+[394]: https://github.com/Thutmose/Pokecube/wiki/Shinx
+[395]: https://github.com/Thutmose/Pokecube/wiki/Luxio
+[396]: https://github.com/Thutmose/Pokecube/wiki/Luxray
+[397]: https://github.com/Thutmose/Pokecube/wiki/Budew
+[398]: https://github.com/Thutmose/Pokecube/wiki/Roserade
+[399]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
+[400]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
+[401]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
+[402]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
+[403]: https://github.com/Thutmose/Pokecube/wiki/Burmy
+[404]: https://github.com/Thutmose/Pokecube/wiki/Wormadam
+[405]: https://github.com/Thutmose/Pokecube/wiki/Mothim
+[406]: https://github.com/Thutmose/Pokecube/wiki/Combee
+[407]: https://github.com/Thutmose/Pokecube/wiki/Vespiquen
+[408]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
+[409]: https://github.com/Thutmose/Pokecube/wiki/Buizel
+[410]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
+[411]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
+[412]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[413]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
+[414]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
+[415]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
+[416]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
+[417]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[418]: https://github.com/Thutmose/Pokecube/wiki/Chingling
+[419]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
+[420]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
+[421]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
+[422]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[423]: https://github.com/Thutmose/Pokecube/wiki/Happiny
+[424]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
+[425]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[426]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[427]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[428]: https://github.com/Thutmose/Pokecube/wiki/Munchlax
+[429]: https://github.com/Thutmose/Pokecube/wiki/Riolu
+[430]: https://github.com/Thutmose/Pokecube/wiki/Lucario
+[431]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
+[432]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
+[433]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
+[434]: https://github.com/Thutmose/Pokecube/wiki/Drapion
+[435]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
+[436]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
+[437]: https://github.com/Thutmose/Pokecube/wiki/Mantyke
+[438]: https://github.com/Thutmose/Pokecube/wiki/Snover
+[439]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
+[440]: https://github.com/Thutmose/Pokecube/wiki/Weavile
+[441]: https://github.com/Thutmose/Pokecube/wiki/Magnezone
+[442]: https://github.com/Thutmose/Pokecube/wiki/Lickilicky
+[443]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
+[444]: https://github.com/Thutmose/Pokecube/wiki/Yanmega
+[445]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
+[446]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
+[447]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
+[448]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
+[449]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
+[450]: https://github.com/Thutmose/Pokecube/wiki/Gallade
+[451]: https://github.com/Thutmose/Pokecube/wiki/Probopass
+[452]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
+[453]: https://github.com/Thutmose/Pokecube/wiki/Froslass
+[454]: https://github.com/Thutmose/Pokecube/wiki/Rotom
+[455]: https://github.com/Thutmose/Pokecube/wiki/Uxie
+[456]: https://github.com/Thutmose/Pokecube/wiki/Mesprit
+[457]: https://github.com/Thutmose/Pokecube/wiki/Azelf
+[458]: https://github.com/Thutmose/Pokecube/wiki/Dialga
+[459]: https://github.com/Thutmose/Pokecube/wiki/Palkia
+[460]: https://github.com/Thutmose/Pokecube/wiki/Regigigas
+[461]: https://github.com/Thutmose/Pokecube/wiki/Giratina
+[462]: https://github.com/Thutmose/Pokecube/wiki/Cresselia
+[463]: https://github.com/Thutmose/Pokecube/wiki/Phione
+[464]: https://github.com/Thutmose/Pokecube/wiki/Manaphy
+[465]: https://github.com/Thutmose/Pokecube/wiki/Darkrai
+[466]: https://github.com/Thutmose/Pokecube/wiki/Arceus
+[467]: https://github.com/Thutmose/Pokecube/wiki/Victini
+[468]: https://github.com/Thutmose/Pokecube/wiki/Snivy
+[469]: https://github.com/Thutmose/Pokecube/wiki/Servine
+[470]: https://github.com/Thutmose/Pokecube/wiki/Serperior
+[471]: https://github.com/Thutmose/Pokecube/wiki/Tepig
+[472]: https://github.com/Thutmose/Pokecube/wiki/Pignite
+[473]: https://github.com/Thutmose/Pokecube/wiki/Emboar
+[474]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
+[475]: https://github.com/Thutmose/Pokecube/wiki/Dewott
+[476]: https://github.com/Thutmose/Pokecube/wiki/Samurott
+[477]: https://github.com/Thutmose/Pokecube/wiki/Patrat
+[478]: https://github.com/Thutmose/Pokecube/wiki/Watchog
+[479]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
+[480]: https://github.com/Thutmose/Pokecube/wiki/Liepard
+[481]: https://github.com/Thutmose/Pokecube/wiki/Munna
+[482]: https://github.com/Thutmose/Pokecube/wiki/Musharna
+[483]: https://github.com/Thutmose/Pokecube/wiki/Pidove
+[484]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
+[485]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
+[486]: https://github.com/Thutmose/Pokecube/wiki/Blitzle
+[487]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika
+[488]: https://github.com/Thutmose/Pokecube/wiki/Woobat
+[489]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
+[490]: https://github.com/Thutmose/Pokecube/wiki/Audino
+[491]: https://github.com/Thutmose/Pokecube/wiki/Tympole
+[492]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
+[493]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
+[494]: https://github.com/Thutmose/Pokecube/wiki/Venipede
+[495]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
+[496]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
+[497]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
+[498]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
+[499]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[500]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
+[501]: https://github.com/Thutmose/Pokecube/wiki/Sandile
+[502]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
+[503]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
+[504]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
+[505]: https://github.com/Thutmose/Pokecube/wiki/Darmanitan
+[506]: https://github.com/Thutmose/Pokecube/wiki/Maractus
+[507]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
+[508]: https://github.com/Thutmose/Pokecube/wiki/Crustle
+[509]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
+[510]: https://github.com/Thutmose/Pokecube/wiki/Yamask
+[511]: https://github.com/Thutmose/Pokecube/wiki/Cofagrigus
+[512]: https://github.com/Thutmose/Pokecube/wiki/Zorua
+[513]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
+[514]: https://github.com/Thutmose/Pokecube/wiki/Solosis
+[515]: https://github.com/Thutmose/Pokecube/wiki/Duosion
+[516]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
+[517]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
+[518]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
+[519]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
+[520]: https://github.com/Thutmose/Pokecube/wiki/Deerling
+[521]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
+[522]: https://github.com/Thutmose/Pokecube/wiki/Emolga
+[523]: https://github.com/Thutmose/Pokecube/wiki/Foongus
+[524]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss
+[525]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
+[526]: https://github.com/Thutmose/Pokecube/wiki/Joltik
+[527]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
+[528]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[529]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
+[530]: https://github.com/Thutmose/Pokecube/wiki/Klink
+[531]: https://github.com/Thutmose/Pokecube/wiki/Klang
+[532]: https://github.com/Thutmose/Pokecube/wiki/Klinklang
+[533]: https://github.com/Thutmose/Pokecube/wiki/Tynamo
+[534]: https://github.com/Thutmose/Pokecube/wiki/Eelektrik
+[535]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
+[536]: https://github.com/Thutmose/Pokecube/wiki/Litwick
+[537]: https://github.com/Thutmose/Pokecube/wiki/Lampent
+[538]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
+[539]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[540]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[541]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[542]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
+[543]: https://github.com/Thutmose/Pokecube/wiki/Beartic
+[544]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
+[545]: https://github.com/Thutmose/Pokecube/wiki/Pawniard
+[546]: https://github.com/Thutmose/Pokecube/wiki/Bisharp
+[547]: https://github.com/Thutmose/Pokecube/wiki/Durant
+[548]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[549]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[550]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[551]: https://github.com/Thutmose/Pokecube/wiki/Larvesta
+[552]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
+[553]: https://github.com/Thutmose/Pokecube/wiki/Reshiram
+[554]: https://github.com/Thutmose/Pokecube/wiki/Zekrom
+[555]: https://github.com/Thutmose/Pokecube/wiki/Kyurem
+[556]: https://github.com/Thutmose/Pokecube/wiki/Keldeo
+[557]: https://github.com/Thutmose/Pokecube/wiki/Meloetta%20Aria
+[558]: https://github.com/Thutmose/Pokecube/wiki/Genesect
+[559]: https://github.com/Thutmose/Pokecube/wiki/Chespin
+[560]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
+[561]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
+[562]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
+[563]: https://github.com/Thutmose/Pokecube/wiki/Braixen
+[564]: https://github.com/Thutmose/Pokecube/wiki/Delphox
+[565]: https://github.com/Thutmose/Pokecube/wiki/Froakie
+[566]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
+[567]: https://github.com/Thutmose/Pokecube/wiki/Greninja
+[568]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
+[569]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
+[570]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
+[571]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
+[572]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
+[573]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
+[574]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
+[575]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
+[576]: https://github.com/Thutmose/Pokecube/wiki/Pancham
+[577]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
+[578]: https://github.com/Thutmose/Pokecube/wiki/Espurr
+[579]: https://github.com/Thutmose/Pokecube/wiki/Meowstic
+[580]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[581]: https://github.com/Thutmose/Pokecube/wiki/Malamar
+[582]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
+[583]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
+[584]: https://github.com/Thutmose/Pokecube/wiki/Amaura
+[585]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
+[586]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
+[587]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
+[588]: https://github.com/Thutmose/Pokecube/wiki/Carbink
+[589]: https://github.com/Thutmose/Pokecube/wiki/Goomy
+[590]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[591]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[592]: https://github.com/Thutmose/Pokecube/wiki/Klefki
+[593]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[594]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
+[595]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
+[596]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
+[597]: https://github.com/Thutmose/Pokecube/wiki/Noibat
+[598]: https://github.com/Thutmose/Pokecube/wiki/Noivern
+[599]: https://github.com/Thutmose/Pokecube/wiki/Xerneas
+[600]: https://github.com/Thutmose/Pokecube/wiki/Yveltal
+[601]: https://github.com/Thutmose/Pokecube/wiki/Zygarde
+[602]: https://github.com/Thutmose/Pokecube/wiki/Diancie
+[603]: https://github.com/Thutmose/Pokecube/wiki/Rowlet
+[604]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
+[605]: https://github.com/Thutmose/Pokecube/wiki/Decidueye
+[606]: https://github.com/Thutmose/Pokecube/wiki/Litten
+[607]: https://github.com/Thutmose/Pokecube/wiki/Torracat
+[608]: https://github.com/Thutmose/Pokecube/wiki/Incineroar
+[609]: https://github.com/Thutmose/Pokecube/wiki/Popplio
+[610]: https://github.com/Thutmose/Pokecube/wiki/Brionne
+[611]: https://github.com/Thutmose/Pokecube/wiki/Primarina
+[612]: https://github.com/Thutmose/Pokecube/wiki/Yungoos
+[613]: https://github.com/Thutmose/Pokecube/wiki/Gumshoos
+[614]: https://github.com/Thutmose/Pokecube/wiki/Grubbin
+[615]: https://github.com/Thutmose/Pokecube/wiki/Charjabug
+[616]: https://github.com/Thutmose/Pokecube/wiki/Vikavolt
+[617]: https://github.com/Thutmose/Pokecube/wiki/Rockruff
+[618]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc
+[619]: https://github.com/Thutmose/Pokecube/wiki/Sandygast
+[620]: https://github.com/Thutmose/Pokecube/wiki/Palossand
+[621]: https://github.com/Thutmose/Pokecube/wiki/Mimikyu

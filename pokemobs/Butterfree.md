@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Metapod][2]<- | ->[Weedle][1] |
-#Butterfree
+| [[Metapod|2]]<- | ->[[Weedle|1]] |
+# Butterfree
  | 
 --- | ---
 | Type: Bug/Flying
 Number: 012| 
 
 ![][3]![][4]
-##Description
+## Description
 Butterfree is a Bug/Flying Pokemob. 
-Butterfree evolves from [Metapod][5].
+Butterfree evolves from [[Metapod|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Confusion| 
@@ -25,43 +25,52 @@ Butterfree evolves from [Metapod][5].
 | 22| Whirlwind| 
 | 24| Psybeam| 
 | 28| Silver Wind| 
+| 30| Tailwind| 
+| 34| Rage Powder| 
+| 36| Safeguard| 
 | 40| Captivate| 
 | 42| Bug Buzz| 
 | 46| Quiver Dance| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Roost| Solar Beam| 
-| Psychic| Shadow Ball| Double Team| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Round| Energy Ball| Acrobatics| Giga Impact| 
-| Flash| Struggle Bug| Infestation| Dream Eater| 
-| Swagger| U-turn| Substitute| Secret Power| 
-| Confide| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Air Cutter| Attract| 
+| Bug Bite| Confide| Defog| Double-Edge| 
+| Double Team| Dream Eater| Electroweb| Endure| 
+| Energy Ball| Facade| Flash| Frustration| 
+| Giga Drain| Giga Impact| Hidden Power| Hyper Beam| 
+| Infestation| Mimic| Natural Gift| Nightmare| 
+| Ominous Wind| Protect| Psychic| Psych Up| 
+| Rain Dance| Rest| Return| Roost| 
+| Round| Secret Power| Shadow Ball| Signal Beam| 
+| Skill Swap| Sleep Talk| Snore| Solar Beam| 
+| String Shot| Struggle Bug| Substitute| Sunny Day| 
+| Swagger| Swift| Thief| Toxic| 
+| Twister| U-turn| Venoshock| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][6]| [Metapod][7]| [Butterfree][8]| [Weedle][9]| 
-| [Kakuna][10]| [Beedrill][11]| [Venomoth][12]| [Scyther][13]| 
-| [Pinsir][14]| [Ledyba][15]| [Ledian][16]| [Yanma][17]| 
-| [Pineco][18]| [Forretress][19]| [Scizor][20]| [Heracross][21]| 
-| [Wurmple][22]| [Silcoon][23]| [Beautifly][24]| [Cascoon][25]| 
-| [Dustox][26]| [Surskit][27]| [Masquerain][28]| [Nincada][29]| 
-| [Ninjask][30]| [Shedinja][31]| [Trapinch][32]| [Vibrava][33]| 
-| [Burmy][34]| [Wormadam][35]| [Mothim][36]| [Combee][37]| 
-| [Vespiquen][38]| [Yanmega][39]| [Dwebble][40]| [Crustle][41]| 
-| [Durant][42]| [Larvesta][43]| [Volcarona][44]| [Genesect][45]| 
-| [Scatterbug][46]| [Spewpa][47]| [Vivillon][48]| 
-##Biomes Found in
+| [[Caterpie|6]]| [[Metapod|7]]| [[Butterfree|8]]| [[Weedle|9]]| 
+| [[Kakuna|10]]| [[Beedrill|11]]| [[Venomoth|12]]| [[Scyther|13]]| 
+| [[Pinsir|14]]| [[Ledyba|15]]| [[Ledian|16]]| [[Yanma|17]]| 
+| [[Pineco|18]]| [[Forretress|19]]| [[Scizor|20]]| [[Heracross|21]]| 
+| [[Wurmple|22]]| [[Silcoon|23]]| [[Beautifly|24]]| [[Cascoon|25]]| 
+| [[Dustox|26]]| [[Surskit|27]]| [[Masquerain|28]]| [[Nincada|29]]| 
+| [[Ninjask|30]]| [[Shedinja|31]]| [[Trapinch|32]]| [[Vibrava|33]]| 
+| [[Burmy|34]]| [[Wormadam|35]]| [[Mothim|36]]| [[Combee|37]]| 
+| [[Vespiquen|38]]| [[Yanmega|39]]| [[Dwebble|40]]| [[Crustle|41]]| 
+| [[Durant|42]]| [[Larvesta|43]]| [[Volcarona|44]]| [[Genesect|45]]| 
+| [[Scatterbug|46]]| [[Spewpa|47]]| [[Vivillon|48]]| [[Venonat|49]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Birch Forest Hills| Forest| Flower Forest| Redwood Taiga Hills M| 
-| Birch Forest M| Swampland| JungleHills| Taiga M| 
-| ForestHills| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| 
-| Jungle| Birch Forest| Jungle M| JungleEdge| 
+| Birch Forest Hills| Swampland M| Forest| Flower Forest| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| Swampland| 
+| JungleHills| ForestHills| Birch Forest Hills M| Roofed Forest| 
+| Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
+| JungleEdge| 
 
-[List of Pokemobs][49]-------[Home][50]
+[[List of Pokemobs|50]]-------[[Home|51]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Weedle
 [2]: https://github.com/Thutmose/Pokecube/wiki/Metapod
@@ -111,5 +120,6 @@ Butterfree evolves from [Metapod][5].
 [46]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [47]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [48]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[49]: pokemobList
-[50]: Home
+[49]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[50]: pokemobList
+[51]: Home

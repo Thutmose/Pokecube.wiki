@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Charmeleon][2]<- | ->[Squirtle][1] |
-#Charizard
+| [[Charmeleon|2]]<- | ->[[Squirtle|1]] |
+# Charizard
  | 
 --- | ---
 | Type: Fire/Flying
 Number: 006| 
 
 ![][3]![][4]
-##Description
+## Description
 Charizard is a Fire/Flying Pokemob. 
-Charizard evolves from [Charmeleon][5].
+Charizard evolves from [[Charmeleon|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Flare Blitz| 
@@ -37,56 +37,63 @@ Charizard evolves from [Charmeleon][5].
 | 62| Inferno| 
 | 71| Heat Wave| 
 | 77| Flare Blitz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hidden Power| 
-| Sunny Day| Hyper Beam| Roost| Solar Beam| 
-| Earthquake| Dig| Brick Break| Double Team| 
-| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
-| Flame Charge| Rest| Attract| Round| 
-| Echoed Voice| Overheat| Steel Wing| Focus Blast| 
-| Sky Drop| Incinerate| Will-O-Wisp| Giga Impact| 
-| Swords Dance| Bulldoze| Rock Slide| Dragon Tail| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Fly| 
-| Strength| Air Cutter| Ancient Power| Belly Drum| 
-| Bite| Counter| Crunch| Dragon Dance| 
-| Dragon Pulse| Dragon Rush| Focus Punch| Metal Claw| 
-| Outrage| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blast Burn| Body Slam| 
+| Brick Break| Bulldoze| Captivate| Confide| 
+| Cut| Defense Curl| Defog| Dig| 
+| Double-Edge| Double Team| Dragon Pulse| Dragon Tail| 
+| Dynamic Punch| Earthquake| Echoed Voice| Endure| 
+| Facade| Fire Blast| Fire Pledge| Fire Punch| 
+| Flame Charge| Fling| Fly| Focus Blast| 
+| Focus Punch| Frustration| Fury Cutter| Giga Impact| 
+| Headbutt| Hidden Power| Hold Hands| Hone Claws| 
+| Hyper Beam| Incinerate| Iron Tail| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Ominous Wind| Outrage| Overheat| Power-Up Punch| 
+| Protect| Rest| Return| Roar| 
+| Rock Slide| Rock Smash| Rock Tomb| Roost| 
+| Round| Secret Power| Seismic Toss| Sky Drop| 
+| Sleep Talk| Snore| Solar Beam| Steel Wing| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Swift| Swords Dance| Tailwind| Thunder Punch| 
+| Toxic| Twister| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Charmander][6]| [Charmeleon][7]| [Charizard][8]| [Slowpoke][9]| 
-| [Slowbro][10]| [Horsea][11]| [Seadra][12]| [Gyarados][13]| 
-| [Dratini][14]| [Dragonair][15]| [Dragonite][16]| [Kingdra][17]| 
-| [Treecko][18]| [Grovyle][19]| [Sceptile][20]| [Flygon][21]| 
-| [Altaria][22]| [Milotic][23]| [Bagon][24]| [Shelgon][25]| 
-| [Salamence][26]| [Gible][27]| [Gabite][28]| [Garchomp][29]| 
-| [Axew][30]| [Fraxure][31]| [Haxorus][32]| [Deino][33]| 
-| [Zweilous][34]| [Hydreigon][35]| [Sliggoo][36]| [Goodra][37]| 
-##Biomes Found in
+| [[Charmander|6]]| [[Charmeleon|7]]| [[Charizard|8]]| [[Slowpoke|9]]| 
+| [[Slowbro|10]]| [[Mega Slowbro|11]]| [[Horsea|12]]| [[Seadra|13]]| 
+| [[Gyarados|14]]| [[Dratini|15]]| [[Dragonair|16]]| [[Dragonite|17]]| 
+| [[Kingdra|18]]| [[Treecko|19]]| [[Grovyle|20]]| [[Sceptile|21]]| 
+| [[Mega Sceptile|22]]| [[Vibrava|23]]| [[Flygon|24]]| [[Mega Altaria|25]]| 
+| [[Altaria|26]]| [[Feebas|27]]| [[Milotic|28]]| [[Bagon|29]]| 
+| [[Shelgon|30]]| [[Mega Salamence|31]]| [[Salamence|32]]| [[Gible|33]]| 
+| [[Gabite|34]]| [[Garchomp|35]]| [[Axew|36]]| [[Fraxure|37]]| 
+| [[Haxorus|38]]| [[Deino|39]]| [[Zweilous|40]]| [[Hydreigon|41]]| 
+| [[Sliggoo|42]]| [[Goodra|43]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-##Alternate Formes
-##Mega Charizard X
+## Alternate Formes
+##Mega Charizard
 | |
 | --- |
 | Type: Fire/Dragon |
-![][38]![][39]
-##Mega Charizard Y
+![][44]![][45]
+##Mega Charizard
 | |
 | --- |
 | Type: Fire/Flying |
-![][40]![][41]
+![][46]![][47]
 
-[List of Pokemobs][42]-------[Home][43]
+[[List of Pokemobs|48]]-------[[Home|49]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
 [2]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
@@ -98,36 +105,42 @@ Charizard evolves from [Charmeleon][5].
 [8]: https://github.com/Thutmose/Pokecube/wiki/Charizard
 [9]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
 [10]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[11]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[12]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[13]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[14]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[15]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[16]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[17]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[18]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[19]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[20]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[21]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[22]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[23]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[24]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[25]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[26]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[27]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[28]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[29]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[30]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[31]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[32]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[33]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[34]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[35]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[36]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[37]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[38]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-X.png
-[39]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-XS.png
-[40]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-Y.png
-[41]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-YS.png
-[42]: pokemobList
-[43]: Home
+[11]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
+[12]: https://github.com/Thutmose/Pokecube/wiki/Horsea
+[13]: https://github.com/Thutmose/Pokecube/wiki/Seadra
+[14]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
+[15]: https://github.com/Thutmose/Pokecube/wiki/Dratini
+[16]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
+[17]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
+[18]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
+[19]: https://github.com/Thutmose/Pokecube/wiki/Treecko
+[20]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
+[21]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[22]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
+[23]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
+[24]: https://github.com/Thutmose/Pokecube/wiki/Flygon
+[25]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
+[26]: https://github.com/Thutmose/Pokecube/wiki/Altaria
+[27]: https://github.com/Thutmose/Pokecube/wiki/Feebas
+[28]: https://github.com/Thutmose/Pokecube/wiki/Milotic
+[29]: https://github.com/Thutmose/Pokecube/wiki/Bagon
+[30]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
+[31]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
+[32]: https://github.com/Thutmose/Pokecube/wiki/Salamence
+[33]: https://github.com/Thutmose/Pokecube/wiki/Gible
+[34]: https://github.com/Thutmose/Pokecube/wiki/Gabite
+[35]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
+[36]: https://github.com/Thutmose/Pokecube/wiki/Axew
+[37]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
+[38]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
+[39]: https://github.com/Thutmose/Pokecube/wiki/Deino
+[40]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
+[41]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
+[42]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
+[43]: https://github.com/Thutmose/Pokecube/wiki/Goodra
+[44]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-X.png
+[45]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-XS.png
+[46]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-Y.png
+[47]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-YS.png
+[48]: pokemobList
+[49]: Home

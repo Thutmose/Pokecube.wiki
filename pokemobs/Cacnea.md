@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Flygon][2]<- | ->[Cacturne][1] |
-#Cacnea
+| [[Flygon|2]]<- | ->[[Cacturne|1]] |
+# Cacnea
  | 
 --- | ---
 | Type: Grass
 Number: 331| 
 
 ![][3]![][4]
-##Description
+## Description
 Cacnea is a Grass Pokemob. 
-Cacnea evolves into [Cacturne][5] at Level 32. 
-##Natural Moves List
+Cacnea evolves into [[Cacturne|5]] at Level 32. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Poison Sting| 
@@ -22,6 +22,7 @@ Cacnea evolves into [Cacturne][5] at Level 32.
 | 13| Sand Attack| 
 | 16| Needle Arm| 
 | 19| Feint Attack| 
+| 22| Ingrain| 
 | 26| Payback| 
 | 30| Spikes| 
 | 34| Sucker Punch| 
@@ -29,29 +30,34 @@ Cacnea evolves into [Cacturne][5] at Level 32.
 | 42| Energy Ball| 
 | 46| Cotton Spore| 
 | 50| Sandstorm| 
-##TM or Egg Moves List
+| 54| Destiny Bond| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Solar Beam| Brick Break| Double Team| Facade| 
-| Rest| Attract| Round| Flash| 
-| Swords Dance| Poison Jab| Grass Knot| Swagger| 
-| Substitute| Secret Power| Dark Pulse| Power-Up Punch| 
-| Confide| Cut| Acid| Belch| 
-| Counter| Dynamic Punch| Fell Stinger| Grass Whistle| 
-| Low Kick| Magical Leaf| Nasty Plot| Seed Bomb| 
-| Smelling Salts| Teeter Dance| 
-##Compatible for Breeding
+| Attract| Block| Body Slam| Brick Break| 
+| Bullet Seed| Captivate| Confide| Cut| 
+| Dark Pulse| Double-Edge| Double Team| Drain Punch| 
+| Endure| Facade| Flash| Fling| 
+| Focus Punch| Frustration| Fury Cutter| Giga Drain| 
+| Grass Knot| Headbutt| Hidden Power| Low Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Nature Power| Poison Jab| Power-Up Punch| Protect| 
+| Rest| Return| Role Play| Round| 
+| Secret Power| Seed Bomb| Seismic Toss| Sleep Talk| 
+| Snore| Solar Beam| Spite| Substitute| 
+| Sunny Day| Swagger| Swords Dance| Synthesis| 
+| Thunder Punch| Toxic| Venoshock| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Cacnea][6]| [Cacturne][7]| [Maractus][8]| 
-##Biomes Found in
+| [[Cacnea|6]]| [[Cacturne|7]]| [[Maractus|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Cacturne
 [2]: https://github.com/Thutmose/Pokecube/wiki/Flygon

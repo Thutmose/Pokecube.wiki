@@ -1,20 +1,21 @@
 | | | 
 | --- | --- | 
-| [Pancham][2]<- | ->[Inkay][1] |
-#Pangoro
+| [[Pancham|2]]<- | ->[[Espurr|1]] |
+# Pangoro
  | 
 --- | ---
 | Type: Fighting/Dark
 Number: 675| 
 
 ![][3]![][4]
-##Description
+## Description
 Pangoro is a Fighting/Dark Pokemob. 
-Pangoro evolves from [Pancham][5].
+Pangoro evolves from [[Pancham|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Entrainment| 
 | -| Hammer Arm| 
 | -| Tackle| 
 | -| Leer| 
@@ -27,41 +28,51 @@ Pangoro evolves from [Pancham][5].
 | 27| Vital Throw| 
 | 35| Body Slam| 
 | 42| Crunch| 
+| 45| Entrainment| 
+| 48| Parting Shot| 
 | 52| Sky Uppercut| 
 | 57| Hammer Arm| 
+| 65| Taunt| 
 | 70| Low Sweep| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Bulk Up| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Earthquake| Dig| Brick Break| 
-| Double Team| Sludge Bomb| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Round| Echoed Voice| Focus Blast| False Swipe| 
-| Shadow Claw| Payback| Retaliate| Giga Impact| 
-| Stone Edge| Swords Dance| Bulldoze| Rock Slide| 
-| X-Scissor| Infestation| Poison Jab| Grass Knot| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Snarl| Dark Pulse| Power-Up Punch| Confide| 
-| Cut| Surf| Strength| Foul Play| 
-| Storm Throw| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Block| Brick Break| 
+| Bulk Up| Bulldoze| Confide| Covet| 
+| Cut| Dark Pulse| Dig| Double Team| 
+| Dragon Claw| Drain Punch| Dual Chop| Earthquake| 
+| Echoed Voice| Embargo| Endeavor| Facade| 
+| False Swipe| Fire Punch| Fling| Focus Blast| 
+| Focus Punch| Foul Play| Frustration| Giga Impact| 
+| Grass Knot| Gunk Shot| Helping Hand| Hidden Power| 
+| Hone Claws| Hyper Beam| Hyper Voice| Ice Punch| 
+| Infestation| Iron Head| Knock Off| Low Kick| 
+| Outrage| Payback| Poison Jab| Power-Up Punch| 
+| Protect| Quash| Rain Dance| Rest| 
+| Retaliate| Return| Roar| Rock Slide| 
+| Rock Smash| Rock Tomb| Round| Secret Power| 
+| Shadow Claw| Sleep Talk| Sludge Bomb| Snarl| 
+| Snatch| Snore| Spite| Stone Edge| 
+| Strength| Substitute| Sunny Day| Superpower| 
+| Surf| Swagger| Swords Dance| Thief| 
+| Thunder Punch| Torment| Toxic| Uproar| 
+| X-Scissor| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pancham][6]| [Pangoro][7]| 
-##Biomes Found in
+| [[Pancham|6]]| [[Pangoro|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Roofed Forest| 
-| TaigaHills| Cold Taiga Hills| Cold Taiga| Mega Spruce Taiga| 
-| Mega Taiga| Birch Forest| Taiga| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
+| Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
+| Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Inkay
+[1]: https://github.com/Thutmose/Pokecube/wiki/Espurr
 [2]: https://github.com/Thutmose/Pokecube/wiki/Pancham
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Weezing][2]<- | ->[Rhydon][1] |
-#Rhyhorn
+| [[Weezing|2]]<- | ->[[Rhydon|1]] |
+# Rhyhorn
  | 
 --- | ---
 | Type: Ground/Rock
 Number: 111| 
 
 ![][3]![][4]
-##Description
+## Description
 Rhyhorn is a Ground/Rock Pokemob. 
-Rhyhorn evolves into [Rhydon][5] at Level 42. 
-##Natural Moves List
+Rhyhorn evolves into [[Rhydon|5]] at Level 42. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Horn Attack| 
@@ -29,40 +29,46 @@ Rhyhorn evolves into [Rhydon][5] at Level 42.
 | 45| Earthquake| 
 | 49| Megahorn| 
 | 53| Horn Drill| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Rain Dance| Thunderbolt| 
-| Thunder| Dig| Double Team| Flamethrower| 
-| Sandstorm| Fire Blast| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Incinerate| Payback| Rock Polish| Swords Dance| 
-| Rock Slide| Poison Jab| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Strength| 
-| Counter| Crunch| Crush Claw| Curse| 
-| Dragon Rush| Fire Fang| Guard Split| Ice Fang| 
-| Iron Tail| Magnitude| Rock Climb| Skull Bash| 
-| Thunder Fang| 
-##Compatible for Breeding
+| Ancient Power| Aqua Tail| Attract| Blizzard| 
+| Body Slam| Captivate| Confide| Dig| 
+| Double-Edge| Double Team| Dragon Pulse| Earth Power| 
+| Endeavor| Endure| Facade| Fire Blast| 
+| Flamethrower| Frustration| Headbutt| Hidden Power| 
+| Ice Beam| Icy Wind| Incinerate| Iron Tail| 
+| Mimic| Mud-Slap| Natural Gift| Payback| 
+| Poison Jab| Protect| Rain Dance| Rest| 
+| Return| Roar| Rock Polish| Rock Slide| 
+| Rock Smash| Rock Tomb| Rollout| Round| 
+| Sandstorm| Secret Power| Shock Wave| Sleep Talk| 
+| Snore| Spite| Stealth Rock| Strength| 
+| Substitute| Sunny Day| Superpower| Swagger| 
+| Swords Dance| Thief| Thunder| Thunderbolt| 
+| Toxic| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Rhyhorn][6]| [Rhydon][7]| [Rhyperior][8]| 
-##Biomes Found in
+| [[Nidoqueen|6]]| [[Nidoking|7]]| [[Rhyhorn|8]]| [[Rhydon|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Cave| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
+| Mesa Plateau M| Jungle M| Cave| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
 [2]: https://github.com/Thutmose/Pokecube/wiki/Weezing
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[6]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
-[7]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rhyperior
-[9]: pokemobList
-[10]: Home
+[6]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
+[7]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
+[8]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
+[9]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
+[10]: pokemobList
+[11]: Home

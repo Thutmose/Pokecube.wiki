@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Poliwag][2]<- | ->[Poliwrath][1] |
-#Poliwhirl
+| [[Poliwag|2]]<- | ->[[Poliwrath|1]] |
+# Poliwhirl
  | 
 --- | ---
 | Type: Water
 Number: 061| 
 
 ![][3]![][4]
-##Description
+## Description
 Poliwhirl is a Water Pokemob. 
-Poliwhirl evolves into [Poliwrath][5] when given a Water Stone. Poliwhirl evolves into [Politoed][6] when given a King's Rock. Poliwhirl evolves from [Poliwag][7].
+Poliwhirl evolves into [[Poliwrath|5]] when given a Water Stone. Poliwhirl evolves into [[Politoed|6]] when given a King's Rock. Poliwhirl evolves from [[Poliwag|7]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Water Sport| 
@@ -30,28 +30,35 @@ Poliwhirl evolves into [Poliwrath][5] when given a Water Stone. Poliwhirl evolve
 | 43| Wake-Up Slap| 
 | 48| Hydro Pump| 
 | 53| Mud Bomb| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Earthquake| Dig| Psychic| 
-| Brick Break| Double Team| Facade| Rest| 
-| Attract| Thief| Round| Scald| 
-| Bulldoze| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Surf| 
-| Strength| Waterfall| Dive| Ice Ball| 
-| Splash| Water Pulse| 
-##Compatible for Breeding
+| Attract| Blizzard| Brick Break| Bulldoze| 
+| Captivate| Confide| Counter| Defense Curl| 
+| Dig| Dive| Double-Edge| Double Team| 
+| Earthquake| Endeavor| Facade| Fling| 
+| Focus Punch| Frustration| Hail| Headbutt| 
+| Helping Hand| Hidden Power| Ice Beam| Ice Punch| 
+| Icy Wind| Mega Kick| Mega Punch| Metronome| 
+| Mimic| Mud-Slap| Natural Gift| Power-Up Punch| 
+| Protect| Psychic| Rest| Return| 
+| Rock Smash| Round| Scald| Secret Power| 
+| Seismic Toss| Sleep Talk| Snore| Strength| 
+| Substitute| Surf| Swagger| Thief| 
+| Toxic| Waterfall| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag][8]| [Poliwhirl][9]| [Poliwrath][10]| [Politoed][11]| 
-| [Tympole][12]| [Palpitoad][13]| [Seismitoad][14]| 
-##Biomes Found in
+| [[Bulbasaur|8]]| [[Ivysaur|9]]| [[Venusaur|10]]| [[Poliwag|11]]| 
+| [[Poliwhirl|12]]| [[Poliwrath|13]]| [[Politoed|14]]| [[Croagunk|15]]| 
+| [[Toxicroak|16]]| [[Tympole|17]]| [[Palpitoad|18]]| [[Seismitoad|19]]| 
+| [[Froakie|20]]| [[Frogadier|21]]| [[Greninja|22]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| River| Swampland| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|23]]-------[[Home|24]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
 [2]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
@@ -60,12 +67,20 @@ Poliwhirl evolves into [Poliwrath][5] when given a Water Stone. Poliwhirl evolve
 [5]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
 [6]: https://github.com/Thutmose/Pokecube/wiki/Politoed
 [7]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[8]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[9]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[10]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[11]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[12]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[13]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[14]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[15]: pokemobList
-[16]: Home
+[8]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
+[9]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
+[10]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
+[11]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
+[12]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
+[13]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
+[14]: https://github.com/Thutmose/Pokecube/wiki/Politoed
+[15]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
+[16]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
+[17]: https://github.com/Thutmose/Pokecube/wiki/Tympole
+[18]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
+[19]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
+[20]: https://github.com/Thutmose/Pokecube/wiki/Froakie
+[21]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
+[22]: https://github.com/Thutmose/Pokecube/wiki/Greninja
+[23]: pokemobList
+[24]: Home

@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Croconaw][2]<- | ->[Sentret][1] |
-#Feraligatr
+| [[Croconaw|2]]<- | ->[[Sentret|1]] |
+# Feraligatr
  | 
 --- | ---
 | Type: Water
 Number: 160| 
 
 ![][3]![][4]
-##Description
+## Description
 Feraligatr is a Water Pokemob. 
-Feraligatr evolves from [Croconaw][5].
+Feraligatr evolves from [[Croconaw|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -24,6 +24,7 @@ Feraligatr evolves from [Croconaw][5].
 | 13| Bite| 
 | 15| Scary Face| 
 | 21| Ice Fang| 
+| 24| Flail| 
 | 30| Agility| 
 | 32| Crunch| 
 | 37| Chip Away| 
@@ -33,33 +34,39 @@ Feraligatr evolves from [Croconaw][5].
 | 63| Aqua Tail| 
 | 71| Superpower| 
 | 76| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Hail| Hidden Power| Ice Beam| Blizzard| 
-| Hyper Beam| Rain Dance| Earthquake| Dig| 
-| Brick Break| Double Team| Rock Tomb| Aerial Ace| 
-| Facade| Rest| Attract| Round| 
-| Focus Blast| Scald| Shadow Claw| Giga Impact| 
-| Swords Dance| Bulldoze| Rock Slide| Dragon Tail| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Cut| Surf| 
-| Strength| Waterfall| Dive| Ancient Power| 
-| Aqua Jet| Dragon Dance| Fake Tears| Flatter| 
-| Ice Punch| Metal Claw| Mud Sport| Water Pulse| 
-| Water Sport| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Avalanche| Blizzard| 
+| Block| Body Slam| Brick Break| Bulldoze| 
+| Captivate| Confide| Counter| Cut| 
+| Dig| Dive| Double-Edge| Double Team| 
+| Dragon Claw| Dragon Pulse| Dragon Tail| Dynamic Punch| 
+| Earthquake| Endure| Facade| Fling| 
+| Focus Blast| Focus Punch| Frustration| Fury Cutter| 
+| Giga Impact| Hail| Headbutt| Hidden Power| 
+| Hone Claws| Hydro Cannon| Hyper Beam| Ice Beam| 
+| Ice Punch| Icy Wind| Iron Tail| Low Kick| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Outrage| Power-Up Punch| Protect| 
+| Rain Dance| Rest| Return| Roar| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Scald| Secret Power| Seismic Toss| Shadow Claw| 
+| Sleep Talk| Snore| Spite| Strength| 
+| Substitute| Surf| Swagger| Swords Dance| 
+| Toxic| Uproar| Waterfall| Water Pledge| 
+| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile][6]| [Croconaw][7]| [Feraligatr][8]| [Sandile][9]| 
-| [Krokorok][10]| [Krookodile][11]| 
-##Biomes Found in
+| [[Totodile|6]]| [[Croconaw|7]]| [[Feraligatr|8]]| [[Sandile|9]]| 
+| [[Krokorok|10]]| [[Krookodile|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Sentret
 [2]: https://github.com/Thutmose/Pokecube/wiki/Croconaw

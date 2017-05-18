@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Krookodile][2]<- | ->[Darmanitan][1] |
-#Darumaka
+| [[Krookodile|2]]<- | ->[[Darmanitan|1]] |
+# Darumaka
  | 
 --- | ---
 | Type: Fire
 Number: 554| 
 
 ![][3]![][4]
-##Description
+## Description
 Darumaka is a Fire Pokemob. 
-Darumaka evolves into [Darmanitan][5] at Level 35. 
-##Natural Moves List
+Darumaka evolves into [[Darmanitan|5]] at Level 35. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -27,31 +27,33 @@ Darumaka evolves into [Darmanitan][5] at Level 35.
 | 27| Thrash| 
 | 30| Belly Drum| 
 | 33| Flare Blitz| 
+| 35| Taunt| 
 | 39| Superpower| 
 | 42| Overheat| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Solar Beam| Dig| Brick Break| Double Team| 
-| Flamethrower| Fire Blast| Rock Tomb| Flame Charge| 
-| Rest| Attract| Thief| Round| 
-| Will-O-Wisp| Gyro Ball| Rock Slide| Grass Knot| 
-| Swagger| U-turn| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Strength| 
-| Flame Wheel| Focus Energy| Focus Punch| Hammer Arm| 
-| Take Down| Yawn| 
-##Compatible for Breeding
+| Attract| Brick Break| Confide| Dig| 
+| Double Team| Endeavor| Fire Blast| Flame Charge| 
+| Flamethrower| Fling| Focus Punch| Frustration| 
+| Grass Knot| Gyro Ball| Heat Wave| Hidden Power| 
+| Power-Up Punch| Protect| Rest| Return| 
+| Roar| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Secret Power| Sleep Talk| Snatch| 
+| Snore| Solar Beam| Strength| Substitute| 
+| Sunny Day| Swagger| Thief| Toxic| 
+| U-turn| Will-O-Wisp| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Darumaka][6]| [Darmanitan][7]| 
-##Biomes Found in
+| [[Darumaka|6]]| [[Darmanitan|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Desert| Mesa Plateau| DesertHills| Mesa| 
-| Mesa Plateau F| Cave| 
+| Desert| Mesa Plateau| Desert M| DesertHills| 
+| Mesa| Mesa Plateau F| Cave| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Darmanitan
 [2]: https://github.com/Thutmose/Pokecube/wiki/Krookodile

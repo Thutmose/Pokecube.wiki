@@ -1,51 +1,53 @@
 | | | 
 | --- | --- | 
-| [Growlithe][2]<- | ->[Poliwag][1] |
-#Arcanine
+| [[Growlithe|2]]<- | ->[[Poliwag|1]] |
+# Arcanine
  | 
 --- | ---
 | Type: Fire
 Number: 059| 
 
 ![][3]![][4]
-##Description
+## Description
 Arcanine is a Fire Pokemob. 
-Arcanine evolves from [Growlithe][5].
+Arcanine evolves from [[Growlithe|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Thunder Fang| 
 | -| Bite| 
 | -| Roar| 
+| -| Odor Sleuth| 
 | -| Fire Fang| 
 | 34| Extreme Speed| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Solar Beam| Dig| Double Team| Flamethrower| 
-| Fire Blast| Aerial Ace| Facade| Flame Charge| 
-| Rest| Attract| Thief| Round| 
-| Overheat| Incinerate| Will-O-Wisp| Retaliate| 
-| Giga Impact| Bulldoze| Swagger| Substitute| 
-| Wild Charge| Rock Smash| Secret Power| Snarl| 
-| Confide| Strength| Body Slam| Close Combat| 
-| Covet| Crunch| Double Kick| Double-Edge| 
-| Fire Spin| Flare Blitz| Heat Wave| Howl| 
-| Iron Tail| Thrash| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Bulldoze| Captivate| 
+| Confide| Covet| Dig| Double Team| 
+| Dragon Pulse| Endure| Facade| Fire Blast| 
+| Flame Charge| Flamethrower| Frustration| Giga Impact| 
+| Headbutt| Heat Wave| Helping Hand| Hidden Power| 
+| Hyper Beam| Incinerate| Iron Head| Iron Tail| 
+| Mimic| Mud-Slap| Natural Gift| Outrage| 
+| Overheat| Protect| Rest| Retaliate| 
+| Return| Rock Smash| Round| Safeguard| 
+| Secret Power| Sleep Talk| Snarl| Snore| 
+| Solar Beam| Strength| Substitute| Sunny Day| 
+| Swagger| Swift| Thief| Toxic| 
+| Wild Charge| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Growlithe][6]| [Arcanine][7]| [Houndour][8]| [Houndoom][9]| 
-| [Poochyena][10]| [Mightyena][11]| [Electrike][12]| [Manectric][13]| 
-##Biomes Found in
+| [[Growlithe|6]]| [[Arcanine|7]]| [[Houndour|8]]| [[Houndoom|9]]| 
+| [[Poochyena|10]]| [[Mightyena|11]]| [[Electrike|12]]| [[Manectric|13]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][14]-------[Home][15]
+[[List of Pokemobs|14]]-------[[Home|15]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
 [2]: https://github.com/Thutmose/Pokecube/wiki/Growlithe

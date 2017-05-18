@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Murkrow][2]<- | ->[Misdreavus][1] |
-#Slowking
+| [[Murkrow|2]]<- | ->[[Misdreavus|1]] |
+# Slowking
  | 
 --- | ---
 | Type: Water/Psychic
 Number: 199| 
 
 ![][3]![][4]
-##Description
+## Description
 Slowking is a Water/Psychic Pokemob. 
-Slowking evolves from [Slowpoke][5].
+Slowking evolves from [[Slowpoke|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Heal Pulse| 
@@ -24,33 +24,45 @@ Slowking evolves from [Slowpoke][5].
 | 5| Growl| 
 | 9| Water Gun| 
 | 14| Confusion| 
+| 19| Disable| 
 | 23| Headbutt| 
 | 28| Water Pulse| 
 | 32| Zen Headbutt| 
 | 36| Nasty Plot| 
 | 41| Swagger| 
 | 45| Psychic| 
+| 49| Trump Card| 
+| 54| Psych Up| 
 | 58| Heal Pulse| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Hail| 
-| Sunny Day| Ice Beam| Blizzard| Hyper Beam| 
-| Rain Dance| Earthquake| Dig| Shadow Ball| 
-| Brick Break| Double Team| Flamethrower| Fire Blast| 
-| Facade| Rest| Attract| Round| 
-| Echoed Voice| Focus Blast| Scald| Incinerate| 
-| Giga Impact| Flash| Thunder Wave| Bulldoze| 
-| Dragon Tail| Dream Eater| Grass Knot| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Surf| Strength| Dive| Belch| 
-| Belly Drum| Future Sight| Mud Sport| Snore| 
-| Stomp| 
-##Compatible for Breeding
+| After You| Aqua Tail| Attract| Avalanche| 
+| Blizzard| Block| Body Slam| Brick Break| 
+| Brine| Bulldoze| Calm Mind| Captivate| 
+| Confide| Counter| Dig| Dive| 
+| Double-Edge| Double Team| Dragon Tail| Drain Punch| 
+| Dream Eater| Dynamic Punch| Earthquake| Echoed Voice| 
+| Endure| Facade| Fire Blast| Flamethrower| 
+| Flash| Fling| Focus Blast| Focus Punch| 
+| Foul Play| Frustration| Fury Cutter| Giga Impact| 
+| Grass Knot| Hail| Hyper Beam| Ice Beam| 
+| Ice Punch| Icy Wind| Incinerate| Iron Defense| 
+| Iron Tail| Light Screen| Magic Coat| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Nightmare| Power-Up Punch| Protect| Psyshock| 
+| Quash| Rain Dance| Recycle| Rest| 
+| Return| Rock Smash| Round| Safeguard| 
+| Scald| Secret Power| Seismic Toss| Shadow Ball| 
+| Signal Beam| Skill Swap| Sleep Talk| Snore| 
+| Strength| Substitute| Sunny Day| Surf| 
+| Swift| Telekinesis| Thunder Wave| Toxic| 
+| Trick| Trick Room| Whirlpool| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Slowpoke][6]| [Slowbro][7]| [Slowking][8]| 
-##Biomes Found in
+| [[Slowking|6]]| [[Slowbro|7]]| [[Slowpoke|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| FrozenRiver| 
@@ -70,15 +82,15 @@ Slowking evolves from [Slowpoke][5].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Misdreavus
 [2]: https://github.com/Thutmose/Pokecube/wiki/Murkrow
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowking.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowkingS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[6]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
+[6]: https://github.com/Thutmose/Pokecube/wiki/Slowking
 [7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[8]: https://github.com/Thutmose/Pokecube/wiki/Slowking
+[8]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
 [9]: pokemobList
 [10]: Home

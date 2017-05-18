@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Dusclops][2]<- | ->[Chimecho][1] |
-#Tropius
+| [[Dusclops|2]]<- | ->[[Chimecho|1]] |
+# Tropius
  | 
 --- | ---
 | Type: Grass/Flying
 Number: 357| 
 
 ![][3]![][4]
-##Description
+## Description
 Tropius is a Grass/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Leaf Storm| 
@@ -24,47 +24,54 @@ Tropius is a Grass/Flying Pokemob.
 | 16| Magical Leaf| 
 | 21| Whirlwind| 
 | 26| Leaf Tornado| 
+| 30| Natural Gift| 
 | 36| Air Slash| 
 | 41| Body Slam| 
+| 46| Bestow| 
+| 50| Synthesis| 
 | 56| Solar Beam| 
 | 61| Leaf Storm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Roost| Earthquake| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Round| Steel Wing| Energy Ball| Giga Impact| 
-| Flash| Swords Dance| Bulldoze| Grass Knot| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Cut| Fly| Strength| 
-| Bullet Seed| Curse| Dragon Dance| Headbutt| 
-| Leaf Blade| Leech Seed| Razor Wind| Slam| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Attract| Bulldoze| 
+| Captivate| Confide| Cut| Defog| 
+| Double-Edge| Double Team| Dragon Pulse| Earthquake| 
+| Endure| Energy Ball| Facade| Flash| 
+| Fly| Frustration| Fury Cutter| Giga Drain| 
+| Giga Impact| Grass Knot| Hidden Power| Hyper Beam| 
+| Mimic| Mud-Slap| Nature Power| Ominous Wind| 
+| Outrage| Protect| Rest| Return| 
+| Roar| Rock Smash| Roost| Round| 
+| Safeguard| Secret Power| Seed Bomb| Silver Wind| 
+| Sleep Talk| Snore| Steel Wing| Strength| 
+| Substitute| Sunny Day| Swagger| Swords Dance| 
+| Tailwind| Toxic| Twister| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Bulbasaur][5]| [Ivysaur][6]| [Venusaur][7]| [Vileplume][8]| 
-| [Bellsprout][9]| [Weepinbell][10]| [Victreebel][11]| [Exeggcute][12]| 
-| [Exeggutor][13]| [Tangela][14]| [Bellossom][15]| [Sunkern][16]| 
-| [Sunflora][17]| [Pineco][18]| [Forretress][19]| [Treecko][20]| 
-| [Grovyle][21]| [Sceptile][22]| [Lotad][23]| [Lombre][24]| 
-| [Ludicolo][25]| [Seedot][26]| [Nuzleaf][27]| [Shiftry][28]| 
-| [Roselia][29]| [Tropius][30]| [Budew][31]| [Roserade][32]| 
-| [Cranidos][33]| [Rampardos][34]| [Shieldon][35]| [Bastiodon][36]| 
-| [Cherubi][37]| [Cherrim][38]| [Snover][39]| [Abomasnow][40]| 
-| [Petilil][41]| [Lilligant][42]| [Ferroseed][43]| [Ferrothorn][44]| 
-| [Chespin][45]| [Quilladin][46]| [Chesnaught][47]| [Tyrunt][48]| 
-| [Tyrantrum][49]| [Amaura][50]| [Aurorus][51]| [Phantump][52]| 
-| [Trevenant][53]| 
-##Biomes Found in
+| [[Bulbasaur|5]]| [[Ivysaur|6]]| [[Venusaur|7]]| [[Vileplume|8]]| 
+| [[Bellsprout|9]]| [[Weepinbell|10]]| [[Victreebel|11]]| [[Exeggcute|12]]| 
+| [[Exeggutor|13]]| [[Tangela|14]]| [[Bellossom|15]]| [[Sunkern|16]]| 
+| [[Sunflora|17]]| [[Pineco|18]]| [[Forretress|19]]| [[Treecko|20]]| 
+| [[Grovyle|21]]| [[Mega Sceptile|22]]| [[Sceptile|23]]| [[Lotad|24]]| 
+| [[Lombre|25]]| [[Ludicolo|26]]| [[Seedot|27]]| [[Nuzleaf|28]]| 
+| [[Shiftry|29]]| [[Roselia|30]]| [[Tropius|31]]| [[Budew|32]]| 
+| [[Roserade|33]]| [[Cranidos|34]]| [[Rampardos|35]]| [[Shieldon|36]]| 
+| [[Bastiodon|37]]| [[Cherubi|38]]| [[Cherrim|39]]| [[Snover|40]]| 
+| [[Abomasnow|41]]| [[Petilil|42]]| [[Lilligant|43]]| [[Ferroseed|44]]| 
+| [[Ferrothorn|45]]| [[Chespin|46]]| [[Quilladin|47]]| [[Chesnaught|48]]| 
+| [[Tyrunt|49]]| [[Tyrantrum|50]]| [[Amaura|51]]| [[Aurorus|52]]| 
+| [[Phantump|53]]| [[Trevenant|54]]| [[Gloom|55]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Redwood Taiga Hills M| Birch Forest M| Taiga M| ForestHills| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| Mega Spruce Taiga| 
-| Birch Forest| JungleEdge| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| ForestHills| 
+| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
+| JungleEdge| 
 
-[List of Pokemobs][54]-------[Home][55]
+[[List of Pokemobs|56]]-------[[Home|57]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
 [2]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
@@ -87,37 +94,39 @@ Tropius is a Grass/Flying Pokemob.
 [19]: https://github.com/Thutmose/Pokecube/wiki/Forretress
 [20]: https://github.com/Thutmose/Pokecube/wiki/Treecko
 [21]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[22]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[23]: https://github.com/Thutmose/Pokecube/wiki/Lotad
-[24]: https://github.com/Thutmose/Pokecube/wiki/Lombre
-[25]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
-[26]: https://github.com/Thutmose/Pokecube/wiki/Seedot
-[27]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
-[28]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
-[29]: https://github.com/Thutmose/Pokecube/wiki/Roselia
-[30]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[31]: https://github.com/Thutmose/Pokecube/wiki/Budew
-[32]: https://github.com/Thutmose/Pokecube/wiki/Roserade
-[33]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[34]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[35]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[36]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[37]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
-[38]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
-[39]: https://github.com/Thutmose/Pokecube/wiki/Snover
-[40]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
-[41]: https://github.com/Thutmose/Pokecube/wiki/Petilil
-[42]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
-[43]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
-[44]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
-[45]: https://github.com/Thutmose/Pokecube/wiki/Chespin
-[46]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
-[47]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
-[48]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[49]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
-[50]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[51]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
-[52]: https://github.com/Thutmose/Pokecube/wiki/Phantump
-[53]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
-[54]: pokemobList
-[55]: Home
+[22]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
+[23]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
+[24]: https://github.com/Thutmose/Pokecube/wiki/Lotad
+[25]: https://github.com/Thutmose/Pokecube/wiki/Lombre
+[26]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
+[27]: https://github.com/Thutmose/Pokecube/wiki/Seedot
+[28]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
+[29]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
+[30]: https://github.com/Thutmose/Pokecube/wiki/Roselia
+[31]: https://github.com/Thutmose/Pokecube/wiki/Tropius
+[32]: https://github.com/Thutmose/Pokecube/wiki/Budew
+[33]: https://github.com/Thutmose/Pokecube/wiki/Roserade
+[34]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
+[35]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
+[36]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
+[37]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
+[38]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
+[39]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
+[40]: https://github.com/Thutmose/Pokecube/wiki/Snover
+[41]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
+[42]: https://github.com/Thutmose/Pokecube/wiki/Petilil
+[43]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
+[44]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
+[45]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
+[46]: https://github.com/Thutmose/Pokecube/wiki/Chespin
+[47]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
+[48]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
+[49]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
+[50]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
+[51]: https://github.com/Thutmose/Pokecube/wiki/Amaura
+[52]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
+[53]: https://github.com/Thutmose/Pokecube/wiki/Phantump
+[54]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
+[55]: https://github.com/Thutmose/Pokecube/wiki/Gloom
+[56]: pokemobList
+[57]: Home

@@ -1,39 +1,39 @@
 | | | 
 | --- | --- | 
-| [Salamence][2]<- | ->[Metang][1] |
-#Beldum
+| [[Salamence|2]]<- | ->[[Metang|1]] |
+# Beldum
  | 
 --- | ---
 | Type: Steel/Psychic
 Number: 374| 
 
 ![][3]![][4]
-##Description
+## Description
 Beldum is a Steel/Psychic Pokemob. 
-Beldum evolves into [Metang][5] at Level 20. 
-##Natural Moves List
+Beldum evolves into [[Metang|5]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Take Down| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Iron Defense| Iron Head| Zen Headbutt| Headbutt| 
-##Compatible for Breeding
+| Headbutt| Hold Back| Iron Defense| Iron Head| 
+| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Beldum][6]| [Metang][7]| [Metagross][8]| 
-##Biomes Found in
+| [[Beldum|6]]| [[Metang|7]]| [[Metagross|8]]| [[Mega Metagross|9]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Savanna M| Birch Forest Hills| Extreme Hills M| Savanna Plateau M| 
-| Flower Forest| Cold Taiga M| Roofed Forest M| Birch Forest M| 
-| Ice Plains Spikes| Mega Taiga Hills| JungleHills| Taiga M| 
-| Extreme Hills| ForestHills| Birch Forest Hills M| JungleEdge M| 
-| TaigaHills| Cold Taiga Hills| DesertHills| Extreme Hills+ M| 
-| Jungle M| Meteor Area| Cave| 
+| Birch Forest Hills| Swampland M| Savanna Plateau M| Flower Forest| 
+| Redwood Taiga Hills M| Birch Forest M| Ice Plains Spikes| Mega Taiga Hills| 
+| JungleHills| Extreme Hills| ForestHills| Mesa Plateau F M| 
+| JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
+| Meteor Area| Cave| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|10]]-------[[Home|11]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Metang
 [2]: https://github.com/Thutmose/Pokecube/wiki/Salamence
@@ -43,5 +43,6 @@ Beldum evolves into [Metang][5] at Level 20.
 [6]: https://github.com/Thutmose/Pokecube/wiki/Beldum
 [7]: https://github.com/Thutmose/Pokecube/wiki/Metang
 [8]: https://github.com/Thutmose/Pokecube/wiki/Metagross
-[9]: pokemobList
-[10]: Home
+[9]: https://github.com/Thutmose/Pokecube/wiki/Metagross%20Mega
+[10]: pokemobList
+[11]: Home

@@ -1,57 +1,62 @@
 | | | 
 | --- | --- | 
-| [Jirachi][2]<- | ->[Turtwig][1] |
-#Deoxys
+| [[Jirachi|2]]<- | ->[[Turtwig|1]] |
+# Deoxys
  | 
 --- | ---
 | Type: Psychic
 Number: 386| 
 
 ![][3]![][4]
-##Description
+## Description
 Deoxys is a Psychic Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Leer| 
 | -| Wrap| 
 | 7| Night Shade| 
-| 13| Teleport| 
+| 13| Double Team| 
 | 19| Knock Off| 
 | 25| Pursuit| 
 | 31| Psychic| 
+| 37| Swift| 
+| 43| Psycho Shift| 
 | 49| Zen Headbutt| 
-| 55| Cosmic Power| 
+| 55| Agility| 
 | 61| Recover| 
 | 67| Psycho Boost| 
-| 73| Hyper Beam| 
-##TM or Egg Moves List
+| 73| Extreme Speed| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Hidden Power| 
-| Sunny Day| Ice Beam| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Shadow Ball| Brick Break| 
-| Double Team| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Low Sweep| Round| Focus Blast| 
-| Energy Ball| Charge Beam| Giga Impact| Flash| 
-| Thunder Wave| Rock Slide| Poison Jab| Dream Eater| 
-| Grass Knot| Swagger| Substitute| Flash Cannon| 
-| Rock Smash| Dark Pulse| Power-Up Punch| Confide| 
-| Cut| Strength| Bind| Drain Punch| 
-| Fire Punch| Ice Punch| Icy Wind| Low Kick| 
-| Signal Beam| Snore| Stealth Rock| Thunder Punch| 
-| Focus Punch| Water Pulse| Shock Wave| Secret Power| 
-| Avalanche| Swift| Mud-Slap| 
-##Compatible for Breeding
+| Aerial Ace| Ally Switch| Avalanche| Body Slam| 
+| Brick Break| Calm Mind| Charge Beam| Confide| 
+| Counter| Cut| Dark Pulse| Double-Edge| 
+| Dream Eater| Dynamic Punch| Endure| Energy Ball| 
+| Facade| Flash| Flash Cannon| Fling| 
+| Focus Blast| Frustration| Giga Impact| Grass Knot| 
+| Headbutt| Hidden Power| Hyper Beam| Ice Beam| 
+| Light Screen| Low Sweep| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Poison Jab| 
+| Power-Up Punch| Protect| Psych Up| Psyshock| 
+| Rain Dance| Reflect| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Safeguard| Secret Power| Seismic Toss| Shadow Ball| 
+| Sleep Talk| Solar Beam| Strength| Substitute| 
+| Sunny Day| Swagger| Taunt| Telekinesis| 
+| Thunder| Thunderbolt| Thunder Wave| Torment| 
+| Toxic| Trick Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Deoxys][5]| 
-##Biomes Found in
+| [[Deoxys|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| 
-##Alternate Formes
+## Alternate Formes
 ##Deoxys
 | |
 | --- |
@@ -68,7 +73,7 @@ Deoxys is a Psychic Pokemob.
 | Type: Psychic |
 ![][10]![][11]
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
 [2]: https://github.com/Thutmose/Pokecube/wiki/Jirachi

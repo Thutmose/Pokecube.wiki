@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Wartortle][2]<- | ->[Caterpie][1] |
-#Blastoise
+| [[Wartortle|2]]<- | ->[[Caterpie|1]] |
+# Blastoise
  | 
 --- | ---
 | Type: Water
 Number: 009| 
 
 ![][3]![][4]
-##Description
+## Description
 Blastoise is a Water Pokemob. 
-Blastoise evolves from [Wartortle][5].
+Blastoise evolves from [[Wartortle|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Flash Cannon| 
@@ -26,43 +26,50 @@ Blastoise evolves from [Wartortle][5].
 | 13| Bubble| 
 | 16| Bite| 
 | 20| Rapid Spin| 
+| 24| Protect| 
 | 28| Water Pulse| 
 | 32| Aqua Tail| 
 | 39| Skull Bash| 
 | 46| Iron Defense| 
 | 53| Rain Dance| 
 | 60| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Smack Down| 
-| Earthquake| Dig| Brick Break| Double Team| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Round| Focus Blast| Scald| Giga Impact| 
-| Gyro Ball| Bulldoze| Rock Slide| Dragon Tail| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Dark Pulse| Power-Up Punch| Confide| Surf| 
-| Strength| Waterfall| Dive| Aqua Jet| 
-| Aura Sphere| Brine| Dragon Pulse| Fake Out| 
-| Mirror Coat| Mud Sport| Muddy Water| Yawn| 
-##Compatible for Breeding
+| Attract| Avalanche| Blizzard| Body Slam| 
+| Brick Break| Bulldoze| Captivate| Confide| 
+| Counter| Dark Pulse| Defense Curl| Dig| 
+| Dive| Double-Edge| Double Team| Dragon Pulse| 
+| Dragon Tail| Dynamic Punch| Earthquake| Endure| 
+| Facade| Fling| Focus Blast| Focus Punch| 
+| Frustration| Giga Impact| Gyro Ball| Hail| 
+| Headbutt| Hidden Power| Hydro Cannon| Hyper Beam| 
+| Ice Beam| Ice Punch| Icy Wind| Iron Tail| 
+| Mega Kick| Mega Punch| Mimic| Mud-Slap| 
+| Natural Gift| Outrage| Power-Up Punch| Rest| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Rollout| Round| Scald| 
+| Secret Power| Seismic Toss| Signal Beam| Sleep Talk| 
+| Smack Down| Snore| Strength| Substitute| 
+| Surf| Swagger| Toxic| Waterfall| 
+| Water Pledge| Whirlpool| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle][6]| [Wartortle][7]| [Blastoise][8]| [Torkoal][9]| 
-| [Turtwig][10]| [Grotle][11]| [Torterra][12]| 
-##Biomes Found in
+| [[Squirtle|6]]| [[Wartortle|7]]| [[Blastoise|8]]| [[Torkoal|9]]| 
+| [[Turtwig|10]]| [[Grotle|11]]| [[Torterra|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Blastoise
 | |
 | --- |
 | Type: Water |
 ![][13]![][14]
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Caterpie
 [2]: https://github.com/Thutmose/Pokecube/wiki/Wartortle

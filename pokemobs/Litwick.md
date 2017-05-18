@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Eelektross][2]<- | ->[Lampent][1] |
-#Litwick
+| [[Eelektross|2]]<- | ->[[Lampent|1]] |
+# Litwick
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 607| 
 
 ![][3]![][4]
-##Description
+## Description
 Litwick is a Ghost/Fire Pokemob. 
-Litwick evolves into [Lampent][5] at Level 41. 
-##Natural Moves List
+Litwick evolves into [[Lampent|5]] at Level 41. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Ember| 
@@ -23,33 +23,37 @@ Litwick evolves into [Lampent][5] at Level 41.
 | 13| Night Shade| 
 | 16| Will-O-Wisp| 
 | 20| Flame Burst| 
+| 24| Imprison| 
 | 28| Hex| 
 | 33| Memento| 
 | 38| Inferno| 
 | 43| Curse| 
 | 49| Shadow Ball| 
+| 55| Pain Split| 
 | 61| Overheat| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Solar Beam| Psychic| Double Team| Flamethrower| 
-| Fire Blast| Facade| Flame Charge| Rest| 
-| Attract| Thief| Round| Energy Ball| 
-| Incinerate| Payback| Flash| Dream Eater| 
-| Swagger| Substitute| Secret Power| Dark Pulse| 
-| Confide| Acid| Acid Armor| Captivate| 
-| Clear Smog| Heat Wave| Power Split| 
-##Compatible for Breeding
+| Attract| Calm Mind| Confide| Dark Pulse| 
+| Double Team| Dream Eater| Embargo| Energy Ball| 
+| Facade| Fire Blast| Flame Charge| Flamethrower| 
+| Flash| Frustration| Heat Wave| Hidden Power| 
+| Incinerate| Payback| Protect| Psychic| 
+| Psych Up| Rest| Return| Round| 
+| Safeguard| Secret Power| Shock Wave| Sleep Talk| 
+| Snore| Solar Beam| Spite| Substitute| 
+| Sunny Day| Swagger| Taunt| Telekinesis| 
+| Thief| Toxic| Trick| Trick Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick][6]| [Lampent][7]| [Chandelure][8]| 
-##Biomes Found in
+| [[Litwick|6]]| [[Lampent|7]]| [[Chandelure|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| Hell| 
+| Roofed Forest M| Roofed Forest| Hell| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Lampent
 [2]: https://github.com/Thutmose/Pokecube/wiki/Eelektross

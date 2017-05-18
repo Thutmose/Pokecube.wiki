@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Fearow][2]<- | ->[Arbok][1] |
-#Ekans
+| [[Fearow|2]]<- | ->[[Arbok|1]] |
+# Ekans
  | 
 --- | ---
 | Type: Poison
 Number: 023| 
 
 ![][3]![][4]
-##Description
+## Description
 Ekans is a Poison Pokemob. 
-Ekans evolves into [Arbok][5] at Level 22. 
-##Natural Moves List
+Ekans evolves into [[Arbok|5]] at Level 22. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Wrap| 
@@ -21,39 +21,47 @@ Ekans evolves into [Arbok][5] at Level 22.
 | 12| Glare| 
 | 17| Screech| 
 | 20| Acid| 
+| 25| Stockpile| 
+| 25| Swallow| 
+| 25| Spit Up| 
 | 28| Acid Spray| 
 | 33| Mud Bomb| 
+| 36| Gastro Acid| 
 | 38| Belch| 
+| 41| Haze| 
 | 44| Coil| 
 | 49| Gunk Shot| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Venoshock| Hidden Power| Sunny Day| 
-| Rain Dance| Earthquake| Dig| Double Team| 
-| Sludge Wave| Sludge Bomb| Rock Tomb| Facade| 
-| Rest| Attract| Thief| Round| 
-| Payback| Bulldoze| Rock Slide| Infestation| 
-| Poison Jab| Swagger| Substitute| Secret Power| 
-| Dark Pulse| Confide| Strength| Iron Tail| 
-| Poison Fang| Poison Tail| Pursuit| Scary Face| 
-| Slam| Sucker Punch| 
-##Compatible for Breeding
+| Aqua Tail| Attract| Bind| Body Slam| 
+| Bulldoze| Captivate| Confide| Dark Pulse| 
+| Dig| Double-Edge| Double Team| Earthquake| 
+| Endure| Facade| Frustration| Giga Drain| 
+| Headbutt| Hidden Power| Infestation| Iron Tail| 
+| Mimic| Natural Gift| Payback| Poison Jab| 
+| Protect| Rain Dance| Rest| Return| 
+| Rock Slide| Rock Tomb| Round| Secret Power| 
+| Seed Bomb| Sleep Talk| Sludge Bomb| Sludge Wave| 
+| Snatch| Snore| Spite| Strength| 
+| Substitute| Sunny Day| Swagger| Thief| 
+| Torment| Toxic| Venoshock| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans][6]| [Arbok][7]| [Dunsparce][8]| [Snivy][9]| 
-| [Servine][10]| [Serperior][11]| 
-##Biomes Found in
+| [[Ekans|6]]| [[Arbok|7]]| [[Dunsparce|8]]| [[Snivy|9]]| 
+| [[Servine|10]]| [[Serperior|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Arbok
 [2]: https://github.com/Thutmose/Pokecube/wiki/Fearow

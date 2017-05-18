@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Yanma][2]<- | ->[Quagsire][1] |
-#Wooper
+| [[Yanma|2]]<- | ->[[Quagsire|1]] |
+# Wooper
  | 
 --- | ---
 | Type: Water/Ground
 Number: 194| 
 
 ![][3]![][4]
-##Description
+## Description
 Wooper is a Water/Ground Pokemob. 
-Wooper evolves into [Quagsire][5] at Level 20. 
-##Natural Moves List
+Wooper evolves into [[Quagsire|5]] at Level 20. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Water Gun| 
@@ -24,30 +24,36 @@ Wooper evolves into [Quagsire][5] at Level 20.
 | 29| Yawn| 
 | 33| Earthquake| 
 | 37| Rain Dance| 
+| 43| Mist| 
+| 43| Haze| 
 | 47| Muddy Water| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Hidden Power| Ice Beam| 
-| Blizzard| Dig| Double Team| Sludge Wave| 
-| Sludge Bomb| Sandstorm| Facade| Rest| 
-| Attract| Round| Scald| Flash| 
-| Bulldoze| Infestation| Swagger| Substitute| 
-| Rock Smash| Secret Power| Confide| Surf| 
-| Waterfall| Dive| Acid Spray| Ancient Power| 
-| Body Slam| Counter| Curse| Double Kick| 
-| Recover| 
-##Compatible for Breeding
+| After You| Aqua Tail| Attract| Blizzard| 
+| Bulldoze| Captivate| Confide| Defense Curl| 
+| Dig| Dive| Double-Edge| Double Team| 
+| Dynamic Punch| Earth Power| Endure| Facade| 
+| Flash| Frustration| Hail| Headbutt| 
+| Hidden Power| Ice Beam| Ice Punch| Icy Wind| 
+| Infestation| Iron Tail| Mimic| Mud-Slap| 
+| Natural Gift| Protect| Rest| Return| 
+| Rock Smash| Rollout| Round| Safeguard| 
+| Sandstorm| Scald| Secret Power| Sleep Talk| 
+| Sludge Bomb| Sludge Wave| Snore| Substitute| 
+| Surf| Swagger| Toxic| Waterfall| 
+| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Wooper][6]| [Quagsire][7]| [Mudkip][8]| [Marshtomp][9]| 
-| [Swampert][10]| 
-##Biomes Found in
+| [[Wooper|6]]| [[Quagsire|7]]| [[Mudkip|8]]| [[Marshtomp|9]]| 
+| [[Mega Swampert|10]]| [[Swampert|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| Cave| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
 [2]: https://github.com/Thutmose/Pokecube/wiki/Yanma
@@ -58,6 +64,7 @@ Wooper evolves into [Quagsire][5] at Level 20.
 [7]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
 [8]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
 [9]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
-[10]: https://github.com/Thutmose/Pokecube/wiki/Swampert
-[11]: pokemobList
-[12]: Home
+[10]: https://github.com/Thutmose/Pokecube/wiki/Swampert%20Mega
+[11]: https://github.com/Thutmose/Pokecube/wiki/Swampert
+[12]: pokemobList
+[13]: Home

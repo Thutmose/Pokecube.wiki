@@ -1,52 +1,60 @@
 | | | 
 | --- | --- | 
-| [Drifblim][2]<- | ->[Honchkrow][1] |
-#Mismagius
+| [[Drifblim|2]]<- | ->[[Honchkrow|1]] |
+# Mismagius
  | 
 --- | ---
 | Type: Ghost
 Number: 429| 
 
 ![][3]![][4]
-##Description
+## Description
 Mismagius is a Ghost Pokemob. 
-Mismagius evolves from [Misdreavus][5].
+Mismagius evolves from [[Misdreavus|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Mystical Fire| 
 | -| Power Gem| 
 | -| Phantom Force| 
+| -| Lucky Chant| 
 | -| Magical Leaf| 
 | -| Growl| 
 | -| Psywave| 
+| -| Spite| 
 | -| Astonish| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Rain Dance| Thunderbolt| Thunder| 
-| Psychic| Shadow Ball| Double Team| Aerial Ace| 
-| Facade| Rest| Attract| Thief| 
-| Round| Echoed Voice| Energy Ball| Charge Beam| 
-| Will-O-Wisp| Payback| Giga Impact| Flash| 
-| Thunder Wave| Dream Eater| Swagger| Substitute| 
-| Secret Power| Dark Pulse| Dazzling Gleam| Confide| 
-| Curse| Memento| Nasty Plot| Ominous Wind| 
-| Screech| Shadow Sneak| Sucker Punch| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Calm Mind| Captivate| 
+| Charge Beam| Confide| Dark Pulse| Dazzling Gleam| 
+| Double Team| Dream Eater| Echoed Voice| Embargo| 
+| Endure| Energy Ball| Facade| Flash| 
+| Foul Play| Frustration| Giga Impact| Headbutt| 
+| Heal Bell| Hidden Power| Hyper Beam| Hyper Voice| 
+| Icy Wind| Magic Coat| Magic Room| Natural Gift| 
+| Pain Split| Payback| Protect| Psychic| 
+| Psych Up| Rain Dance| Rest| Return| 
+| Round| Secret Power| Shadow Ball| Shock Wave| 
+| Skill Swap| Sleep Talk| Snatch| Snore| 
+| Substitute| Sunny Day| Swagger| Swift| 
+| Taunt| Telekinesis| Thief| Thunder| 
+| Thunderbolt| Thunder Wave| Torment| Toxic| 
+| Trick| Trick Room| Uproar| Will-O-Wisp| 
+| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Gastly][6]| [Haunter][7]| [Gengar][8]| [Misdreavus][9]| 
-| [Duskull][10]| [Dusclops][11]| [Mismagius][12]| [Spiritomb][13]| 
-| [Dusknoir][14]| 
-##Biomes Found in
+| [[Gastly|6]]| [[Haunter|7]]| [[Gengar|8]]| [[Misdreavus|9]]| 
+| [[Duskull|10]]| [[Dusclops|11]]| [[Mismagius|12]]| [[Spiritomb|13]]| 
+| [[Dusknoir|14]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| 
+| Roofed Forest M| Roofed Forest| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
 [2]: https://github.com/Thutmose/Pokecube/wiki/Drifblim

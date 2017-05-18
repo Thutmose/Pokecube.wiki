@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Mantine][2]<- | ->[Houndour][1] |
-#Skarmory
+| [[Mantine|2]]<- | ->[[Houndour|1]] |
+# Skarmory
  | 
 --- | ---
 | Type: Steel/Flying
 Number: 227| 
 
 ![][3]![][4]
-##Description
+## Description
 Skarmory is a Steel/Flying Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Leer| 
@@ -30,39 +30,45 @@ Skarmory is a Steel/Flying Pokemob.
 | 45| Air Slash| 
 | 50| Autotomize| 
 | 53| Night Slash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Roost| Double Team| Sandstorm| Rock Tomb| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Round| Sky Drop| Payback| 
-| Flash| Swords Dance| Rock Slide| X-Scissor| 
-| Swagger| Substitute| Flash Cannon| Rock Smash| 
-| Secret Power| Dark Pulse| Confide| Cut| 
-| Fly| Assurance| Brave Bird| Curse| 
-| Drill Peck| Pursuit| Sky Attack| Stealth Rock| 
-| Whirlwind| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Captivate| Confide| 
+| Counter| Cut| Dark Pulse| Defog| 
+| Double-Edge| Double Team| Facade| Flash| 
+| Flash Cannon| Fly| Frustration| Fury Cutter| 
+| Hidden Power| Icy Wind| Iron Defense| Iron Head| 
+| Mimic| Mud-Slap| Natural Gift| Ominous Wind| 
+| Payback| Pluck| Protect| Rest| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Roost| Round| Sandstorm| 
+| Secret Power| Sky Attack| Sky Drop| Sleep Talk| 
+| Snore| Stealth Rock| Substitute| Sunny Day| 
+| Swagger| Swords Dance| Tailwind| Taunt| 
+| Thief| Torment| Toxic| Twister| 
+| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][5]| [Pidgeotto][6]| [Pidgeot][7]| [Spearow][8]| 
-| [Fearow][9]| [Psyduck][10]| [Golduck][11]| [Farfetch'd][12]| 
-| [Doduo][13]| [Dodrio][14]| [Aerodactyl][15]| [Hoothoot][16]| 
-| [Noctowl][17]| [Natu][18]| [Xatu][19]| [Delibird][20]| 
-| [Skarmory][21]| [Torchic][22]| [Combusken][23]| [Blaziken][24]| 
-| [Taillow][25]| [Swellow][26]| [Wingull][27]| [Pelipper][28]| 
-| [Swablu][29]| [Piplup][30]| [Prinplup][31]| [Empoleon][32]| 
-| [Starly][33]| [Staravia][34]| [Staraptor][35]| [Honchkrow][36]| 
-| [Pidove][37]| [Tranquill][38]| [Unfezant][39]| [Sigilyph][40]| 
-| [Fletchling][41]| [Fletchinder][42]| [Talonflame][43]| 
-##Biomes Found in
+| [[Pidgey|5]]| [[Pidgeotto|6]]| [[Pidgeot|7]]| [[Spearow|8]]| 
+| [[Fearow|9]]| [[Psyduck|10]]| [[Golduck|11]]| [[Farfetch'd|12]]| 
+| [[Doduo|13]]| [[Dodrio|14]]| [[Aerodactyl|15]]| [[Hoothoot|16]]| 
+| [[Noctowl|17]]| [[Natu|18]]| [[Xatu|19]]| [[Delibird|20]]| 
+| [[Skarmory|21]]| [[Torchic|22]]| [[Combusken|23]]| [[Blaziken|24]]| 
+| [[Taillow|25]]| [[Swellow|26]]| [[Wingull|27]]| [[Pelipper|28]]| 
+| [[Swablu|29]]| [[Piplup|30]]| [[Prinplup|31]]| [[Empoleon|32]]| 
+| [[Starly|33]]| [[Staravia|34]]| [[Staraptor|35]]| [[Honchkrow|36]]| 
+| [[Pidove|37]]| [[Tranquill|38]]| [[Unfezant|39]]| [[Sigilyph|40]]| 
+| [[Fletchling|41]]| [[Fletchinder|42]]| [[Talonflame|43]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Ice Plains| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Ice Plains| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Jungle M| 
 
-[List of Pokemobs][44]-------[Home][45]
+[[List of Pokemobs|44]]-------[[Home|45]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Houndour
 [2]: https://github.com/Thutmose/Pokecube/wiki/Mantine

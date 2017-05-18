@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Torchic][2]<- | ->[Blaziken][1] |
-#Combusken
+| [[Torchic|2]]<- | ->[[Blaziken|1]] |
+# Combusken
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 256| 
 
 ![][3]![][4]
-##Description
+## Description
 Combusken is a Fire/Fighting Pokemob. 
-Combusken evolves into [Blaziken][5] at Level 36. Combusken evolves from [Torchic][6].
+Combusken evolves into [[Blaziken|5]] at Level 36. Combusken evolves from [[Torchic|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -31,44 +31,52 @@ Combusken evolves into [Blaziken][5] at Level 36. Combusken evolves from [Torchi
 | 47| Mirror Move| 
 | 53| Sky Uppercut| 
 | 58| Flare Blitz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Toxic| Hidden Power| Sunny Day| 
-| Dig| Brick Break| Double Team| Flamethrower| 
-| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Low Sweep| Round| 
-| Echoed Voice| Overheat| Focus Blast| Incinerate| 
-| Will-O-Wisp| Shadow Claw| Swords Dance| Rock Slide| 
-| Poison Jab| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Cut| 
-| Strength| Agility| Counter| Crush Claw| 
-| Curse| Feint| Flame Burst| Last Resort| 
-| Low Kick| Night Slash| Smelling Salts| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Bounce| 
+| Brick Break| Captivate| Confide| Cut| 
+| Dig| Double-Edge| Double Team| Dual Chop| 
+| Dynamic Punch| Echoed Voice| Facade| Fire Blast| 
+| Fire Pledge| Fire Punch| Flamethrower| Fling| 
+| Focus Blast| Focus Punch| Frustration| Fury Cutter| 
+| Headbutt| Heat Wave| Helping Hand| Hidden Power| 
+| Hone Claws| Incinerate| Last Resort| Low Kick| 
+| Low Sweep| Mega Kick| Mega Punch| Mimic| 
+| Mud-Slap| Natural Gift| Overheat| Poison Jab| 
+| Power-Up Punch| Protect| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Round| 
+| Secret Power| Seismic Toss| Shadow Claw| Sleep Talk| 
+| Snore| Strength| Substitute| Sunny Day| 
+| Swagger| Swift| Swords Dance| Thunder Punch| 
+| Toxic| Vacuum Wave| Will-O-Wisp| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][7]| [Pidgeotto][8]| [Pidgeot][9]| [Spearow][10]| 
-| [Fearow][11]| [Psyduck][12]| [Golduck][13]| [Farfetch'd][14]| 
-| [Doduo][15]| [Dodrio][16]| [Aerodactyl][17]| [Hoothoot][18]| 
-| [Noctowl][19]| [Natu][20]| [Xatu][21]| [Delibird][22]| 
-| [Skarmory][23]| [Tyrogue][24]| [Torchic][25]| [Combusken][26]| 
-| [Blaziken][27]| [Taillow][28]| [Swellow][29]| [Wingull][30]| 
-| [Pelipper][31]| [Swablu][32]| [Piplup][33]| [Prinplup][34]| 
-| [Empoleon][35]| [Starly][36]| [Staravia][37]| [Staraptor][38]| 
-| [Honchkrow][39]| [Pidove][40]| [Tranquill][41]| [Unfezant][42]| 
-| [Sigilyph][43]| [Fletchling][44]| [Fletchinder][45]| [Talonflame][46]| 
-##Biomes Found in
+| [[Pidgey|7]]| [[Pidgeotto|8]]| [[Pidgeot|9]]| [[Spearow|10]]| 
+| [[Fearow|11]]| [[Psyduck|12]]| [[Golduck|13]]| [[Machop|14]]| 
+| [[Machoke|15]]| [[Machamp|16]]| [[Farfetch'd|17]]| [[Doduo|18]]| 
+| [[Dodrio|19]]| [[Hitmonlee|20]]| [[Hitmonchan|21]]| [[Aerodactyl|22]]| 
+| [[Hoothoot|23]]| [[Noctowl|24]]| [[Natu|25]]| [[Xatu|26]]| 
+| [[Delibird|27]]| [[Skarmory|28]]| [[Tyrogue|29]]| [[Torchic|30]]| 
+| [[Combusken|31]]| [[Blaziken|32]]| [[Taillow|33]]| [[Swellow|34]]| 
+| [[Wingull|35]]| [[Pelipper|36]]| [[Shroomish|37]]| [[Breloom|38]]| 
+| [[Makuhita|39]]| [[Hariyama|40]]| [[Meditite|41]]| [[Meditite|42]]| 
+| [[Medicham|43]]| [[Swablu|44]]| [[Piplup|45]]| [[Prinplup|46]]| 
+| [[Empoleon|47]]| [[Starly|48]]| [[Staravia|49]]| [[Staraptor|50]]| 
+| [[Honchkrow|51]]| [[Pidove|52]]| [[Tranquill|53]]| [[Unfezant|54]]| 
+| [[Sigilyph|55]]| [[Fletchling|56]]| [[Fletchinder|57]]| [[Talonflame|58]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][47]-------[Home][48]
+[[List of Pokemobs|59]]-------[[Home|60]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
 [2]: https://github.com/Thutmose/Pokecube/wiki/Torchic
@@ -83,38 +91,50 @@ Combusken evolves into [Blaziken][5] at Level 36. Combusken evolves from [Torchi
 [11]: https://github.com/Thutmose/Pokecube/wiki/Fearow
 [12]: https://github.com/Thutmose/Pokecube/wiki/Psyduck
 [13]: https://github.com/Thutmose/Pokecube/wiki/Golduck
-[14]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd
-[15]: https://github.com/Thutmose/Pokecube/wiki/Doduo
-[16]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
-[17]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
-[18]: https://github.com/Thutmose/Pokecube/wiki/Hoothoot
-[19]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
-[20]: https://github.com/Thutmose/Pokecube/wiki/Natu
-[21]: https://github.com/Thutmose/Pokecube/wiki/Xatu
-[22]: https://github.com/Thutmose/Pokecube/wiki/Delibird
-[23]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
-[24]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[25]: https://github.com/Thutmose/Pokecube/wiki/Torchic
-[26]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[27]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[28]: https://github.com/Thutmose/Pokecube/wiki/Taillow
-[29]: https://github.com/Thutmose/Pokecube/wiki/Swellow
-[30]: https://github.com/Thutmose/Pokecube/wiki/Wingull
-[31]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
-[32]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[33]: https://github.com/Thutmose/Pokecube/wiki/Piplup
-[34]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
-[35]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
-[36]: https://github.com/Thutmose/Pokecube/wiki/Starly
-[37]: https://github.com/Thutmose/Pokecube/wiki/Staravia
-[38]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
-[39]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
-[40]: https://github.com/Thutmose/Pokecube/wiki/Pidove
-[41]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
-[42]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
-[43]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
-[44]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
-[45]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
-[46]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
-[47]: pokemobList
-[48]: Home
+[14]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[15]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[16]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[17]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd
+[18]: https://github.com/Thutmose/Pokecube/wiki/Doduo
+[19]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
+[20]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
+[21]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[22]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
+[23]: https://github.com/Thutmose/Pokecube/wiki/Hoothoot
+[24]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
+[25]: https://github.com/Thutmose/Pokecube/wiki/Natu
+[26]: https://github.com/Thutmose/Pokecube/wiki/Xatu
+[27]: https://github.com/Thutmose/Pokecube/wiki/Delibird
+[28]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
+[29]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[30]: https://github.com/Thutmose/Pokecube/wiki/Torchic
+[31]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[32]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[33]: https://github.com/Thutmose/Pokecube/wiki/Taillow
+[34]: https://github.com/Thutmose/Pokecube/wiki/Swellow
+[35]: https://github.com/Thutmose/Pokecube/wiki/Wingull
+[36]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
+[37]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[38]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[39]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
+[40]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
+[41]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
+[42]: https://github.com/Thutmose/Pokecube/wiki/Meditite
+[43]: https://github.com/Thutmose/Pokecube/wiki/Medicham
+[44]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[45]: https://github.com/Thutmose/Pokecube/wiki/Piplup
+[46]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
+[47]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
+[48]: https://github.com/Thutmose/Pokecube/wiki/Starly
+[49]: https://github.com/Thutmose/Pokecube/wiki/Staravia
+[50]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
+[51]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[52]: https://github.com/Thutmose/Pokecube/wiki/Pidove
+[53]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
+[54]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
+[55]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
+[56]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
+[57]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
+[58]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
+[59]: pokemobList
+[60]: Home

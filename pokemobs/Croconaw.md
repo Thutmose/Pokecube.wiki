@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Totodile][2]<- | ->[Feraligatr][1] |
-#Croconaw
+| [[Totodile|2]]<- | ->[[Feraligatr|1]] |
+# Croconaw
  | 
 --- | ---
 | Type: Water
 Number: 159| 
 
 ![][3]![][4]
-##Description
+## Description
 Croconaw is a Water Pokemob. 
-Croconaw evolves into [Feraligatr][5] at Level 30. Croconaw evolves from [Totodile][6].
+Croconaw evolves into [[Feraligatr|5]] at Level 30. Croconaw evolves from [[Totodile|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
@@ -23,6 +23,7 @@ Croconaw evolves into [Feraligatr][5] at Level 30. Croconaw evolves from [Totodi
 | 13| Bite| 
 | 15| Scary Face| 
 | 21| Ice Fang| 
+| 24| Flail| 
 | 30| Crunch| 
 | 33| Chip Away| 
 | 39| Slash| 
@@ -31,31 +32,36 @@ Croconaw evolves into [Feraligatr][5] at Level 30. Croconaw evolves from [Totodi
 | 51| Aqua Tail| 
 | 57| Superpower| 
 | 60| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Roar| Toxic| 
-| Hail| Hidden Power| Ice Beam| Blizzard| 
-| Rain Dance| Dig| Brick Break| Double Team| 
-| Rock Tomb| Aerial Ace| Facade| Rest| 
-| Attract| Round| Scald| Shadow Claw| 
-| Swords Dance| Rock Slide| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Cut| Surf| Strength| Waterfall| 
-| Dive| Ancient Power| Aqua Jet| Dragon Dance| 
-| Fake Tears| Flatter| Ice Punch| Metal Claw| 
-| Mud Sport| Water Pulse| Water Sport| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Block| 
+| Body Slam| Brick Break| Captivate| Confide| 
+| Counter| Cut| Dig| Dive| 
+| Double-Edge| Double Team| Dragon Claw| Dynamic Punch| 
+| Endure| Facade| Fling| Focus Punch| 
+| Frustration| Fury Cutter| Hail| Headbutt| 
+| Hidden Power| Hone Claws| Ice Beam| Ice Punch| 
+| Icy Wind| Iron Tail| Low Kick| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Power-Up Punch| Protect| Rain Dance| Rest| 
+| Return| Roar| Rock Slide| Rock Smash| 
+| Rock Tomb| Round| Scald| Secret Power| 
+| Seismic Toss| Shadow Claw| Sleep Talk| Snore| 
+| Spite| Strength| Substitute| Surf| 
+| Swagger| Swords Dance| Toxic| Uproar| 
+| Waterfall| Water Pledge| Water Pulse| Whirlpool| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Totodile][7]| [Croconaw][8]| [Feraligatr][9]| [Sandile][10]| 
-| [Krokorok][11]| [Krookodile][12]| 
-##Biomes Found in
+| [[Totodile|7]]| [[Croconaw|8]]| [[Feraligatr|9]]| [[Sandile|10]]| 
+| [[Krokorok|11]]| [[Krookodile|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
 [2]: https://github.com/Thutmose/Pokecube/wiki/Totodile

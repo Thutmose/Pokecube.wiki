@@ -1,54 +1,66 @@
 | | | 
 | --- | --- | 
-| [Amoonguss][2]<- | ->[Joltik][1] |
-#Alomomola
+| [[Amoonguss|2]]<- | ->[[Joltik|1]] |
+# Alomomola
  | 
 --- | ---
 | Type: Water
 Number: 594| 
 
 ![][3]![][4]
-##Description
+## Description
 Alomomola is a Water Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Hydro Pump| 
+| -| Wide Guard| 
+| -| Healing Wish| 
 | -| Pound| 
 | -| Water Sport| 
+| 5| Aqua Ring| 
 | 9| Aqua Jet| 
 | 13| Double Slap| 
 | 17| Heal Pulse| 
+| 21| Protect| 
 | 25| Water Pulse| 
 | 29| Wake-Up Slap| 
+| 33| Soak| 
 | 37| Wish| 
 | 41| Brine| 
+| 45| Safeguard| 
+| 49| Helping Hand| 
+| 53| Wide Guard| 
+| 57| Healing Wish| 
 | 61| Hydro Pump| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hail| Hidden Power| 
-| Ice Beam| Blizzard| Rain Dance| Psychic| 
-| Shadow Ball| Double Team| Facade| Rest| 
-| Attract| Round| Scald| Swagger| 
-| Substitute| Secret Power| Confide| Surf| 
-| Waterfall| Dive| Mirror Coat| Tickle| 
-##Compatible for Breeding
+| Attract| Blizzard| Bounce| Calm Mind| 
+| Confide| Dive| Double Team| Facade| 
+| Frustration| Hail| Hidden Power| Ice Beam| 
+| Icy Wind| Knock Off| Light Screen| Magic Coat| 
+| Pain Split| Psychic| Psych Up| Rain Dance| 
+| Rest| Return| Round| Scald| 
+| Secret Power| Shadow Ball| Sleep Talk| Snore| 
+| Substitute| Surf| Swagger| Toxic| 
+| Waterfall| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Goldeen][5]| [Seaking][6]| [Magikarp][7]| [Chinchou][8]| 
-| [Lanturn][9]| [Qwilfish][10]| [Remoraid][11]| [Carvanha][12]| 
-| [Sharpedo][13]| [Barboach][14]| [Whiscash][15]| [Feebas][16]| 
-| [Huntail][17]| [Gorebyss][18]| [Relicanth][19]| [Alomomola][20]| 
-| [Stunfisk][21]| 
-##Biomes Found in
+| [[Goldeen|5]]| [[Seaking|6]]| [[Magikarp|7]]| [[Chinchou|8]]| 
+| [[Lanturn|9]]| [[Qwilfish|10]]| [[Remoraid|11]]| [[Carvanha|12]]| 
+| [[Sharpedo|13]]| [[Barboach|14]]| [[Whiscash|15]]| [[Feebas|16]]| 
+| [[Huntail|17]]| [[Gorebyss|18]]| [[Relicanth|19]]| [[Alomomola|20]]| 
+| [[Stunfisk|21]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[List of Pokemobs][22]-------[Home][23]
+[[List of Pokemobs|22]]-------[[Home|23]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Joltik
 [2]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss

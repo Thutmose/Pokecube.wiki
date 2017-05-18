@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Metagross][2]<- | ->[Regice][1] |
-#Regirock
+| [[Metagross|2]]<- | ->[[Regice|1]] |
+# Regirock
  | 
 --- | ---
 | Type: Rock
 Number: 377| 
 
 ![][3]![][4]
-##Description
+## Description
 Regirock is a Rock Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Explosion| 
@@ -27,29 +27,41 @@ Regirock is a Rock Pokemob.
 | 37| Iron Defense| 
 | 43| Stone Edge| 
 | 49| Hammer Arm| 
+| 55| Lock-On| 
 | 55| Zap Cannon| 
 | 61| Superpower| 
 | 67| Hyper Beam| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Smack Down| 
-| Thunderbolt| Thunder| Earthquake| Dig| 
-| Brick Break| Double Team| Sandstorm| Rock Tomb| 
-| Facade| Rest| Round| Focus Blast| 
-| Giga Impact| Rock Polish| Thunder Wave| Rock Slide| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Power-Up Punch| Confide| Strength| 
-##Compatible for Breeding
+| Block| Body Slam| Brick Break| Confide| 
+| Counter| Defense Curl| Dig| Double-Edge| 
+| Double Team| Drain Punch| Dynamic Punch| Earth Power| 
+| Earthquake| Endure| Facade| Fire Punch| 
+| Fling| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Gravity| Headbutt| Hidden Power| 
+| Ice Punch| Iron Head| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Power-Up Punch| 
+| Protect| Psych Up| Rest| Return| 
+| Rock Polish| Rock Slide| Rock Smash| Rock Tomb| 
+| Rollout| Round| Safeguard| Sandstorm| 
+| Secret Power| Seismic Toss| Self-Destruct| Shock Wave| 
+| Sleep Talk| Smack Down| Snore| Stealth Rock| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Thunder| Thunderbolt| Thunder Punch| Thunder Wave| 
+| Toxic| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Regirock][5]| 
-##Biomes Found in
+| [[Regirock|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Roofed Forest M| Extreme Hills| Birch Forest Hills M| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Jungle M| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Regice
 [2]: https://github.com/Thutmose/Pokecube/wiki/Metagross

@@ -1,21 +1,22 @@
 | | | 
 | --- | --- | 
-| [Heracross][2]<- | ->[Teddiursa][1] |
-#Sneasel
+| [[Heracross|2]]<- | ->[[Teddiursa|1]] |
+# Sneasel
  | 
 --- | ---
 | Type: Dark/Ice
 Number: 215| 
 
 ![][3]![][4]
-##Description
+## Description
 Sneasel is a Dark/Ice Pokemob. 
-Sneasel evolves into [Weavile][5] when given a Iron Axe. 
-##Natural Moves List
+Sneasel evolves into [[Weavile|5]] when given a Iron Axe. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Scratch| 
 | -| Leer| 
+| -| Taunt| 
 | 8| Quick Attack| 
 | 10| Feint Attack| 
 | 14| Icy Wind| 
@@ -23,40 +24,48 @@ Sneasel evolves into [Weavile][5] when given a Iron Axe.
 | 20| Agility| 
 | 22| Metal Claw| 
 | 25| Hone Claws| 
+| 28| Beat Up| 
 | 32| Screech| 
 | 35| Slash| 
+| 40| Snatch| 
+| 44| Punishment| 
 | 47| Ice Shard| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hail| Hidden Power| 
-| Sunny Day| Ice Beam| Blizzard| Rain Dance| 
-| Dig| Shadow Ball| Brick Break| Double Team| 
-| Aerial Ace| Facade| Rest| Attract| 
-| Thief| Low Sweep| Round| False Swipe| 
-| Shadow Claw| Payback| Retaliate| Swords Dance| 
-| X-Scissor| Poison Jab| Dream Eater| Swagger| 
-| Substitute| Rock Smash| Secret Power| Snarl| 
-| Dark Pulse| Power-Up Punch| Confide| Cut| 
-| Surf| Strength| Avalanche| Bite| 
-| Counter| Crush Claw| Double Hit| Fake Out| 
-| Feint| Ice Punch| Icicle Crash| Pursuit| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Brick Break| 
+| Calm Mind| Captivate| Confide| Cut| 
+| Dark Pulse| Defense Curl| Dig| Double-Edge| 
+| Double Team| Dream Eater| Dynamic Punch| Embargo| 
+| Endure| Facade| False Swipe| Fling| 
+| Focus Punch| Foul Play| Frustration| Fury Cutter| 
+| Hail| Headbutt| Hidden Power| Ice Beam| 
+| Ice Punch| Iron Tail| Knock Off| Low Kick| 
+| Low Sweep| Mimic| Mud-Slap| Natural Gift| 
+| Nightmare| Payback| Poison Jab| Power-Up Punch| 
+| Protect| Psych Up| Rain Dance| Reflect| 
+| Rest| Retaliate| Return| Rock Smash| 
+| Round| Secret Power| Shadow Ball| Shadow Claw| 
+| Sleep Talk| Snarl| Snore| Spite| 
+| Strength| Substitute| Sunny Day| Surf| 
+| Swagger| Swift| Swords Dance| Thief| 
+| Torment| Toxic| Whirlpool| X-Scissor| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Quilava][6]| [Typhlosion][7]| [Furret][8]| [Sneasel][9]| 
-| [Zigzagoon][10]| [Linoone][11]| [Buizel][12]| [Floatzel][13]| 
-| [Weavile][14]| [Oshawott][15]| [Dewott][16]| [Samurott][17]| 
-| [Patrat][18]| [Watchog][19]| 
-##Biomes Found in
+| [[Quilava|6]]| [[Typhlosion|7]]| [[Furret|8]]| [[Sneasel|9]]| 
+| [[Zigzagoon|10]]| [[Linoone|11]]| [[Buizel|12]]| [[Floatzel|13]]| 
+| [[Weavile|14]]| [[Oshawott|15]]| [[Dewott|16]]| [[Samurott|17]]| 
+| [[Patrat|18]]| [[Watchog|19]]| [[Sentret|20]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| FrozenOcean| Cold Taiga M| The End| 
-| Ice Plains Spikes| Mega Taiga Hills| Cold Beach| Ice Mountains| 
-| TaigaHills| Ice Plains| Cold Taiga Hills| Cold Taiga| 
-| Mega Taiga| Taiga| Cave| 
+| Ice Plains Spikes| Mega Taiga Hills| Cold Beach| Taiga M| 
+| Ice Mountains| TaigaHills| Ice Plains| Cold Taiga Hills| 
+| Cold Taiga| Mega Taiga| Taiga| Cave| 
 
-[List of Pokemobs][20]-------[Home][21]
+[[List of Pokemobs|21]]-------[[Home|22]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa
 [2]: https://github.com/Thutmose/Pokecube/wiki/Heracross
@@ -77,5 +86,6 @@ Sneasel evolves into [Weavile][5] when given a Iron Axe.
 [17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
 [18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
 [19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
+[21]: pokemobList
+[22]: Home

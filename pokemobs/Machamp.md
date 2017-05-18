@@ -1,26 +1,28 @@
 | | | 
 | --- | --- | 
-| [Machoke][2]<- | ->[Bellsprout][1] |
-#Machamp
+| [[Machoke|2]]<- | ->[[Bellsprout|1]] |
+# Machamp
  | 
 --- | ---
 | Type: Fighting
 Number: 068| 
 
 ![][3]![][4]
-##Description
+## Description
 Machamp is a Fighting Pokemob. 
-Machamp evolves from [Machoke][5].
+Machamp evolves from [[Machoke|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Wide Guard| 
 | -| Low Kick| 
 | -| Leer| 
 | -| Focus Energy| 
 | -| Karate Chop| 
 | 3| Focus Energy| 
 | 7| Karate Chop| 
+| 9| Foresight| 
 | 13| Low Sweep| 
 | 15| Seismic Toss| 
 | 19| Revenge| 
@@ -33,58 +35,74 @@ Machamp evolves from [Machoke][5].
 | 47| Cross Chop| 
 | 53| Scary Face| 
 | 57| Dynamic Punch| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Rain Dance| Smack Down| Earthquake| Dig| 
-| Brick Break| Double Team| Flamethrower| Fire Blast| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Thief| Round| Focus Blast| Incinerate| 
-| Payback| Retaliate| Giga Impact| Stone Edge| 
-| Bulldoze| Rock Slide| Poison Jab| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Strength| Bullet Punch| Close Combat| 
-| Counter| Fire Punch| Ice Punch| Meditate| 
-| Power Trick| Rolling Kick| Smelling Salts| Thunder Punch| 
-| Tickle| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Bulldoze| 
+| Captivate| Confide| Dig| Double-Edge| 
+| Double Team| Earthquake| Endure| Facade| 
+| Fire Blast| Fire Punch| Flamethrower| Fling| 
+| Focus Blast| Focus Punch| Frustration| Giga Impact| 
+| Headbutt| Helping Hand| Hidden Power| Hyper Beam| 
+| Ice Punch| Incinerate| Light Screen| Mega Kick| 
+| Mega Punch| Metronome| Mimic| Mud-Slap| 
+| Natural Gift| Payback| Poison Jab| Power-Up Punch| 
+| Protect| Rain Dance| Rest| Retaliate| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Role Play| Round| Secret Power| Sleep Talk| 
+| Smack Down| Snore| Stone Edge| Strength| 
+| Substitute| Sunny Day| Superpower| Swagger| 
+| Thief| Thunder Punch| Toxic| Vacuum Wave| 
+| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 
-| [Machamp][10]| [Hitmonlee][11]| [Hitmonchan][12]| [Mr. Mime][13]| 
-| [Jynx][14]| [Blaziken][15]| [Ralts][16]| [Kirlia][17]| 
-| [Gardevoir][18]| [Breloom][19]| [Tyrogue][20]| [Smoochum][21]| 
-| [Mime Jr.][22]| 
-##Biomes Found in
+| [[Abra|6]]| [[Kadabra|7]]| [[Alakazam|8]]| [[Machop|9]]| 
+| [[Machoke|10]]| [[Machamp|11]]| [[Hitmonlee|12]]| [[Hitmonchan|13]]| 
+| [[Mr. Mime|14]]| [[Jynx|15]]| [[Tyrogue|16]]| [[Smoochum|17]]| 
+| [[Blaziken|18]]| [[Ralts|19]]| [[Kirlia|20]]| [[Gardevoir|21]]| 
+| [[Shroomish|22]]| [[Breloom|23]]| [[Makuhita|24]]| [[Hariyama|25]]| 
+| [[Meditite|26]]| [[Meditite|27]]| [[Medicham|28]]| [[Mime Jr.|29]]| 
+| [[Combusken|30]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Ice Mountains| 
-| Cave| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Cold Taiga M| Roofed Forest M| Taiga M| Extreme Hills| 
+| Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
+| Mesa Plateau M| Jungle M| Cave| 
 
-[List of Pokemobs][23]-------[Home][24]
+[[List of Pokemobs|31]]-------[[Home|32]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Bellsprout
 [2]: https://github.com/Thutmose/Pokecube/wiki/Machoke
 [3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machamp.png
 [4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachampS.png
 [5]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[6]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[9]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[11]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[12]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[13]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[14]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[15]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[16]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[17]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[18]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[19]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[20]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[21]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[22]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[23]: pokemobList
-[24]: Home
+[6]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[7]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
+[8]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
+[9]: https://github.com/Thutmose/Pokecube/wiki/Machop
+[10]: https://github.com/Thutmose/Pokecube/wiki/Machoke
+[11]: https://github.com/Thutmose/Pokecube/wiki/Machamp
+[12]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
+[13]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
+[14]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
+[15]: https://github.com/Thutmose/Pokecube/wiki/Jynx
+[16]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
+[17]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
+[18]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
+[19]: https://github.com/Thutmose/Pokecube/wiki/Ralts
+[20]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
+[21]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
+[22]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[23]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[24]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
+[25]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
+[26]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
+[27]: https://github.com/Thutmose/Pokecube/wiki/Meditite
+[28]: https://github.com/Thutmose/Pokecube/wiki/Medicham
+[29]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[30]: https://github.com/Thutmose/Pokecube/wiki/Combusken
+[31]: pokemobList
+[32]: Home

@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Pinsir][2]<- | ->[Magikarp][1] |
-#Tauros
+| [[Pinsir|2]]<- | ->[[Magikarp|1]] |
+# Tauros
  | 
 --- | ---
 | Type: Normal
 Number: 128| 
 
 ![][3]![][4]
-##Description
+## Description
 Tauros is a Normal Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -28,28 +28,33 @@ Tauros is a Normal Pokemob.
 | 48| Swagger| 
 | 50| Thrash| 
 | 63| Giga Impact| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Earthquake| Double Team| 
-| Flamethrower| Sandstorm| Fire Blast| Rock Tomb| 
-| Facade| Attract| Round| Incinerate| 
-| Retaliate| Stone Edge| Bulldoze| Rock Slide| 
-| Substitute| Wild Charge| Rock Smash| Secret Power| 
-| Confide| Surf| Strength| 
-##Compatible for Breeding
+| Attract| Blizzard| Body Slam| Bulldoze| 
+| Captivate| Confide| Double-Edge| Double Team| 
+| Earthquake| Endeavor| Endure| Facade| 
+| Fire Blast| Flamethrower| Frustration| Headbutt| 
+| Helping Hand| Hidden Power| Hyper Beam| Ice Beam| 
+| Icy Wind| Incinerate| Iron Head| Iron Tail| 
+| Mimic| Natural Gift| Outrage| Protect| 
+| Rain Dance| Retaliate| Return| Rock Slide| 
+| Rock Smash| Rock Tomb| Role Play| Round| 
+| Sandstorm| Secret Power| Shock Wave| Sleep Talk| 
+| Snore| Solar Beam| Spite| Stone Edge| 
+| Strength| Substitute| Sunny Day| Surf| 
+| Thunder| Thunderbolt| Toxic| Uproar| 
+| Water Pulse| Whirlpool| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tauros][5]| 
-##Biomes Found in
+| [[Tauros|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
 [2]: https://github.com/Thutmose/Pokecube/wiki/Pinsir

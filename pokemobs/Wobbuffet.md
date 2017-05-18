@@ -1,36 +1,34 @@
 | | | 
 | --- | --- | 
-| [Unown][2]<- | ->[Girafarig][1] |
-#Wobbuffet
+| [[Unown|2]]<- | ->[[Girafarig|1]] |
+# Wobbuffet
  | 
 --- | ---
 | Type: Psychic
 Number: 202| 
 
 ![][3]![][4]
-##Description
+## Description
 Wobbuffet is a Psychic Pokemob. 
-Wobbuffet evolves from [Wynaut][5].
+Wobbuffet evolves from [[Wynaut|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Counter| 
 | -| Mirror Coat| 
-##TM or Egg Moves List
+| -| Safeguard| 
+| -| Destiny Bond| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Splash| Charm| 
-##Compatible for Breeding
-|  |  |  |  |
-| --- | --- | --- | --- |
-| [Wobbuffet][6]| [Wynaut][7]| 
-##Biomes Found in
+| [[Wobbuffet|6]]| [[Wynaut|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| Cave| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
 [2]: https://github.com/Thutmose/Pokecube/wiki/Unown

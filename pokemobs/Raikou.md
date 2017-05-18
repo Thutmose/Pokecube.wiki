@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Blissey][2]<- | ->[Entei][1] |
-#Raikou
+| [[Blissey|2]]<- | ->[[Entei|1]] |
+# Raikou
  | 
 --- | ---
 | Type: Electric
 Number: 243| 
 
 ![][3]![][4]
-##Description
+## Description
 Raikou is a Electric Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Extrasensory| 
@@ -22,6 +22,7 @@ Raikou is a Electric Pokemob.
 | 15| Roar| 
 | 22| Quick Attack| 
 | 29| Spark| 
+| 36| Reflect| 
 | 43| Crunch| 
 | 50| Thunder Fang| 
 | 57| Discharge| 
@@ -29,33 +30,37 @@ Raikou is a Electric Pokemob.
 | 71| Rain Dance| 
 | 78| Calm Mind| 
 | 85| Thunder| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Thunderbolt| Dig| Shadow Ball| Double Team| 
-| Sandstorm| Facade| Rest| Round| 
-| Charge Beam| Giga Impact| Flash| Volt Switch| 
-| Thunder Wave| Bulldoze| Swagger| Substitute| 
-| Wild Charge| Rock Smash| Secret Power| Snarl| 
-| Confide| Cut| Strength| 
-##Compatible for Breeding
+| Body Slam| Bulldoze| Charge Beam| Confide| 
+| Cut| Dig| Double-Edge| Double Team| 
+| Endure| Facade| Flash| Frustration| 
+| Giga Impact| Headbutt| Hidden Power| Hyper Beam| 
+| Iron Head| Iron Tail| Light Screen| Magnet Rise| 
+| Mimic| Mud-Slap| Natural Gift| Protect| 
+| Psych Up| Quash| Rest| Return| 
+| Rock Smash| Round| Sandstorm| Secret Power| 
+| Shadow Ball| Shock Wave| Signal Beam| Sleep Talk| 
+| Snarl| Snore| Strength| Substitute| 
+| Sunny Day| Swagger| Swift| Thunderbolt| 
+| Thunder Wave| Toxic| Volt Switch| Wild Charge| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Raikou][5]| 
-##Biomes Found in
+| [[Raikou|5]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Birch Forest Hills| Forest| Extreme Hills+| The Void| 
-| Plains| Flower Forest| Cold Taiga M| Redwood Taiga Hills M| 
+| Birch Forest Hills| Forest| Extreme Hills+| Plains| 
+| Flower Forest| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| 
 | Sunflower Plains| Birch Forest M| Savanna Plateau| Mega Taiga Hills| 
-| Taiga M| ForestHills| Desert M| Birch Forest Hills M| 
-| Mesa Plateau F M| Roofed Forest| TaigaHills| Cold Taiga Hills| 
-| Cold Taiga| Mega Spruce Taiga| Mesa (Bryce)| Mesa Plateau M| 
+| Taiga M| ForestHills| Birch Forest Hills M| Roofed Forest| 
+| TaigaHills| Cold Taiga Hills| Cold Taiga| Mega Spruce Taiga| 
 | Mega Taiga| Birch Forest| Taiga| Savanna| 
 | JungleEdge| 
 
-[List of Pokemobs][6]-------[Home][7]
+[[List of Pokemobs|6]]-------[[Home|7]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Entei
 [2]: https://github.com/Thutmose/Pokecube/wiki/Blissey

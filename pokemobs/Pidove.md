@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Musharna][2]<- | ->[Tranquill][1] |
-#Pidove
+| [[Musharna|2]]<- | ->[[Tranquill|1]] |
+# Pidove
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 519| 
 
 ![][3]![][4]
-##Description
+## Description
 Pidove is a Normal/Flying Pokemob. 
-Pidove evolves into [Tranquill][5] at Level 21. 
-##Natural Moves List
+Pidove evolves into [[Tranquill|5]] at Level 21. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Gust| 
@@ -20,33 +20,39 @@ Pidove evolves into [Tranquill][5] at Level 21.
 | 11| Quick Attack| 
 | 15| Air Cutter| 
 | 18| Roost| 
+| 22| Detect| 
+| 25| Taunt| 
 | 29| Air Slash| 
 | 32| Razor Wind| 
+| 36| Feather Dance| 
 | 39| Swagger| 
 | 43| Facade| 
+| 46| Tailwind| 
 | 50| Sky Attack| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Rain Dance| 
-| Double Team| Aerial Ace| Rest| Attract| 
-| Round| Echoed Voice| Steel Wing| U-turn| 
-| Substitute| Secret Power| Confide| Fly| 
-| Hypnosis| Night Slash| Uproar| Wish| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Confide| Double Team| 
+| Echoed Voice| Fly| Frustration| Heat Wave| 
+| Hidden Power| Pluck| Protect| Rain Dance| 
+| Rest| Return| Round| Secret Power| 
+| Sleep Talk| Snore| Steel Wing| Substitute| 
+| Sunny Day| Toxic| Uproar| U-turn| 
+| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Delibird][21]| 
-| [Skarmory][22]| [Torchic][23]| [Combusken][24]| [Blaziken][25]| 
-| [Taillow][26]| [Swellow][27]| [Wingull][28]| [Pelipper][29]| 
-| [Swablu][30]| [Piplup][31]| [Prinplup][32]| [Empoleon][33]| 
-| [Starly][34]| [Staravia][35]| [Staraptor][36]| [Honchkrow][37]| 
-| [Pidove][38]| [Tranquill][39]| [Unfezant][40]| [Sigilyph][41]| 
-| [Fletchling][42]| [Fletchinder][43]| [Talonflame][44]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Aerodactyl|16]]| [[Hoothoot|17]]| 
+| [[Noctowl|18]]| [[Natu|19]]| [[Xatu|20]]| [[Delibird|21]]| 
+| [[Skarmory|22]]| [[Torchic|23]]| [[Combusken|24]]| [[Blaziken|25]]| 
+| [[Taillow|26]]| [[Swellow|27]]| [[Wingull|28]]| [[Pelipper|29]]| 
+| [[Swablu|30]]| [[Piplup|31]]| [[Prinplup|32]]| [[Empoleon|33]]| 
+| [[Starly|34]]| [[Staravia|35]]| [[Staraptor|36]]| [[Honchkrow|37]]| 
+| [[Pidove|38]]| [[Tranquill|39]]| [[Unfezant|40]]| [[Sigilyph|41]]| 
+| [[Fletchling|42]]| [[Fletchinder|43]]| [[Talonflame|44]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| Swampland M| 
@@ -55,15 +61,14 @@ Pidove evolves into [Tranquill][5] at Level 21.
 | Redwood Taiga Hills M| Roofed Forest M| Sunflower Plains| Ocean| 
 | Birch Forest M| MushroomIslandShore| Savanna Plateau| Stone Beach| 
 | Swampland| Desert| JungleHills| Mesa Plateau| 
-| Taiga M| Extreme Hills| ForestHills| Desert M| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
-| Deep Ocean| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| 
-| Mesa| Mesa (Bryce)| Jungle| Mesa Plateau M| 
-| Birch Forest| MushroomIsland| Hell| Savanna| 
-| Mesa Plateau F| Beach| Jungle M| JungleEdge| 
-| Village| 
+| Extreme Hills| ForestHills| Desert M| Birch Forest Hills M| 
+| Mesa Plateau F M| Roofed Forest| JungleEdge M| Deep Ocean| 
+| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| Mesa| 
+| Mesa (Bryce)| Jungle| Mesa Plateau M| Birch Forest| 
+| MushroomIsland| Hell| Savanna| Mesa Plateau F| 
+| Beach| Jungle M| JungleEdge| Village| 
 
-[List of Pokemobs][45]-------[Home][46]
+[[List of Pokemobs|45]]-------[[Home|46]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
 [2]: https://github.com/Thutmose/Pokecube/wiki/Musharna

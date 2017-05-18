@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Farfetch'd][2]<- | ->[Dodrio][1] |
-#Doduo
+| [[Farfetch'd|2]]<- | ->[[Dodrio|1]] |
+# Doduo
  | 
 --- | ---
 | Type: Normal/Flying
 Number: 084| 
 
 ![][3]![][4]
-##Description
+## Description
 Doduo is a Normal/Flying Pokemob. 
-Doduo evolves into [Dodrio][5] at Level 31. 
-##Natural Moves List
+Doduo evolves into [[Dodrio|5]] at Level 31. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Peck| 
@@ -26,36 +26,39 @@ Doduo evolves into [Dodrio][5] at Level 31.
 | 33| Agility| 
 | 37| Drill Peck| 
 | 41| Uproar| 
+| 45| Endeavor| 
 | 49| Thrash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Roost| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Echoed Voice| 
-| Steel Wing| Swagger| Substitute| Secret Power| 
-| Confide| Fly| Assurance| Brave Bird| 
-| Feint Attack| Mirror Move| Supersonic| 
-##Compatible for Breeding
+| Aerial Ace| Air Cutter| Attract| Body Slam| 
+| Captivate| Confide| Double-Edge| Double Team| 
+| Echoed Voice| Endure| Facade| Fly| 
+| Frustration| Hidden Power| Knock Off| Mimic| 
+| Mud-Slap| Protect| Rest| Return| 
+| Roost| Round| Secret Power| Sky Attack| 
+| Sleep Talk| Snore| Steel Wing| Substitute| 
+| Sunny Day| Swagger| Swift| Thief| 
+| Toxic| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Delibird][21]| 
-| [Skarmory][22]| [Torchic][23]| [Combusken][24]| [Blaziken][25]| 
-| [Taillow][26]| [Swellow][27]| [Wingull][28]| [Pelipper][29]| 
-| [Swablu][30]| [Piplup][31]| [Prinplup][32]| [Empoleon][33]| 
-| [Starly][34]| [Staravia][35]| [Staraptor][36]| [Honchkrow][37]| 
-| [Pidove][38]| [Tranquill][39]| [Unfezant][40]| [Sigilyph][41]| 
-| [Fletchling][42]| [Fletchinder][43]| [Talonflame][44]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Aerodactyl|16]]| [[Hoothoot|17]]| 
+| [[Noctowl|18]]| [[Natu|19]]| [[Xatu|20]]| [[Delibird|21]]| 
+| [[Skarmory|22]]| [[Torchic|23]]| [[Combusken|24]]| [[Blaziken|25]]| 
+| [[Taillow|26]]| [[Swellow|27]]| [[Wingull|28]]| [[Pelipper|29]]| 
+| [[Swablu|30]]| [[Piplup|31]]| [[Prinplup|32]]| [[Empoleon|33]]| 
+| [[Starly|34]]| [[Staravia|35]]| [[Staraptor|36]]| [[Honchkrow|37]]| 
+| [[Pidove|38]]| [[Tranquill|39]]| [[Unfezant|40]]| [[Sigilyph|41]]| 
+| [[Fletchling|42]]| [[Fletchinder|43]]| [[Talonflame|44]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][45]-------[Home][46]
+[[List of Pokemobs|45]]-------[[Home|46]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
 [2]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd

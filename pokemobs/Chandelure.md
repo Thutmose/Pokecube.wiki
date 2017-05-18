@@ -1,46 +1,50 @@
 | | | 
 | --- | --- | 
-| [Lampent][2]<- | ->[Axew][1] |
-#Chandelure
+| [[Lampent|2]]<- | ->[[Axew|1]] |
+# Chandelure
  | 
 --- | ---
 | Type: Ghost/Fire
 Number: 609| 
 
 ![][3]![][4]
-##Description
+## Description
 Chandelure is a Ghost/Fire Pokemob. 
-Chandelure evolves from [Lampent][5].
+Chandelure evolves from [[Lampent|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Pain Split| 
 | -| Smog| 
 | -| Confuse Ray| 
 | -| Flame Burst| 
 | -| Hex| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Hyper Beam| Solar Beam| Psychic| Shadow Ball| 
-| Double Team| Flamethrower| Fire Blast| Facade| 
-| Flame Charge| Rest| Attract| Thief| 
-| Round| Overheat| Energy Ball| Incinerate| 
-| Will-O-Wisp| Payback| Giga Impact| Flash| 
-| Dream Eater| Swagger| Substitute| Secret Power| 
-| Dark Pulse| Confide| Acid| Acid Armor| 
-| Captivate| Clear Smog| Heat Wave| Power Split| 
-##Compatible for Breeding
+| Attract| Calm Mind| Confide| Dark Pulse| 
+| Double Team| Dream Eater| Embargo| Energy Ball| 
+| Facade| Fire Blast| Flame Charge| Flamethrower| 
+| Flash| Frustration| Giga Impact| Heat Wave| 
+| Hidden Power| Hyper Beam| Incinerate| Overheat| 
+| Payback| Protect| Psychic| Psych Up| 
+| Rest| Return| Round| Safeguard| 
+| Secret Power| Shadow Ball| Shock Wave| Sleep Talk| 
+| Snore| Solar Beam| Spite| Substitute| 
+| Sunny Day| Swagger| Taunt| Telekinesis| 
+| Thief| Toxic| Trick| Trick Room| 
+| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Litwick][6]| [Lampent][7]| [Chandelure][8]| 
-##Biomes Found in
+| [[Litwick|6]]| [[Lampent|7]]| [[Chandelure|8]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roofed Forest| Hell| 
+| Roofed Forest M| Roofed Forest| Hell| 
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Axew
 [2]: https://github.com/Thutmose/Pokecube/wiki/Lampent

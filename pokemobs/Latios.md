@@ -1,62 +1,77 @@
 | | | 
 | --- | --- | 
-| [Latias][2]<- | ->[Kyogre][1] |
-#Latios
+| [[Latias|2]]<- | ->[[Kyogre|1]] |
+# Latios
  | 
 --- | ---
 | Type: Dragon/Psychic
 Number: 381| 
 
 ![][3]![][4]
-##Description
+## Description
 Latios is a Dragon/Psychic Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Memento| 
+| -| Helping Hand| 
+| -| Heal Block| 
 | -| Psywave| 
+| -| Safeguard| 
+| 4| Protect| 
 | 7| Dragon Dance| 
 | 10| Stored Power| 
+| 13| Refresh| 
 | 16| Heal Pulse| 
 | 20| Dragon Breath| 
 | 24| Luster Purge| 
+| 28| Psycho Shift| 
 | 32| Recover| 
+| 36| Telekinesis| 
 | 41| Zen Headbutt| 
 | 46| Power Split| 
 | 51| Psychic| 
 | 56| Dragon Pulse| 
 | 61| Memento| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Dragon Claw| Psyshock| Calm Mind| 
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Hyper Beam| Rain Dance| Roost| 
-| Solar Beam| Thunderbolt| Thunder| Earthquake| 
-| Shadow Ball| Double Team| Sandstorm| Aerial Ace| 
-| Facade| Rest| Attract| Round| 
-| Steel Wing| Energy Ball| Charge Beam| Shadow Claw| 
-| Retaliate| Giga Impact| Flash| Thunder Wave| 
-| Bulldoze| Dream Eater| Grass Knot| Swagger| 
-| Substitute| Secret Power| Confide| Cut| 
-| Fly| Surf| Waterfall| Dive| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Bulldoze| 
+| Calm Mind| Captivate| Charge Beam| Confide| 
+| Cut| Defog| Dive| Double-Edge| 
+| Double Team| Draco Meteor| Dragon Claw| Dream Eater| 
+| Earthquake| Endure| Energy Ball| Facade| 
+| Flash| Fly| Frustration| Fury Cutter| 
+| Giga Impact| Grass Knot| Hidden Power| Hone Claws| 
+| Hyper Beam| Ice Beam| Icy Wind| Last Resort| 
+| Light Screen| Magic Coat| Mimic| Mud-Slap| 
+| Natural Gift| Outrage| Psych Up| Psyshock| 
+| Rain Dance| Reflect| Rest| Retaliate| 
+| Return| Roar| Roost| Round| 
+| Sandstorm| Secret Power| Shadow Ball| Shadow Claw| 
+| Shock Wave| Sleep Talk| Snore| Solar Beam| 
+| Steel Wing| Substitute| Sunny Day| Surf| 
+| Swagger| Swift| Tailwind| Thunder| 
+| Thunderbolt| Thunder Wave| Toxic| Trick| 
+| Twister| Waterfall| Water Pulse| Whirlpool| 
+| Wonder Room| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Latias][5]| [Latios][6]| 
-##Biomes Found in
+| [[Latias|5]]| [[Latios|6]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Latios
 | |
 | --- |
 | Type: Dragon/Psychic |
 ![][7]![][8]
 
-[List of Pokemobs][9]-------[Home][10]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
 [2]: https://github.com/Thutmose/Pokecube/wiki/Latias

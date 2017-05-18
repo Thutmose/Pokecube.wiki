@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Roserade][2]<- | ->[Rampardos][1] |
-#Cranidos
+| [[Roserade|2]]<- | ->[[Rampardos|1]] |
+# Cranidos
  | 
 --- | ---
 | Type: Rock
 Number: 408| 
 
 ![][3]![][4]
-##Description
+## Description
 Cranidos is a Rock Pokemob. 
-Cranidos evolves into [Rampardos][5] at Level 30. 
-##Natural Moves List
+Cranidos evolves into [[Rampardos|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Headbutt| 
@@ -26,29 +26,32 @@ Cranidos evolves into [Rampardos][5] at Level 30.
 | 37| Zen Headbutt| 
 | 42| Screech| 
 | 46| Head Smash| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Roar| Toxic| Hidden Power| Sunny Day| 
-| Ice Beam| Blizzard| Rain Dance| Smack Down| 
-| Thunderbolt| Thunder| Earthquake| Dig| 
-| Double Team| Flamethrower| Sandstorm| Fire Blast| 
-| Rock Tomb| Facade| Rest| Attract| 
-| Thief| Round| Incinerate| Payback| 
-| Rock Polish| Stone Edge| Swords Dance| Bulldoze| 
-| Rock Slide| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Strength| 
-| Crunch| Curse| Double-Edge| Hammer Arm| 
-| Iron Head| Iron Tail| Slam| Stomp| 
-| Thrash| Whirlwind| 
-##Compatible for Breeding
+| Attract| Blizzard| Bulldoze| Captivate| 
+| Confide| Dig| Double Team| Dragon Pulse| 
+| Earth Power| Earthquake| Endeavor| Endure| 
+| Facade| Fire Blast| Fire Punch| Flamethrower| 
+| Fling| Frustration| Hidden Power| Ice Beam| 
+| Incinerate| Iron Head| Iron Tail| Mud-Slap| 
+| Natural Gift| Payback| Power-Up Punch| Protect| 
+| Rain Dance| Rest| Return| Roar| 
+| Rock Polish| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Sandstorm| Secret Power| Shock Wave| 
+| Sleep Talk| Smack Down| Snore| Spite| 
+| Stealth Rock| Stone Edge| Strength| Substitute| 
+| Sunny Day| Superpower| Swagger| Swords Dance| 
+| Thief| Thunder| Thunderbolt| Thunder Punch| 
+| Toxic| Uproar| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Tropius][6]| [Cranidos][7]| [Rampardos][8]| [Shieldon][9]| 
-| [Bastiodon][10]| [Tyrunt][11]| [Tyrantrum][12]| [Amaura][13]| 
-| [Aurorus][14]| 
+| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
+| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
+| [[Aurorus|14]]| 
 
-[List of Pokemobs][15]-------[Home][16]
+[[List of Pokemobs|15]]-------[[Home|16]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
 [2]: https://github.com/Thutmose/Pokecube/wiki/Roserade

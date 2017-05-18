@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Camerupt][2]<- | ->[Spoink][1] |
-#Torkoal
+| [[Camerupt|2]]<- | ->[[Spoink|1]] |
+# Torkoal
  | 
 --- | ---
 | Type: Fire
 Number: 324| 
 
 ![][3]![][4]
-##Description
+## Description
 Torkoal is a Fire Pokemob. 
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Ember| 
@@ -24,36 +24,43 @@ Torkoal is a Fire Pokemob.
 | 22| Curse| 
 | 25| Lava Plume| 
 | 27| Body Slam| 
+| 30| Protect| 
 | 34| Flamethrower| 
 | 38| Iron Defense| 
 | 40| Amnesia| 
+| 42| Flail| 
 | 45| Heat Wave| 
 | 47| Shell Smash| 
 | 50| Inferno| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Solar Beam| Earthquake| Double Team| Sludge Bomb| 
-| Fire Blast| Rock Tomb| Facade| Flame Charge| 
-| Rest| Attract| Round| Overheat| 
-| Incinerate| Will-O-Wisp| Explosion| Giga Impact| 
-| Stone Edge| Gyro Ball| Bulldoze| Rock Slide| 
-| Swagger| Substitute| Rock Smash| Secret Power| 
-| Confide| Strength| Clear Smog| Fissure| 
-| Flame Burst| Skull Bash| Superpower| Yawn| 
-##Compatible for Breeding
+| After You| Attract| Bulldoze| Captivate| 
+| Confide| Double-Edge| Double Team| Earth Power| 
+| Earthquake| Explosion| Facade| Fire Blast| 
+| Flame Charge| Frustration| Giga Impact| Gyro Ball| 
+| Headbutt| Hidden Power| Hyper Beam| Incinerate| 
+| Iron Tail| Mimic| Mud-Slap| Natural Gift| 
+| Nature Power| Overheat| Rest| Return| 
+| Rock Slide| Rock Smash| Rock Tomb| Rollout| 
+| Round| Secret Power| Self-Destruct| Sleep Talk| 
+| Sludge Bomb| Snore| Solar Beam| Stealth Rock| 
+| Stone Edge| Strength| Substitute| Sunny Day| 
+| Superpower| Swagger| Toxic| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Squirtle][5]| [Wartortle][6]| [Blastoise][7]| [Torkoal][8]| 
-| [Turtwig][9]| [Grotle][10]| [Torterra][11]| 
-##Biomes Found in
+| [[Squirtle|5]]| [[Wartortle|6]]| [[Blastoise|7]]| [[Torkoal|8]]| 
+| [[Turtwig|9]]| [[Grotle|10]]| [[Torterra|11]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Extreme Hills Edge| Extreme Hills+| Extreme Hills| Hell| 
+| Savanna M| Extreme Hills Edge| Extreme Hills M| Extreme Hills+| 
+| Roofed Forest M| Extreme Hills| Birch Forest Hills M| Extreme Hills+ M| 
+| Mesa (Bryce)| Mesa Plateau M| Hell| Jungle M| 
 | Cave| 
 
-[List of Pokemobs][12]-------[Home][13]
+[[List of Pokemobs|12]]-------[[Home|13]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Spoink
 [2]: https://github.com/Thutmose/Pokecube/wiki/Camerupt

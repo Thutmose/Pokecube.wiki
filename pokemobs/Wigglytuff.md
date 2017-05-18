@@ -1,48 +1,58 @@
 | | | 
 | --- | --- | 
-| [Jigglypuff][2]<- | ->[Zubat][1] |
-#Wigglytuff
+| [[Jigglypuff|2]]<- | ->[[Zubat|1]] |
+# Wigglytuff
  | 
 --- | ---
 | Type: Normal/Fairy
 Number: 040| 
 
 ![][3]![][4]
-##Description
+## Description
 Wigglytuff is a Normal/Fairy Pokemob. 
-Wigglytuff evolves from [Jigglypuff][5].
+Wigglytuff evolves from [[Jigglypuff|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Double-Edge| 
 | -| Play Rough| 
 | -| Sing| 
 | -| Defense Curl| 
+| -| Disable| 
 | -| Double Slap| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Ice Beam| 
-| Blizzard| Hyper Beam| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Dig| Psychic| 
-| Shadow Ball| Brick Break| Double Team| Flamethrower| 
-| Fire Blast| Facade| Rest| Attract| 
-| Round| Echoed Voice| Focus Blast| Charge Beam| 
-| Incinerate| Retaliate| Giga Impact| Flash| 
-| Thunder Wave| Gyro Ball| Dream Eater| Grass Knot| 
-| Swagger| Substitute| Wild Charge| Secret Power| 
-| Power-Up Punch| Dazzling Gleam| Confide| Strength| 
-| Captivate| Covet| Fake Tears| Feint Attack| 
-| Heal Pulse| Last Resort| Perish Song| Present| 
-| Wish| 
-##Compatible for Breeding
+| Attract| Blizzard| Body Slam| Bounce| 
+| Brick Break| Charge Beam| Confide| Counter| 
+| Covet| Dazzling Gleam| Dig| Double Team| 
+| Drain Punch| Dream Eater| Dynamic Punch| Echoed Voice| 
+| Endeavor| Endure| Facade| Fire Blast| 
+| Fire Punch| Flamethrower| Flash| Fling| 
+| Focus Blast| Focus Punch| Frustration| Giga Impact| 
+| Grass Knot| Gravity| Gyro Ball| Headbutt| 
+| Heal Bell| Helping Hand| Hidden Power| Hyper Beam| 
+| Hyper Voice| Ice Beam| Ice Punch| Icy Wind| 
+| Incinerate| Knock Off| Last Resort| Light Screen| 
+| Magic Coat| Magic Room| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Nightmare| 
+| Pain Split| Power-Up Punch| Protect| Psychic| 
+| Psych Up| Rain Dance| Recycle| Reflect| 
+| Rest| Retaliate| Return| Role Play| 
+| Rollout| Round| Safeguard| Secret Power| 
+| Seismic Toss| Shadow Ball| Shock Wave| Sleep Talk| 
+| Snatch| Snore| Solar Beam| Stealth Rock| 
+| Strength| Substitute| Sunny Day| Swagger| 
+| Thunder| Thunderbolt| Thunder Punch| Thunder Wave| 
+| Toxic| Water Pulse| Wild Charge| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Jigglypuff][6]| [Wigglytuff][7]| [Igglybuff][8]| [Drifloon][9]| 
-| [Drifblim][10]| 
+| [[Jigglypuff|6]]| [[Wigglytuff|7]]| [[Igglybuff|8]]| [[Drifloon|9]]| 
+| [[Drifblim|10]]| 
 
-[List of Pokemobs][11]-------[Home][12]
+[[List of Pokemobs|11]]-------[[Home|12]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Zubat
 [2]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff

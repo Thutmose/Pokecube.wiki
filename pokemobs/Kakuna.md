@@ -1,49 +1,50 @@
 | | | 
 | --- | --- | 
-| [Weedle][2]<- | ->[Beedrill][1] |
-#Kakuna
+| [[Weedle|2]]<- | ->[[Beedrill|1]] |
+# Kakuna
  | 
 --- | ---
 | Type: Bug/Poison
 Number: 014| 
 
 ![][3]![][4]
-##Description
+## Description
 Kakuna is a Bug/Poison Pokemob. 
-Kakuna evolves into [Beedrill][5] at Level 10. Kakuna evolves from [Weedle][6].
+Kakuna evolves into [[Beedrill|5]] at Level 10. Kakuna evolves from [[Weedle|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Harden| 
 | 7| Harden| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Poison Sting| String Shot| Bug Bite| 
-##Compatible for Breeding
+| Bug Bite| Electroweb| Iron Defense| String Shot| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Caterpie][7]| [Metapod][8]| [Butterfree][9]| [Weedle][10]| 
-| [Kakuna][11]| [Beedrill][12]| [Venomoth][13]| [Scyther][14]| 
-| [Pinsir][15]| [Ledyba][16]| [Ledian][17]| [Yanma][18]| 
-| [Pineco][19]| [Forretress][20]| [Scizor][21]| [Heracross][22]| 
-| [Wurmple][23]| [Silcoon][24]| [Beautifly][25]| [Cascoon][26]| 
-| [Dustox][27]| [Surskit][28]| [Masquerain][29]| [Nincada][30]| 
-| [Ninjask][31]| [Shedinja][32]| [Trapinch][33]| [Vibrava][34]| 
-| [Burmy][35]| [Wormadam][36]| [Mothim][37]| [Combee][38]| 
-| [Vespiquen][39]| [Yanmega][40]| [Dwebble][41]| [Crustle][42]| 
-| [Durant][43]| [Larvesta][44]| [Volcarona][45]| [Genesect][46]| 
-| [Scatterbug][47]| [Spewpa][48]| [Vivillon][49]| 
-##Biomes Found in
+| [[Caterpie|7]]| [[Metapod|8]]| [[Butterfree|9]]| [[Weedle|10]]| 
+| [[Kakuna|11]]| [[Beedrill|12]]| [[Venomoth|13]]| [[Scyther|14]]| 
+| [[Pinsir|15]]| [[Ledyba|16]]| [[Ledian|17]]| [[Yanma|18]]| 
+| [[Pineco|19]]| [[Forretress|20]]| [[Scizor|21]]| [[Heracross|22]]| 
+| [[Wurmple|23]]| [[Silcoon|24]]| [[Beautifly|25]]| [[Cascoon|26]]| 
+| [[Dustox|27]]| [[Surskit|28]]| [[Masquerain|29]]| [[Nincada|30]]| 
+| [[Ninjask|31]]| [[Shedinja|32]]| [[Trapinch|33]]| [[Vibrava|34]]| 
+| [[Burmy|35]]| [[Wormadam|36]]| [[Mothim|37]]| [[Combee|38]]| 
+| [[Vespiquen|39]]| [[Yanmega|40]]| [[Dwebble|41]]| [[Crustle|42]]| 
+| [[Durant|43]]| [[Larvesta|44]]| [[Volcarona|45]]| [[Genesect|46]]| 
+| [[Scatterbug|47]]| [[Spewpa|48]]| [[Vivillon|49]]| [[Venonat|50]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Birch Forest Hills| Forest| Flower Forest| Redwood Taiga Hills M| 
-| Birch Forest M| Swampland| JungleHills| Taiga M| 
-| ForestHills| Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| 
-| Jungle| Birch Forest| Jungle M| JungleEdge| 
+| Birch Forest Hills| Swampland M| Forest| Flower Forest| 
+| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| Swampland| 
+| JungleHills| ForestHills| Birch Forest Hills M| Roofed Forest| 
+| Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
+| JungleEdge| 
 
-[List of Pokemobs][50]-------[Home][51]
+[[List of Pokemobs|51]]-------[[Home|52]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Beedrill
 [2]: https://github.com/Thutmose/Pokecube/wiki/Weedle
@@ -94,5 +95,6 @@ Kakuna evolves into [Beedrill][5] at Level 10. Kakuna evolves from [Weedle][6].
 [47]: https://github.com/Thutmose/Pokecube/wiki/Scatterbug
 [48]: https://github.com/Thutmose/Pokecube/wiki/Spewpa
 [49]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[50]: pokemobList
-[51]: Home
+[50]: https://github.com/Thutmose/Pokecube/wiki/Venonat
+[51]: pokemobList
+[52]: Home

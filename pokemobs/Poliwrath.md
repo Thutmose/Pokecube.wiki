@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Poliwhirl][2]<- | ->[Abra][1] |
-#Poliwrath
+| [[Poliwhirl|2]]<- | ->[[Abra|1]] |
+# Poliwrath
  | 
 --- | ---
 | Type: Water/Fighting
 Number: 062| 
 
 ![][3]![][4]
-##Description
+## Description
 Poliwrath is a Water/Fighting Pokemob. 
-Poliwrath evolves from [Poliwhirl][5].
+Poliwrath evolves from [[Poliwhirl|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Circle Throw| 
@@ -21,32 +21,39 @@ Poliwrath evolves from [Poliwhirl][5].
 | -| Double Slap| 
 | -| Submission| 
 | 32| Dynamic Punch| 
+| 43| Mind Reader| 
 | 53| Circle Throw| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hail| Bulk Up| Hidden Power| 
-| Ice Beam| Blizzard| Hyper Beam| Rain Dance| 
-| Earthquake| Dig| Psychic| Brick Break| 
-| Double Team| Rock Tomb| Facade| Rest| 
-| Attract| Thief| Low Sweep| Round| 
-| Focus Blast| Scald| Payback| Giga Impact| 
-| Bulldoze| Rock Slide| Poison Jab| Swagger| 
-| Substitute| Rock Smash| Secret Power| Power-Up Punch| 
-| Confide| Surf| Strength| Waterfall| 
-| Dive| Ice Ball| Mud Shot| Splash| 
-| Water Pulse| Water Sport| 
-##Compatible for Breeding
+| Attract| Blizzard| Body Slam| Brick Break| 
+| Bulk Up| Bulldoze| Captivate| Confide| 
+| Counter| Defense Curl| Dig| Dive| 
+| Double-Edge| Double Team| Earthquake| Endeavor| 
+| Facade| Fling| Focus Blast| Focus Punch| 
+| Frustration| Giga Impact| Hail| Headbutt| 
+| Helping Hand| Hidden Power| Hyper Beam| Ice Beam| 
+| Ice Punch| Icy Wind| Low Sweep| Mega Kick| 
+| Mega Punch| Metronome| Mimic| Mud-Slap| 
+| Natural Gift| Payback| Poison Jab| Power-Up Punch| 
+| Protect| Psychic| Rain Dance| Rest| 
+| Return| Rock Slide| Rock Smash| Rock Tomb| 
+| Round| Scald| Secret Power| Seismic Toss| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Surf| Swagger| Thief| Toxic| 
+| Vacuum Wave| Waterfall| Water Pulse| Whirlpool| 
+| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Poliwag][6]| [Poliwhirl][7]| [Poliwrath][8]| [Politoed][9]| 
-| [Tympole][10]| [Palpitoad][11]| [Seismitoad][12]| 
-##Biomes Found in
+| [[Poliwag|6]]| [[Poliwhirl|7]]| [[Poliwrath|8]]| [[Tympole|9]]| 
+| [[Palpitoad|10]]| [[Seismitoad|11]]| [[Politoed|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| River| Swampland| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Abra
 [2]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
@@ -56,9 +63,9 @@ Poliwrath evolves from [Poliwhirl][5].
 [6]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
 [7]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
 [8]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[9]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[10]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[11]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[12]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
+[9]: https://github.com/Thutmose/Pokecube/wiki/Tympole
+[10]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
+[11]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
+[12]: https://github.com/Thutmose/Pokecube/wiki/Politoed
 [13]: pokemobList
 [14]: Home

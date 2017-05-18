@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Ponyta][2]<- | ->[Slowpoke][1] |
-#Rapidash
+| [[Ponyta|2]]<- | ->[[Slowpoke|1]] |
+# Rapidash
  | 
 --- | ---
 | Type: Fire
 Number: 078| 
 
 ![][3]![][4]
-##Description
+## Description
 Rapidash is a Fire Pokemob. 
-Rapidash evolves from [Ponyta][5].
+Rapidash evolves from [[Ponyta|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Poison Jab| 
@@ -34,28 +34,29 @@ Rapidash evolves from [Ponyta][5].
 | 41| Fire Blast| 
 | 45| Bounce| 
 | 49| Flare Blitz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Sunny Day| Hyper Beam| 
-| Solar Beam| Double Team| Flamethrower| Facade| 
-| Rest| Attract| Round| Echoed Voice| 
-| Overheat| Incinerate| Will-O-Wisp| Giga Impact| 
-| Swagger| Substitute| Wild Charge| Secret Power| 
-| Confide| Strength| Captivate| Charm| 
-| Double Kick| Double-Edge| Horn Drill| Hypnosis| 
-| Low Kick| Thrash| 
-##Compatible for Breeding
+| Attract| Body Slam| Confide| Double Team| 
+| Drill Run| Echoed Voice| Endure| Facade| 
+| Flamethrower| Frustration| Giga Impact| Headbutt| 
+| Heat Wave| Hidden Power| Hyper Beam| Incinerate| 
+| Iron Tail| Low Kick| Mimic| Natural Gift| 
+| Overheat| Protect| Rest| Return| 
+| Round| Secret Power| Sleep Talk| Snore| 
+| Solar Beam| Strength| Substitute| Sunny Day| 
+| Swagger| Swift| Toxic| Wild Charge| 
+| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ponyta][6]| [Rapidash][7]| 
-##Biomes Found in
+| [[Ponyta|6]]| [[Rapidash|7]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
-| The Void| Plains| Sunflower Plains| Savanna Plateau| 
-| Desert M| Mesa (Bryce)| Mesa Plateau M| Savanna| 
+| Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
 [2]: https://github.com/Thutmose/Pokecube/wiki/Ponyta

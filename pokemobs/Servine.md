@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Snivy][2]<- | ->[Serperior][1] |
-#Servine
+| [[Snivy|2]]<- | ->[[Serperior|1]] |
+# Servine
  | 
 --- | ---
 | Type: Grass
 Number: 496| 
 
 ![][3]![][4]
-##Description
+## Description
 Servine is a Grass Pokemob. 
-Servine evolves into [Serperior][5] at Level 36. Servine evolves from [Snivy][6].
+Servine evolves into [[Serperior|5]] at Level 36. Servine evolves from [[Snivy|6]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Tackle| 
@@ -30,33 +30,38 @@ Servine evolves into [Serperior][5] at Level 36. Servine evolves from [Snivy][6]
 | 32| Leaf Blade| 
 | 36| Coil| 
 | 40| Giga Drain| 
+| 44| Wring Out| 
+| 48| Gastro Acid| 
 | 52| Leaf Storm| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Calm Mind| Toxic| Hidden Power| Sunny Day| 
-| Solar Beam| Double Team| Aerial Ace| Facade| 
-| Rest| Attract| Round| Energy Ball| 
-| Flash| Swords Dance| Grass Knot| Swagger| 
-| Substitute| Secret Power| Confide| Cut| 
-| Captivate| Glare| Iron Tail| Magical Leaf| 
-| Mirror Coat| Pursuit| Sweet Scent| Twister| 
-##Compatible for Breeding
+| Aerial Ace| Aqua Tail| Attract| Bind| 
+| Calm Mind| Confide| Cut| Double Team| 
+| Energy Ball| Facade| Flash| Frustration| 
+| Grass Knot| Grass Pledge| Hidden Power| Iron Tail| 
+| Knock Off| Light Screen| Nature Power| Protect| 
+| Reflect| Rest| Return| Round| 
+| Safeguard| Secret Power| Seed Bomb| Sleep Talk| 
+| Snatch| Snore| Solar Beam| Substitute| 
+| Sunny Day| Swagger| Swords Dance| Synthesis| 
+| Taunt| Torment| Toxic| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Ekans][7]| [Arbok][8]| [Dunsparce][9]| [Snivy][10]| 
-| [Servine][11]| [Serperior][12]| 
-##Biomes Found in
+| [[Ekans|7]]| [[Arbok|8]]| [[Dunsparce|9]]| [[Snivy|10]]| 
+| [[Servine|11]]| [[Serperior|12]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[List of Pokemobs][13]-------[Home][14]
+[[List of Pokemobs|13]]-------[[Home|14]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Serperior
 [2]: https://github.com/Thutmose/Pokecube/wiki/Snivy

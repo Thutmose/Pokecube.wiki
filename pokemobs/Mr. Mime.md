@@ -1,54 +1,79 @@
 | | | 
 | --- | --- | 
-| [Starmie][2]<- | ->[Scyther][1] |
-#Mr. Mime
+| [[Starmie|2]]<- | ->[[Scyther|1]] |
+# Mr. Mime
  | 
 --- | ---
 | Type: Psychic/Fairy
 Number: 122| 
 
 ![][3]![][4]
-##Description
+## Description
 Mr. Mime is a Psychic/Fairy Pokemob. 
-Mr. Mime evolves from [Mime Jr.][5].
+Mr. Mime evolves from [[Mime Jr.|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
+| -| Misty Terrain| 
 | -| Magical Leaf| 
+| -| Quick Guard| 
+| -| Wide Guard| 
+| -| Power Swap| 
+| -| Guard Swap| 
+| -| Barrier| 
 | -| Confusion| 
+| 4| Copycat| 
 | 8| Meditate| 
 | 11| Double Slap| 
+| 15| Mimic| 
 | 15| Psywave| 
+| 18| Encore| 
+| 22| Light Screen| 
+| 22| Reflect| 
 | 25| Psybeam| 
 | 29| Substitute| 
+| 32| Recycle| 
+| 36| Trick| 
 | 39| Psychic| 
-##TM or Egg Moves List
+| 43| Role Play| 
+| 46| Baton Pass| 
+| 50| Safeguard| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Psyshock| Calm Mind| Toxic| Hidden Power| 
-| Sunny Day| Hyper Beam| Rain Dance| Solar Beam| 
-| Thunderbolt| Thunder| Shadow Ball| Brick Break| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Thief| Round| Focus Blast| 
-| Energy Ball| Charge Beam| Payback| Giga Impact| 
-| Flash| Thunder Wave| Infestation| Dream Eater| 
-| Grass Knot| Swagger| Secret Power| Power-Up Punch| 
-| Dazzling Gleam| Confide| Confuse Ray| Fake Out| 
-| Future Sight| Hypnosis| Icy Wind| Nasty Plot| 
-| Power Split| Teeter Dance| Wake-Up Slap| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Body Slam| Brick Break| 
+| Calm Mind| Captivate| Charge Beam| Confide| 
+| Counter| Covet| Dazzling Gleam| Double-Edge| 
+| Double Team| Drain Punch| Dream Eater| Endure| 
+| Energy Ball| Facade| Fire Punch| Flash| 
+| Fling| Focus Blast| Focus Punch| Foul Play| 
+| Frustration| Giga Impact| Grass Knot| Headbutt| 
+| Helping Hand| Hidden Power| Hyper Beam| Ice Punch| 
+| Icy Wind| Infestation| Iron Defense| Magic Coat| 
+| Magic Room| Mega Kick| Mega Punch| Metronome| 
+| Mud-Slap| Natural Gift| Nightmare| Payback| 
+| Power-Up Punch| Protect| Psych Up| Psyshock| 
+| Rain Dance| Rest| Return| Round| 
+| Secret Power| Seismic Toss| Shadow Ball| Shock Wave| 
+| Signal Beam| Skill Swap| Sleep Talk| Snatch| 
+| Snore| Solar Beam| Sunny Day| Swagger| 
+| Taunt| Telekinesis| Thief| Thunder| 
+| Thunderbolt| Thunder Punch| Thunder Wave| Torment| 
+| Toxic| Trick Room| Wonder Room| Zen Headbutt| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Kadabra][6]| [Alakazam][7]| [Machop][8]| [Machoke][9]| 
-| [Machamp][10]| [Mr. Mime][11]| [Jynx][12]| [Ralts][13]| 
-| [Kirlia][14]| [Gardevoir][15]| [Smoochum][16]| [Mime Jr.][17]| 
-##Biomes Found in
+| [[Kadabra|6]]| [[Alakazam|7]]| [[Machop|8]]| [[Machoke|9]]| 
+| [[Machamp|10]]| [[Mr. Mime|11]]| [[Jynx|12]]| [[Ralts|13]]| 
+| [[Kirlia|14]]| [[Gardevoir|15]]| [[Abra|16]]| [[Smoochum|17]]| 
+| [[Mime Jr.|18]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[List of Pokemobs][18]-------[Home][19]
+[[List of Pokemobs|19]]-------[[Home|20]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Scyther
 [2]: https://github.com/Thutmose/Pokecube/wiki/Starmie
@@ -65,7 +90,8 @@ Mr. Mime evolves from [Mime Jr.][5].
 [13]: https://github.com/Thutmose/Pokecube/wiki/Ralts
 [14]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
 [15]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[16]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[17]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[18]: pokemobList
-[19]: Home
+[16]: https://github.com/Thutmose/Pokecube/wiki/Abra
+[17]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
+[18]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
+[19]: pokemobList
+[20]: Home

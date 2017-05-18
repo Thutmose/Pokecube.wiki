@@ -1,18 +1,18 @@
 | | | 
 | --- | --- | 
-| [Combusken][2]<- | ->[Mudkip][1] |
-#Blaziken
+| [[Combusken|2]]<- | ->[[Mudkip|1]] |
+# Blaziken
  | 
 --- | ---
 | Type: Fire/Fighting
 Number: 257| 
 
 ![][3]![][4]
-##Description
+## Description
 Blaziken is a Fire/Fighting Pokemob. 
-Blaziken evolves from [Combusken][5].
+Blaziken evolves from [[Combusken|5]].
 
-##Natural Moves List
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Flare Blitz| 
@@ -35,54 +35,61 @@ Blaziken evolves from [Combusken][5].
 | 50| Brave Bird| 
 | 57| Sky Uppercut| 
 | 63| Flare Blitz| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Roar| Toxic| Hidden Power| 
-| Sunny Day| Hyper Beam| Solar Beam| Earthquake| 
-| Dig| Brick Break| Double Team| Flamethrower| 
-| Fire Blast| Rock Tomb| Aerial Ace| Facade| 
-| Rest| Attract| Low Sweep| Round| 
-| Echoed Voice| Overheat| Focus Blast| Incinerate| 
-| Will-O-Wisp| Acrobatics| Shadow Claw| Giga Impact| 
-| Stone Edge| Swords Dance| Bulldoze| Rock Slide| 
-| Poison Jab| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Cut| 
-| Strength| Agility| Counter| Crush Claw| 
-| Curse| Feint| Flame Burst| Last Resort| 
-| Low Kick| Night Slash| Smelling Salts| 
-##Compatible for Breeding
+| Acrobatics| Aerial Ace| Attract| Blast Burn| 
+| Body Slam| Bounce| Brick Break| Bulldoze| 
+| Captivate| Confide| Cut| Dig| 
+| Double-Edge| Double Team| Dual Chop| Dynamic Punch| 
+| Earthquake| Echoed Voice| Facade| Fire Blast| 
+| Fire Pledge| Flamethrower| Fling| Focus Blast| 
+| Focus Punch| Frustration| Fury Cutter| Giga Impact| 
+| Headbutt| Heat Wave| Helping Hand| Hidden Power| 
+| Hone Claws| Hyper Beam| Incinerate| Knock Off| 
+| Last Resort| Low Kick| Low Sweep| Mega Kick| 
+| Mega Punch| Mimic| Mud-Slap| Natural Gift| 
+| Overheat| Poison Jab| Power-Up Punch| Protect| 
+| Rest| Return| Roar| Rock Slide| 
+| Rock Smash| Rock Tomb| Role Play| Round| 
+| Secret Power| Seismic Toss| Shadow Claw| Sleep Talk| 
+| Snore| Solar Beam| Stone Edge| Strength| 
+| Substitute| Sunny Day| Superpower| Swagger| 
+| Swift| Swords Dance| Thunder Punch| Toxic| 
+| Vacuum Wave| Will-O-Wisp| Work Up| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Machop][13]| 
-| [Machoke][14]| [Machamp][15]| [Farfetch'd][16]| [Doduo][17]| 
-| [Dodrio][18]| [Hitmonlee][19]| [Hitmonchan][20]| [Aerodactyl][21]| 
-| [Hoothoot][22]| [Noctowl][23]| [Natu][24]| [Xatu][25]| 
-| [Delibird][26]| [Skarmory][27]| [Tyrogue][28]| [Torchic][29]| 
-| [Combusken][30]| [Blaziken][31]| [Taillow][32]| [Swellow][33]| 
-| [Wingull][34]| [Pelipper][35]| [Breloom][36]| [Swablu][37]| 
-| [Piplup][38]| [Prinplup][39]| [Empoleon][40]| [Starly][41]| 
-| [Staravia][42]| [Staraptor][43]| [Honchkrow][44]| [Pidove][45]| 
-| [Tranquill][46]| [Unfezant][47]| [Sigilyph][48]| [Fletchling][49]| 
-| [Fletchinder][50]| [Talonflame][51]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Machop|13]]| 
+| [[Machoke|14]]| [[Machamp|15]]| [[Farfetch'd|16]]| [[Doduo|17]]| 
+| [[Dodrio|18]]| [[Hitmonlee|19]]| [[Hitmonchan|20]]| [[Aerodactyl|21]]| 
+| [[Hoothoot|22]]| [[Noctowl|23]]| [[Natu|24]]| [[Xatu|25]]| 
+| [[Delibird|26]]| [[Skarmory|27]]| [[Tyrogue|28]]| [[Torchic|29]]| 
+| [[Combusken|30]]| [[Blaziken|31]]| [[Taillow|32]]| [[Swellow|33]]| 
+| [[Wingull|34]]| [[Pelipper|35]]| [[Shroomish|36]]| [[Breloom|37]]| 
+| [[Makuhita|38]]| [[Hariyama|39]]| [[Meditite|40]]| [[Meditite|41]]| 
+| [[Medicham|42]]| [[Swablu|43]]| [[Piplup|44]]| [[Prinplup|45]]| 
+| [[Empoleon|46]]| [[Starly|47]]| [[Staravia|48]]| [[Staraptor|49]]| 
+| [[Honchkrow|50]]| [[Pidove|51]]| [[Tranquill|52]]| [[Unfezant|53]]| 
+| [[Sigilyph|54]]| [[Fletchling|55]]| [[Fletchinder|56]]| [[Talonflame|57]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Birch Forest Hills| Forest| Extreme Hills+| Flower Forest| 
-| Cold Taiga M| Redwood Taiga Hills M| Birch Forest M| Mega Taiga Hills| 
-| Taiga M| ForestHills| Birch Forest Hills M| Mesa Plateau F M| 
+| Cold Taiga M| Redwood Taiga Hills M| Roofed Forest M| Birch Forest M| 
+| Mega Taiga Hills| Taiga M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
-##Alternate Formes
+## Alternate Formes
 ##Mega Blaziken
 | |
 | --- |
 | Type: Fire/Fighting |
-![][52]![][53]
+![][58]![][59]
 
-[List of Pokemobs][54]-------[Home][55]
+[[List of Pokemobs|60]]-------[[Home|61]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
 [2]: https://github.com/Thutmose/Pokecube/wiki/Combusken
@@ -119,23 +126,29 @@ Blaziken evolves from [Combusken][5].
 [33]: https://github.com/Thutmose/Pokecube/wiki/Swellow
 [34]: https://github.com/Thutmose/Pokecube/wiki/Wingull
 [35]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
-[36]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[37]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[38]: https://github.com/Thutmose/Pokecube/wiki/Piplup
-[39]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
-[40]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
-[41]: https://github.com/Thutmose/Pokecube/wiki/Starly
-[42]: https://github.com/Thutmose/Pokecube/wiki/Staravia
-[43]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
-[44]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
-[45]: https://github.com/Thutmose/Pokecube/wiki/Pidove
-[46]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
-[47]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
-[48]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
-[49]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
-[50]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
-[51]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
-[52]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken%20Mega.png
-[53]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken%20MegaS.png
-[54]: pokemobList
-[55]: Home
+[36]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
+[37]: https://github.com/Thutmose/Pokecube/wiki/Breloom
+[38]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
+[39]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
+[40]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
+[41]: https://github.com/Thutmose/Pokecube/wiki/Meditite
+[42]: https://github.com/Thutmose/Pokecube/wiki/Medicham
+[43]: https://github.com/Thutmose/Pokecube/wiki/Swablu
+[44]: https://github.com/Thutmose/Pokecube/wiki/Piplup
+[45]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
+[46]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
+[47]: https://github.com/Thutmose/Pokecube/wiki/Starly
+[48]: https://github.com/Thutmose/Pokecube/wiki/Staravia
+[49]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
+[50]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
+[51]: https://github.com/Thutmose/Pokecube/wiki/Pidove
+[52]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
+[53]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
+[54]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
+[55]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
+[56]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
+[57]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
+[58]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken%20Mega.png
+[59]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blaziken%20MegaS.png
+[60]: pokemobList
+[61]: Home

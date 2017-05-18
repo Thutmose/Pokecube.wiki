@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Persian][2]<- | ->[Golduck][1] |
-#Psyduck
+| [[Persian|2]]<- | ->[[Golduck|1]] |
+# Psyduck
  | 
 --- | ---
 | Type: Water
 Number: 054| 
 
 ![][3]![][4]
-##Description
+## Description
 Psyduck is a Water Pokemob. 
-Psyduck evolves into [Golduck][5] at Level 33. 
-##Natural Moves List
+Psyduck evolves into [[Golduck|5]] at Level 33. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Water Sport| 
@@ -21,38 +21,48 @@ Psyduck evolves into [Golduck][5] at Level 33.
 | 11| Confusion| 
 | 15| Fury Swipes| 
 | 18| Water Pulse| 
+| 22| Disable| 
 | 25| Screech| 
 | 29| Aqua Tail| 
 | 32| Zen Headbutt| 
+| 36| Soak| 
+| 39| Psych Up| 
 | 43| Amnesia| 
 | 46| Hydro Pump| 
-##TM or Egg Moves List
+| 50| Wonder Room| 
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Hone Claws| Psyshock| Calm Mind| Toxic| 
-| Hail| Hidden Power| Ice Beam| Blizzard| 
-| Rain Dance| Dig| Psychic| Brick Break| 
-| Double Team| Aerial Ace| Facade| Rest| 
-| Attract| Round| Scald| Shadow Claw| 
-| Flash| Swagger| Substitute| Rock Smash| 
-| Secret Power| Power-Up Punch| Confide| Surf| 
-| Strength| Waterfall| Dive| Clear Smog| 
-| Confuse Ray| Cross Chop| Future Sight| Hypnosis| 
-| Mud Bomb| Psybeam| Synchronoise| Yawn| 
-##Compatible for Breeding
+| Aerial Ace| Attract| Blizzard| Body Slam| 
+| Brick Break| Brine| Calm Mind| Captivate| 
+| Confide| Counter| Dig| Dive| 
+| Double-Edge| Double Team| Dynamic Punch| Endure| 
+| Facade| Flash| Fling| Focus Punch| 
+| Frustration| Hail| Headbutt| Hidden Power| 
+| Hone Claws| Ice Beam| Ice Punch| Icy Wind| 
+| Iron Tail| Light Screen| Mega Kick| Mega Punch| 
+| Mimic| Mud-Slap| Natural Gift| Power-Up Punch| 
+| Protect| Psychic| Psyshock| Rain Dance| 
+| Rest| Return| Rock Smash| Role Play| 
+| Round| Scald| Secret Power| Seismic Toss| 
+| Shadow Claw| Signal Beam| Sleep Talk| Snore| 
+| Strength| Substitute| Surf| Swagger| 
+| Swift| Telekinesis| Toxic| Waterfall| 
+| Whirlpool| Worry Seed| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Pidgey][6]| [Pidgeotto][7]| [Pidgeot][8]| [Spearow][9]| 
-| [Fearow][10]| [Psyduck][11]| [Golduck][12]| [Farfetch'd][13]| 
-| [Doduo][14]| [Dodrio][15]| [Aerodactyl][16]| [Hoothoot][17]| 
-| [Noctowl][18]| [Natu][19]| [Xatu][20]| [Delibird][21]| 
-| [Skarmory][22]| [Torchic][23]| [Combusken][24]| [Blaziken][25]| 
-| [Taillow][26]| [Swellow][27]| [Wingull][28]| [Pelipper][29]| 
-| [Swablu][30]| [Piplup][31]| [Prinplup][32]| [Empoleon][33]| 
-| [Starly][34]| [Staravia][35]| [Staraptor][36]| [Honchkrow][37]| 
-| [Pidove][38]| [Tranquill][39]| [Unfezant][40]| [Sigilyph][41]| 
-| [Fletchling][42]| [Fletchinder][43]| [Talonflame][44]| 
-##Biomes Found in
+| [[Pidgey|6]]| [[Pidgeotto|7]]| [[Pidgeot|8]]| [[Spearow|9]]| 
+| [[Fearow|10]]| [[Psyduck|11]]| [[Golduck|12]]| [[Farfetch'd|13]]| 
+| [[Doduo|14]]| [[Dodrio|15]]| [[Aerodactyl|16]]| [[Hoothoot|17]]| 
+| [[Noctowl|18]]| [[Natu|19]]| [[Xatu|20]]| [[Delibird|21]]| 
+| [[Skarmory|22]]| [[Torchic|23]]| [[Combusken|24]]| [[Blaziken|25]]| 
+| [[Taillow|26]]| [[Swellow|27]]| [[Wingull|28]]| [[Pelipper|29]]| 
+| [[Swablu|30]]| [[Piplup|31]]| [[Prinplup|32]]| [[Empoleon|33]]| 
+| [[Starly|34]]| [[Staravia|35]]| [[Staraptor|36]]| [[Honchkrow|37]]| 
+| [[Pidove|38]]| [[Tranquill|39]]| [[Unfezant|40]]| [[Sigilyph|41]]| 
+| [[Fletchling|42]]| [[Fletchinder|43]]| [[Talonflame|44]]| 
+## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Birch Forest Hills| Extreme Hills Edge| Swampland M| 
@@ -61,15 +71,14 @@ Psyduck evolves into [Golduck][5] at Level 33.
 | Redwood Taiga Hills M| Roofed Forest M| Sunflower Plains| Ocean| 
 | Birch Forest M| MushroomIslandShore| Savanna Plateau| Stone Beach| 
 | Swampland| Desert| JungleHills| Mesa Plateau| 
-| Taiga M| Extreme Hills| ForestHills| Desert M| 
-| Birch Forest Hills M| Mesa Plateau F M| Roofed Forest| JungleEdge M| 
-| Deep Ocean| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| 
-| Mesa| Mesa (Bryce)| Jungle| Mesa Plateau M| 
-| Birch Forest| MushroomIsland| Hell| Savanna| 
-| Mesa Plateau F| Beach| Jungle M| JungleEdge| 
-| Lake| 
+| Extreme Hills| ForestHills| Desert M| Birch Forest Hills M| 
+| Mesa Plateau F M| Roofed Forest| JungleEdge M| Deep Ocean| 
+| DesertHills| Extreme Hills+ M| Mega Spruce Taiga| Mesa| 
+| Mesa (Bryce)| Jungle| Mesa Plateau M| Birch Forest| 
+| MushroomIsland| Hell| Savanna| Mesa Plateau F| 
+| Beach| Jungle M| JungleEdge| Lake| 
 
-[List of Pokemobs][45]-------[Home][46]
+[[List of Pokemobs|45]]-------[[Home|46]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Golduck
 [2]: https://github.com/Thutmose/Pokecube/wiki/Persian

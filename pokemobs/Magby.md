@@ -1,17 +1,17 @@
 | | | 
 | --- | --- | 
-| [Elekid][2]<- | ->[Miltank][1] |
-#Magby
+| [[Elekid|2]]<- | ->[[Miltank|1]] |
+# Magby
  | 
 --- | ---
 | Type: Fire
 Number: 240| 
 
 ![][3]![][4]
-##Description
+## Description
 Magby is a Fire Pokemob. 
-Magby evolves into [Magmar][5] at Level 30. 
-##Natural Moves List
+Magby evolves into [[Magmar|5]] at Level 30. 
+## Natural Moves List
 | Level | Move | 
 | --- | --- | 
 | -| Smog| 
@@ -28,23 +28,27 @@ Magby evolves into [Magmar][5] at Level 30.
 | 36| Sunny Day| 
 | 40| Flamethrower| 
 | 43| Fire Blast| 
-##TM or Egg Moves List
+## TM or Egg Moves List
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Toxic| Hidden Power| Psychic| Brick Break| 
-| Double Team| Facade| Flame Charge| Rest| 
-| Attract| Thief| Round| Overheat| 
-| Incinerate| Will-O-Wisp| Swagger| Substitute| 
-| Rock Smash| Secret Power| Power-Up Punch| Confide| 
-| Belch| Belly Drum| Cross Chop| Dynamic Punch| 
-| Flare Blitz| Focus Energy| Iron Tail| Karate Chop| 
-| Mach Punch| Mega Punch| Screech| Thunder Punch| 
-##Compatible for Breeding
+| Attract| Body Slam| Brick Break| Captivate| 
+| Confide| Counter| Covet| Double-Edge| 
+| Double Team| Dual Chop| Endure| Facade| 
+| Flame Charge| Fling| Focus Punch| Frustration| 
+| Headbutt| Heat Wave| Helping Hand| Hidden Power| 
+| Incinerate| Iron Tail| Mega Kick| Mimic| 
+| Mud-Slap| Natural Gift| Overheat| Power-Up Punch| 
+| Protect| Psychic| Rest| Return| 
+| Rock Smash| Round| Secret Power| Seismic Toss| 
+| Sleep Talk| Snore| Substitute| Swagger| 
+| Thief| Thunder Punch| Toxic| Uproar| 
+| Will-O-Wisp| 
+## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [Magmar][6]| [Magby][7]| 
+| [[Magmar|6]]| [[Magby|7]]| 
 
-[List of Pokemobs][8]-------[Home][9]
+[[List of Pokemobs|8]]-------[[Home|9]]
 
 [1]: https://github.com/Thutmose/Pokecube/wiki/Miltank
 [2]: https://github.com/Thutmose/Pokecube/wiki/Elekid
