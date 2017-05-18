@@ -65,87 +65,87 @@ Arceus is a Normal Pokemob.
 | --- | --- | --- | --- |
 | [[Arceus|5]]| 
 ## Alternate Formes
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Ghost |
 ![][6]![][7]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Fire |
 ![][8]![][9]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Grass |
 ![][10]![][11]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Dark |
 ![][12]![][13]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Ice |
 ![][14]![][15]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Poison |
 ![][16]![][17]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Psychic |
 ![][18]![][19]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Fairy |
 ![][20]![][21]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Steel |
 ![][22]![][23]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Fighting |
 ![][24]![][25]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Electric |
 ![][26]![][27]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Dragon |
 ![][28]![][29]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Ground |
 ![][30]![][31]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Flying |
 ![][32]![][33]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Water |
 ![][34]![][35]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Rock |
 ![][36]![][37]
-##Arceus
+## Arceus
 | |
 | --- |
 | Type: Bug |
