@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Bronzong|2]]<- | ->[[Mime Jr.|1]] |
+| [[Bronzong|Bronzong]]<- | ->[[Mime Jr.|Mime Jr.]] |
 # Bonsly
 | |
 | --- |
 | Type: Rock
 Number: 438| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Bonsly is a Rock Pokemob. 
-Bonsly evolves into [[Sudowoodo|5]] when given a Air. 
+Bonsly evolves into [[Sudowoodo|Sudowoodo]] when given a Air. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Bonsly evolves into [[Sudowoodo|5]] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Sudowoodo|6]]| [[Bonsly|7]]| 
+|[[Sudowoodo|Sudowoodo]]|[[Bonsly|Bonsly]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,14 +53,9 @@ Bonsly evolves into [[Sudowoodo|5]] when given a Air.
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[2]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bonsly.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BonslyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Sudowoodo
-[6]: https://github.com/Thutmose/Pokecube/wiki/Sudowoodo
-[7]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bonsly.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BonslyS.png
+[3]: pokemobList
+[4]: Home

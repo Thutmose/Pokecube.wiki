@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Typhlosion|2]]<- | ->[[Croconaw|1]] |
+| [[Typhlosion|Typhlosion]]<- | ->[[Croconaw|Croconaw]] |
 # Totodile
 | |
 | --- |
 | Type: Water
 Number: 158| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Totodile is a Water Pokemob. 
-Totodile evolves into [[Croconaw|5]] at Level 18. 
+Totodile evolves into [[Croconaw|Croconaw]] at Level 18. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,25 +51,16 @@ Totodile evolves into [[Croconaw|5]] at Level 18.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Totodile|6]]| [[Croconaw|7]]| [[Feraligatr|8]]| [[Sandile|9]]| 
-| [[Krokorok|10]]| [[Krookodile|11]]| 
+|[[Totodile|Totodile]]|[[Croconaw|Croconaw]]|[[Feraligatr|Feraligatr]]|[[Sandile|Sandile]]| 
+|[[Krokorok|Krokorok]]|[[Krookodile|Krookodile]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
-[2]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Totodile.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TotodileS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
-[6]: https://github.com/Thutmose/Pokecube/wiki/Totodile
-[7]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
-[8]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sandile
-[10]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
-[11]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Totodile.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TotodileS.png
+[3]: pokemobList
+[4]: Home

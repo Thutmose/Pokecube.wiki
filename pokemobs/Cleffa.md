@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Pichu|2]]<- | ->[[Igglybuff|1]] |
+| [[Pichu|Pichu]]<- | ->[[Igglybuff|Igglybuff]] |
 # Cleffa
 | |
 | --- |
 | Type: Fairy
 Number: 173| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Cleffa is a Fairy Pokemob. 
-Cleffa evolves into [[Clefairy|5]] when given a Air. 
+Cleffa evolves into [[Clefairy|Clefairy]] when given a Air. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,18 +45,12 @@ Cleffa evolves into [[Clefairy|5]] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Clefairy|6]]| [[Clefable|7]]| [[Staryu|8]]| [[Cleffa|9]]| 
+|[[Clefairy|Clefairy]]|[[Clefable|Clefable]]|[[Staryu|Staryu]]|[[Cleffa|Cleffa]]| 
+|[[Snubbull|Snubbull]]|[[Granbull|Granbull]]| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
-[2]: https://github.com/Thutmose/Pokecube/wiki/Pichu
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cleffa.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CleffaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
-[6]: https://github.com/Thutmose/Pokecube/wiki/Clefairy
-[7]: https://github.com/Thutmose/Pokecube/wiki/Clefable
-[8]: https://github.com/Thutmose/Pokecube/wiki/Staryu
-[9]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cleffa.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CleffaS.png
+[3]: pokemobList
+[4]: Home

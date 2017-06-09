@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Drapion|2]]<- | ->[[Toxicroak|1]] |
+| [[Drapion|Drapion]]<- | ->[[Toxicroak|Toxicroak]] |
 # Croagunk
 | |
 | --- |
 | Type: Poison/Fighting
 Number: 453| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Croagunk is a Poison/Fighting Pokemob. 
-Croagunk evolves into [[Toxicroak|5]] at Level 37. 
+Croagunk evolves into [[Toxicroak|Toxicroak]] at Level 37. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,31 +51,18 @@ Croagunk evolves into [[Toxicroak|5]] at Level 37.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Bulbasaur|6]]| [[Ivysaur|7]]| [[Venusaur|8]]| [[Politoed|9]]| 
-| [[Croagunk|10]]| [[Toxicroak|11]]| [[Froakie|12]]| [[Frogadier|13]]| 
-| [[Greninja|14]]| [[Poliwhirl|15]]| 
+|[[Bulbasaur|Bulbasaur]]|[[Ivysaur|Ivysaur]]|[[Venusaur|Venusaur]]|[[Politoed|Politoed]]| 
+|[[Croagunk|Croagunk]]|[[Toxicroak|Toxicroak]]|[[Froakie|Froakie]]|[[Frogadier|Frogadier]]| 
+|[[Greninja|Greninja]]|[[Poliwhirl|Poliwhirl]]|[[Poliwag|Poliwag]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| JungleHills| JungleEdge M| 
 | Jungle| Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
-[2]: https://github.com/Thutmose/Pokecube/wiki/Drapion
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croagunk.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroagunkS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
-[6]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
-[7]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
-[8]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
-[9]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[10]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
-[11]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
-[12]: https://github.com/Thutmose/Pokecube/wiki/Froakie
-[13]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
-[14]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[15]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croagunk.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroagunkS.png
+[3]: pokemobList
+[4]: Home

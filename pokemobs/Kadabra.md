@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Abra|2]]<- | ->[[Alakazam|1]] |
+| [[Abra|Abra]]<- | ->[[Alakazam|Alakazam]] |
 # Kadabra
 | |
 | --- |
 | Type: Psychic
 Number: 064| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Kadabra is a Psychic Pokemob. 
-Kadabra evolves into [[Alakazam|5]] when given a Air. Kadabra evolves from [[Abra|6]].
+Kadabra evolves into [[Alakazam|Alakazam]] when given a Air. Kadabra evolves from [[Abra|Abra]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,10 +55,10 @@ Kadabra evolves into [[Alakazam|5]] when given a Air. Kadabra evolves from [[Abr
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Kadabra|7]]| [[Alakazam|8]]| [[Machop|9]]| [[Machoke|10]]| 
-| [[Machamp|11]]| [[Mr. Mime|12]]| [[Jynx|13]]| [[Ralts|14]]| 
-| [[Kirlia|15]]| [[Gardevoir|16]]| [[Abra|17]]| [[Smoochum|18]]| 
-| [[Mime Jr.|19]]| 
+|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]|[[Machoke|Machoke]]| 
+|[[Machamp|Machamp]]|[[Mr. Mime|Mr. Mime]]|[[Jynx|Jynx]]|[[Smoochum|Smoochum]]| 
+|[[Ralts|Ralts]]|[[Kirlia|Kirlia]]|[[Gardevoir|Gardevoir]]|[[Abra|Abra]]| 
+|[[Mime Jr.|Mime Jr.]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,26 +79,9 @@ Kadabra evolves into [[Alakazam|5]] when given a Air. Kadabra evolves from [[Abr
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|20]]-------[[Home|21]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[2]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kadabra.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KadabraS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[6]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[8]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[9]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[11]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[12]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[13]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[14]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[15]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[16]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[17]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[18]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[19]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[20]: pokemobList
-[21]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kadabra.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KadabraS.png
+[3]: pokemobList
+[4]: Home

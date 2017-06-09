@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Azurill|2]]<- | ->[[Skitty|1]] |
+| [[Azurill|Azurill]]<- | ->[[Skitty|Skitty]] |
 # Nosepass
 | |
 | --- |
 | Type: Rock
 Number: 299| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Nosepass is a Rock Pokemob. 
-Nosepass evolves into [[Probopass|5]] when given a Air. 
+Nosepass evolves into [[Probopass|Probopass]] when given a Air. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,9 +49,9 @@ Nosepass evolves into [[Probopass|5]] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Geodude|6]]| [[Geodude|7]]| [[Graveler|8]]| [[Graveler|9]]| 
-| [[Golem|10]]| [[Golem|11]]| [[Shuckle|12]]| [[Nosepass|13]]| 
-| [[Probopass|14]]| 
+|[[Geodude|Geodude]]|[[Geodude|Geodude]]|[[Graveler|Graveler]]|[[Graveler|Graveler]]| 
+|[[Golem|Golem]]|[[Golem|Golem]]|[[Shuckle|Shuckle]]|[[Nosepass|Nosepass]]| 
+|[[Probopass|Probopass]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,21 +72,9 @@ Nosepass evolves into [[Probopass|5]] when given a Air.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Skitty
-[2]: https://github.com/Thutmose/Pokecube/wiki/Azurill
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nosepass.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NosepassS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[7]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
-[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[10]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[11]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
-[12]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[13]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
-[14]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nosepass.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NosepassS.png
+[3]: pokemobList
+[4]: Home

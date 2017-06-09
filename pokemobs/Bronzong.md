@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Bronzor|2]]<- | ->[[Bonsly|1]] |
+| [[Bronzor|Bronzor]]<- | ->[[Bonsly|Bonsly]] |
 # Bronzong
 | |
 | --- |
 | Type: Steel/Psychic
 Number: 437| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Bronzong is a Steel/Psychic Pokemob. 
-Bronzong evolves from [[Bronzor|5]].
+Bronzong evolves from [[Bronzor|Bronzor]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -56,22 +56,15 @@ Bronzong evolves from [[Bronzor|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Chimecho|6]]| [[Chingling|7]]| [[Bronzong|8]]| [[Bronzor|9]]| 
+|[[Chimecho|Chimecho]]|[[Chingling|Chingling]]|[[Bronzor|Bronzor]]|[[Bronzong|Bronzong]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Ruins| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
-[2]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bronzong.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BronzongS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
-[6]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
-[7]: https://github.com/Thutmose/Pokecube/wiki/Chingling
-[8]: https://github.com/Thutmose/Pokecube/wiki/Bronzong
-[9]: https://github.com/Thutmose/Pokecube/wiki/Bronzor
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bronzong.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BronzongS.png
+[3]: pokemobList
+[4]: Home

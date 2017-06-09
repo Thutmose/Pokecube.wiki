@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Lileep|2]]<- | ->[[Anorith|1]] |
+| [[Lileep|Lileep]]<- | ->[[Anorith|Anorith]] |
 # Cradily
 | |
 | --- |
 | Type: Rock/Grass
 Number: 346| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Cradily is a Rock/Grass Pokemob. 
-Cradily evolves from [[Lileep|5]].
+Cradily evolves from [[Lileep|Lileep]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,16 +53,11 @@ Cradily evolves from [[Lileep|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Lileep|6]]| [[Cradily|7]]| 
+|[[Lileep|Lileep]]|[[Cradily|Cradily]]| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Anorith
-[2]: https://github.com/Thutmose/Pokecube/wiki/Lileep
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cradily.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CradilyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Lileep
-[6]: https://github.com/Thutmose/Pokecube/wiki/Lileep
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cradily
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cradily.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CradilyS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Paras|2]]<- | ->[[Venonat|1]] |
+| [[Paras|Paras]]<- | ->[[Venonat|Venonat]] |
 # Parasect
 | |
 | --- |
 | Type: Bug/Grass
 Number: 047| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Parasect is a Bug/Grass Pokemob. 
-Parasect evolves from [[Paras|5]].
+Parasect evolves from [[Paras|Paras]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -50,10 +50,10 @@ Parasect evolves from [[Paras|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
-| [[Ariados|10]]| [[Gligar|11]]| [[Shroomish|12]]| [[Breloom|13]]| 
-| [[Skorupi|14]]| [[Drapion|15]]| [[Gliscor|16]]| [[Foongus|17]]| 
-| [[Amoonguss|18]]| [[Joltik|19]]| [[Galvantula|20]]| 
+|[[Paras|Paras]]|[[Parasect|Parasect]]|[[Venonat|Venonat]]|[[Spinarak|Spinarak]]| 
+|[[Ariados|Ariados]]|[[Gligar|Gligar]]|[[Shroomish|Shroomish]]|[[Breloom|Breloom]]| 
+|[[Skorupi|Skorupi]]|[[Drapion|Drapion]]|[[Gliscor|Gliscor]]|[[Foongus|Foongus]]| 
+|[[Amoonguss|Amoonguss]]|[[Joltik|Joltik]]|[[Galvantula|Galvantula]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,27 +68,9 @@ Parasect evolves from [[Paras|5]].
 | MushroomIsland| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Venonat
-[2]: https://github.com/Thutmose/Pokecube/wiki/Paras
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Parasect.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ParasectS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Paras
-[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
-[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
-[8]: https://github.com/Thutmose/Pokecube/wiki/Venonat
-[9]: https://github.com/Thutmose/Pokecube/wiki/Spinarak
-[10]: https://github.com/Thutmose/Pokecube/wiki/Ariados
-[11]: https://github.com/Thutmose/Pokecube/wiki/Gligar
-[12]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[13]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[14]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
-[15]: https://github.com/Thutmose/Pokecube/wiki/Drapion
-[16]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
-[17]: https://github.com/Thutmose/Pokecube/wiki/Foongus
-[18]: https://github.com/Thutmose/Pokecube/wiki/Amoonguss
-[19]: https://github.com/Thutmose/Pokecube/wiki/Joltik
-[20]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Parasect.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ParasectS.png
+[3]: pokemobList
+[4]: Home

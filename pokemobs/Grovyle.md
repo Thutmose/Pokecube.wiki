@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Treecko|2]]<- | ->[[Sceptile|1]] |
+| [[Treecko|Treecko]]<- | ->[[Sceptile|Sceptile]] |
 # Grovyle
 | |
 | --- |
 | Type: Grass
 Number: 253| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Grovyle is a Grass Pokemob. 
-Grovyle evolves into [[Sceptile|5]] at Level 36. Grovyle evolves from [[Treecko|6]].
+Grovyle evolves into [[Sceptile|Sceptile]] at Level 36. Grovyle evolves from [[Treecko|Treecko]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -54,19 +54,19 @@ Grovyle evolves into [[Sceptile|5]] at Level 36. Grovyle evolves from [[Treecko|
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Bulbasaur|7]]| [[Ivysaur|8]]| [[Venusaur|9]]| [[Charmander|10]]| 
-| [[Charmeleon|11]]| [[Charizard|12]]| [[Vileplume|13]]| [[Bellsprout|14]]| 
-| [[Weepinbell|15]]| [[Victreebel|16]]| [[Slowpoke|17]]| [[Mega Slowbro|18]]| 
-| [[Slowbro|19]]| [[Exeggcute|20]]| [[Exeggutor|21]]| [[Tangela|22]]| 
-| [[Bellossom|23]]| [[Sunkern|24]]| [[Sunflora|25]]| [[Pineco|26]]| 
-| [[Forretress|27]]| [[Treecko|28]]| [[Grovyle|29]]| [[Sceptile|30]]| 
-| [[Mega Sceptile|31]]| [[Lotad|32]]| [[Lombre|33]]| [[Ludicolo|34]]| 
-| [[Seedot|35]]| [[Nuzleaf|36]]| [[Shiftry|37]]| [[Roselia|38]]| 
-| [[Tropius|39]]| [[Budew|40]]| [[Roserade|41]]| [[Cherubi|42]]| 
-| [[Cherrim|43]]| [[Snover|44]]| [[Abomasnow|45]]| [[Petilil|46]]| 
-| [[Lilligant|47]]| [[Ferroseed|48]]| [[Ferrothorn|49]]| [[Chespin|50]]| 
-| [[Quilladin|51]]| [[Chesnaught|52]]| [[Phantump|53]]| [[Trevenant|54]]| 
-| [[Gloom|55]]| 
+|[[Bulbasaur|Bulbasaur]]|[[Ivysaur|Ivysaur]]|[[Venusaur|Venusaur]]|[[Charmander|Charmander]]| 
+|[[Charmeleon|Charmeleon]]|[[Charizard|Charizard]]|[[Gloom|Gloom]]|[[Vileplume|Vileplume]]| 
+|[[Bellsprout|Bellsprout]]|[[Weepinbell|Weepinbell]]|[[Victreebel|Victreebel]]|[[Slowpoke|Slowpoke]]| 
+|[[Slowbro|Slowbro]]|[[Mega Slowbro|Mega Slowbro]]|[[Exeggcute|Exeggcute]]|[[Exeggutor|Exeggutor]]| 
+|[[Tangela|Tangela]]|[[Bellossom|Bellossom]]|[[Sunkern|Sunkern]]|[[Sunflora|Sunflora]]| 
+|[[Pineco|Pineco]]|[[Forretress|Forretress]]|[[Treecko|Treecko]]|[[Grovyle|Grovyle]]| 
+|[[Sceptile|Sceptile]]|[[Mega Sceptile|Mega Sceptile]]|[[Lotad|Lotad]]|[[Lombre|Lombre]]| 
+|[[Ludicolo|Ludicolo]]|[[Seedot|Seedot]]|[[Nuzleaf|Nuzleaf]]|[[Shiftry|Shiftry]]| 
+|[[Roselia|Roselia]]|[[Tropius|Tropius]]|[[Budew|Budew]]|[[Roserade|Roserade]]| 
+|[[Cherubi|Cherubi]]|[[Cherrim|Cherrim]]|[[Snover|Snover]]|[[Abomasnow|Abomasnow]]| 
+|[[Petilil|Petilil]]|[[Lilligant|Lilligant]]|[[Ferroseed|Ferroseed]]|[[Ferrothorn|Ferrothorn]]| 
+|[[Chespin|Chespin]]|[[Quilladin|Quilladin]]|[[Chesnaught|Chesnaught]]|[[Phantump|Phantump]]| 
+|[[Trevenant|Trevenant]]|[[Oddish|Oddish]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -77,62 +77,9 @@ Grovyle evolves into [[Sceptile|5]] at Level 36. Grovyle evolves from [[Treecko|
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|56]]-------[[Home|57]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[2]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grovyle.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrovyleS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[6]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[7]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
-[8]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
-[9]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
-[10]: https://github.com/Thutmose/Pokecube/wiki/Charmander
-[11]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
-[12]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[13]: https://github.com/Thutmose/Pokecube/wiki/Vileplume
-[14]: https://github.com/Thutmose/Pokecube/wiki/Bellsprout
-[15]: https://github.com/Thutmose/Pokecube/wiki/Weepinbell
-[16]: https://github.com/Thutmose/Pokecube/wiki/Victreebel
-[17]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[18]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[19]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[20]: https://github.com/Thutmose/Pokecube/wiki/Exeggcute
-[21]: https://github.com/Thutmose/Pokecube/wiki/Exeggutor
-[22]: https://github.com/Thutmose/Pokecube/wiki/Tangela
-[23]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
-[24]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
-[25]: https://github.com/Thutmose/Pokecube/wiki/Sunflora
-[26]: https://github.com/Thutmose/Pokecube/wiki/Pineco
-[27]: https://github.com/Thutmose/Pokecube/wiki/Forretress
-[28]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[29]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[30]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[31]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
-[32]: https://github.com/Thutmose/Pokecube/wiki/Lotad
-[33]: https://github.com/Thutmose/Pokecube/wiki/Lombre
-[34]: https://github.com/Thutmose/Pokecube/wiki/Ludicolo
-[35]: https://github.com/Thutmose/Pokecube/wiki/Seedot
-[36]: https://github.com/Thutmose/Pokecube/wiki/Nuzleaf
-[37]: https://github.com/Thutmose/Pokecube/wiki/Shiftry
-[38]: https://github.com/Thutmose/Pokecube/wiki/Roselia
-[39]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[40]: https://github.com/Thutmose/Pokecube/wiki/Budew
-[41]: https://github.com/Thutmose/Pokecube/wiki/Roserade
-[42]: https://github.com/Thutmose/Pokecube/wiki/Cherubi
-[43]: https://github.com/Thutmose/Pokecube/wiki/Cherrim
-[44]: https://github.com/Thutmose/Pokecube/wiki/Snover
-[45]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
-[46]: https://github.com/Thutmose/Pokecube/wiki/Petilil
-[47]: https://github.com/Thutmose/Pokecube/wiki/Lilligant
-[48]: https://github.com/Thutmose/Pokecube/wiki/Ferroseed
-[49]: https://github.com/Thutmose/Pokecube/wiki/Ferrothorn
-[50]: https://github.com/Thutmose/Pokecube/wiki/Chespin
-[51]: https://github.com/Thutmose/Pokecube/wiki/Quilladin
-[52]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
-[53]: https://github.com/Thutmose/Pokecube/wiki/Phantump
-[54]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
-[55]: https://github.com/Thutmose/Pokecube/wiki/Gloom
-[56]: pokemobList
-[57]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grovyle.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrovyleS.png
+[3]: pokemobList
+[4]: Home

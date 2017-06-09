@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Lickitung|2]]<- | ->[[Weezing|1]] |
+| [[Lickitung|Lickitung]]<- | ->[[Weezing|Weezing]] |
 # Koffing
 | |
 | --- |
 | Type: Poison
 Number: 109| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Koffing is a Poison Pokemob. 
-Koffing evolves into [[Weezing|5]] at Level 35. 
+Koffing evolves into [[Weezing|Weezing]] at Level 35. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,20 +46,15 @@ Koffing evolves into [[Weezing|5]] at Level 35.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Koffing|6]]| [[Weezing|7]]| 
+|[[Koffing|Koffing]]|[[Weezing|Weezing]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Weezing
-[2]: https://github.com/Thutmose/Pokecube/wiki/Lickitung
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Koffing.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KoffingS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Weezing
-[6]: https://github.com/Thutmose/Pokecube/wiki/Koffing
-[7]: https://github.com/Thutmose/Pokecube/wiki/Weezing
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Koffing.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KoffingS.png
+[3]: pokemobList
+[4]: Home

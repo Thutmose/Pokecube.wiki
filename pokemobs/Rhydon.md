@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Rhyhorn|2]]<- | ->[[Chansey|1]] |
+| [[Rhyhorn|Rhyhorn]]<- | ->[[Chansey|Chansey]] |
 # Rhydon
 | |
 | --- |
 | Type: Ground/Rock
 Number: 112| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Rhydon is a Ground/Rock Pokemob. 
-Rhydon evolves from [[Rhyhorn|5]].
+Rhydon evolves from [[Rhyhorn|Rhyhorn]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -61,7 +61,8 @@ Rhydon evolves from [[Rhyhorn|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Nidoqueen|6]]| [[Nidoking|7]]| [[Rhydon|8]]| [[Rhyhorn|9]]| 
+|[[Nidoqueen|Nidoqueen]]|[[Nidoking|Nidoking]]|[[Rhydon|Rhydon]]|[[Rhyhorn|Rhyhorn]]| 
+|[[Nidorino|Nidorino]]|[[Nidorina|Nidorina]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,16 +71,9 @@ Rhydon evolves from [[Rhyhorn|5]].
 | Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
 | Mesa Plateau M| Jungle M| Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Chansey
-[2]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhydon.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhydonS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
-[6]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
-[7]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[9]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhydon.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhydonS.png
+[3]: pokemobList
+[4]: Home

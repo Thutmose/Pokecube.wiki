@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Zubat|2]]<- | ->[[Oddish|1]] |
+| [[Zubat|Zubat]]<- | ->[[Oddish|Oddish]] |
 # Golbat
 | |
 | --- |
 | Type: Poison/Flying
 Number: 042| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Golbat is a Poison/Flying Pokemob. 
-Golbat evolves into [[Crobat|5]] when given a Air. Golbat evolves from [[Zubat|6]].
+Golbat evolves into [[Crobat|Crobat]] when given a Air. Golbat evolves from [[Zubat|Zubat]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,27 +52,16 @@ Golbat evolves into [[Crobat|5]] when given a Air. Golbat evolves from [[Zubat|6
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Zubat|7]]| [[Golbat|8]]| [[Crobat|9]]| [[Woobat|10]]| 
-| [[Swoobat|11]]| [[Noibat|12]]| [[Noivern|13]]| 
+|[[Zubat|Zubat]]|[[Golbat|Golbat]]|[[Crobat|Crobat]]|[[Woobat|Woobat]]| 
+|[[Swoobat|Swoobat]]|[[Noibat|Noibat]]|[[Noivern|Noivern]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Oddish
-[2]: https://github.com/Thutmose/Pokecube/wiki/Zubat
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golbat.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolbatS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Crobat
-[6]: https://github.com/Thutmose/Pokecube/wiki/Zubat
-[7]: https://github.com/Thutmose/Pokecube/wiki/Zubat
-[8]: https://github.com/Thutmose/Pokecube/wiki/Golbat
-[9]: https://github.com/Thutmose/Pokecube/wiki/Crobat
-[10]: https://github.com/Thutmose/Pokecube/wiki/Woobat
-[11]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
-[12]: https://github.com/Thutmose/Pokecube/wiki/Noibat
-[13]: https://github.com/Thutmose/Pokecube/wiki/Noivern
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golbat.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolbatS.png
+[3]: pokemobList
+[4]: Home

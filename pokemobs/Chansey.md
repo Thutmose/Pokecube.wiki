@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Rhydon|2]]<- | ->[[Tangela|1]] |
+| [[Rhydon|Rhydon]]<- | ->[[Tangela|Tangela]] |
 # Chansey
 | |
 | --- |
 | Type: Normal
 Number: 113| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Chansey is a Normal Pokemob. 
-Chansey evolves into [[Blissey|5]] when given a Air. Chansey evolves from [[Happiny|6]].
+Chansey evolves into [[Blissey|Blissey]] when given a Air. Chansey evolves from [[Happiny|Happiny]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -60,22 +60,16 @@ Chansey evolves into [[Blissey|5]] when given a Air. Chansey evolves from [[Happ
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Chansey|7]]| [[Blissey|8]]| [[Happiny|9]]| 
+|[[Chansey|Chansey]]|[[Togepi|Togepi]]|[[Togetic|Togetic]]|[[Blissey|Blissey]]| 
+|[[Happiny|Happiny]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Tangela
-[2]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chansey.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChanseyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Blissey
-[6]: https://github.com/Thutmose/Pokecube/wiki/Happiny
-[7]: https://github.com/Thutmose/Pokecube/wiki/Chansey
-[8]: https://github.com/Thutmose/Pokecube/wiki/Blissey
-[9]: https://github.com/Thutmose/Pokecube/wiki/Happiny
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chansey.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChanseyS.png
+[3]: pokemobList
+[4]: Home

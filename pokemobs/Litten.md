@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Decidueye|2]]<- | ->[[Torracat|1]] |
+| [[Decidueye|Decidueye]]<- | ->[[Torracat|Torracat]] |
 # Litten
 | |
 | --- |
 | Type: Fire
 Number: 725| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Litten is a Fire Pokemob. 
-Litten evolves into [[Torracat|5]] at Level 17. 
+Litten evolves into [[Torracat|Torracat]] at Level 17. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Litten evolves into [[Torracat|5]] at Level 17.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Litten|6]]| [[Torracat|7]]| [[Incineroar|8]]| 
+|[[Litten|Litten]]|[[Torracat|Torracat]]|[[Incineroar|Incineroar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,15 +55,9 @@ Litten evolves into [[Torracat|5]] at Level 17.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Torracat
-[2]: https://github.com/Thutmose/Pokecube/wiki/Decidueye
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Litten.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LittenS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Torracat
-[6]: https://github.com/Thutmose/Pokecube/wiki/Litten
-[7]: https://github.com/Thutmose/Pokecube/wiki/Torracat
-[8]: https://github.com/Thutmose/Pokecube/wiki/Incineroar
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Litten.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LittenS.png
+[3]: pokemobList
+[4]: Home

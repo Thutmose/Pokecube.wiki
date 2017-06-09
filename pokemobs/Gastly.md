@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Cloyster|2]]<- | ->[[Haunter|1]] |
+| [[Cloyster|Cloyster]]<- | ->[[Haunter|Haunter]] |
 # Gastly
 | |
 | --- |
 | Type: Ghost/Poison
 Number: 092| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Gastly is a Ghost/Poison Pokemob. 
-Gastly evolves into [[Haunter|5]] at Level 25. 
+Gastly evolves into [[Haunter|Haunter]] at Level 25. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,27 +49,16 @@ Gastly evolves into [[Haunter|5]] at Level 25.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Gastly|6]]| [[Haunter|7]]| [[Gengar|8]]| [[Duskull|9]]| 
-| [[Dusclops|10]]| [[Mismagius|11]]| [[Spiritomb|12]]| [[Dusknoir|13]]| 
+|[[Gastly|Gastly]]|[[Haunter|Haunter]]|[[Gengar|Gengar]]|[[Duskull|Duskull]]| 
+|[[Dusclops|Dusclops]]|[[Mismagius|Mismagius]]|[[Spiritomb|Spiritomb]]|[[Dusknoir|Dusknoir]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| Hell| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[2]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gastly.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GastlyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[6]: https://github.com/Thutmose/Pokecube/wiki/Gastly
-[7]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[8]: https://github.com/Thutmose/Pokecube/wiki/Gengar
-[9]: https://github.com/Thutmose/Pokecube/wiki/Duskull
-[10]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
-[11]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[12]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
-[13]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gastly.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GastlyS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Wailmer|2]]<- | ->[[Numel|1]] |
+| [[Wailmer|Wailmer]]<- | ->[[Numel|Numel]] |
 # Wailord
 | |
 | --- |
 | Type: Water
 Number: 321| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Wailord is a Water Pokemob. 
-Wailord evolves from [[Wailmer|5]].
+Wailord evolves from [[Wailmer|Wailmer]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,22 +52,15 @@ Wailord evolves from [[Wailmer|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Wailmer|6]]| [[Wailord|7]]| [[Kyogre|8]]| [[Primal Kyogre|9]]| 
+|[[Wailmer|Wailmer]]|[[Wailord|Wailord]]|[[Kyogre|Kyogre]]|[[Primal Kyogre|Primal Kyogre]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Numel
-[2]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailord.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailordS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
-[6]: https://github.com/Thutmose/Pokecube/wiki/Wailmer
-[7]: https://github.com/Thutmose/Pokecube/wiki/Wailord
-[8]: https://github.com/Thutmose/Pokecube/wiki/Kyogre
-[9]: https://github.com/Thutmose/Pokecube/wiki/Kyogre%20Primal
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wailord.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WailordS.png
+[3]: pokemobList
+[4]: Home

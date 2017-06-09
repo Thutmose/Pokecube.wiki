@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Togepi|2]]<- | ->[[Natu|1]] |
+| [[Togepi|Togepi]]<- | ->[[Natu|Natu]] |
 # Togetic
 | |
 | --- |
 | Type: Fairy/Flying
 Number: 176| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Togetic is a Fairy/Flying Pokemob. 
-Togetic evolves into [[Togekiss|5]] when given a Shiny Stone. Togetic evolves from [[Togepi|6]].
+Togetic evolves into [[Togekiss|Togekiss]] when given a Shiny Stone. Togetic evolves from [[Togepi|Togepi]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -61,23 +61,16 @@ Togetic evolves into [[Togekiss|5]] when given a Shiny Stone. Togetic evolves fr
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Togepi|7]]| [[Togetic|8]]| [[Blissey|9]]| [[Togekiss|10]]| 
+|[[Togetic|Togetic]]|[[Blissey|Blissey]]|[[Togekiss|Togekiss]]|[[Togepi|Togepi]]| 
+|[[Chansey|Chansey]]|[[Happiny|Happiny]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Natu
-[2]: https://github.com/Thutmose/Pokecube/wiki/Togepi
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togetic.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogeticS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
-[6]: https://github.com/Thutmose/Pokecube/wiki/Togepi
-[7]: https://github.com/Thutmose/Pokecube/wiki/Togepi
-[8]: https://github.com/Thutmose/Pokecube/wiki/Togetic
-[9]: https://github.com/Thutmose/Pokecube/wiki/Blissey
-[10]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togetic.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogeticS.png
+[3]: pokemobList
+[4]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Lugia|2]]<- | ->[[Celebi|1]] |
+| [[Lugia|Lugia]]<- | ->[[Celebi|Celebi]] |
 # Ho-Oh
 | |
 | --- |
 | Type: Fire/Flying
 Number: 250| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Ho-Oh is a Fire/Flying Pokemob. 
 
@@ -53,18 +53,15 @@ Ho-Oh is a Fire/Flying Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Ho-Oh|5]]| 
+|[[Ho-Oh|Ho-Oh]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Forest| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Celebi
-[2]: https://github.com/Thutmose/Pokecube/wiki/Lugia
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-Oh.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-OhS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Ho-Oh
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-Oh.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ho-OhS.png
+[3]: pokemobList
+[4]: Home

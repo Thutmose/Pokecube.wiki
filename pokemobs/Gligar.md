@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Dunsparce|2]]<- | ->[[Steelix|1]] |
+| [[Dunsparce|Dunsparce]]<- | ->[[Steelix|Steelix]] |
 # Gligar
 | |
 | --- |
 | Type: Ground/Flying
 Number: 207| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Gligar is a Ground/Flying Pokemob. 
-Gligar evolves into [[Gliscor|5]] when given a Iron Pickaxe. 
+Gligar evolves into [[Gliscor|Gliscor]] when given a Iron Pickaxe. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,9 +50,9 @@ Gligar evolves into [[Gliscor|5]] when given a Iron Pickaxe.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
-| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
-| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+|[[Paras|Paras]]|[[Parasect|Parasect]]|[[Venonat|Venonat]]|[[Spinarak|Spinarak]]| 
+|[[Ariados|Ariados]]|[[Gligar|Gligar]]|[[Skorupi|Skorupi]]|[[Drapion|Drapion]]| 
+|[[Gliscor|Gliscor]]|[[Joltik|Joltik]]|[[Galvantula|Galvantula]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -65,23 +65,9 @@ Gligar evolves into [[Gliscor|5]] when given a Iron Pickaxe.
 | DesertHills| Extreme Hills+ M| Mesa (Bryce)| Mesa Plateau M| 
 | Jungle M| Cave| 
 
-[[List of Pokemobs|17]]-------[[Home|18]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Steelix
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gligar.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GligarS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
-[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
-[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
-[8]: https://github.com/Thutmose/Pokecube/wiki/Venonat
-[9]: https://github.com/Thutmose/Pokecube/wiki/Spinarak
-[10]: https://github.com/Thutmose/Pokecube/wiki/Ariados
-[11]: https://github.com/Thutmose/Pokecube/wiki/Gligar
-[12]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
-[13]: https://github.com/Thutmose/Pokecube/wiki/Drapion
-[14]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
-[15]: https://github.com/Thutmose/Pokecube/wiki/Joltik
-[16]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
-[17]: pokemobList
-[18]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gligar.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GligarS.png
+[3]: pokemobList
+[4]: Home

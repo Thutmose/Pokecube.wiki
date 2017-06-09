@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Fennekin|2]]<- | ->[[Delphox|1]] |
+| [[Fennekin|Fennekin]]<- | ->[[Delphox|Delphox]] |
 # Braixen
 | |
 | --- |
 | Type: Fire
 Number: 654| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Braixen is a Fire Pokemob. 
-Braixen evolves into [[Delphox|5]] at Level 36. Braixen evolves from [[Fennekin|6]].
+Braixen evolves into [[Delphox|Delphox]] at Level 36. Braixen evolves from [[Fennekin|Fennekin]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,11 +49,11 @@ Braixen evolves into [[Delphox|5]] at Level 36. Braixen evolves from [[Fennekin|
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Vulpix|7]]| [[Vulpix|8]]| [[Ninetales|9]]| [[Ninetales|10]]| 
-| [[Eevee|11]]| [[Vaporeon|12]]| [[Jolteon|13]]| [[Flareon|14]]| 
-| [[Espeon|15]]| [[Umbreon|16]]| [[Leafeon|17]]| [[Glaceon|18]]| 
-| [[Zorua|19]]| [[Zoroark|20]]| [[Fennekin|21]]| [[Braixen|22]]| 
-| [[Delphox|23]]| [[Sylveon|24]]| 
+|[[Vulpix|Vulpix]]|[[Vulpix|Vulpix]]|[[Ninetales|Ninetales]]|[[Ninetales|Ninetales]]| 
+|[[Eevee|Eevee]]|[[Vaporeon|Vaporeon]]|[[Jolteon|Jolteon]]|[[Flareon|Flareon]]| 
+|[[Espeon|Espeon]]|[[Umbreon|Umbreon]]|[[Leafeon|Leafeon]]|[[Glaceon|Glaceon]]| 
+|[[Zorua|Zorua]]|[[Zoroark|Zoroark]]|[[Fennekin|Fennekin]]|[[Braixen|Braixen]]| 
+|[[Delphox|Delphox]]|[[Sylveon|Sylveon]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,31 +64,9 @@ Braixen evolves into [[Delphox|5]] at Level 36. Braixen evolves from [[Fennekin|
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|25]]-------[[Home|26]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Delphox
-[2]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Braixen.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BraixenS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Delphox
-[6]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
-[7]: https://github.com/Thutmose/Pokecube/wiki/Vulpix%20Alola
-[8]: https://github.com/Thutmose/Pokecube/wiki/Vulpix
-[9]: https://github.com/Thutmose/Pokecube/wiki/Ninetales%20Alola
-[10]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
-[11]: https://github.com/Thutmose/Pokecube/wiki/Eevee
-[12]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
-[13]: https://github.com/Thutmose/Pokecube/wiki/Jolteon
-[14]: https://github.com/Thutmose/Pokecube/wiki/Flareon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Espeon
-[16]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
-[17]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Zorua
-[20]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
-[21]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
-[22]: https://github.com/Thutmose/Pokecube/wiki/Braixen
-[23]: https://github.com/Thutmose/Pokecube/wiki/Delphox
-[24]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
-[25]: pokemobList
-[26]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Braixen.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BraixenS.png
+[3]: pokemobList
+[4]: Home

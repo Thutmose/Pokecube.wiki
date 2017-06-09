@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Pangoro|2]]<- | ->[[Meowstic|1]] |
+| [[Pangoro|Pangoro]]<- | ->[[Meowstic|Meowstic]] |
 # Espurr
 | |
 | --- |
 | Type: Psychic
 Number: 677| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Espurr is a Psychic Pokemob. 
-Espurr evolves into [[Meowstic|5]] at Level 25. 
+Espurr evolves into [[Meowstic|Meowstic]] at Level 25. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,20 +42,15 @@ Espurr evolves into [[Meowstic|5]] at Level 25.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Espurr|6]]| [[Meowstic|7]]| 
+|[[Espurr|Espurr]]|[[Meowstic|Meowstic]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Meowstic
-[2]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Espurr.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EspurrS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Meowstic
-[6]: https://github.com/Thutmose/Pokecube/wiki/Espurr
-[7]: https://github.com/Thutmose/Pokecube/wiki/Meowstic
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Espurr.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EspurrS.png
+[3]: pokemobList
+[4]: Home

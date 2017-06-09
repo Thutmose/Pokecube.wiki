@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Gligar|2]]<- | ->[[Snubbull|1]] |
+| [[Gligar|Gligar]]<- | ->[[Snubbull|Snubbull]] |
 # Steelix
 | |
 | --- |
 | Type: Steel/Ground
 Number: 208| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Steelix is a Steel/Ground Pokemob. 
-Steelix evolves from [[Onix|5]].
+Steelix evolves from [[Onix|Onix]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -59,7 +59,7 @@ Steelix evolves from [[Onix|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Onix|6]]| [[Steelix|7]]| 
+|[[Onix|Onix]]|[[Steelix|Steelix]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -80,22 +80,17 @@ Steelix evolves from [[Onix|5]].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 ## Alternate Formes
-##Mega Steelix
+## Mega Steelix
 | |
 | --- |
 | Type: Steel/Ground |
-![][8]![][9]
+![][3]![][4]
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Snubbull
-[2]: https://github.com/Thutmose/Pokecube/wiki/Gligar
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SteelixS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Onix
-[6]: https://github.com/Thutmose/Pokecube/wiki/Onix
-[7]: https://github.com/Thutmose/Pokecube/wiki/Steelix
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix%20Mega.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix%20MegaS.png
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SteelixS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Steelix%20MegaS.png
+[5]: pokemobList
+[6]: Home

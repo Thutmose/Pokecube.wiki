@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Purrloin|2]]<- | ->[[Munna|1]] |
+| [[Purrloin|Purrloin]]<- | ->[[Munna|Munna]] |
 # Liepard
 | |
 | --- |
 | Type: Dark
 Number: 510| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Liepard is a Dark Pokemob. 
-Liepard evolves from [[Purrloin|5]].
+Liepard evolves from [[Purrloin|Purrloin]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,35 +53,18 @@ Liepard evolves from [[Purrloin|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Meowth|6]]| [[Meowth|7]]| [[Persian|8]]| [[Persian|9]]| 
-| [[Abra|10]]| [[Mew|11]]| [[Skitty|12]]| [[Delcatty|13]]| 
-| [[Absol|14]]| [[Shinx|15]]| [[Luxio|16]]| [[Luxray|17]]| 
-| [[Purrloin|18]]| [[Liepard|19]]| 
+|[[Meowth|Meowth]]|[[Meowth|Meowth]]|[[Persian|Persian]]|[[Persian|Persian]]| 
+|[[Abra|Abra]]|[[Mew|Mew]]|[[Skitty|Skitty]]|[[Delcatty|Delcatty]]| 
+|[[Absol|Absol]]|[[Shinx|Shinx]]|[[Luxio|Luxio]]|[[Luxray|Luxray]]| 
+|[[Purrloin|Purrloin]]|[[Liepard|Liepard]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|20]]-------[[Home|21]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Munna
-[2]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Liepard.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LiepardS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
-[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Meowth
-[8]: https://github.com/Thutmose/Pokecube/wiki/Persian%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Persian
-[10]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[11]: https://github.com/Thutmose/Pokecube/wiki/Mew
-[12]: https://github.com/Thutmose/Pokecube/wiki/Skitty
-[13]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
-[14]: https://github.com/Thutmose/Pokecube/wiki/Absol
-[15]: https://github.com/Thutmose/Pokecube/wiki/Shinx
-[16]: https://github.com/Thutmose/Pokecube/wiki/Luxio
-[17]: https://github.com/Thutmose/Pokecube/wiki/Luxray
-[18]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
-[19]: https://github.com/Thutmose/Pokecube/wiki/Liepard
-[20]: pokemobList
-[21]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Liepard.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LiepardS.png
+[3]: pokemobList
+[4]: Home

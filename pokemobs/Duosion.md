@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Solosis|2]]<- | ->[[Reuniclus|1]] |
+| [[Solosis|Solosis]]<- | ->[[Reuniclus|Reuniclus]] |
 # Duosion
 | |
 | --- |
 | Type: Psychic
 Number: 578| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Duosion is a Psychic Pokemob. 
-Duosion evolves into [[Reuniclus|5]] at Level 41. Duosion evolves from [[Solosis|6]].
+Duosion evolves into [[Reuniclus|Reuniclus]] at Level 41. Duosion evolves from [[Solosis|Solosis]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,31 +51,17 @@ Duosion evolves into [[Reuniclus|5]] at Level 41. Duosion evolves from [[Solosis
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Grimer|7]]| [[Muk|8]]| [[Gulpin|9]]| [[Swalot|10]]| 
-| [[Castform|11]]| [[Solosis|12]]| [[Duosion|13]]| [[Reuniclus|14]]| 
-| [[Goomy|15]]| [[Sliggoo|16]]| 
+|[[Grimer|Grimer]]|[[Muk|Muk]]|[[Gulpin|Gulpin]]|[[Swalot|Swalot]]| 
+|[[Castform|Castform]]|[[Solosis|Solosis]]|[[Duosion|Duosion]]|[[Reuniclus|Reuniclus]]| 
+|[[Goomy|Goomy]]|[[Sliggoo|Sliggoo]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|17]]-------[[Home|18]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[2]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duosion.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuosionS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[6]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[7]: https://github.com/Thutmose/Pokecube/wiki/Grimer
-[8]: https://github.com/Thutmose/Pokecube/wiki/Muk
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
-[10]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[11]: https://github.com/Thutmose/Pokecube/wiki/Castform
-[12]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[13]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[14]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[15]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[16]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[17]: pokemobList
-[18]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Duosion.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DuosionS.png
+[3]: pokemobList
+[4]: Home

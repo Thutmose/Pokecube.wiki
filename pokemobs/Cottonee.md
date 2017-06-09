@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Scolipede|2]]<- | ->[[Whimsicott|1]] |
+| [[Scolipede|Scolipede]]<- | ->[[Whimsicott|Whimsicott]] |
 # Cottonee
 | |
 | --- |
 | Type: Grass/Fairy
 Number: 546| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Cottonee is a Grass/Fairy Pokemob. 
-Cottonee evolves into [[Whimsicott|5]] when given a Sun Stone. 
+Cottonee evolves into [[Whimsicott|Whimsicott]] when given a Sun Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,8 +44,8 @@ Cottonee evolves into [[Whimsicott|5]] when given a Sun Stone.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Hoppip|6]]| [[Skiploom|7]]| [[Jumpluff|8]]| [[Cottonee|9]]| 
-| [[Whimsicott|10]]| 
+|[[Hoppip|Hoppip]]|[[Skiploom|Skiploom]]|[[Jumpluff|Jumpluff]]|[[Cottonee|Cottonee]]| 
+|[[Whimsicott|Whimsicott]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,17 +54,9 @@ Cottonee evolves into [[Whimsicott|5]] when given a Sun Stone.
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
-[2]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cottonee.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CottoneeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
-[6]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
-[7]: https://github.com/Thutmose/Pokecube/wiki/Skiploom
-[8]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
-[9]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
-[10]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cottonee.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CottoneeS.png
+[3]: pokemobList
+[4]: Home

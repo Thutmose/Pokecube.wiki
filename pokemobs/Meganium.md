@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Bayleef|2]]<- | ->[[Cyndaquil|1]] |
+| [[Bayleef|Bayleef]]<- | ->[[Cyndaquil|Cyndaquil]] |
 # Meganium
 | |
 | --- |
 | Type: Grass
 Number: 154| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Meganium is a Grass Pokemob. 
-Meganium evolves from [[Bayleef|5]].
+Meganium evolves from [[Bayleef|Bayleef]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,7 +52,7 @@ Meganium evolves from [[Bayleef|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Chikorita|6]]| [[Bayleef|7]]| [[Meganium|8]]| 
+|[[Chikorita|Chikorita]]|[[Bayleef|Bayleef]]|[[Meganium|Meganium]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,15 +63,9 @@ Meganium evolves from [[Bayleef|5]].
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[2]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meganium.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeganiumS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
-[6]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
-[7]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
-[8]: https://github.com/Thutmose/Pokecube/wiki/Meganium
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meganium.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeganiumS.png
+[3]: pokemobList
+[4]: Home

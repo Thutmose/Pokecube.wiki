@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Liepard|2]]<- | ->[[Musharna|1]] |
+| [[Liepard|Liepard]]<- | ->[[Musharna|Musharna]] |
 # Munna
 | |
 | --- |
 | Type: Psychic
 Number: 517| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Munna is a Psychic Pokemob. 
-Munna evolves into [[Musharna|5]] when given a Moon Stone. 
+Munna evolves into [[Musharna|Musharna]] when given a Moon Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,7 +49,7 @@ Munna evolves into [[Musharna|5]] when given a Moon Stone.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Munna|6]]| [[Musharna|7]]| 
+|[[Munna|Munna]]|[[Musharna|Musharna]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,14 +58,9 @@ Munna evolves into [[Musharna|5]] when given a Moon Stone.
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Musharna
-[2]: https://github.com/Thutmose/Pokecube/wiki/Liepard
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munna.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunnaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Musharna
-[6]: https://github.com/Thutmose/Pokecube/wiki/Munna
-[7]: https://github.com/Thutmose/Pokecube/wiki/Musharna
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Munna.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MunnaS.png
+[3]: pokemobList
+[4]: Home

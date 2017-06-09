@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Gastly|2]]<- | ->[[Gengar|1]] |
+| [[Gastly|Gastly]]<- | ->[[Gengar|Gengar]] |
 # Haunter
 | |
 | --- |
 | Type: Ghost/Poison
 Number: 093| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Haunter is a Ghost/Poison Pokemob. 
-Haunter evolves into [[Gengar|5]] when given a Air. Haunter evolves from [[Gastly|6]].
+Haunter evolves into [[Gengar|Gengar]] when given a Air. Haunter evolves from [[Gastly|Gastly]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,28 +52,16 @@ Haunter evolves into [[Gengar|5]] when given a Air. Haunter evolves from [[Gastl
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Gastly|7]]| [[Haunter|8]]| [[Gengar|9]]| [[Duskull|10]]| 
-| [[Dusclops|11]]| [[Mismagius|12]]| [[Spiritomb|13]]| [[Dusknoir|14]]| 
+|[[Gastly|Gastly]]|[[Haunter|Haunter]]|[[Gengar|Gengar]]|[[Duskull|Duskull]]| 
+|[[Dusclops|Dusclops]]|[[Mismagius|Mismagius]]|[[Spiritomb|Spiritomb]]|[[Dusknoir|Dusknoir]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| Hell| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Gengar
-[2]: https://github.com/Thutmose/Pokecube/wiki/Gastly
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Haunter.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HaunterS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gengar
-[6]: https://github.com/Thutmose/Pokecube/wiki/Gastly
-[7]: https://github.com/Thutmose/Pokecube/wiki/Gastly
-[8]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gengar
-[10]: https://github.com/Thutmose/Pokecube/wiki/Duskull
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
-[12]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[13]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
-[14]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Haunter.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HaunterS.png
+[3]: pokemobList
+[4]: Home

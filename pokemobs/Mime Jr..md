@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Bonsly|2]]<- | ->[[Happiny|1]] |
+| [[Bonsly|Bonsly]]<- | ->[[Happiny|Happiny]] |
 # Mime Jr.
 | |
 | --- |
 | Type: Psychic/Fairy
 Number: 439| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mime Jr. is a Psychic/Fairy Pokemob. 
-Mime Jr. evolves into [[Mr. Mime|5]] when given a Air. 
+Mime Jr. evolves into [[Mr. Mime|Mr. Mime]] when given a Air. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,30 +52,14 @@ Mime Jr. evolves into [[Mr. Mime|5]] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Abra|6]]| [[Kadabra|7]]| [[Alakazam|8]]| [[Machop|9]]| 
-| [[Machoke|10]]| [[Machamp|11]]| [[Mr. Mime|12]]| [[Jynx|13]]| 
-| [[Smoochum|14]]| [[Ralts|15]]| [[Kirlia|16]]| [[Gardevoir|17]]| 
-| [[Mime Jr.|18]]| 
+|[[Abra|Abra]]|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]| 
+|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Mr. Mime|Mr. Mime]]|[[Jynx|Jynx]]| 
+|[[Smoochum|Smoochum]]|[[Ralts|Ralts]]|[[Kirlia|Kirlia]]|[[Gardevoir|Gardevoir]]| 
+|[[Mime Jr.|Mime Jr.]]| 
 
-[[List of Pokemobs|19]]-------[[Home|20]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Happiny
-[2]: https://github.com/Thutmose/Pokecube/wiki/Bonsly
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime%20Jr..png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime%20Jr.S.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[6]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[8]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[9]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[11]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[12]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[13]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[14]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[15]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[16]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[17]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[18]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[19]: pokemobList
-[20]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime%20Jr..png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mime%20Jr.S.png
+[3]: pokemobList
+[4]: Home

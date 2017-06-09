@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Corphish|2]]<- | ->[[Baltoy|1]] |
+| [[Corphish|Corphish]]<- | ->[[Baltoy|Baltoy]] |
 # Crawdaunt
 | |
 | --- |
 | Type: Water/Dark
 Number: 342| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Crawdaunt is a Water/Dark Pokemob. 
-Crawdaunt evolves from [[Corphish|5]].
+Crawdaunt evolves from [[Corphish|Corphish]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,9 +55,9 @@ Crawdaunt evolves from [[Corphish|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Slowbro|6]]| [[Mega Slowbro|7]]| [[Krabby|8]]| [[Kingler|9]]| 
-| [[Corphish|10]]| [[Crawdaunt|11]]| [[Dwebble|12]]| [[Crustle|13]]| 
-| [[Slowpoke|14]]| 
+|[[Slowbro|Slowbro]]|[[Mega Slowbro|Mega Slowbro]]|[[Krabby|Krabby]]|[[Kingler|Kingler]]| 
+|[[Corphish|Corphish]]|[[Crawdaunt|Crawdaunt]]|[[Dwebble|Dwebble]]|[[Crustle|Crustle]]| 
+|[[Slowpoke|Slowpoke]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,21 +74,9 @@ Crawdaunt evolves from [[Corphish|5]].
 | MushroomIsland| Hell| Savanna| Mesa Plateau F| 
 | Beach| Jungle M| JungleEdge| Lake| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
-[2]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[6]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[8]: https://github.com/Thutmose/Pokecube/wiki/Krabby
-[9]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[10]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[11]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
-[12]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[13]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[14]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Crawdaunt.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CrawdauntS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Dragonair|2]]<- | ->[[Mewtwo|1]] |
+| [[Dragonair|Dragonair]]<- | ->[[Mewtwo|Mewtwo]] |
 # Dragonite
 | |
 | --- |
 | Type: Dragon/Flying
 Number: 149| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Dragonite is a Dragon/Flying Pokemob. 
-Dragonite evolves from [[Dragonair|5]].
+Dragonite evolves from [[Dragonair|Dragonair]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -63,54 +63,22 @@ Dragonite evolves from [[Dragonair|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
-| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
-| [[Flygon|14]]| [[Altaria|15]]| [[Mega Altaria|16]]| [[Milotic|17]]| 
-| [[Bagon|18]]| [[Shelgon|19]]| [[Salamence|20]]| [[Mega Salamence|21]]| 
-| [[Gible|22]]| [[Gabite|23]]| [[Garchomp|24]]| [[Axew|25]]| 
-| [[Fraxure|26]]| [[Haxorus|27]]| [[Deino|28]]| [[Zweilous|29]]| 
-| [[Hydreigon|30]]| [[Sliggoo|31]]| [[Goodra|32]]| [[Feebas|33]]| 
-| [[Vibrava|34]]| 
+|[[Charizard|Charizard]]|[[Horsea|Horsea]]|[[Seadra|Seadra]]|[[Gyarados|Gyarados]]| 
+|[[Dratini|Dratini]]|[[Dragonair|Dragonair]]|[[Dragonite|Dragonite]]|[[Kingdra|Kingdra]]| 
+|[[Flygon|Flygon]]|[[Altaria|Altaria]]|[[Mega Altaria|Mega Altaria]]|[[Milotic|Milotic]]| 
+|[[Bagon|Bagon]]|[[Shelgon|Shelgon]]|[[Salamence|Salamence]]|[[Mega Salamence|Mega Salamence]]| 
+|[[Gible|Gible]]|[[Gabite|Gabite]]|[[Garchomp|Garchomp]]|[[Axew|Axew]]| 
+|[[Fraxure|Fraxure]]|[[Haxorus|Haxorus]]|[[Deino|Deino]]|[[Zweilous|Zweilous]]| 
+|[[Hydreigon|Hydreigon]]|[[Sliggoo|Sliggoo]]|[[Goodra|Goodra]]|[[Charmeleon|Charmeleon]]| 
+|[[Feebas|Feebas]]|[[Swablu|Swablu]]|[[Goomy|Goomy]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[[List of Pokemobs|35]]-------[[Home|36]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Mewtwo
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dragonite.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DragoniteS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[10]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
-[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
-[22]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[23]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[24]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[25]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[26]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[27]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[28]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[29]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[30]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[31]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[32]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[33]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[34]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[35]: pokemobList
-[36]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dragonite.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DragoniteS.png
+[3]: pokemobList
+[4]: Home

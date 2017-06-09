@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Noibat|2]]<- | ->[[Xerneas|1]] |
+| [[Noibat|Noibat]]<- | ->[[Xerneas|Xerneas]] |
 # Noivern
 | |
 | --- |
 | Type: Flying/Dragon
 Number: 715| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Noivern is a Flying/Dragon Pokemob. 
-Noivern evolves from [[Noibat|5]].
+Noivern evolves from [[Noibat|Noibat]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -56,26 +56,16 @@ Noivern evolves from [[Noibat|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Zubat|6]]| [[Golbat|7]]| [[Crobat|8]]| [[Woobat|9]]| 
-| [[Swoobat|10]]| [[Noibat|11]]| [[Noivern|12]]| 
+|[[Zubat|Zubat]]|[[Golbat|Golbat]]|[[Crobat|Crobat]]|[[Woobat|Woobat]]| 
+|[[Swoobat|Swoobat]]|[[Noibat|Noibat]]|[[Noivern|Noivern]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | All| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Xerneas
-[2]: https://github.com/Thutmose/Pokecube/wiki/Noibat
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noivern.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoivernS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Noibat
-[6]: https://github.com/Thutmose/Pokecube/wiki/Zubat
-[7]: https://github.com/Thutmose/Pokecube/wiki/Golbat
-[8]: https://github.com/Thutmose/Pokecube/wiki/Crobat
-[9]: https://github.com/Thutmose/Pokecube/wiki/Woobat
-[10]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
-[11]: https://github.com/Thutmose/Pokecube/wiki/Noibat
-[12]: https://github.com/Thutmose/Pokecube/wiki/Noivern
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Noivern.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NoivernS.png
+[3]: pokemobList
+[4]: Home

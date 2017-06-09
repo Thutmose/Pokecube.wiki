@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Sawsbuck|2]]<- | ->[[Foongus|1]] |
+| [[Sawsbuck|Sawsbuck]]<- | ->[[Foongus|Foongus]] |
 # Emolga
 | |
 | --- |
 | Type: Electric/Flying
 Number: 587| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Emolga is a Electric/Flying Pokemob. 
 
@@ -45,15 +45,15 @@ Emolga is a Electric/Flying Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Rattata|5]]| [[Rattata|6]]| [[Raticate|7]]| [[Raticate|8]]| 
-| [[Pikachu|9]]| [[Raichu|10]]| [[Raichu|11]]| [[Sandshrew|12]]| 
-| [[Sandshrew|13]]| [[Sandslash|14]]| [[Sandslash|15]]| [[NidoranF|16]]| 
-| [[Nidorina|17]]| [[Nidoqueen|18]]| [[NidoranM|19]]| [[Nidorino|20]]| 
-| [[Nidoking|21]]| [[Cyndaquil|22]]| [[Sentret|23]]| [[Pichu|24]]| 
-| [[Marill|25]]| [[Azumarill|26]]| [[Whismur|27]]| [[Loudred|28]]| 
-| [[Exploud|29]]| [[Azurill|30]]| [[Plusle|31]]| [[Minun|32]]| 
-| [[Bidoof|33]]| [[Bibarel|34]]| [[Pachirisu|35]]| [[Emolga|36]]| 
-| [[Dedenne|37]]| 
+|[[Rattata|Rattata]]|[[Rattata|Rattata]]|[[Raticate|Raticate]]|[[Raticate|Raticate]]| 
+|[[Pikachu|Pikachu]]|[[Raichu|Raichu]]|[[Raichu|Raichu]]|[[Sandshrew|Sandshrew]]| 
+|[[Sandshrew|Sandshrew]]|[[Sandslash|Sandslash]]|[[Sandslash|Sandslash]]|[[NidoranF|NidoranF]]| 
+|[[Nidorina|Nidorina]]|[[Nidoqueen|Nidoqueen]]|[[NidoranM|NidoranM]]|[[Nidorino|Nidorino]]| 
+|[[Nidoking|Nidoking]]|[[Cyndaquil|Cyndaquil]]|[[Sentret|Sentret]]|[[Pichu|Pichu]]| 
+|[[Marill|Marill]]|[[Azumarill|Azumarill]]|[[Whismur|Whismur]]|[[Loudred|Loudred]]| 
+|[[Exploud|Exploud]]|[[Azurill|Azurill]]|[[Plusle|Plusle]]|[[Minun|Minun]]| 
+|[[Bidoof|Bidoof]]|[[Bibarel|Bibarel]]|[[Pachirisu|Pachirisu]]|[[Emolga|Emolga]]| 
+|[[Dedenne|Dedenne]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,44 +62,9 @@ Emolga is a Electric/Flying Pokemob.
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[[List of Pokemobs|38]]-------[[Home|39]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Foongus
-[2]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emolga.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmolgaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Rattata
-[6]: https://github.com/Thutmose/Pokecube/wiki/Rattata%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Raticate
-[8]: https://github.com/Thutmose/Pokecube/wiki/Raticate%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
-[10]: https://github.com/Thutmose/Pokecube/wiki/Raichu%20Alola
-[11]: https://github.com/Thutmose/Pokecube/wiki/Raichu
-[12]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew
-[13]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew%20Alola
-[14]: https://github.com/Thutmose/Pokecube/wiki/Sandslash
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sandslash%20Alola
-[16]: https://github.com/Thutmose/Pokecube/wiki/NidoranF
-[17]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
-[18]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
-[19]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
-[20]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
-[21]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
-[22]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[23]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[24]: https://github.com/Thutmose/Pokecube/wiki/Pichu
-[25]: https://github.com/Thutmose/Pokecube/wiki/Marill
-[26]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
-[27]: https://github.com/Thutmose/Pokecube/wiki/Whismur
-[28]: https://github.com/Thutmose/Pokecube/wiki/Loudred
-[29]: https://github.com/Thutmose/Pokecube/wiki/Exploud
-[30]: https://github.com/Thutmose/Pokecube/wiki/Azurill
-[31]: https://github.com/Thutmose/Pokecube/wiki/Plusle
-[32]: https://github.com/Thutmose/Pokecube/wiki/Minun
-[33]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
-[34]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
-[35]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
-[36]: https://github.com/Thutmose/Pokecube/wiki/Emolga
-[37]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
-[38]: pokemobList
-[39]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Emolga.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EmolgaS.png
+[3]: pokemobList
+[4]: Home

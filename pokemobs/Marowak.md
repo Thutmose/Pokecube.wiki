@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Cubone|2]]<- | ->[[Hitmonlee|1]] |
+| [[Cubone|Cubone]]<- | ->[[Hitmonlee|Hitmonlee]] |
 # Marowak
 | |
 | --- |
 | Type: Ground
 Number: 105| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Marowak is a Ground Pokemob. 
-Marowak evolves from [[Cubone|5]].
+Marowak evolves from [[Cubone|Cubone]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -56,7 +56,7 @@ Marowak evolves from [[Cubone|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Cubone|6]]| [[Marowak|7]]| [[Marowak|8]]| 
+|[[Cubone|Cubone]]|[[Marowak|Marowak]]|[[Marowak|Marowak]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,23 +64,17 @@ Marowak evolves from [[Cubone|5]].
 | Roofed Forest M| Extreme Hills| Birch Forest Hills M| Extreme Hills+ M| 
 | Mesa (Bryce)| Mesa Plateau M| Jungle M| Cave| 
 ## Alternate Formes
-##Marowak
+## Marowak
 | |
 | --- |
 | Type: Fire/Ghost |
-![][9]![][10]
+![][3]![][4]
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[2]: https://github.com/Thutmose/Pokecube/wiki/Cubone
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarowakS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Cubone
-[6]: https://github.com/Thutmose/Pokecube/wiki/Cubone
-[7]: https://github.com/Thutmose/Pokecube/wiki/Marowak
-[8]: https://github.com/Thutmose/Pokecube/wiki/Marowak%20Alola
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak%20Alola.png
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak%20AlolaS.png
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarowakS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak%20Alola.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marowak%20AlolaS.png
+[5]: pokemobList
+[6]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Tentacruel|2]]<- | ->[[Graveler|1]] |
+| [[Tentacruel|Tentacruel]]<- | ->[[Graveler|Graveler]] |
 # Geodude
 | |
 | --- |
 | Type: Rock/Ground
 Number: 074| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Geodude is a Rock/Ground Pokemob. 
-Geodude evolves into [[Graveler|5]] at Level 25. 
+Geodude evolves into [[Graveler|Graveler]] at Level 25. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,9 +49,9 @@ Geodude evolves into [[Graveler|5]] at Level 25.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Geodude|6]]| [[Geodude|7]]| [[Graveler|8]]| [[Graveler|9]]| 
-| [[Golem|10]]| [[Golem|11]]| [[Shuckle|12]]| [[Nosepass|13]]| 
-| [[Probopass|14]]| 
+|[[Geodude|Geodude]]|[[Geodude|Geodude]]|[[Graveler|Graveler]]|[[Graveler|Graveler]]| 
+|[[Golem|Golem]]|[[Golem|Golem]]|[[Shuckle|Shuckle]]|[[Nosepass|Nosepass]]| 
+|[[Probopass|Probopass]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,29 +72,17 @@ Geodude evolves into [[Graveler|5]] at Level 25.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 ## Alternate Formes
-##Geodude
+## Geodude
 | |
 | --- |
 | Type: Rock/Electric |
-![][15]![][16]
+![][3]![][4]
 
-[[List of Pokemobs|17]]-------[[Home|18]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[2]: https://github.com/Thutmose/Pokecube/wiki/Tentacruel
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[9]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
-[10]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
-[11]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[12]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[13]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
-[14]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude%20Alola.png
-[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude%20AlolaS.png
-[17]: pokemobList
-[18]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GeodudeS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude%20Alola.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Geodude%20AlolaS.png
+[5]: pokemobList
+[6]: Home

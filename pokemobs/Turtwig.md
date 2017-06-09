@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Deoxys|2]]<- | ->[[Grotle|1]] |
+| [[Deoxys|Deoxys]]<- | ->[[Grotle|Grotle]] |
 # Turtwig
 | |
 | --- |
 | Type: Grass
 Number: 387| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Turtwig is a Grass Pokemob. 
-Turtwig evolves into [[Grotle|5]] at Level 18. 
+Turtwig evolves into [[Grotle|Grotle]] at Level 18. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,8 +43,8 @@ Turtwig evolves into [[Grotle|5]] at Level 18.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Squirtle|6]]| [[Wartortle|7]]| [[Blastoise|8]]| [[Torkoal|9]]| 
-| [[Turtwig|10]]| [[Grotle|11]]| [[Torterra|12]]| 
+|[[Squirtle|Squirtle]]|[[Wartortle|Wartortle]]|[[Blastoise|Blastoise]]|[[Torkoal|Torkoal]]| 
+|[[Turtwig|Turtwig]]|[[Grotle|Grotle]]|[[Torterra|Torterra]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,19 +55,9 @@ Turtwig evolves into [[Grotle|5]] at Level 18.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Grotle
-[2]: https://github.com/Thutmose/Pokecube/wiki/Deoxys
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Turtwig.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TurtwigS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Grotle
-[6]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
-[7]: https://github.com/Thutmose/Pokecube/wiki/Wartortle
-[8]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
-[9]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
-[10]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[11]: https://github.com/Thutmose/Pokecube/wiki/Grotle
-[12]: https://github.com/Thutmose/Pokecube/wiki/Torterra
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Turtwig.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TurtwigS.png
+[3]: pokemobList
+[4]: Home

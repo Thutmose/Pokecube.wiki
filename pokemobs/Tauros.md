@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Pinsir|2]]<- | ->[[Magikarp|1]] |
+| [[Pinsir|Pinsir]]<- | ->[[Magikarp|Magikarp]] |
 # Tauros
 | |
 | --- |
 | Type: Normal
 Number: 128| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Tauros is a Normal Pokemob. 
 
@@ -48,18 +48,15 @@ Tauros is a Normal Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Tauros|5]]| 
+|[[Tauros|Tauros]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[2]: https://github.com/Thutmose/Pokecube/wiki/Pinsir
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tauros.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TaurosS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Tauros
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tauros.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TaurosS.png
+[3]: pokemobList
+[4]: Home

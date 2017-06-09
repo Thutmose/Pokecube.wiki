@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Machoke|2]]<- | ->[[Bellsprout|1]] |
+| [[Machoke|Machoke]]<- | ->[[Bellsprout|Bellsprout]] |
 # Machamp
 | |
 | --- |
 | Type: Fighting
 Number: 068| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Machamp is a Fighting Pokemob. 
-Machamp evolves from [[Machoke|5]].
+Machamp evolves from [[Machoke|Machoke]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -57,13 +57,12 @@ Machamp evolves from [[Machoke|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Abra|6]]| [[Kadabra|7]]| [[Alakazam|8]]| [[Machop|9]]| 
-| [[Machoke|10]]| [[Machamp|11]]| [[Hitmonlee|12]]| [[Hitmonchan|13]]| 
-| [[Mr. Mime|14]]| [[Jynx|15]]| [[Tyrogue|16]]| [[Smoochum|17]]| 
-| [[Blaziken|18]]| [[Ralts|19]]| [[Kirlia|20]]| [[Gardevoir|21]]| 
-| [[Shroomish|22]]| [[Breloom|23]]| [[Makuhita|24]]| [[Hariyama|25]]| 
-| [[Meditite|26]]| [[Meditite|27]]| [[Medicham|28]]| [[Mime Jr.|29]]| 
-| [[Combusken|30]]| 
+|[[Abra|Abra]]|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]| 
+|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Hitmonlee|Hitmonlee]]|[[Hitmonchan|Hitmonchan]]| 
+|[[Mr. Mime|Mr. Mime]]|[[Jynx|Jynx]]|[[Smoochum|Smoochum]]|[[Blaziken|Blaziken]]| 
+|[[Ralts|Ralts]]|[[Kirlia|Kirlia]]|[[Gardevoir|Gardevoir]]|[[Shroomish|Shroomish]]| 
+|[[Breloom|Breloom]]|[[Makuhita|Makuhita]]|[[Hariyama|Hariyama]]|[[Meditite|Meditite]]| 
+|[[Meditite|Meditite]]|[[Medicham|Medicham]]|[[Mime Jr.|Mime Jr.]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,37 +71,9 @@ Machamp evolves from [[Machoke|5]].
 | Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
 | Mesa Plateau M| Jungle M| Cave| 
 
-[[List of Pokemobs|31]]-------[[Home|32]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Bellsprout
-[2]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machamp.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachampS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[6]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[8]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[9]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[11]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[12]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[13]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[14]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[15]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[16]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[17]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[18]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[19]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[20]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[22]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[23]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[24]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[25]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[26]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[27]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[28]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[29]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[30]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[31]: pokemobList
-[32]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machamp.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachampS.png
+[3]: pokemobList
+[4]: Home

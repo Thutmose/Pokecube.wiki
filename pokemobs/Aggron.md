@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Lairon|2]]<- | ->[[Meditite|1]] |
+| [[Lairon|Lairon]]<- | ->[[Meditite|Meditite]] |
 # Aggron
 | |
 | --- |
 | Type: Steel/Rock
 Number: 306| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Aggron is a Steel/Rock Pokemob. 
-Aggron evolves from [[Lairon|5]].
+Aggron evolves from [[Lairon|Lairon]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -63,7 +63,7 @@ Aggron evolves from [[Lairon|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Aron|6]]| [[Lairon|7]]| [[Aggron|8]]| 
+|[[Aron|Aron]]|[[Lairon|Lairon]]|[[Aggron|Aggron]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -73,23 +73,17 @@ Aggron evolves from [[Lairon|5]].
 | JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
 | Cave| 
 ## Alternate Formes
-##Mega Aggron
+## Mega Aggron
 | |
 | --- |
 | Type: Steel |
-![][9]![][10]
+![][3]![][4]
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[2]: https://github.com/Thutmose/Pokecube/wiki/Lairon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AggronS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Lairon
-[6]: https://github.com/Thutmose/Pokecube/wiki/Aron
-[7]: https://github.com/Thutmose/Pokecube/wiki/Lairon
-[8]: https://github.com/Thutmose/Pokecube/wiki/Aggron
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron%20Mega.png
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron%20MegaS.png
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AggronS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aggron%20MegaS.png
+[5]: pokemobList
+[6]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Regigigas|2]]<- | ->[[Cresselia|1]] |
+| [[Regigigas|Regigigas]]<- | ->[[Cresselia|Cresselia]] |
 # Giratina
 | |
 | --- |
 | Type: Ghost/Dragon
 Number: 487| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Giratina is a Ghost/Dragon Pokemob. 
 
@@ -48,22 +48,19 @@ Giratina is a Ghost/Dragon Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Giratina|5]]| 
+|[[Giratina|Giratina]]| 
 ## Alternate Formes
-##Giratina
+## Giratina
 | |
 | --- |
 | Type: Ghost/Dragon |
-![][6]![][7]
+![][3]![][4]
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Cresselia
-[2]: https://github.com/Thutmose/Pokecube/wiki/Regigigas
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Giratina.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GiratinaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Giratina
-[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Giratina%20Origin.png
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Giratina%20OriginS.png
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Giratina.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GiratinaS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Giratina%20Origin.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Giratina%20OriginS.png
+[5]: pokemobList
+[6]: Home

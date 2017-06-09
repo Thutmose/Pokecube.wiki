@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Moltres|2]]<- | ->[[Dragonair|1]] |
+| [[Moltres|Moltres]]<- | ->[[Dragonair|Dragonair]] |
 # Dratini
 | |
 | --- |
 | Type: Dragon
 Number: 147| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Dratini is a Dragon Pokemob. 
-Dratini evolves into [[Dragonair|5]] at Level 30. 
+Dratini evolves into [[Dragonair|Dragonair]] at Level 30. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,56 +46,22 @@ Dratini evolves into [[Dragonair|5]] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
-| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
-| [[Flygon|14]]| [[Mega Altaria|15]]| [[Altaria|16]]| [[Milotic|17]]| 
-| [[Bagon|18]]| [[Shelgon|19]]| [[Mega Salamence|20]]| [[Salamence|21]]| 
-| [[Gible|22]]| [[Gabite|23]]| [[Garchomp|24]]| [[Axew|25]]| 
-| [[Fraxure|26]]| [[Haxorus|27]]| [[Deino|28]]| [[Zweilous|29]]| 
-| [[Hydreigon|30]]| [[Sliggoo|31]]| [[Goodra|32]]| [[Magikarp|33]]| 
-| [[Swablu|34]]| [[Feebas|35]]| [[Vibrava|36]]| 
+|[[Charizard|Charizard]]|[[Horsea|Horsea]]|[[Seadra|Seadra]]|[[Gyarados|Gyarados]]| 
+|[[Dratini|Dratini]]|[[Dragonair|Dragonair]]|[[Dragonite|Dragonite]]|[[Kingdra|Kingdra]]| 
+|[[Flygon|Flygon]]|[[Altaria|Altaria]]|[[Mega Altaria|Mega Altaria]]|[[Milotic|Milotic]]| 
+|[[Bagon|Bagon]]|[[Shelgon|Shelgon]]|[[Salamence|Salamence]]|[[Mega Salamence|Mega Salamence]]| 
+|[[Gible|Gible]]|[[Gabite|Gabite]]|[[Garchomp|Garchomp]]|[[Axew|Axew]]| 
+|[[Fraxure|Fraxure]]|[[Haxorus|Haxorus]]|[[Deino|Deino]]|[[Zweilous|Zweilous]]| 
+|[[Hydreigon|Hydreigon]]|[[Sliggoo|Sliggoo]]|[[Goodra|Goodra]]|[[Charmeleon|Charmeleon]]| 
+|[[Feebas|Feebas]]|[[Swablu|Swablu]]|[[Goomy|Goomy]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[[List of Pokemobs|37]]-------[[Home|38]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[2]: https://github.com/Thutmose/Pokecube/wiki/Moltres
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dratini.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DratiniS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[10]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[14]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
-[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[17]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[18]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[20]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
-[21]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[22]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[23]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[24]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[25]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[26]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[27]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[28]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[29]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[30]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[31]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[32]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[33]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[34]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[35]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[36]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[37]: pokemobList
-[38]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dratini.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DratiniS.png
+[3]: pokemobList
+[4]: Home

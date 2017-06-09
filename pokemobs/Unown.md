@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Misdreavus|2]]<- | ->[[Wobbuffet|1]] |
+| [[Misdreavus|Misdreavus]]<- | ->[[Wobbuffet|Wobbuffet]] |
 # Unown
 | |
 | --- |
 | Type: Psychic
 Number: 201| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Unown is a Psychic Pokemob. 
 
@@ -18,211 +18,208 @@ Unown is a Psychic Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Unown|5]]| 
+|[[Unown|Unown]]| 
 ## Alternate Formes
-##Unown
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][6]![][7]
-##Unown
+![][3]![][4]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][8]![][9]
-##Unown
+![][5]![][6]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][10]![][11]
-##Unown
+![][7]![][8]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][12]![][13]
-##Unown
+![][9]![][10]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][14]![][15]
-##Unown
+![][11]![][12]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][16]![][17]
-##Unown
+![][13]![][14]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][18]![][19]
-##Unown
+![][15]![][16]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][20]![][21]
-##Unown
+![][17]![][18]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][22]![][23]
-##Unown
+![][19]![][20]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][24]![][25]
-##Unown
+![][21]![][22]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][26]![][27]
-##Unown
+![][23]![][24]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][28]![][29]
-##Unown
+![][25]![][26]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][30]![][31]
-##Unown
+![][27]![][28]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][32]![][33]
-##Unown
+![][29]![][30]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][34]![][35]
-##Unown
+![][31]![][32]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][36]![][37]
-##Unown
+![][33]![][34]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][38]![][39]
-##Unown
+![][35]![][36]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][40]![][41]
-##Unown
+![][37]![][38]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][42]![][43]
-##Unown
+![][39]![][40]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][44]![][45]
-##Unown
+![][41]![][42]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][46]![][47]
-##Unown
+![][43]![][44]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][48]![][49]
-##Unown
+![][45]![][46]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][50]![][51]
-##Unown
+![][47]![][48]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][52]![][53]
-##Unown
+![][49]![][50]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][54]![][55]
-##Unown
+![][51]![][52]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][56]![][57]
-##Unown
+![][53]![][54]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][58]![][59]
-##Unown
+![][55]![][56]
+## Unown
 | |
 | --- |
 | Type: Psychic |
-![][60]![][61]
+![][57]![][58]
 
-[[List of Pokemobs|62]]-------[[Home|63]]
+[[List of Pokemobs|59]]-------[[Home|60]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Wobbuffet
-[2]: https://github.com/Thutmose/Pokecube/wiki/Misdreavus
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UnownS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Unown
-[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_T.png
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_TS.png
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_U.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_US.png
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_R.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_RS.png
-[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_S.png
-[13]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_SS.png
-[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_X.png
-[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_XS.png
-[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Y.png
-[17]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_YS.png
-[18]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_V.png
-[19]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_VS.png
-[20]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_W.png
-[21]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_WS.png
-[22]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Z.png
-[23]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ZS.png
-[24]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Qu.png
-[25]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_QuS.png
-[26]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Ex.png
-[27]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ExS.png
-[28]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_A.png
-[29]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_AS.png
-[30]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_D.png
-[31]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_DS.png
-[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_E.png
-[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ES.png
-[34]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_B.png
-[35]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_BS.png
-[36]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_C.png
-[37]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_CS.png
-[38]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_H.png
-[39]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_HS.png
-[40]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_I.png
-[41]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_IS.png
-[42]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_F.png
-[43]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_FS.png
-[44]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_G.png
-[45]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_GS.png
-[46]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_L.png
-[47]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_LS.png
-[48]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_M.png
-[49]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_MS.png
-[50]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_J.png
-[51]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_JS.png
-[52]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_K.png
-[53]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_KS.png
-[54]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_P.png
-[55]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_PS.png
-[56]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Q.png
-[57]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_QS.png
-[58]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_N.png
-[59]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_NS.png
-[60]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_O.png
-[61]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_OS.png
-[62]: pokemobList
-[63]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/UnownS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_T.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_TS.png
+[5]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_U.png
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_US.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_R.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_RS.png
+[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_S.png
+[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_SS.png
+[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_X.png
+[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_XS.png
+[13]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Y.png
+[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_YS.png
+[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_V.png
+[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_VS.png
+[17]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_W.png
+[18]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_WS.png
+[19]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Z.png
+[20]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ZS.png
+[21]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Qu.png
+[22]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_QuS.png
+[23]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Ex.png
+[24]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ExS.png
+[25]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_A.png
+[26]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_AS.png
+[27]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_D.png
+[28]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_DS.png
+[29]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_E.png
+[30]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_ES.png
+[31]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_B.png
+[32]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_BS.png
+[33]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_C.png
+[34]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_CS.png
+[35]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_H.png
+[36]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_HS.png
+[37]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_I.png
+[38]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_IS.png
+[39]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_F.png
+[40]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_FS.png
+[41]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_G.png
+[42]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_GS.png
+[43]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_L.png
+[44]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_LS.png
+[45]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_M.png
+[46]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_MS.png
+[47]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_J.png
+[48]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_JS.png
+[49]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_K.png
+[50]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_KS.png
+[51]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_P.png
+[52]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_PS.png
+[53]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_Q.png
+[54]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_QS.png
+[55]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_N.png
+[56]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_NS.png
+[57]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_O.png
+[58]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Unown_OS.png
+[59]: pokemobList
+[60]: Home

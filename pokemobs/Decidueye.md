@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Dartrix|2]]<- | ->[[Litten|1]] |
+| [[Dartrix|Dartrix]]<- | ->[[Litten|Litten]] |
 # Decidueye
 | |
 | --- |
 | Type: Grass/Ghost
 Number: 724| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Decidueye is a Grass/Ghost Pokemob. 
-Decidueye evolves from [[Dartrix|5]].
+Decidueye evolves from [[Dartrix|Dartrix]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,7 +51,7 @@ Decidueye evolves from [[Dartrix|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Rowlet|6]]| [[Dartrix|7]]| [[Decidueye|8]]| 
+|[[Rowlet|Rowlet]]|[[Decidueye|Decidueye]]|[[Dartrix|Dartrix]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,15 +62,9 @@ Decidueye evolves from [[Dartrix|5]].
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Litten
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Decidueye.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DecidueyeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
-[6]: https://github.com/Thutmose/Pokecube/wiki/Rowlet
-[7]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
-[8]: https://github.com/Thutmose/Pokecube/wiki/Decidueye
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Decidueye.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DecidueyeS.png
+[3]: pokemobList
+[4]: Home

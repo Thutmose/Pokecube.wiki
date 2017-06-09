@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Grubbin|2]]<- | ->[[Vikavolt|1]] |
+| [[Grubbin|Grubbin]]<- | ->[[Vikavolt|Vikavolt]] |
 # Charjabug
 | |
 | --- |
 | Type: Bug/Electric
 Number: 737| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Charjabug is a Bug/Electric Pokemob. 
-Charjabug evolves into [[Vikavolt|5]] when given a Air. Charjabug evolves from [[Grubbin|6]].
+Charjabug evolves into [[Vikavolt|Vikavolt]] when given a Air. Charjabug evolves from [[Grubbin|Grubbin]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -44,7 +44,7 @@ Charjabug evolves into [[Vikavolt|5]] when given a Air. Charjabug evolves from [
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Grubbin|7]]| [[Charjabug|8]]| [[Vikavolt|9]]| 
+|[[Charjabug|Charjabug]]|[[Vikavolt|Vikavolt]]|[[Grubbin|Grubbin]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,16 +54,9 @@ Charjabug evolves into [[Vikavolt|5]] when given a Air. Charjabug evolves from [
 | Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
 | JungleEdge| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Vikavolt
-[2]: https://github.com/Thutmose/Pokecube/wiki/Grubbin
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charjabug.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharjabugS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Vikavolt
-[6]: https://github.com/Thutmose/Pokecube/wiki/Grubbin
-[7]: https://github.com/Thutmose/Pokecube/wiki/Grubbin
-[8]: https://github.com/Thutmose/Pokecube/wiki/Charjabug
-[9]: https://github.com/Thutmose/Pokecube/wiki/Vikavolt
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charjabug.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharjabugS.png
+[3]: pokemobList
+[4]: Home

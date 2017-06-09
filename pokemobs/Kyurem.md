@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Zekrom|2]]<- | ->[[Keldeo|1]] |
+| [[Zekrom|Zekrom]]<- | ->[[Keldeo|Keldeo]] |
 # Kyurem
 | |
 | --- |
 | Type: Dragon/Ice
 Number: 646| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Kyurem is a Dragon/Ice Pokemob. 
 
@@ -31,14 +31,11 @@ Kyurem is a Dragon/Ice Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Kyurem|5]]| 
+|[[Kyurem|Kyurem]]| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Keldeo
-[2]: https://github.com/Thutmose/Pokecube/wiki/Zekrom
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyuremS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Kyurem
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kyurem.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KyuremS.png
+[3]: pokemobList
+[4]: Home

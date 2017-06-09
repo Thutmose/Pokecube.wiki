@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Venomoth|2]]<- | ->[[Dugtrio|1]] |
+| [[Venomoth|Venomoth]]<- | ->[[Dugtrio|Dugtrio]] |
 # Diglett
 | |
 | --- |
 | Type: Ground
 Number: 050| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Diglett is a Ground Pokemob. 
-Diglett evolves into [[Dugtrio|5]] at Level 26. 
+Diglett evolves into [[Dugtrio|Dugtrio]] at Level 26. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,7 +43,7 @@ Diglett evolves into [[Dugtrio|5]] at Level 26.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Diglett|6]]| [[Diglett|7]]| [[Dugtrio|8]]| [[Dugtrio|9]]| 
+|[[Diglett|Diglett]]|[[Diglett|Diglett]]|[[Dugtrio|Dugtrio]]|[[Dugtrio|Dugtrio]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,24 +64,17 @@ Diglett evolves into [[Dugtrio|5]] at Level 26.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 ## Alternate Formes
-##Diglett
+## Diglett
 | |
 | --- |
 | Type: Ground/Steel |
-![][10]![][11]
+![][3]![][4]
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
-[2]: https://github.com/Thutmose/Pokecube/wiki/Venomoth
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiglettS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
-[6]: https://github.com/Thutmose/Pokecube/wiki/Diglett%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Diglett
-[8]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett%20Alola.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett%20AlolaS.png
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DiglettS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett%20Alola.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Diglett%20AlolaS.png
+[5]: pokemobList
+[6]: Home

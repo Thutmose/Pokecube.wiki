@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Aron|2]]<- | ->[[Aggron|1]] |
+| [[Aron|Aron]]<- | ->[[Aggron|Aggron]] |
 # Lairon
 | |
 | --- |
 | Type: Steel/Rock
 Number: 305| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Lairon is a Steel/Rock Pokemob. 
-Lairon evolves into [[Aggron|5]] at Level 42. Lairon evolves from [[Aron|6]].
+Lairon evolves into [[Aggron|Aggron]] at Level 42. Lairon evolves from [[Aron|Aron]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,7 +53,7 @@ Lairon evolves into [[Aggron|5]] at Level 42. Lairon evolves from [[Aron|6]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Aron|7]]| [[Lairon|8]]| [[Aggron|9]]| 
+|[[Aron|Aron]]|[[Lairon|Lairon]]|[[Aggron|Aggron]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,16 +63,9 @@ Lairon evolves into [[Aggron|5]] at Level 42. Lairon evolves from [[Aron|6]].
 | JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
 | Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Aggron
-[2]: https://github.com/Thutmose/Pokecube/wiki/Aron
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lairon.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaironS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Aggron
-[6]: https://github.com/Thutmose/Pokecube/wiki/Aron
-[7]: https://github.com/Thutmose/Pokecube/wiki/Aron
-[8]: https://github.com/Thutmose/Pokecube/wiki/Lairon
-[9]: https://github.com/Thutmose/Pokecube/wiki/Aggron
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lairon.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LaironS.png
+[3]: pokemobList
+[4]: Home

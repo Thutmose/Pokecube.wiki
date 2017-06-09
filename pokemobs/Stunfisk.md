@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Beartic|2]]<- | ->[[Pawniard|1]] |
+| [[Beartic|Beartic]]<- | ->[[Pawniard|Pawniard]] |
 # Stunfisk
 | |
 | --- |
 | Type: Ground/Electric
 Number: 618| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Stunfisk is a Ground/Electric Pokemob. 
 
@@ -51,11 +51,11 @@ Stunfisk is a Ground/Electric Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Goldeen|5]]| [[Seaking|6]]| [[Magikarp|7]]| [[Chinchou|8]]| 
-| [[Lanturn|9]]| [[Qwilfish|10]]| [[Remoraid|11]]| [[Carvanha|12]]| 
-| [[Sharpedo|13]]| [[Barboach|14]]| [[Whiscash|15]]| [[Feebas|16]]| 
-| [[Huntail|17]]| [[Gorebyss|18]]| [[Relicanth|19]]| [[Alomomola|20]]| 
-| [[Stunfisk|21]]| 
+|[[Goldeen|Goldeen]]|[[Seaking|Seaking]]|[[Magikarp|Magikarp]]|[[Chinchou|Chinchou]]| 
+|[[Lanturn|Lanturn]]|[[Qwilfish|Qwilfish]]|[[Remoraid|Remoraid]]|[[Carvanha|Carvanha]]| 
+|[[Sharpedo|Sharpedo]]|[[Barboach|Barboach]]|[[Whiscash|Whiscash]]|[[Feebas|Feebas]]| 
+|[[Clamperl|Clamperl]]|[[Huntail|Huntail]]|[[Gorebyss|Gorebyss]]|[[Relicanth|Relicanth]]| 
+|[[Alomomola|Alomomola]]|[[Stunfisk|Stunfisk]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -76,28 +76,9 @@ Stunfisk is a Ground/Electric Pokemob.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[[List of Pokemobs|22]]-------[[Home|23]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Pawniard
-[2]: https://github.com/Thutmose/Pokecube/wiki/Beartic
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Stunfisk.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StunfiskS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
-[6]: https://github.com/Thutmose/Pokecube/wiki/Seaking
-[7]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[8]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
-[9]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
-[10]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
-[11]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[12]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
-[13]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
-[14]: https://github.com/Thutmose/Pokecube/wiki/Barboach
-[15]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
-[16]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[17]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[18]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[19]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
-[20]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
-[21]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[22]: pokemobList
-[23]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Stunfisk.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StunfiskS.png
+[3]: pokemobList
+[4]: Home

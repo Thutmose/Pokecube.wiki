@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Whirlipede|2]]<- | ->[[Cottonee|1]] |
+| [[Whirlipede|Whirlipede]]<- | ->[[Cottonee|Cottonee]] |
 # Scolipede
 | |
 | --- |
 | Type: Bug/Poison
 Number: 545| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Scolipede is a Bug/Poison Pokemob. 
-Scolipede evolves from [[Whirlipede|5]].
+Scolipede evolves from [[Whirlipede|Whirlipede]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,7 +52,7 @@ Scolipede evolves from [[Whirlipede|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Venipede|6]]| [[Whirlipede|7]]| [[Scolipede|8]]| 
+|[[Venipede|Venipede]]|[[Whirlipede|Whirlipede]]|[[Scolipede|Scolipede]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,15 +62,9 @@ Scolipede evolves from [[Whirlipede|5]].
 | Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
-[2]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scolipede.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScolipedeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
-[6]: https://github.com/Thutmose/Pokecube/wiki/Venipede
-[7]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
-[8]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Scolipede.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ScolipedeS.png
+[3]: pokemobList
+[4]: Home

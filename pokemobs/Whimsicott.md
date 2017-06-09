@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Cottonee|2]]<- | ->[[Petilil|1]] |
+| [[Cottonee|Cottonee]]<- | ->[[Petilil|Petilil]] |
 # Whimsicott
 | |
 | --- |
 | Type: Grass/Fairy
 Number: 547| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Whimsicott is a Grass/Fairy Pokemob. 
-Whimsicott evolves from [[Cottonee|5]].
+Whimsicott evolves from [[Cottonee|Cottonee]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -40,8 +40,8 @@ Whimsicott evolves from [[Cottonee|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Hoppip|6]]| [[Skiploom|7]]| [[Jumpluff|8]]| [[Cottonee|9]]| 
-| [[Whimsicott|10]]| 
+|[[Hoppip|Hoppip]]|[[Skiploom|Skiploom]]|[[Jumpluff|Jumpluff]]|[[Cottonee|Cottonee]]| 
+|[[Whimsicott|Whimsicott]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -50,17 +50,9 @@ Whimsicott evolves from [[Cottonee|5]].
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Petilil
-[2]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whimsicott.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhimsicottS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
-[6]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
-[7]: https://github.com/Thutmose/Pokecube/wiki/Skiploom
-[8]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
-[9]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
-[10]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whimsicott.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhimsicottS.png
+[3]: pokemobList
+[4]: Home

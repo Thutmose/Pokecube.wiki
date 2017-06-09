@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Wynaut|2]]<- | ->[[Glalie|1]] |
+| [[Wynaut|Wynaut]]<- | ->[[Glalie|Glalie]] |
 # Snorunt
 | |
 | --- |
 | Type: Ice
 Number: 361| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Snorunt is a Ice Pokemob. 
-Snorunt evolves into [[Glalie|5]] at Level 42. Snorunt evolves into [[Froslass|6]] when female and given a Dawn Stone. 
+Snorunt evolves into [[Glalie|Glalie]] at Level 42. Snorunt evolves into [[Froslass|Froslass]] when female and given a Dawn Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,8 +41,8 @@ Snorunt evolves into [[Glalie|5]] at Level 42. Snorunt evolves into [[Froslass|6
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Snorunt|7]]| [[Glalie|8]]| [[Froslass|9]]| [[Vanillite|10]]| 
-| [[Vanillish|11]]| [[Vanilluxe|12]]| [[Bergmite|13]]| [[Avalugg|14]]| 
+|[[Snorunt|Snorunt]]|[[Glalie|Glalie]]|[[Froslass|Froslass]]|[[Vanillite|Vanillite]]| 
+|[[Vanillish|Vanillish]]|[[Vanilluxe|Vanilluxe]]|[[Bergmite|Bergmite]]|[[Avalugg|Avalugg]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -50,21 +50,9 @@ Snorunt evolves into [[Glalie|5]] at Level 42. Snorunt evolves into [[Froslass|6
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[2]: https://github.com/Thutmose/Pokecube/wiki/Wynaut
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorunt.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnoruntS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[6]: https://github.com/Thutmose/Pokecube/wiki/Froslass
-[7]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
-[8]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[9]: https://github.com/Thutmose/Pokecube/wiki/Froslass
-[10]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
-[12]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[13]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[14]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Snorunt.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SnoruntS.png
+[3]: pokemobList
+[4]: Home

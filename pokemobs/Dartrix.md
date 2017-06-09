@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Rowlet|2]]<- | ->[[Decidueye|1]] |
+| [[Rowlet|Rowlet]]<- | ->[[Decidueye|Decidueye]] |
 # Dartrix
 | |
 | --- |
 | Type: Grass/Flying
 Number: 723| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Dartrix is a Grass/Flying Pokemob. 
-Dartrix evolves into [[Decidueye|5]] at Level 34. Dartrix evolves from [[Rowlet|6]].
+Dartrix evolves into [[Decidueye|Decidueye]] at Level 34. Dartrix evolves from [[Rowlet|Rowlet]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -47,7 +47,7 @@ Dartrix evolves into [[Decidueye|5]] at Level 34. Dartrix evolves from [[Rowlet|
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Dartrix|7]]| [[Decidueye|8]]| [[Rowlet|9]]| 
+|[[Rowlet|Rowlet]]|[[Dartrix|Dartrix]]|[[Decidueye|Decidueye]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,16 +58,9 @@ Dartrix evolves into [[Decidueye|5]] at Level 34. Dartrix evolves from [[Rowlet|
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Decidueye
-[2]: https://github.com/Thutmose/Pokecube/wiki/Rowlet
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dartrix.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DartrixS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Decidueye
-[6]: https://github.com/Thutmose/Pokecube/wiki/Rowlet
-[7]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
-[8]: https://github.com/Thutmose/Pokecube/wiki/Decidueye
-[9]: https://github.com/Thutmose/Pokecube/wiki/Rowlet
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dartrix.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DartrixS.png
+[3]: pokemobList
+[4]: Home

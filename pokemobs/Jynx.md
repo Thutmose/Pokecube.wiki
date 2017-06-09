@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Scyther|2]]<- | ->[[Electabuzz|1]] |
+| [[Scyther|Scyther]]<- | ->[[Electabuzz|Electabuzz]] |
 # Jynx
 | |
 | --- |
 | Type: Ice/Psychic
 Number: 124| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Jynx is a Ice/Psychic Pokemob. 
-Jynx evolves from [[Smoochum|5]].
+Jynx evolves from [[Smoochum|Smoochum]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -60,10 +60,10 @@ Jynx evolves from [[Smoochum|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Kadabra|6]]| [[Alakazam|7]]| [[Machop|8]]| [[Machoke|9]]| 
-| [[Machamp|10]]| [[Mr. Mime|11]]| [[Jynx|12]]| [[Ralts|13]]| 
-| [[Kirlia|14]]| [[Gardevoir|15]]| [[Abra|16]]| [[Smoochum|17]]| 
-| [[Mime Jr.|18]]| 
+|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]|[[Machoke|Machoke]]| 
+|[[Machamp|Machamp]]|[[Mr. Mime|Mr. Mime]]|[[Jynx|Jynx]]|[[Ralts|Ralts]]| 
+|[[Kirlia|Kirlia]]|[[Gardevoir|Gardevoir]]|[[Smoochum|Smoochum]]|[[Abra|Abra]]| 
+|[[Mime Jr.|Mime Jr.]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,25 +72,9 @@ Jynx evolves from [[Smoochum|5]].
 | Ice Mountains| TaigaHills| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Mega Taiga| Taiga| Cave| 
 
-[[List of Pokemobs|19]]-------[[Home|20]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Electabuzz
-[2]: https://github.com/Thutmose/Pokecube/wiki/Scyther
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jynx.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JynxS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[6]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[9]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[11]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[12]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[13]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[14]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[15]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[16]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[17]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[18]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[19]: pokemobList
-[20]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jynx.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JynxS.png
+[3]: pokemobList
+[4]: Home

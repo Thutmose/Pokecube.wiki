@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Torracat|2]]<- | ->[[Popplio|1]] |
+| [[Torracat|Torracat]]<- | ->[[Popplio|Popplio]] |
 # Incineroar
 | |
 | --- |
 | Type: Fire/Dark
 Number: 727| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Incineroar is a Fire/Dark Pokemob. 
-Incineroar evolves from [[Torracat|5]].
+Incineroar evolves from [[Torracat|Torracat]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -54,7 +54,7 @@ Incineroar evolves from [[Torracat|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Litten|6]]| [[Torracat|7]]| [[Incineroar|8]]| 
+|[[Litten|Litten]]|[[Torracat|Torracat]]|[[Incineroar|Incineroar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -65,15 +65,9 @@ Incineroar evolves from [[Torracat|5]].
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Popplio
-[2]: https://github.com/Thutmose/Pokecube/wiki/Torracat
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Incineroar.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/IncineroarS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Torracat
-[6]: https://github.com/Thutmose/Pokecube/wiki/Litten
-[7]: https://github.com/Thutmose/Pokecube/wiki/Torracat
-[8]: https://github.com/Thutmose/Pokecube/wiki/Incineroar
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Incineroar.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/IncineroarS.png
+[3]: pokemobList
+[4]: Home

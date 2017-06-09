@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Blitzle|2]]<- | ->[[Woobat|1]] |
+| [[Blitzle|Blitzle]]<- | ->[[Woobat|Woobat]] |
 # Zebstrika
 | |
 | --- |
 | Type: Electric
 Number: 523| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Zebstrika is a Electric Pokemob. 
-Zebstrika evolves from [[Blitzle|5]].
+Zebstrika evolves from [[Blitzle|Blitzle]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -47,20 +47,15 @@ Zebstrika evolves from [[Blitzle|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Blitzle|6]]| [[Zebstrika|7]]| 
+|[[Zebstrika|Zebstrika]]|[[Blitzle|Blitzle]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Woobat
-[2]: https://github.com/Thutmose/Pokecube/wiki/Blitzle
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zebstrika.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZebstrikaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Blitzle
-[6]: https://github.com/Thutmose/Pokecube/wiki/Blitzle
-[7]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zebstrika.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZebstrikaS.png
+[3]: pokemobList
+[4]: Home

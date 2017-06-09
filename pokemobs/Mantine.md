@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Delibird|2]]<- | ->[[Skarmory|1]] |
+| [[Delibird|Delibird]]<- | ->[[Skarmory|Skarmory]] |
 # Mantine
 | |
 | --- |
 | Type: Water/Flying
 Number: 226| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mantine is a Water/Flying Pokemob. 
-Mantine evolves from [[Mantyke|5]].
+Mantine evolves from [[Mantyke|Mantyke]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -54,21 +54,16 @@ Mantine evolves from [[Mantyke|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mantine|6]]| [[Mantyke|7]]| 
+|[[Mantine|Mantine]]|[[Mantyke|Mantyke]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
-[2]: https://github.com/Thutmose/Pokecube/wiki/Delibird
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mantine.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MantineS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Mantyke
-[6]: https://github.com/Thutmose/Pokecube/wiki/Mantine
-[7]: https://github.com/Thutmose/Pokecube/wiki/Mantyke
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mantine.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MantineS.png
+[3]: pokemobList
+[4]: Home

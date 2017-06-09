@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Tyrunt|2]]<- | ->[[Amaura|1]] |
+| [[Tyrunt|Tyrunt]]<- | ->[[Amaura|Amaura]] |
 # Tyrantrum
 | |
 | --- |
 | Type: Rock/Dragon
 Number: 697| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Tyrantrum is a Rock/Dragon Pokemob. 
-Tyrantrum evolves from [[Tyrunt|5]].
+Tyrantrum evolves from [[Tyrunt|Tyrunt]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,25 +51,13 @@ Tyrantrum evolves from [[Tyrunt|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
-| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
-| [[Aurorus|14]]| 
+|[[Tropius|Tropius]]|[[Cranidos|Cranidos]]|[[Rampardos|Rampardos]]|[[Shieldon|Shieldon]]| 
+|[[Bastiodon|Bastiodon]]|[[Tyrunt|Tyrunt]]|[[Tyrantrum|Tyrantrum]]|[[Amaura|Amaura]]| 
+|[[Aurorus|Aurorus]]| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[2]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrantrum.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyrantrumS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[6]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[9]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[10]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[12]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
-[13]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[14]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyrantrum.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyrantrumS.png
+[3]: pokemobList
+[4]: Home

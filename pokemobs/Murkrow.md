@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Umbreon|2]]<- | ->[[Slowking|1]] |
+| [[Umbreon|Umbreon]]<- | ->[[Slowking|Slowking]] |
 # Murkrow
 | |
 | --- |
 | Type: Dark/Flying
 Number: 198| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Murkrow is a Dark/Flying Pokemob. 
-Murkrow evolves into [[Honchkrow|5]] when given a Dusk Stone. 
+Murkrow evolves into [[Honchkrow|Honchkrow]] when given a Dusk Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,8 +49,9 @@ Murkrow evolves into [[Honchkrow|5]] when given a Dusk Stone.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Spearow|6]]| [[Murkrow|7]]| [[Mega Sableye|8]]| [[Sableye|9]]| 
-| [[Honchkrow|10]]| 
+|[[Psyduck|Psyduck]]|[[Hoothoot|Hoothoot]]|[[Murkrow|Murkrow]]|[[Torchic|Torchic]]| 
+|[[Sableye|Sableye]]|[[Mega Sableye|Mega Sableye]]|[[Starly|Starly]]|[[Staravia|Staravia]]| 
+|[[Honchkrow|Honchkrow]]|[[Fletchinder|Fletchinder]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,17 +60,9 @@ Murkrow evolves into [[Honchkrow|5]] when given a Dusk Stone.
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Slowking
-[2]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Murkrow.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MurkrowS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
-[6]: https://github.com/Thutmose/Pokecube/wiki/Spearow
-[7]: https://github.com/Thutmose/Pokecube/wiki/Murkrow
-[8]: https://github.com/Thutmose/Pokecube/wiki/Sableye%20Mega
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sableye
-[10]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Murkrow.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MurkrowS.png
+[3]: pokemobList
+[4]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Palossand|1]]<- | -> |
+| [[Palossand|Palossand]]<- | ->[[Cosmog|Cosmog]] |
 # Mimikyu
 | |
 | --- |
 | Type: Ghost/Fairy
 Number: 778| 
 
-![][2]![][3]
+![][1]![][2]
 ## Description
 Mimikyu is a Ghost/Fairy Pokemob. 
 
@@ -47,17 +47,15 @@ Mimikyu is a Ghost/Fairy Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mimikyu|4]]| 
+|[[Mimikyu|Mimikyu]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Ruins| 
 
-[[List of Pokemobs|5]]-------[[Home|6]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Palossand
-[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mimikyu.png
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MimikyuS.png
-[4]: https://github.com/Thutmose/Pokecube/wiki/Mimikyu
-[5]: pokemobList
-[6]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mimikyu.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MimikyuS.png
+[3]: pokemobList
+[4]: Home

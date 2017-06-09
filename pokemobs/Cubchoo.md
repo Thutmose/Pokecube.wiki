@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Haxorus|2]]<- | ->[[Beartic|1]] |
+| [[Haxorus|Haxorus]]<- | ->[[Beartic|Beartic]] |
 # Cubchoo
 | |
 | --- |
 | Type: Ice
 Number: 613| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Cubchoo is a Ice Pokemob. 
-Cubchoo evolves into [[Beartic|5]] at Level 37. 
+Cubchoo evolves into [[Beartic|Beartic]] at Level 37. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,7 +46,7 @@ Cubchoo evolves into [[Beartic|5]] at Level 37.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Teddiursa|6]]| [[Ursaring|7]]| [[Cubchoo|8]]| [[Beartic|9]]| 
+|[[Teddiursa|Teddiursa]]|[[Ursaring|Ursaring]]|[[Cubchoo|Cubchoo]]|[[Beartic|Beartic]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,16 +54,9 @@ Cubchoo evolves into [[Beartic|5]] at Level 37.
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Beartic
-[2]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubchoo.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CubchooS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Beartic
-[6]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa
-[7]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
-[8]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
-[9]: https://github.com/Thutmose/Pokecube/wiki/Beartic
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Cubchoo.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CubchooS.png
+[3]: pokemobList
+[4]: Home

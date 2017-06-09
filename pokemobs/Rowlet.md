@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Diancie|2]]<- | ->[[Dartrix|1]] |
+| [[Diancie|Diancie]]<- | ->[[Dartrix|Dartrix]] |
 # Rowlet
 | |
 | --- |
 | Type: Grass/Flying
 Number: 722| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Rowlet is a Grass/Flying Pokemob. 
-Rowlet evolves into [[Dartrix|5]] at Level 17. 
+Rowlet evolves into [[Dartrix|Dartrix]] at Level 17. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Rowlet evolves into [[Dartrix|5]] at Level 17.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Rowlet|6]]| [[Dartrix|7]]| [[Decidueye|8]]| 
+|[[Rowlet|Rowlet]]|[[Dartrix|Dartrix]]|[[Decidueye|Decidueye]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,15 +55,9 @@ Rowlet evolves into [[Dartrix|5]] at Level 17.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
-[2]: https://github.com/Thutmose/Pokecube/wiki/Diancie
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rowlet.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RowletS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
-[6]: https://github.com/Thutmose/Pokecube/wiki/Rowlet
-[7]: https://github.com/Thutmose/Pokecube/wiki/Dartrix
-[8]: https://github.com/Thutmose/Pokecube/wiki/Decidueye
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rowlet.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RowletS.png
+[3]: pokemobList
+[4]: Home

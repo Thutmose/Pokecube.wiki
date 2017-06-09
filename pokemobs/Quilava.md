@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Cyndaquil|2]]<- | ->[[Typhlosion|1]] |
+| [[Cyndaquil|Cyndaquil]]<- | ->[[Typhlosion|Typhlosion]] |
 # Quilava
 | |
 | --- |
 | Type: Fire
 Number: 156| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Quilava is a Fire Pokemob. 
-Quilava evolves into [[Typhlosion|5]] at Level 36. Quilava evolves from [[Cyndaquil|6]].
+Quilava evolves into [[Typhlosion|Typhlosion]] at Level 36. Quilava evolves from [[Cyndaquil|Cyndaquil]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -48,10 +48,10 @@ Quilava evolves into [[Typhlosion|5]] at Level 36. Quilava evolves from [[Cyndaq
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Cyndaquil|7]]| [[Quilava|8]]| [[Typhlosion|9]]| [[Sentret|10]]| 
-| [[Furret|11]]| [[Sneasel|12]]| [[Zigzagoon|13]]| [[Linoone|14]]| 
-| [[Buizel|15]]| [[Floatzel|16]]| [[Weavile|17]]| [[Oshawott|18]]| 
-| [[Dewott|19]]| [[Samurott|20]]| [[Patrat|21]]| [[Watchog|22]]| 
+|[[Cyndaquil|Cyndaquil]]|[[Quilava|Quilava]]|[[Typhlosion|Typhlosion]]|[[Furret|Furret]]| 
+|[[Sneasel|Sneasel]]|[[Zigzagoon|Zigzagoon]]|[[Linoone|Linoone]]|[[Buizel|Buizel]]| 
+|[[Floatzel|Floatzel]]|[[Weavile|Weavile]]|[[Oshawott|Oshawott]]|[[Dewott|Dewott]]| 
+|[[Samurott|Samurott]]|[[Patrat|Patrat]]|[[Watchog|Watchog]]|[[Sentret|Sentret]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,29 +62,9 @@ Quilava evolves into [[Typhlosion|5]] at Level 36. Quilava evolves from [[Cyndaq
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|23]]-------[[Home|24]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[2]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quilava.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuilavaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[6]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[8]: https://github.com/Thutmose/Pokecube/wiki/Quilava
-[9]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[11]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[12]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[13]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[14]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[15]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[16]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[17]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[18]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[19]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[20]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[21]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[22]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[23]: pokemobList
-[24]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Quilava.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/QuilavaS.png
+[3]: pokemobList
+[4]: Home

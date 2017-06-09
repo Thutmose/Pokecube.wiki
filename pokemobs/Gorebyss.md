@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Huntail|2]]<- | ->[[Relicanth|1]] |
+| [[Huntail|Huntail]]<- | ->[[Relicanth|Relicanth]] |
 # Gorebyss
 | |
 | --- |
 | Type: Water
 Number: 368| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Gorebyss is a Water Pokemob. 
-Gorebyss evolves from [[Clamperl|5]].
+Gorebyss evolves from [[Clamperl|Clamperl]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,40 +46,19 @@ Gorebyss evolves from [[Clamperl|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Goldeen|6]]| [[Seaking|7]]| [[Magikarp|8]]| [[Chinchou|9]]| 
-| [[Lanturn|10]]| [[Qwilfish|11]]| [[Remoraid|12]]| [[Carvanha|13]]| 
-| [[Sharpedo|14]]| [[Barboach|15]]| [[Whiscash|16]]| [[Feebas|17]]| 
-| [[Clamperl|18]]| [[Huntail|19]]| [[Gorebyss|20]]| [[Relicanth|21]]| 
-| [[Alomomola|22]]| [[Stunfisk|23]]| 
+|[[Goldeen|Goldeen]]|[[Seaking|Seaking]]|[[Magikarp|Magikarp]]|[[Chinchou|Chinchou]]| 
+|[[Lanturn|Lanturn]]|[[Qwilfish|Qwilfish]]|[[Remoraid|Remoraid]]|[[Carvanha|Carvanha]]| 
+|[[Sharpedo|Sharpedo]]|[[Barboach|Barboach]]|[[Whiscash|Whiscash]]|[[Feebas|Feebas]]| 
+|[[Huntail|Huntail]]|[[Gorebyss|Gorebyss]]|[[Relicanth|Relicanth]]|[[Alomomola|Alomomola]]| 
+|[[Stunfisk|Stunfisk]]|[[Clamperl|Clamperl]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 
-[[List of Pokemobs|24]]-------[[Home|25]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
-[2]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gorebyss.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GorebyssS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
-[6]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
-[7]: https://github.com/Thutmose/Pokecube/wiki/Seaking
-[8]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[9]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
-[10]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
-[11]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
-[12]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[13]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
-[14]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
-[15]: https://github.com/Thutmose/Pokecube/wiki/Barboach
-[16]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
-[17]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[18]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
-[19]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[20]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[21]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
-[22]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
-[23]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[24]: pokemobList
-[25]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gorebyss.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GorebyssS.png
+[3]: pokemobList
+[4]: Home

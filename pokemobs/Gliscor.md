@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Glaceon|2]]<- | ->[[Mamoswine|1]] |
+| [[Glaceon|Glaceon]]<- | ->[[Mamoswine|Mamoswine]] |
 # Gliscor
 | |
 | --- |
 | Type: Ground/Flying
 Number: 472| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Gliscor is a Ground/Flying Pokemob. 
-Gliscor evolves from [[Gligar|5]].
+Gliscor evolves from [[Gligar|Gligar]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -58,9 +58,9 @@ Gliscor evolves from [[Gligar|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Paras|6]]| [[Parasect|7]]| [[Venonat|8]]| [[Spinarak|9]]| 
-| [[Ariados|10]]| [[Gligar|11]]| [[Skorupi|12]]| [[Drapion|13]]| 
-| [[Gliscor|14]]| [[Joltik|15]]| [[Galvantula|16]]| 
+|[[Paras|Paras]]|[[Parasect|Parasect]]|[[Venonat|Venonat]]|[[Spinarak|Spinarak]]| 
+|[[Ariados|Ariados]]|[[Gligar|Gligar]]|[[Skorupi|Skorupi]]|[[Drapion|Drapion]]| 
+|[[Gliscor|Gliscor]]|[[Joltik|Joltik]]|[[Galvantula|Galvantula]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -73,23 +73,9 @@ Gliscor evolves from [[Gligar|5]].
 | DesertHills| Extreme Hills+ M| Mesa (Bryce)| Mesa Plateau M| 
 | Jungle M| Cave| 
 
-[[List of Pokemobs|17]]-------[[Home|18]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
-[2]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gliscor.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GliscorS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gligar
-[6]: https://github.com/Thutmose/Pokecube/wiki/Paras
-[7]: https://github.com/Thutmose/Pokecube/wiki/Parasect
-[8]: https://github.com/Thutmose/Pokecube/wiki/Venonat
-[9]: https://github.com/Thutmose/Pokecube/wiki/Spinarak
-[10]: https://github.com/Thutmose/Pokecube/wiki/Ariados
-[11]: https://github.com/Thutmose/Pokecube/wiki/Gligar
-[12]: https://github.com/Thutmose/Pokecube/wiki/Skorupi
-[13]: https://github.com/Thutmose/Pokecube/wiki/Drapion
-[14]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
-[15]: https://github.com/Thutmose/Pokecube/wiki/Joltik
-[16]: https://github.com/Thutmose/Pokecube/wiki/Galvantula
-[17]: pokemobList
-[18]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gliscor.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GliscorS.png
+[3]: pokemobList
+[4]: Home

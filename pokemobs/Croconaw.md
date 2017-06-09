@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Totodile|2]]<- | ->[[Feraligatr|1]] |
+| [[Totodile|Totodile]]<- | ->[[Feraligatr|Feraligatr]] |
 # Croconaw
 | |
 | --- |
 | Type: Water
 Number: 159| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Croconaw is a Water Pokemob. 
-Croconaw evolves into [[Feraligatr|5]] at Level 30. Croconaw evolves from [[Totodile|6]].
+Croconaw evolves into [[Feraligatr|Feraligatr]] at Level 30. Croconaw evolves from [[Totodile|Totodile]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -54,26 +54,16 @@ Croconaw evolves into [[Feraligatr|5]] at Level 30. Croconaw evolves from [[Toto
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Totodile|7]]| [[Croconaw|8]]| [[Feraligatr|9]]| [[Sandile|10]]| 
-| [[Krokorok|11]]| [[Krookodile|12]]| 
+|[[Totodile|Totodile]]|[[Croconaw|Croconaw]]|[[Feraligatr|Feraligatr]]|[[Sandile|Sandile]]| 
+|[[Krokorok|Krokorok]]|[[Krookodile|Krookodile]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
-[2]: https://github.com/Thutmose/Pokecube/wiki/Totodile
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croconaw.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroconawS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
-[6]: https://github.com/Thutmose/Pokecube/wiki/Totodile
-[7]: https://github.com/Thutmose/Pokecube/wiki/Totodile
-[8]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
-[9]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sandile
-[11]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
-[12]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Croconaw.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CroconawS.png
+[3]: pokemobList
+[4]: Home

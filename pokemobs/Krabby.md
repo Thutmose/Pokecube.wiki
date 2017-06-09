@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Hypno|2]]<- | ->[[Kingler|1]] |
+| [[Hypno|Hypno]]<- | ->[[Kingler|Kingler]] |
 # Krabby
 | |
 | --- |
 | Type: Water
 Number: 098| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Krabby is a Water Pokemob. 
-Krabby evolves into [[Kingler|5]] at Level 29. 
+Krabby evolves into [[Kingler|Kingler]] at Level 29. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,9 +47,9 @@ Krabby evolves into [[Kingler|5]] at Level 29.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Slowbro|6]]| [[Mega Slowbro|7]]| [[Krabby|8]]| [[Kingler|9]]| 
-| [[Corphish|10]]| [[Crawdaunt|11]]| [[Dwebble|12]]| [[Crustle|13]]| 
-| [[Slowpoke|14]]| 
+|[[Slowbro|Slowbro]]|[[Mega Slowbro|Mega Slowbro]]|[[Krabby|Krabby]]|[[Kingler|Kingler]]| 
+|[[Corphish|Corphish]]|[[Crawdaunt|Crawdaunt]]|[[Dwebble|Dwebble]]|[[Crustle|Crustle]]| 
+|[[Slowpoke|Slowpoke]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,21 +70,9 @@ Krabby evolves into [[Kingler|5]] at Level 29.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[2]: https://github.com/Thutmose/Pokecube/wiki/Hypno
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krabby.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrabbyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[6]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[8]: https://github.com/Thutmose/Pokecube/wiki/Krabby
-[9]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[10]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[11]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
-[12]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[13]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[14]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krabby.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrabbyS.png
+[3]: pokemobList
+[4]: Home

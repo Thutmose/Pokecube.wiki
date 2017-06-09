@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Meowstic|2]]<- | ->[[Malamar|1]] |
+| [[Meowstic|Meowstic]]<- | ->[[Malamar|Malamar]] |
 # Inkay
 | |
 | --- |
 | Type: Dark/Psychic
 Number: 686| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Inkay is a Dark/Psychic Pokemob. 
-Inkay evolves into [[Malamar|5]] at Level 30. 
+Inkay evolves into [[Malamar|Malamar]] at Level 30. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -48,23 +48,16 @@ Inkay evolves into [[Malamar|5]] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Octillery|6]]| [[Inkay|7]]| [[Malamar|8]]| [[Remoraid|9]]| 
+|[[Octillery|Octillery]]|[[Inkay|Inkay]]|[[Malamar|Malamar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Malamar
-[2]: https://github.com/Thutmose/Pokecube/wiki/Meowstic
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Inkay.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InkayS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Malamar
-[6]: https://github.com/Thutmose/Pokecube/wiki/Octillery
-[7]: https://github.com/Thutmose/Pokecube/wiki/Inkay
-[8]: https://github.com/Thutmose/Pokecube/wiki/Malamar
-[9]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Inkay.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/InkayS.png
+[3]: pokemobList
+[4]: Home

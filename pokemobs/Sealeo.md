@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Spheal|2]]<- | ->[[Walrein|1]] |
+| [[Spheal|Spheal]]<- | ->[[Walrein|Walrein]] |
 # Sealeo
 | |
 | --- |
 | Type: Ice/Water
 Number: 364| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Sealeo is a Ice/Water Pokemob. 
-Sealeo evolves into [[Walrein|5]] at Level 44. Sealeo evolves from [[Spheal|6]].
+Sealeo evolves into [[Walrein|Walrein]] at Level 44. Sealeo evolves from [[Spheal|Spheal]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -48,26 +48,17 @@ Sealeo evolves into [[Walrein|5]] at Level 44. Sealeo evolves from [[Spheal|6]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Seel|7]]| [[Dewgong|8]]| [[Spheal|9]]| [[Sealeo|10]]| 
-| [[Walrein|11]]| 
+|[[Seel|Seel]]|[[Dewgong|Dewgong]]|[[Spheal|Spheal]]|[[Sealeo|Sealeo]]| 
+|[[Walrein|Walrein]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| Cave| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Walrein
-[2]: https://github.com/Thutmose/Pokecube/wiki/Spheal
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Walrein
-[6]: https://github.com/Thutmose/Pokecube/wiki/Spheal
-[7]: https://github.com/Thutmose/Pokecube/wiki/Seel
-[8]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
-[9]: https://github.com/Thutmose/Pokecube/wiki/Spheal
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
-[11]: https://github.com/Thutmose/Pokecube/wiki/Walrein
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sealeo.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SealeoS.png
+[3]: pokemobList
+[4]: Home

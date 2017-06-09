@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Frogadier|2]]<- | ->[[Bunnelby|1]] |
+| [[Frogadier|Frogadier]]<- | ->[[Bunnelby|Bunnelby]] |
 # Greninja
 | |
 | --- |
 | Type: Water/Dark
 Number: 658| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Greninja is a Water/Dark Pokemob. 
-Greninja evolves from [[Frogadier|5]].
+Greninja evolves from [[Frogadier|Frogadier]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,38 +55,25 @@ Greninja evolves from [[Frogadier|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Bulbasaur|6]]| [[Ivysaur|7]]| [[Venusaur|8]]| [[Politoed|9]]| 
-| [[Croagunk|10]]| [[Toxicroak|11]]| [[Froakie|12]]| [[Frogadier|13]]| 
-| [[Greninja|14]]| [[Poliwhirl|15]]| 
+|[[Bulbasaur|Bulbasaur]]|[[Ivysaur|Ivysaur]]|[[Venusaur|Venusaur]]|[[Politoed|Politoed]]| 
+|[[Croagunk|Croagunk]]|[[Toxicroak|Toxicroak]]|[[Froakie|Froakie]]|[[Frogadier|Frogadier]]| 
+|[[Greninja|Greninja]]|[[Poliwhirl|Poliwhirl]]|[[Poliwag|Poliwag]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 ## Alternate Formes
-##Greninja
+## Greninja
 | |
 | --- |
 | Type: Water/Dark |
-![][16]![][17]
+![][3]![][4]
 
-[[List of Pokemobs|18]]-------[[Home|19]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
-[2]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GreninjaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
-[6]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
-[7]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
-[8]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
-[9]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[10]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
-[11]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
-[12]: https://github.com/Thutmose/Pokecube/wiki/Froakie
-[13]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
-[14]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[15]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja%20Ash.png
-[17]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja%20AshS.png
-[18]: pokemobList
-[19]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GreninjaS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja%20Ash.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Greninja%20AshS.png
+[5]: pokemobList
+[6]: Home

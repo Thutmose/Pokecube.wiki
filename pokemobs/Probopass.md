@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Gallade|2]]<- | ->[[Dusknoir|1]] |
+| [[Gallade|Gallade]]<- | ->[[Dusknoir|Dusknoir]] |
 # Probopass
 | |
 | --- |
 | Type: Rock/Steel
 Number: 476| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Probopass is a Rock/Steel Pokemob. 
-Probopass evolves from [[Nosepass|5]].
+Probopass evolves from [[Nosepass|Nosepass]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,9 +55,9 @@ Probopass evolves from [[Nosepass|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Geodude|6]]| [[Geodude|7]]| [[Graveler|8]]| [[Graveler|9]]| 
-| [[Golem|10]]| [[Golem|11]]| [[Shuckle|12]]| [[Nosepass|13]]| 
-| [[Probopass|14]]| 
+|[[Geodude|Geodude]]|[[Geodude|Geodude]]|[[Graveler|Graveler]]|[[Graveler|Graveler]]| 
+|[[Golem|Golem]]|[[Golem|Golem]]|[[Shuckle|Shuckle]]|[[Nosepass|Nosepass]]| 
+|[[Probopass|Probopass]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -78,21 +78,9 @@ Probopass evolves from [[Nosepass|5]].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[2]: https://github.com/Thutmose/Pokecube/wiki/Gallade
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Probopass.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ProbopassS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[10]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[11]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
-[12]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[13]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
-[14]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Probopass.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ProbopassS.png
+[3]: pokemobList
+[4]: Home

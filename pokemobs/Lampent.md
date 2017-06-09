@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Litwick|2]]<- | ->[[Chandelure|1]] |
+| [[Litwick|Litwick]]<- | ->[[Chandelure|Chandelure]] |
 # Lampent
 | |
 | --- |
 | Type: Ghost/Fire
 Number: 608| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Lampent is a Ghost/Fire Pokemob. 
-Lampent evolves into [[Chandelure|5]] when given a Dusk Stone. Lampent evolves from [[Litwick|6]].
+Lampent evolves into [[Chandelure|Chandelure]] when given a Dusk Stone. Lampent evolves from [[Litwick|Litwick]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -50,22 +50,15 @@ Lampent evolves into [[Chandelure|5]] when given a Dusk Stone. Lampent evolves f
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Lampent|7]]| [[Chandelure|8]]| [[Litwick|9]]| 
+|[[Lampent|Lampent]]|[[Chandelure|Chandelure]]|[[Litwick|Litwick]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| Hell| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
-[2]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lampent.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LampentS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
-[6]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[7]: https://github.com/Thutmose/Pokecube/wiki/Lampent
-[8]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
-[9]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lampent.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LampentS.png
+[3]: pokemobList
+[4]: Home

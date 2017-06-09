@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Charmander|2]]<- | ->[[Charizard|1]] |
+| [[Charmander|Charmander]]<- | ->[[Charizard|Charizard]] |
 # Charmeleon
 | |
 | --- |
 | Type: Fire
 Number: 005| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Charmeleon is a Fire Pokemob. 
-Charmeleon evolves into [[Charizard|5]] at Level 36. Charmeleon evolves from [[Charmander|6]].
+Charmeleon evolves into [[Charizard|Charizard]] at Level 36. Charmeleon evolves from [[Charmander|Charmander]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,9 +49,16 @@ Charmeleon evolves into [[Charizard|5]] at Level 36. Charmeleon evolves from [[C
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Charmander|7]]| [[Charmeleon|8]]| [[Charizard|9]]| [[Slowpoke|10]]| 
-| [[Mega Slowbro|11]]| [[Slowbro|12]]| [[Treecko|13]]| [[Grovyle|14]]| 
-| [[Sceptile|15]]| [[Mega Sceptile|16]]| 
+|[[Charmander|Charmander]]|[[Charmeleon|Charmeleon]]|[[Charizard|Charizard]]|[[Slowpoke|Slowpoke]]| 
+|[[Slowbro|Slowbro]]|[[Mega Slowbro|Mega Slowbro]]|[[Horsea|Horsea]]|[[Seadra|Seadra]]| 
+|[[Gyarados|Gyarados]]|[[Dratini|Dratini]]|[[Dragonair|Dragonair]]|[[Dragonite|Dragonite]]| 
+|[[Kingdra|Kingdra]]|[[Treecko|Treecko]]|[[Grovyle|Grovyle]]|[[Sceptile|Sceptile]]| 
+|[[Mega Sceptile|Mega Sceptile]]|[[Flygon|Flygon]]|[[Mega Altaria|Mega Altaria]]|[[Altaria|Altaria]]| 
+|[[Milotic|Milotic]]|[[Bagon|Bagon]]|[[Shelgon|Shelgon]]|[[Salamence|Salamence]]| 
+|[[Mega Salamence|Mega Salamence]]|[[Gible|Gible]]|[[Gabite|Gabite]]|[[Garchomp|Garchomp]]| 
+|[[Axew|Axew]]|[[Fraxure|Fraxure]]|[[Haxorus|Haxorus]]|[[Deino|Deino]]| 
+|[[Zweilous|Zweilous]]|[[Hydreigon|Hydreigon]]|[[Sliggoo|Sliggoo]]|[[Goodra|Goodra]]| 
+|[[Magikarp|Magikarp]]|[[Feebas|Feebas]]|[[Swablu|Swablu]]|[[Goomy|Goomy]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,23 +69,9 @@ Charmeleon evolves into [[Charizard|5]] at Level 36. Charmeleon evolves from [[C
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|17]]-------[[Home|18]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[2]: https://github.com/Thutmose/Pokecube/wiki/Charmander
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmeleon.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmeleonS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[6]: https://github.com/Thutmose/Pokecube/wiki/Charmander
-[7]: https://github.com/Thutmose/Pokecube/wiki/Charmander
-[8]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
-[9]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[10]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[11]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[12]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[13]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[14]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[16]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
-[17]: pokemobList
-[18]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charmeleon.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharmeleonS.png
+[3]: pokemobList
+[4]: Home

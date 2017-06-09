@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Phione|2]]<- | ->[[Darkrai|1]] |
+| [[Phione|Phione]]<- | ->[[Darkrai|Darkrai]] |
 # Manaphy
 | |
 | --- |
 | Type: Water
 Number: 490| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Manaphy is a Water Pokemob. 
 
@@ -46,18 +46,15 @@ Manaphy is a Water Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Manaphy|5]]| 
+|[[Manaphy|Manaphy]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Darkrai
-[2]: https://github.com/Thutmose/Pokecube/wiki/Phione
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manaphy.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManaphyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Manaphy
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manaphy.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManaphyS.png
+[3]: pokemobList
+[4]: Home

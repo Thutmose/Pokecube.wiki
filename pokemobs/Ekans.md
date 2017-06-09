@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Fearow|2]]<- | ->[[Arbok|1]] |
+| [[Fearow|Fearow]]<- | ->[[Arbok|Arbok]] |
 # Ekans
 | |
 | --- |
 | Type: Poison
 Number: 023| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Ekans is a Poison Pokemob. 
-Ekans evolves into [[Arbok|5]] at Level 22. 
+Ekans evolves into [[Arbok|Arbok]] at Level 22. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,8 +49,8 @@ Ekans evolves into [[Arbok|5]] at Level 22.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Ekans|6]]| [[Arbok|7]]| [[Dunsparce|8]]| [[Snivy|9]]| 
-| [[Servine|10]]| [[Serperior|11]]| 
+|[[Ekans|Ekans]]|[[Arbok|Arbok]]|[[Dunsparce|Dunsparce]]|[[Snivy|Snivy]]| 
+|[[Servine|Servine]]|[[Serperior|Serperior]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,18 +61,9 @@ Ekans evolves into [[Arbok|5]] at Level 22.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Arbok
-[2]: https://github.com/Thutmose/Pokecube/wiki/Fearow
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ekans.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EkansS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Arbok
-[6]: https://github.com/Thutmose/Pokecube/wiki/Ekans
-[7]: https://github.com/Thutmose/Pokecube/wiki/Arbok
-[8]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
-[9]: https://github.com/Thutmose/Pokecube/wiki/Snivy
-[10]: https://github.com/Thutmose/Pokecube/wiki/Servine
-[11]: https://github.com/Thutmose/Pokecube/wiki/Serperior
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ekans.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EkansS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Salamence|2]]<- | ->[[Metang|1]] |
+| [[Salamence|Salamence]]<- | ->[[Metang|Metang]] |
 # Beldum
 | |
 | --- |
 | Type: Steel/Psychic
 Number: 374| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Beldum is a Steel/Psychic Pokemob. 
-Beldum evolves into [[Metang|5]] at Level 20. 
+Beldum evolves into [[Metang|Metang]] at Level 20. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -23,7 +23,7 @@ Beldum evolves into [[Metang|5]] at Level 20.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Beldum|6]]| [[Metang|7]]| [[Metagross|8]]| [[Mega Metagross|9]]| 
+|[[Beldum|Beldum]]|[[Metang|Metang]]|[[Metagross|Metagross]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -33,16 +33,9 @@ Beldum evolves into [[Metang|5]] at Level 20.
 | JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
 | Meteor Area| Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Metang
-[2]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beldum.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeldumS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Metang
-[6]: https://github.com/Thutmose/Pokecube/wiki/Beldum
-[7]: https://github.com/Thutmose/Pokecube/wiki/Metang
-[8]: https://github.com/Thutmose/Pokecube/wiki/Metagross
-[9]: https://github.com/Thutmose/Pokecube/wiki/Metagross%20Mega
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beldum.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BeldumS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Cofagrigus|2]]<- | ->[[Zoroark|1]] |
+| [[Cofagrigus|Cofagrigus]]<- | ->[[Zoroark|Zoroark]] |
 # Zorua
 | |
 | --- |
 | Type: Dark
 Number: 570| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Zorua is a Dark Pokemob. 
-Zorua evolves into [[Zoroark|5]] at Level 30. 
+Zorua evolves into [[Zoroark|Zoroark]] at Level 30. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,40 +47,19 @@ Zorua evolves into [[Zoroark|5]] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Vulpix|6]]| [[Vulpix|7]]| [[Ninetales|8]]| [[Ninetales|9]]| 
-| [[Eevee|10]]| [[Vaporeon|11]]| [[Jolteon|12]]| [[Flareon|13]]| 
-| [[Espeon|14]]| [[Umbreon|15]]| [[Leafeon|16]]| [[Glaceon|17]]| 
-| [[Zorua|18]]| [[Zoroark|19]]| [[Fennekin|20]]| [[Braixen|21]]| 
-| [[Delphox|22]]| [[Sylveon|23]]| 
+|[[Vulpix|Vulpix]]|[[Vulpix|Vulpix]]|[[Ninetales|Ninetales]]|[[Ninetales|Ninetales]]| 
+|[[Eevee|Eevee]]|[[Vaporeon|Vaporeon]]|[[Jolteon|Jolteon]]|[[Flareon|Flareon]]| 
+|[[Espeon|Espeon]]|[[Umbreon|Umbreon]]|[[Leafeon|Leafeon]]|[[Glaceon|Glaceon]]| 
+|[[Zorua|Zorua]]|[[Zoroark|Zoroark]]|[[Fennekin|Fennekin]]|[[Braixen|Braixen]]| 
+|[[Delphox|Delphox]]|[[Sylveon|Sylveon]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| Hell| 
 
-[[List of Pokemobs|24]]-------[[Home|25]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
-[2]: https://github.com/Thutmose/Pokecube/wiki/Cofagrigus
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zorua.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZoruaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
-[6]: https://github.com/Thutmose/Pokecube/wiki/Vulpix%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Vulpix
-[8]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
-[9]: https://github.com/Thutmose/Pokecube/wiki/Ninetales%20Alola
-[10]: https://github.com/Thutmose/Pokecube/wiki/Eevee
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
-[12]: https://github.com/Thutmose/Pokecube/wiki/Jolteon
-[13]: https://github.com/Thutmose/Pokecube/wiki/Flareon
-[14]: https://github.com/Thutmose/Pokecube/wiki/Espeon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
-[16]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
-[17]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Zorua
-[19]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
-[20]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
-[21]: https://github.com/Thutmose/Pokecube/wiki/Braixen
-[22]: https://github.com/Thutmose/Pokecube/wiki/Delphox
-[23]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
-[24]: pokemobList
-[25]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zorua.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZoruaS.png
+[3]: pokemobList
+[4]: Home

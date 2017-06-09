@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Tympole|2]]<- | ->[[Seismitoad|1]] |
+| [[Tympole|Tympole]]<- | ->[[Seismitoad|Seismitoad]] |
 # Palpitoad
 | |
 | --- |
 | Type: Water/Ground
 Number: 536| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Palpitoad is a Water/Ground Pokemob. 
-Palpitoad evolves into [[Seismitoad|5]] at Level 36. Palpitoad evolves from [[Tympole|6]].
+Palpitoad evolves into [[Seismitoad|Seismitoad]] at Level 36. Palpitoad evolves from [[Tympole|Tympole]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -45,26 +45,16 @@ Palpitoad evolves into [[Seismitoad|5]] at Level 36. Palpitoad evolves from [[Ty
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Poliwag|7]]| [[Poliwhirl|8]]| [[Poliwrath|9]]| [[Tympole|10]]| 
-| [[Palpitoad|11]]| [[Seismitoad|12]]| 
+|[[Poliwag|Poliwag]]|[[Poliwhirl|Poliwhirl]]|[[Poliwrath|Poliwrath]]|[[Tympole|Tympole]]| 
+|[[Palpitoad|Palpitoad]]|[[Seismitoad|Seismitoad]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[2]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palpitoad.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalpitoadS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[6]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[7]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[8]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[9]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[10]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[11]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[12]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palpitoad.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalpitoadS.png
+[3]: pokemobList
+[4]: Home

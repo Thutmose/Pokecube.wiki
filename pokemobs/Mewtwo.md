@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Dragonite|2]]<- | ->[[Mew|1]] |
+| [[Dragonite|Dragonite]]<- | ->[[Mew|Mew]] |
 # Mewtwo
 | |
 | --- |
 | Type: Psychic
 Number: 150| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mewtwo is a Psychic Pokemob. 
 
@@ -64,29 +64,26 @@ Mewtwo is a Psychic Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mewtwo|5]]| 
+|[[Mewtwo|Mewtwo]]| 
 ## Alternate Formes
-##Mega Mewtwo
+## Mega Mewtwo
 | |
 | --- |
 | Type: Psychic |
-![][6]![][7]
-##Mega Mewtwo
+![][3]![][4]
+## Mega Mewtwo
 | |
 | --- |
 | Type: Psychic/Fighting |
-![][8]![][9]
+![][5]![][6]
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|7]]-------[[Home|8]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Mew
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewtwoS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Mewtwo
-[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-Y.png
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-YS.png
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-X.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-XS.png
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewtwoS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-Y.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-YS.png
+[5]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-X.png
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mewtwo%20Mega-XS.png
+[7]: pokemobList
+[8]: Home

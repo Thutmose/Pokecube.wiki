@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Delcatty|2]]<- | ->[[Mawile|1]] |
+| [[Delcatty|Delcatty]]<- | ->[[Mawile|Mawile]] |
 # Sableye
 | |
 | --- |
 | Type: Dark/Ghost
 Number: 302| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Sableye is a Dark/Ghost Pokemob. 
 
@@ -60,7 +60,7 @@ Sableye is a Dark/Ghost Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Murkrow|5]]| [[Mega Sableye|6]]| [[Sableye|7]]| 
+|[[Murkrow|Murkrow]]|[[Mega Sableye|Mega Sableye]]|[[Sableye|Sableye]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,22 +70,17 @@ Sableye is a Dark/Ghost Pokemob.
 | DesertHills| Extreme Hills+ M| Mesa (Bryce)| Mesa Plateau M| 
 | Cave| 
 ## Alternate Formes
-##Mega Sableye
+## Mega Sableye
 | |
 | --- |
 | Type: Dark/Ghost |
-![][8]![][9]
+![][3]![][4]
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Mawile
-[2]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SableyeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Murkrow
-[6]: https://github.com/Thutmose/Pokecube/wiki/Sableye%20Mega
-[7]: https://github.com/Thutmose/Pokecube/wiki/Sableye
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye%20Mega.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye%20MegaS.png
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SableyeS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sableye%20MegaS.png
+[5]: pokemobList
+[6]: Home

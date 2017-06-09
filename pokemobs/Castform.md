@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Milotic|2]]<- | ->[[Shuppet|1]] |
+| [[Milotic|Milotic]]<- | ->[[Shuppet|Shuppet]] |
 # Castform
 | |
 | --- |
 | Type: Normal
 Number: 351| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Castform is a Normal Pokemob. 
 
@@ -45,9 +45,9 @@ Castform is a Normal Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Grimer|5]]| [[Muk|6]]| [[Gulpin|7]]| [[Swalot|8]]| 
-| [[Castform|9]]| [[Solosis|10]]| [[Duosion|11]]| [[Reuniclus|12]]| 
-| [[Goomy|13]]| [[Sliggoo|14]]| 
+|[[Grimer|Grimer]]|[[Muk|Muk]]|[[Gulpin|Gulpin]]|[[Swalot|Swalot]]| 
+|[[Castform|Castform]]|[[Solosis|Solosis]]|[[Duosion|Duosion]]|[[Reuniclus|Reuniclus]]| 
+|[[Goomy|Goomy]]|[[Sliggoo|Sliggoo]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,43 +68,31 @@ Castform is a Normal Pokemob.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Industrial Area| 
 ## Alternate Formes
-##Castform
+## Castform
 | |
 | --- |
 | Type: Ice |
-![][15]![][16]
-##Castform
-| |
-| --- |
-| Type: Water |
-![][17]![][18]
-##Castform
+![][3]![][4]
+## Castform
 | |
 | --- |
 | Type: Fire |
-![][19]![][20]
+![][5]![][6]
+## Castform
+| |
+| --- |
+| Type: Water |
+![][7]![][8]
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
-[2]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CastformS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Grimer
-[6]: https://github.com/Thutmose/Pokecube/wiki/Muk
-[7]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
-[8]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[9]: https://github.com/Thutmose/Pokecube/wiki/Castform
-[10]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[11]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[12]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[13]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[14]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20Snow.png
-[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20SnowS.png
-[17]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20Rain.png
-[18]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20RainS.png
-[19]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20Sun.png
-[20]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20SunS.png
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CastformS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20Snow.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20SnowS.png
+[5]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20Sun.png
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20SunS.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20Rain.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Castform%20RainS.png
+[9]: pokemobList
+[10]: Home

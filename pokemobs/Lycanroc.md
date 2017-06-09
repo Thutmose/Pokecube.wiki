@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Rockruff|2]]<- | ->[[Sandygast|1]] |
+| [[Rockruff|Rockruff]]<- | ->[[Sandygast|Sandygast]] |
 # Lycanroc
 | |
 | --- |
 | Type: Rock
 Number: 745| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Lycanroc is a Rock Pokemob. 
-Lycanroc evolves from [[Rockruff|5]].
+Lycanroc evolves from [[Rockruff|Rockruff]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -48,7 +48,7 @@ Lycanroc evolves from [[Rockruff|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Rockruff|6]]| [[Lycanroc|7]]| [[Lycanroc|8]]| 
+|[[Rockruff|Rockruff]]|[[Lycanroc|Lycanroc]]|[[Lycanroc|Lycanroc]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,23 +58,17 @@ Lycanroc evolves from [[Rockruff|5]].
 | Roofed Forest| Mega Spruce Taiga| Birch Forest| Savanna| 
 | JungleEdge| 
 ## Alternate Formes
-##Lycanroc
+## Lycanroc
 | |
 | --- |
 | Type: Rock |
-![][9]![][10]
+![][3]![][4]
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Sandygast
-[2]: https://github.com/Thutmose/Pokecube/wiki/Rockruff
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lycanroc.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LycanrocS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Rockruff
-[6]: https://github.com/Thutmose/Pokecube/wiki/Rockruff
-[7]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc%20Midnight
-[8]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lycanroc%20Midnight.png
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lycanroc%20MidnightS.png
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lycanroc.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LycanrocS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lycanroc%20Midnight.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Lycanroc%20MidnightS.png
+[5]: pokemobList
+[6]: Home

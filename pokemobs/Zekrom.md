@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Reshiram|2]]<- | ->[[Kyurem|1]] |
+| [[Reshiram|Reshiram]]<- | ->[[Kyurem|Kyurem]] |
 # Zekrom
 | |
 | --- |
 | Type: Dragon/Electric
 Number: 644| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Zekrom is a Dragon/Electric Pokemob. 
 
@@ -50,14 +50,11 @@ Zekrom is a Dragon/Electric Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Zekrom|5]]| 
+|[[Zekrom|Zekrom]]| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Kyurem
-[2]: https://github.com/Thutmose/Pokecube/wiki/Reshiram
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zekrom.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZekromS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Zekrom
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zekrom.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZekromS.png
+[3]: pokemobList
+[4]: Home

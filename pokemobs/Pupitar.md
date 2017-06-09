@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Larvitar|2]]<- | ->[[Tyranitar|1]] |
+| [[Larvitar|Larvitar]]<- | ->[[Tyranitar|Tyranitar]] |
 # Pupitar
 | |
 | --- |
 | Type: Rock/Ground
 Number: 247| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Pupitar is a Rock/Ground Pokemob. 
-Pupitar evolves into [[Tyranitar|5]] at Level 55. Pupitar evolves from [[Larvitar|6]].
+Pupitar evolves into [[Tyranitar|Tyranitar]] at Level 55. Pupitar evolves from [[Larvitar|Larvitar]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,7 +49,7 @@ Pupitar evolves into [[Tyranitar|5]] at Level 55. Pupitar evolves from [[Larvita
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Donphan|7]]| [[Larvitar|8]]| [[Pupitar|9]]| [[Tyranitar|10]]| 
+|[[Phanpy|Phanpy]]|[[Pupitar|Pupitar]]|[[Tyranitar|Tyranitar]]|[[Larvitar|Larvitar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,17 +58,9 @@ Pupitar evolves into [[Tyranitar|5]] at Level 55. Pupitar evolves from [[Larvita
 | Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
 | Mesa Plateau M| Jungle M| Cave| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
-[2]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pupitar.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
-[6]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
-[7]: https://github.com/Thutmose/Pokecube/wiki/Donphan
-[8]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
-[9]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
-[10]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pupitar.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PupitarS.png
+[3]: pokemobList
+[4]: Home

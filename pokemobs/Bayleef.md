@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Chikorita|2]]<- | ->[[Meganium|1]] |
+| [[Chikorita|Chikorita]]<- | ->[[Meganium|Meganium]] |
 # Bayleef
 | |
 | --- |
 | Type: Grass
 Number: 153| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Bayleef is a Grass Pokemob. 
-Bayleef evolves into [[Meganium|5]] at Level 32. Bayleef evolves from [[Chikorita|6]].
+Bayleef evolves into [[Meganium|Meganium]] at Level 32. Bayleef evolves from [[Chikorita|Chikorita]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -47,7 +47,7 @@ Bayleef evolves into [[Meganium|5]] at Level 32. Bayleef evolves from [[Chikorit
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Chikorita|7]]| [[Bayleef|8]]| [[Meganium|9]]| 
+|[[Chikorita|Chikorita]]|[[Bayleef|Bayleef]]|[[Meganium|Meganium]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,16 +58,9 @@ Bayleef evolves into [[Meganium|5]] at Level 32. Bayleef evolves from [[Chikorit
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Meganium
-[2]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bayleef.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BayleefS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Meganium
-[6]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
-[7]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
-[8]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
-[9]: https://github.com/Thutmose/Pokecube/wiki/Meganium
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bayleef.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BayleefS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Munna|2]]<- | ->[[Pidove|1]] |
+| [[Munna|Munna]]<- | ->[[Pidove|Pidove]] |
 # Musharna
 | |
 | --- |
 | Type: Psychic
 Number: 518| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Musharna is a Psychic Pokemob. 
-Musharna evolves from [[Munna|5]].
+Musharna evolves from [[Munna|Munna]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -38,7 +38,7 @@ Musharna evolves from [[Munna|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Munna|6]]| [[Musharna|7]]| 
+|[[Munna|Munna]]|[[Musharna|Musharna]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -47,14 +47,9 @@ Musharna evolves from [[Munna|5]].
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Pidove
-[2]: https://github.com/Thutmose/Pokecube/wiki/Munna
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Musharna.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MusharnaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Munna
-[6]: https://github.com/Thutmose/Pokecube/wiki/Munna
-[7]: https://github.com/Thutmose/Pokecube/wiki/Musharna
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Musharna.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MusharnaS.png
+[3]: pokemobList
+[4]: Home

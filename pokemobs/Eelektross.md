@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Eelektrik|2]]<- | ->[[Litwick|1]] |
+| [[Eelektrik|Eelektrik]]<- | ->[[Litwick|Litwick]] |
 # Eelektross
 | |
 | --- |
 | Type: Electric
 Number: 604| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Eelektross is a Electric Pokemob. 
-Eelektross evolves from [[Eelektrik|5]].
+Eelektross evolves from [[Eelektrik|Eelektrik]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -45,21 +45,15 @@ Eelektross evolves from [[Eelektrik|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Tynamo|6]]| [[Eelektrik|7]]| [[Eelektross|8]]| 
+|[[Tynamo|Tynamo]]|[[Eelektrik|Eelektrik]]|[[Eelektross|Eelektross]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| Cave| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[2]: https://github.com/Thutmose/Pokecube/wiki/Eelektrik
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektross.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrossS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Eelektrik
-[6]: https://github.com/Thutmose/Pokecube/wiki/Tynamo
-[7]: https://github.com/Thutmose/Pokecube/wiki/Eelektrik
-[8]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Eelektross.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EelektrossS.png
+[3]: pokemobList
+[4]: Home

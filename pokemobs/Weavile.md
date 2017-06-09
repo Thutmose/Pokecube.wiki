@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Abomasnow|2]]<- | ->[[Magnezone|1]] |
+| [[Abomasnow|Abomasnow]]<- | ->[[Magnezone|Magnezone]] |
 # Weavile
 | |
 | --- |
 | Type: Dark/Ice
 Number: 461| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Weavile is a Dark/Ice Pokemob. 
-Weavile evolves from [[Sneasel|5]].
+Weavile evolves from [[Sneasel|Sneasel]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -57,10 +57,10 @@ Weavile evolves from [[Sneasel|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Quilava|6]]| [[Typhlosion|7]]| [[Sentret|8]]| [[Furret|9]]| 
-| [[Sneasel|10]]| [[Zigzagoon|11]]| [[Linoone|12]]| [[Buizel|13]]| 
-| [[Floatzel|14]]| [[Weavile|15]]| [[Oshawott|16]]| [[Dewott|17]]| 
-| [[Samurott|18]]| [[Patrat|19]]| [[Watchog|20]]| 
+|[[Quilava|Quilava]]|[[Typhlosion|Typhlosion]]|[[Furret|Furret]]|[[Sneasel|Sneasel]]| 
+|[[Zigzagoon|Zigzagoon]]|[[Linoone|Linoone]]|[[Buizel|Buizel]]|[[Floatzel|Floatzel]]| 
+|[[Weavile|Weavile]]|[[Oshawott|Oshawott]]|[[Dewott|Dewott]]|[[Samurott|Samurott]]| 
+|[[Patrat|Patrat]]|[[Watchog|Watchog]]|[[Sentret|Sentret]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -69,27 +69,9 @@ Weavile evolves from [[Sneasel|5]].
 | Ice Mountains| TaigaHills| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Mega Taiga| Taiga| Cave| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Magnezone
-[2]: https://github.com/Thutmose/Pokecube/wiki/Abomasnow
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weavile.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeavileS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[6]: https://github.com/Thutmose/Pokecube/wiki/Quilava
-[7]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[8]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[9]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[11]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[12]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[13]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[15]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[16]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[17]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[18]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[19]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[20]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Weavile.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WeavileS.png
+[3]: pokemobList
+[4]: Home

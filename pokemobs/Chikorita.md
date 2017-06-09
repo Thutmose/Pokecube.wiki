@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Mew|2]]<- | ->[[Bayleef|1]] |
+| [[Mew|Mew]]<- | ->[[Bayleef|Bayleef]] |
 # Chikorita
 | |
 | --- |
 | Type: Grass
 Number: 152| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Chikorita is a Grass Pokemob. 
-Chikorita evolves into [[Bayleef|5]] at Level 16. 
+Chikorita evolves into [[Bayleef|Bayleef]] at Level 16. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,7 +44,7 @@ Chikorita evolves into [[Bayleef|5]] at Level 16.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Chikorita|6]]| [[Bayleef|7]]| [[Meganium|8]]| 
+|[[Chikorita|Chikorita]]|[[Bayleef|Bayleef]]|[[Meganium|Meganium]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,15 +55,9 @@ Chikorita evolves into [[Bayleef|5]] at Level 16.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
-[2]: https://github.com/Thutmose/Pokecube/wiki/Mew
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chikorita.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChikoritaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
-[6]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
-[7]: https://github.com/Thutmose/Pokecube/wiki/Bayleef
-[8]: https://github.com/Thutmose/Pokecube/wiki/Meganium
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Chikorita.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ChikoritaS.png
+[3]: pokemobList
+[4]: Home

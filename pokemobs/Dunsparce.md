@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Forretress|2]]<- | ->[[Gligar|1]] |
+| [[Forretress|Forretress]]<- | ->[[Gligar|Gligar]] |
 # Dunsparce
 | |
 | --- |
 | Type: Normal
 Number: 206| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Dunsparce is a Normal Pokemob. 
 
@@ -53,8 +53,8 @@ Dunsparce is a Normal Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Ekans|5]]| [[Arbok|6]]| [[Dunsparce|7]]| [[Snivy|8]]| 
-| [[Servine|9]]| [[Serperior|10]]| 
+|[[Ekans|Ekans]]|[[Arbok|Arbok]]|[[Dunsparce|Dunsparce]]|[[Snivy|Snivy]]| 
+|[[Servine|Servine]]|[[Serperior|Serperior]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,17 +67,9 @@ Dunsparce is a Normal Pokemob.
 | DesertHills| Extreme Hills+ M| Mesa (Bryce)| Mesa Plateau M| 
 | Jungle M| Cave| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Gligar
-[2]: https://github.com/Thutmose/Pokecube/wiki/Forretress
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dunsparce.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DunsparceS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Ekans
-[6]: https://github.com/Thutmose/Pokecube/wiki/Arbok
-[7]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
-[8]: https://github.com/Thutmose/Pokecube/wiki/Snivy
-[9]: https://github.com/Thutmose/Pokecube/wiki/Servine
-[10]: https://github.com/Thutmose/Pokecube/wiki/Serperior
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dunsparce.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DunsparceS.png
+[3]: pokemobList
+[4]: Home

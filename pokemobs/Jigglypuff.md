@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Ninetales|2]]<- | ->[[Wigglytuff|1]] |
+| [[Ninetales|Ninetales]]<- | ->[[Wigglytuff|Wigglytuff]] |
 # Jigglypuff
 | |
 | --- |
 | Type: Normal/Fairy
 Number: 039| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Jigglypuff is a Normal/Fairy Pokemob. 
-Jigglypuff evolves into [[Wigglytuff|5]] when given a Moon Stone. Jigglypuff evolves from [[Igglybuff|6]].
+Jigglypuff evolves into [[Wigglytuff|Wigglytuff]] when given a Moon Stone. Jigglypuff evolves from [[Igglybuff|Igglybuff]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -57,25 +57,16 @@ Jigglypuff evolves into [[Wigglytuff|5]] when given a Moon Stone. Jigglypuff evo
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Jigglypuff|7]]| [[Wigglytuff|8]]| [[Igglybuff|9]]| [[Drifloon|10]]| 
-| [[Drifblim|11]]| 
+|[[Jigglypuff|Jigglypuff]]|[[Wigglytuff|Wigglytuff]]|[[Igglybuff|Igglybuff]]|[[Drifloon|Drifloon]]| 
+|[[Drifblim|Drifblim]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| Cave| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
-[2]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jigglypuff.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JigglypuffS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
-[6]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
-[7]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
-[8]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
-[9]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
-[10]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Jigglypuff.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/JigglypuffS.png
+[3]: pokemobList
+[4]: Home

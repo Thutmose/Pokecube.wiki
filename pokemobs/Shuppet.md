@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Castform|2]]<- | ->[[Banette|1]] |
+| [[Castform|Castform]]<- | ->[[Banette|Banette]] |
 # Shuppet
 | |
 | --- |
 | Type: Ghost
 Number: 353| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Shuppet is a Ghost Pokemob. 
-Shuppet evolves into [[Banette|5]] at Level 37. 
+Shuppet evolves into [[Banette|Banette]] at Level 37. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,22 +49,15 @@ Shuppet evolves into [[Banette|5]] at Level 37.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Baltoy|6]]| [[Claydol|7]]| [[Shuppet|8]]| [[Banette|9]]| 
+|[[Baltoy|Baltoy]]|[[Claydol|Claydol]]|[[Shuppet|Shuppet]]|[[Banette|Banette]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Banette
-[2]: https://github.com/Thutmose/Pokecube/wiki/Castform
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuppet.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuppetS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Banette
-[6]: https://github.com/Thutmose/Pokecube/wiki/Baltoy
-[7]: https://github.com/Thutmose/Pokecube/wiki/Claydol
-[8]: https://github.com/Thutmose/Pokecube/wiki/Shuppet
-[9]: https://github.com/Thutmose/Pokecube/wiki/Banette
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuppet.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuppetS.png
+[3]: pokemobList
+[4]: Home

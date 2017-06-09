@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Gulpin|2]]<- | ->[[Carvanha|1]] |
+| [[Gulpin|Gulpin]]<- | ->[[Carvanha|Carvanha]] |
 # Swalot
 | |
 | --- |
 | Type: Poison
 Number: 317| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Swalot is a Poison Pokemob. 
-Swalot evolves from [[Gulpin|5]].
+Swalot evolves from [[Gulpin|Gulpin]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -57,30 +57,17 @@ Swalot evolves from [[Gulpin|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Grimer|6]]| [[Muk|7]]| [[Gulpin|8]]| [[Swalot|9]]| 
-| [[Castform|10]]| [[Solosis|11]]| [[Duosion|12]]| [[Reuniclus|13]]| 
-| [[Goomy|14]]| [[Sliggoo|15]]| 
+|[[Grimer|Grimer]]|[[Muk|Muk]]|[[Gulpin|Gulpin]]|[[Swalot|Swalot]]| 
+|[[Castform|Castform]]|[[Solosis|Solosis]]|[[Duosion|Duosion]]|[[Reuniclus|Reuniclus]]| 
+|[[Goomy|Goomy]]|[[Sliggoo|Sliggoo]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| Cave| 
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
-[2]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swalot.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwalotS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
-[6]: https://github.com/Thutmose/Pokecube/wiki/Grimer
-[7]: https://github.com/Thutmose/Pokecube/wiki/Muk
-[8]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
-[9]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[10]: https://github.com/Thutmose/Pokecube/wiki/Castform
-[11]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[12]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[13]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[14]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swalot.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwalotS.png
+[3]: pokemobList
+[4]: Home

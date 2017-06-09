@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Makuhita|2]]<- | ->[[Azurill|1]] |
+| [[Makuhita|Makuhita]]<- | ->[[Azurill|Azurill]] |
 # Hariyama
 | |
 | --- |
 | Type: Fighting
 Number: 297| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Hariyama is a Fighting Pokemob. 
-Hariyama evolves from [[Makuhita|5]].
+Hariyama evolves from [[Makuhita|Makuhita]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -57,10 +57,10 @@ Hariyama evolves from [[Makuhita|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Machop|6]]| [[Machoke|7]]| [[Machamp|8]]| [[Hitmonlee|9]]| 
-| [[Hitmonchan|10]]| [[Blaziken|11]]| [[Breloom|12]]| [[Makuhita|13]]| 
-| [[Hariyama|14]]| [[Meditite|15]]| [[Meditite|16]]| [[Medicham|17]]| 
-| [[Tyrogue|18]]| [[Shroomish|19]]| [[Combusken|20]]| 
+|[[Machop|Machop]]|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Hitmonlee|Hitmonlee]]| 
+|[[Hitmonchan|Hitmonchan]]|[[Blaziken|Blaziken]]|[[Breloom|Breloom]]|[[Makuhita|Makuhita]]| 
+|[[Hariyama|Hariyama]]|[[Meditite|Meditite]]|[[Meditite|Meditite]]|[[Medicham|Medicham]]| 
+|[[Shroomish|Shroomish]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -81,27 +81,9 @@ Hariyama evolves from [[Makuhita|5]].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Azurill
-[2]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hariyama.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HariyamaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[6]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[7]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[9]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[10]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[11]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[12]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[13]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[14]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[15]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[16]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[17]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[18]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[19]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[20]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hariyama.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HariyamaS.png
+[3]: pokemobList
+[4]: Home

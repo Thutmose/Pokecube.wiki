@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Vanillite|2]]<- | ->[[Vanilluxe|1]] |
+| [[Vanillite|Vanillite]]<- | ->[[Vanilluxe|Vanilluxe]] |
 # Vanillish
 | |
 | --- |
 | Type: Ice
 Number: 583| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Vanillish is a Ice Pokemob. 
-Vanillish evolves into [[Vanilluxe|5]] at Level 47. Vanillish evolves from [[Vanillite|6]].
+Vanillish evolves into [[Vanilluxe|Vanilluxe]] at Level 47. Vanillish evolves from [[Vanillite|Vanillite]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,8 +46,8 @@ Vanillish evolves into [[Vanilluxe|5]] at Level 47. Vanillish evolves from [[Van
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Snorunt|7]]| [[Glalie|8]]| [[Froslass|9]]| [[Vanillite|10]]| 
-| [[Vanillish|11]]| [[Vanilluxe|12]]| [[Bergmite|13]]| [[Avalugg|14]]| 
+|[[Snorunt|Snorunt]]|[[Glalie|Glalie]]|[[Froslass|Froslass]]|[[Vanillite|Vanillite]]| 
+|[[Vanillish|Vanillish]]|[[Vanilluxe|Vanilluxe]]|[[Bergmite|Bergmite]]|[[Avalugg|Avalugg]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,21 +55,9 @@ Vanillish evolves into [[Vanilluxe|5]] at Level 47. Vanillish evolves from [[Van
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[2]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vanillish.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VanillishS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[6]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[7]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
-[8]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[9]: https://github.com/Thutmose/Pokecube/wiki/Froslass
-[10]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
-[12]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[13]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[14]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vanillish.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VanillishS.png
+[3]: pokemobList
+[4]: Home

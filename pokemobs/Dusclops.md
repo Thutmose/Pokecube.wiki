@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Duskull|2]]<- | ->[[Tropius|1]] |
+| [[Duskull|Duskull]]<- | ->[[Tropius|Tropius]] |
 # Dusclops
 | |
 | --- |
 | Type: Ghost
 Number: 356| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Dusclops is a Ghost Pokemob. 
-Dusclops evolves into [[Dusknoir|5]] when given a Reaper cloth. Dusclops evolves from [[Duskull|6]].
+Dusclops evolves into [[Dusknoir|Dusknoir]] when given a Reaper cloth. Dusclops evolves from [[Duskull|Duskull]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -63,28 +63,17 @@ Dusclops evolves into [[Dusknoir|5]] when given a Reaper cloth. Dusclops evolves
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Gastly|7]]| [[Haunter|8]]| [[Gengar|9]]| [[Duskull|10]]| 
-| [[Dusclops|11]]| [[Mismagius|12]]| [[Spiritomb|13]]| [[Dusknoir|14]]| 
+|[[Gastly|Gastly]]|[[Haunter|Haunter]]|[[Gengar|Gengar]]|[[Duskull|Duskull]]| 
+|[[Dusclops|Dusclops]]|[[Mismagius|Mismagius]]|[[Spiritomb|Spiritomb]]|[[Dusknoir|Dusknoir]]| 
+|[[Misdreavus|Misdreavus]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[2]: https://github.com/Thutmose/Pokecube/wiki/Duskull
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusclops.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusclopsS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[6]: https://github.com/Thutmose/Pokecube/wiki/Duskull
-[7]: https://github.com/Thutmose/Pokecube/wiki/Gastly
-[8]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gengar
-[10]: https://github.com/Thutmose/Pokecube/wiki/Duskull
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
-[12]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[13]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
-[14]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dusclops.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DusclopsS.png
+[3]: pokemobList
+[4]: Home

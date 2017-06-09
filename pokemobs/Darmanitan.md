@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Darumaka|2]]<- | ->[[Maractus|1]] |
+| [[Darumaka|Darumaka]]<- | ->[[Maractus|Maractus]] |
 # Darmanitan
 | |
 | --- |
 | Type: Fire/Psychic
 Number: 555| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Darmanitan is a Fire/Psychic Pokemob. 
-Darmanitan evolves from [[Darumaka|5]].
+Darmanitan evolves from [[Darumaka|Darumaka]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -54,29 +54,24 @@ Darmanitan evolves from [[Darumaka|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Darumaka|6]]| [[Darmanitan|7]]| 
+|[[Darmanitan|Darmanitan]]|[[Darumaka|Darumaka]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| Desert M| DesertHills| 
 | Mesa| Mesa Plateau F| Cave| 
 ## Alternate Formes
-##Darmanitan
+## Darmanitan
 | |
 | --- |
 | Type: Fire/Psychic |
-![][8]![][9]
+![][3]![][4]
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Maractus
-[2]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarmanitanS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
-[6]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
-[7]: https://github.com/Thutmose/Pokecube/wiki/Darmanitan
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan%20Zen.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan%20ZenS.png
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DarmanitanS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan%20Zen.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Darmanitan%20ZenS.png
+[5]: pokemobList
+[6]: Home

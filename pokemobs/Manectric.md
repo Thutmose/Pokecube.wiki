@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Electrike|2]]<- | ->[[Plusle|1]] |
+| [[Electrike|Electrike]]<- | ->[[Plusle|Plusle]] |
 # Manectric
 | |
 | --- |
 | Type: Electric
 Number: 310| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Manectric is a Electric Pokemob. 
-Manectric evolves from [[Electrike|5]].
+Manectric evolves from [[Electrike|Electrike]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,35 +51,24 @@ Manectric evolves from [[Electrike|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Growlithe|6]]| [[Arcanine|7]]| [[Houndour|8]]| [[Houndoom|9]]| 
-| [[Poochyena|10]]| [[Mightyena|11]]| [[Electrike|12]]| [[Manectric|13]]| 
+|[[Growlithe|Growlithe]]|[[Arcanine|Arcanine]]|[[Houndour|Houndour]]|[[Houndoom|Houndoom]]| 
+|[[Poochyena|Poochyena]]|[[Mightyena|Mightyena]]|[[Electrike|Electrike]]|[[Manectric|Manectric]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 ## Alternate Formes
-##Mega Manectric
+## Mega Manectric
 | |
 | --- |
 | Type: Electric |
-![][14]![][15]
+![][3]![][4]
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Plusle
-[2]: https://github.com/Thutmose/Pokecube/wiki/Electrike
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManectricS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Electrike
-[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
-[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
-[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
-[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
-[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
-[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
-[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
-[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
-[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric%20Mega.png
-[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric%20MegaS.png
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ManectricS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Manectric%20MegaS.png
+[5]: pokemobList
+[6]: Home

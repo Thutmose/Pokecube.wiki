@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Mudkip|2]]<- | ->[[Swampert|1]] |
+| [[Mudkip|Mudkip]]<- | ->[[Swampert|Swampert]] |
 # Marshtomp
 | |
 | --- |
 | Type: Water/Ground
 Number: 259| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Marshtomp is a Water/Ground Pokemob. 
-Marshtomp evolves into [[Swampert|5]] at Level 36. Marshtomp evolves from [[Mudkip|6]].
+Marshtomp evolves into [[Swampert|Swampert]] at Level 36. Marshtomp evolves from [[Mudkip|Mudkip]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,26 +51,16 @@ Marshtomp evolves into [[Swampert|5]] at Level 36. Marshtomp evolves from [[Mudk
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Wooper|7]]| [[Quagsire|8]]| [[Mudkip|9]]| [[Marshtomp|10]]| 
-| [[Mega Swampert|11]]| [[Swampert|12]]| 
+|[[Wooper|Wooper]]|[[Quagsire|Quagsire]]|[[Mudkip|Mudkip]]|[[Marshtomp|Marshtomp]]| 
+|[[Swampert|Swampert]]|[[Mega Swampert|Mega Swampert]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Swampert
-[2]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marshtomp.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarshtompS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Swampert
-[6]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
-[7]: https://github.com/Thutmose/Pokecube/wiki/Wooper
-[8]: https://github.com/Thutmose/Pokecube/wiki/Quagsire
-[9]: https://github.com/Thutmose/Pokecube/wiki/Mudkip
-[10]: https://github.com/Thutmose/Pokecube/wiki/Marshtomp
-[11]: https://github.com/Thutmose/Pokecube/wiki/Swampert%20Mega
-[12]: https://github.com/Thutmose/Pokecube/wiki/Swampert
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Marshtomp.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MarshtompS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Igglybuff|2]]<- | ->[[Togetic|1]] |
+| [[Igglybuff|Igglybuff]]<- | ->[[Togetic|Togetic]] |
 # Togepi
 | |
 | --- |
 | Type: Fairy
 Number: 175| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Togepi is a Fairy Pokemob. 
-Togepi evolves into [[Togetic|5]] when given a Air. 
+Togepi evolves into [[Togetic|Togetic]] when given a Air. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,21 +51,16 @@ Togepi evolves into [[Togetic|5]] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Togepi|6]]| [[Togetic|7]]| [[Togekiss|8]]| 
+|[[Togepi|Togepi]]|[[Togetic|Togetic]]|[[Blissey|Blissey]]|[[Togekiss|Togekiss]]| 
+|[[Chansey|Chansey]]|[[Happiny|Happiny]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Togetic
-[2]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togepi.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogepiS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Togetic
-[6]: https://github.com/Thutmose/Pokecube/wiki/Togepi
-[7]: https://github.com/Thutmose/Pokecube/wiki/Togetic
-[8]: https://github.com/Thutmose/Pokecube/wiki/Togekiss
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Togepi.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TogepiS.png
+[3]: pokemobList
+[4]: Home

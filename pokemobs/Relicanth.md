@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Gorebyss|2]]<- | ->[[Bagon|1]] |
+| [[Gorebyss|Gorebyss]]<- | ->[[Bagon|Bagon]] |
 # Relicanth
 | |
 | --- |
 | Type: Water/Rock
 Number: 369| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Relicanth is a Water/Rock Pokemob. 
 
@@ -49,39 +49,20 @@ Relicanth is a Water/Rock Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Goldeen|5]]| [[Seaking|6]]| [[Magikarp|7]]| [[Chinchou|8]]| 
-| [[Lanturn|9]]| [[Qwilfish|10]]| [[Remoraid|11]]| [[Carvanha|12]]| 
-| [[Sharpedo|13]]| [[Barboach|14]]| [[Whiscash|15]]| [[Feebas|16]]| 
-| [[Huntail|17]]| [[Gorebyss|18]]| [[Relicanth|19]]| [[Alomomola|20]]| 
-| [[Stunfisk|21]]| 
+|[[Goldeen|Goldeen]]|[[Seaking|Seaking]]|[[Magikarp|Magikarp]]|[[Chinchou|Chinchou]]| 
+|[[Lanturn|Lanturn]]|[[Qwilfish|Qwilfish]]|[[Remoraid|Remoraid]]|[[Carvanha|Carvanha]]| 
+|[[Sharpedo|Sharpedo]]|[[Barboach|Barboach]]|[[Whiscash|Whiscash]]|[[Feebas|Feebas]]| 
+|[[Huntail|Huntail]]|[[Gorebyss|Gorebyss]]|[[Relicanth|Relicanth]]|[[Alomomola|Alomomola]]| 
+|[[Stunfisk|Stunfisk]]|[[Clamperl|Clamperl]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 | Cave Lake| 
 
-[[List of Pokemobs|22]]-------[[Home|23]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[2]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Relicanth.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RelicanthS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
-[6]: https://github.com/Thutmose/Pokecube/wiki/Seaking
-[7]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[8]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
-[9]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
-[10]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
-[11]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[12]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
-[13]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
-[14]: https://github.com/Thutmose/Pokecube/wiki/Barboach
-[15]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
-[16]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[17]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[18]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[19]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
-[20]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
-[21]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[22]: pokemobList
-[23]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Relicanth.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RelicanthS.png
+[3]: pokemobList
+[4]: Home

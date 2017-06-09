@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Kangaskhan|2]]<- | ->[[Seadra|1]] |
+| [[Kangaskhan|Kangaskhan]]<- | ->[[Seadra|Seadra]] |
 # Horsea
 | |
 | --- |
 | Type: Water
 Number: 116| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Horsea is a Water Pokemob. 
-Horsea evolves into [[Seadra|5]] at Level 32. 
+Horsea evolves into [[Seadra|Seadra]] at Level 32. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,57 +42,23 @@ Horsea evolves into [[Seadra|5]] at Level 32.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Magikarp|9]]| 
-| [[Gyarados|10]]| [[Dratini|11]]| [[Dragonair|12]]| [[Dragonite|13]]| 
-| [[Kingdra|14]]| [[Flygon|15]]| [[Swablu|16]]| [[Mega Altaria|17]]| 
-| [[Altaria|18]]| [[Feebas|19]]| [[Milotic|20]]| [[Bagon|21]]| 
-| [[Shelgon|22]]| [[Salamence|23]]| [[Mega Salamence|24]]| [[Gible|25]]| 
-| [[Gabite|26]]| [[Garchomp|27]]| [[Axew|28]]| [[Fraxure|29]]| 
-| [[Haxorus|30]]| [[Deino|31]]| [[Zweilous|32]]| [[Hydreigon|33]]| 
-| [[Sliggoo|34]]| [[Goodra|35]]| [[Vibrava|36]]| 
+|[[Charmeleon|Charmeleon]]|[[Charizard|Charizard]]|[[Horsea|Horsea]]|[[Seadra|Seadra]]| 
+|[[Gyarados|Gyarados]]|[[Dratini|Dratini]]|[[Dragonair|Dragonair]]|[[Dragonite|Dragonite]]| 
+|[[Kingdra|Kingdra]]|[[Flygon|Flygon]]|[[Mega Altaria|Mega Altaria]]|[[Altaria|Altaria]]| 
+|[[Feebas|Feebas]]|[[Milotic|Milotic]]|[[Bagon|Bagon]]|[[Shelgon|Shelgon]]| 
+|[[Salamence|Salamence]]|[[Mega Salamence|Mega Salamence]]|[[Gible|Gible]]|[[Gabite|Gabite]]| 
+|[[Garchomp|Garchomp]]|[[Axew|Axew]]|[[Fraxure|Fraxure]]|[[Haxorus|Haxorus]]| 
+|[[Deino|Deino]]|[[Zweilous|Zweilous]]|[[Hydreigon|Hydreigon]]|[[Sliggoo|Sliggoo]]| 
+|[[Goodra|Goodra]]|[[Swablu|Swablu]]|[[Goomy|Goomy]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[[List of Pokemobs|37]]-------[[Home|38]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[2]: https://github.com/Thutmose/Pokecube/wiki/Kangaskhan
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Horsea.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HorseaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[9]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[10]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[13]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[14]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[15]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[16]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[17]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
-[18]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[19]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[20]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[21]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[22]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[23]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[24]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
-[25]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[26]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[27]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[28]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[29]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[30]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[31]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[32]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[33]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[34]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[35]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[36]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[37]: pokemobList
-[38]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Horsea.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HorseaS.png
+[3]: pokemobList
+[4]: Home

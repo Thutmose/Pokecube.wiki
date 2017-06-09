@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Venipede|2]]<- | ->[[Scolipede|1]] |
+| [[Venipede|Venipede]]<- | ->[[Scolipede|Scolipede]] |
 # Whirlipede
 | |
 | --- |
 | Type: Bug/Poison
 Number: 544| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Whirlipede is a Bug/Poison Pokemob. 
-Whirlipede evolves into [[Scolipede|5]] at Level 30. Whirlipede evolves from [[Venipede|6]].
+Whirlipede evolves into [[Scolipede|Scolipede]] at Level 30. Whirlipede evolves from [[Venipede|Venipede]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,7 +46,7 @@ Whirlipede evolves into [[Scolipede|5]] at Level 30. Whirlipede evolves from [[V
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Venipede|7]]| [[Whirlipede|8]]| [[Scolipede|9]]| 
+|[[Venipede|Venipede]]|[[Whirlipede|Whirlipede]]|[[Scolipede|Scolipede]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -56,16 +56,9 @@ Whirlipede evolves into [[Scolipede|5]] at Level 30. Whirlipede evolves from [[V
 | Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
 | JungleEdge| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
-[2]: https://github.com/Thutmose/Pokecube/wiki/Venipede
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whirlipede.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhirlipedeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
-[6]: https://github.com/Thutmose/Pokecube/wiki/Venipede
-[7]: https://github.com/Thutmose/Pokecube/wiki/Venipede
-[8]: https://github.com/Thutmose/Pokecube/wiki/Whirlipede
-[9]: https://github.com/Thutmose/Pokecube/wiki/Scolipede
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Whirlipede.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WhirlipedeS.png
+[3]: pokemobList
+[4]: Home

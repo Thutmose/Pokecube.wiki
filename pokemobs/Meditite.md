@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Aggron|2]]<- | ->[[Medicham|1]] |
+| [[Aggron|Aggron]]<- | ->[[Medicham|Medicham]] |
 # Meditite
 | |
 | --- |
 | Type: Fighting/Psychic
 Number: 307| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Meditite is a Fighting/Psychic Pokemob. 
-Meditite evolves into [[Medicham|5]] at Level 37. 
+Meditite evolves into [[Medicham|Medicham]] at Level 37. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,10 +54,10 @@ Meditite evolves into [[Medicham|5]] at Level 37.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Machop|6]]| [[Machoke|7]]| [[Machamp|8]]| [[Hitmonlee|9]]| 
-| [[Hitmonchan|10]]| [[Tyrogue|11]]| [[Blaziken|12]]| [[Shroomish|13]]| 
-| [[Breloom|14]]| [[Makuhita|15]]| [[Hariyama|16]]| [[Meditite|17]]| 
-| [[Meditite|18]]| [[Medicham|19]]| [[Combusken|20]]| 
+|[[Machop|Machop]]|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Hitmonlee|Hitmonlee]]| 
+|[[Hitmonchan|Hitmonchan]]|[[Blaziken|Blaziken]]|[[Shroomish|Shroomish]]|[[Breloom|Breloom]]| 
+|[[Makuhita|Makuhita]]|[[Hariyama|Hariyama]]|[[Meditite|Meditite]]|[[Meditite|Meditite]]| 
+|[[Medicham|Medicham]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,35 +67,17 @@ Meditite evolves into [[Medicham|5]] at Level 37.
 | JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
 | Cave| 
 ## Alternate Formes
-##Meditite
+## Meditite
 | |
 | --- |
 | Type: Fighting/Psychic |
-![][21]![][22]
+![][3]![][4]
 
-[[List of Pokemobs|23]]-------[[Home|24]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[2]: https://github.com/Thutmose/Pokecube/wiki/Aggron
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meditite.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MedititeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[6]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[7]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[9]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[10]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[12]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[13]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[14]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[15]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[16]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[17]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[18]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[19]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[20]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[21]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meditite%20Female.png
-[22]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meditite%20FemaleS.png
-[23]: pokemobList
-[24]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meditite.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MedititeS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meditite%20Female.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meditite%20FemaleS.png
+[5]: pokemobList
+[6]: Home

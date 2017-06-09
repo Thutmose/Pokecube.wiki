@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Palpitoad|2]]<- | ->[[Venipede|1]] |
+| [[Palpitoad|Palpitoad]]<- | ->[[Venipede|Venipede]] |
 # Seismitoad
 | |
 | --- |
 | Type: Water/Ground
 Number: 537| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Seismitoad is a Water/Ground Pokemob. 
-Seismitoad evolves from [[Palpitoad|5]].
+Seismitoad evolves from [[Palpitoad|Palpitoad]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,25 +52,16 @@ Seismitoad evolves from [[Palpitoad|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Poliwag|6]]| [[Poliwhirl|7]]| [[Poliwrath|8]]| [[Tympole|9]]| 
-| [[Palpitoad|10]]| [[Seismitoad|11]]| 
+|[[Poliwag|Poliwag]]|[[Poliwhirl|Poliwhirl]]|[[Poliwrath|Poliwrath]]|[[Tympole|Tympole]]| 
+|[[Palpitoad|Palpitoad]]|[[Seismitoad|Seismitoad]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Venipede
-[2]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seismitoad.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeismitoadS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[6]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[7]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[8]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[9]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[10]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[11]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seismitoad.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeismitoadS.png
+[3]: pokemobList
+[4]: Home

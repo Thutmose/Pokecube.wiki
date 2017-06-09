@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Slakoth|2]]<- | ->[[Slaking|1]] |
+| [[Slakoth|Slakoth]]<- | ->[[Slaking|Slaking]] |
 # Vigoroth
 | |
 | --- |
 | Type: Normal
 Number: 288| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Vigoroth is a Normal Pokemob. 
-Vigoroth evolves into [[Slaking|5]] at Level 36. Vigoroth evolves from [[Slakoth|6]].
+Vigoroth evolves into [[Slaking|Slaking]] at Level 36. Vigoroth evolves from [[Slakoth|Slakoth]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,9 +53,9 @@ Vigoroth evolves into [[Slaking|5]] at Level 36. Vigoroth evolves from [[Slakoth
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mankey|7]]| [[Primeape|8]]| [[Aipom|9]]| [[Slakoth|10]]| 
-| [[Vigoroth|11]]| [[Slaking|12]]| [[Chimchar|13]]| [[Monferno|14]]| 
-| [[Infernape|15]]| [[Ambipom|16]]| 
+|[[Mankey|Mankey]]|[[Primeape|Primeape]]|[[Aipom|Aipom]]|[[Slakoth|Slakoth]]| 
+|[[Vigoroth|Vigoroth]]|[[Slaking|Slaking]]|[[Chimchar|Chimchar]]|[[Monferno|Monferno]]| 
+|[[Infernape|Infernape]]|[[Ambipom|Ambipom]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,23 +63,9 @@ Vigoroth evolves into [[Slaking|5]] at Level 36. Vigoroth evolves from [[Slakoth
 | JungleHills| ForestHills| JungleEdge M| Jungle| 
 | Jungle M| JungleEdge| 
 
-[[List of Pokemobs|17]]-------[[Home|18]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Slaking
-[2]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vigoroth.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VigorothS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Slaking
-[6]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
-[7]: https://github.com/Thutmose/Pokecube/wiki/Mankey
-[8]: https://github.com/Thutmose/Pokecube/wiki/Primeape
-[9]: https://github.com/Thutmose/Pokecube/wiki/Aipom
-[10]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vigoroth
-[12]: https://github.com/Thutmose/Pokecube/wiki/Slaking
-[13]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
-[14]: https://github.com/Thutmose/Pokecube/wiki/Monferno
-[15]: https://github.com/Thutmose/Pokecube/wiki/Infernape
-[16]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
-[17]: pokemobList
-[18]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vigoroth.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VigorothS.png
+[3]: pokemobList
+[4]: Home

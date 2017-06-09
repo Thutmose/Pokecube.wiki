@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Hoppip|2]]<- | ->[[Jumpluff|1]] |
+| [[Hoppip|Hoppip]]<- | ->[[Jumpluff|Jumpluff]] |
 # Skiploom
 | |
 | --- |
 | Type: Grass/Flying
 Number: 188| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Skiploom is a Grass/Flying Pokemob. 
-Skiploom evolves into [[Jumpluff|5]] at Level 27. Skiploom evolves from [[Hoppip|6]].
+Skiploom evolves into [[Jumpluff|Jumpluff]] at Level 27. Skiploom evolves from [[Hoppip|Hoppip]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,25 +52,16 @@ Skiploom evolves into [[Jumpluff|5]] at Level 27. Skiploom evolves from [[Hoppip
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Hoppip|7]]| [[Skiploom|8]]| [[Jumpluff|9]]| [[Cottonee|10]]| 
-| [[Whimsicott|11]]| 
+|[[Hoppip|Hoppip]]|[[Skiploom|Skiploom]]|[[Jumpluff|Jumpluff]]|[[Cottonee|Cottonee]]| 
+|[[Whimsicott|Whimsicott]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
-[2]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skiploom.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkiploomS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
-[6]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
-[7]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
-[8]: https://github.com/Thutmose/Pokecube/wiki/Skiploom
-[9]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
-[10]: https://github.com/Thutmose/Pokecube/wiki/Cottonee
-[11]: https://github.com/Thutmose/Pokecube/wiki/Whimsicott
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Skiploom.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SkiploomS.png
+[3]: pokemobList
+[4]: Home

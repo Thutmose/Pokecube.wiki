@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Primarina|2]]<- | ->[[Gumshoos|1]] |
+| [[Primarina|Primarina]]<- | ->[[Gumshoos|Gumshoos]] |
 # Yungoos
 | |
 | --- |
 | Type: Normal
 Number: 734| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Yungoos is a Normal Pokemob. 
-Yungoos evolves into [[Gumshoos|5]] at Level 20. 
+Yungoos evolves into [[Gumshoos|Gumshoos]] at Level 20. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,20 +43,15 @@ Yungoos evolves into [[Gumshoos|5]] at Level 20.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Yungoos|6]]| [[Gumshoos|7]]| 
+|[[Yungoos|Yungoos]]|[[Gumshoos|Gumshoos]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Gumshoos
-[2]: https://github.com/Thutmose/Pokecube/wiki/Primarina
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yungoos.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YungoosS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gumshoos
-[6]: https://github.com/Thutmose/Pokecube/wiki/Yungoos
-[7]: https://github.com/Thutmose/Pokecube/wiki/Gumshoos
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yungoos.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YungoosS.png
+[3]: pokemobList
+[4]: Home

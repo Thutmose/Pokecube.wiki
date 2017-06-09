@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Hitmonlee|2]]<- | ->[[Lickitung|1]] |
+| [[Hitmonlee|Hitmonlee]]<- | ->[[Lickitung|Lickitung]] |
 # Hitmonchan
 | |
 | --- |
 | Type: Fighting
 Number: 107| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Hitmonchan is a Fighting Pokemob. 
-Hitmonchan evolves from [[Tyrogue|5]].
+Hitmonchan evolves from [[Tyrogue|Tyrogue]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,37 +55,18 @@ Hitmonchan evolves from [[Tyrogue|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Machop|6]]| [[Machoke|7]]| [[Machamp|8]]| [[Hitmonlee|9]]| 
-| [[Hitmonchan|10]]| [[Blaziken|11]]| [[Breloom|12]]| [[Makuhita|13]]| 
-| [[Hariyama|14]]| [[Meditite|15]]| [[Meditite|16]]| [[Medicham|17]]| 
-| [[Tyrogue|18]]| [[Hitmontop|19]]| [[Shroomish|20]]| [[Combusken|21]]| 
+|[[Machop|Machop]]|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Hitmonlee|Hitmonlee]]| 
+|[[Hitmonchan|Hitmonchan]]|[[Tyrogue|Tyrogue]]|[[Hitmontop|Hitmontop]]|[[Blaziken|Blaziken]]| 
+|[[Breloom|Breloom]]|[[Makuhita|Makuhita]]|[[Hariyama|Hariyama]]|[[Meditite|Meditite]]| 
+|[[Meditite|Meditite]]|[[Medicham|Medicham]]|[[Shroomish|Shroomish]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[[List of Pokemobs|22]]-------[[Home|23]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Lickitung
-[2]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonchan.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonchanS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[6]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[7]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[9]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[10]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[11]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[12]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[13]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[14]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[15]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[16]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[17]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[18]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[19]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
-[20]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[21]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[22]: pokemobList
-[23]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonchan.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonchanS.png
+[3]: pokemobList
+[4]: Home

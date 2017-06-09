@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Meditite|2]]<- | ->[[Electrike|1]] |
+| [[Meditite|Meditite]]<- | ->[[Electrike|Electrike]] |
 # Medicham
 | |
 | --- |
 | Type: Fighting/Psychic
 Number: 308| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Medicham is a Fighting/Psychic Pokemob. 
-Medicham evolves from [[Meditite|5]].
+Medicham evolves from [[Meditite|Meditite]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -62,10 +62,10 @@ Medicham evolves from [[Meditite|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Machop|6]]| [[Machoke|7]]| [[Machamp|8]]| [[Hitmonlee|9]]| 
-| [[Hitmonchan|10]]| [[Blaziken|11]]| [[Breloom|12]]| [[Makuhita|13]]| 
-| [[Hariyama|14]]| [[Meditite|15]]| [[Meditite|16]]| [[Medicham|17]]| 
-| [[Tyrogue|18]]| [[Shroomish|19]]| [[Combusken|20]]| 
+|[[Machop|Machop]]|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Hitmonlee|Hitmonlee]]| 
+|[[Hitmonchan|Hitmonchan]]|[[Blaziken|Blaziken]]|[[Shroomish|Shroomish]]|[[Breloom|Breloom]]| 
+|[[Makuhita|Makuhita]]|[[Hariyama|Hariyama]]|[[Meditite|Meditite]]|[[Meditite|Meditite]]| 
+|[[Medicham|Medicham]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -75,27 +75,9 @@ Medicham evolves from [[Meditite|5]].
 | JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
 | Cave| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Electrike
-[2]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Medicham.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MedichamS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[6]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[7]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[9]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[10]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[11]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[12]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[13]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[14]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[15]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[16]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[17]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[18]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[19]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[20]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Medicham.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MedichamS.png
+[3]: pokemobList
+[4]: Home

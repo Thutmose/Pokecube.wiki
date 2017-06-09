@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Chimecho|2]]<- | ->[[Wynaut|1]] |
+| [[Chimecho|Chimecho]]<- | ->[[Wynaut|Wynaut]] |
 # Absol
 | |
 | --- |
 | Type: Dark
 Number: 359| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Absol is a Dark Pokemob. 
 
@@ -62,10 +62,10 @@ Absol is a Dark Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Meowth|5]]| [[Meowth|6]]| [[Persian|7]]| [[Persian|8]]| 
-| [[Abra|9]]| [[Mew|10]]| [[Skitty|11]]| [[Delcatty|12]]| 
-| [[Absol|13]]| [[Shinx|14]]| [[Luxio|15]]| [[Luxray|16]]| 
-| [[Purrloin|17]]| [[Liepard|18]]| 
+|[[Meowth|Meowth]]|[[Meowth|Meowth]]|[[Persian|Persian]]|[[Persian|Persian]]| 
+|[[Abra|Abra]]|[[Mew|Mew]]|[[Skitty|Skitty]]|[[Delcatty|Delcatty]]| 
+|[[Absol|Absol]]|[[Shinx|Shinx]]|[[Luxio|Luxio]]|[[Luxray|Luxray]]| 
+|[[Purrloin|Purrloin]]|[[Liepard|Liepard]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,33 +74,17 @@ Absol is a Dark Pokemob.
 | Ice Mountains| TaigaHills| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Mega Taiga| Taiga| 
 ## Alternate Formes
-##Mega Absol
+## Mega Absol
 | |
 | --- |
 | Type: Dark |
-![][19]![][20]
+![][3]![][4]
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Wynaut
-[2]: https://github.com/Thutmose/Pokecube/wiki/Chimecho
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbsolS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Meowth%20Alola
-[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth
-[7]: https://github.com/Thutmose/Pokecube/wiki/Persian%20Alola
-[8]: https://github.com/Thutmose/Pokecube/wiki/Persian
-[9]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[10]: https://github.com/Thutmose/Pokecube/wiki/Mew
-[11]: https://github.com/Thutmose/Pokecube/wiki/Skitty
-[12]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
-[13]: https://github.com/Thutmose/Pokecube/wiki/Absol
-[14]: https://github.com/Thutmose/Pokecube/wiki/Shinx
-[15]: https://github.com/Thutmose/Pokecube/wiki/Luxio
-[16]: https://github.com/Thutmose/Pokecube/wiki/Luxray
-[17]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
-[18]: https://github.com/Thutmose/Pokecube/wiki/Liepard
-[19]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol%20Mega.png
-[20]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol%20MegaS.png
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbsolS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Absol%20MegaS.png
+[5]: pokemobList
+[6]: Home

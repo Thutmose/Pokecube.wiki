@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Yungoos|2]]<- | ->[[Grubbin|1]] |
+| [[Yungoos|Yungoos]]<- | ->[[Grubbin|Grubbin]] |
 # Gumshoos
 | |
 | --- |
 | Type: Normal
 Number: 735| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Gumshoos is a Normal Pokemob. 
-Gumshoos evolves from [[Yungoos|5]].
+Gumshoos evolves from [[Yungoos|Yungoos]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -47,20 +47,15 @@ Gumshoos evolves from [[Yungoos|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Gumshoos|6]]| [[Yungoos|7]]| 
+|[[Gumshoos|Gumshoos]]|[[Yungoos|Yungoos]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Grubbin
-[2]: https://github.com/Thutmose/Pokecube/wiki/Yungoos
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gumshoos.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GumshoosS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Yungoos
-[6]: https://github.com/Thutmose/Pokecube/wiki/Gumshoos
-[7]: https://github.com/Thutmose/Pokecube/wiki/Yungoos
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gumshoos.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GumshoosS.png
+[3]: pokemobList
+[4]: Home

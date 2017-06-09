@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Golbat|2]]<- | ->[[Gloom|1]] |
+| [[Golbat|Golbat]]<- | ->[[Gloom|Gloom]] |
 # Oddish
 | |
 | --- |
 | Type: Grass/Poison
 Number: 043| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Oddish is a Grass/Poison Pokemob. 
-Oddish evolves into [[Gloom|5]] at Level 21. 
+Oddish evolves into [[Gloom|Gloom]] at Level 21. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,22 +45,25 @@ Oddish evolves into [[Gloom|5]] at Level 21.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Oddish|6]]| [[Gloom|7]]| [[Vileplume|8]]| [[Bellossom|9]]| 
+|[[Bulbasaur|Bulbasaur]]|[[Ivysaur|Ivysaur]]|[[Venusaur|Venusaur]]|[[Oddish|Oddish]]| 
+|[[Gloom|Gloom]]|[[Vileplume|Vileplume]]|[[Bellsprout|Bellsprout]]|[[Weepinbell|Weepinbell]]| 
+|[[Victreebel|Victreebel]]|[[Exeggcute|Exeggcute]]|[[Exeggutor|Exeggutor]]|[[Tangela|Tangela]]| 
+|[[Bellossom|Bellossom]]|[[Sunkern|Sunkern]]|[[Sunflora|Sunflora]]|[[Pineco|Pineco]]| 
+|[[Forretress|Forretress]]|[[Treecko|Treecko]]|[[Grovyle|Grovyle]]|[[Sceptile|Sceptile]]| 
+|[[Mega Sceptile|Mega Sceptile]]|[[Lotad|Lotad]]|[[Lombre|Lombre]]|[[Ludicolo|Ludicolo]]| 
+|[[Seedot|Seedot]]|[[Nuzleaf|Nuzleaf]]|[[Shiftry|Shiftry]]|[[Roselia|Roselia]]| 
+|[[Tropius|Tropius]]|[[Budew|Budew]]|[[Roserade|Roserade]]|[[Cherubi|Cherubi]]| 
+|[[Cherrim|Cherrim]]|[[Snover|Snover]]|[[Abomasnow|Abomasnow]]|[[Petilil|Petilil]]| 
+|[[Lilligant|Lilligant]]|[[Ferroseed|Ferroseed]]|[[Ferrothorn|Ferrothorn]]|[[Chespin|Chespin]]| 
+|[[Quilladin|Quilladin]]|[[Chesnaught|Chesnaught]]|[[Phantump|Phantump]]|[[Trevenant|Trevenant]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Gloom
-[2]: https://github.com/Thutmose/Pokecube/wiki/Golbat
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oddish.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OddishS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gloom
-[6]: https://github.com/Thutmose/Pokecube/wiki/Oddish
-[7]: https://github.com/Thutmose/Pokecube/wiki/Gloom
-[8]: https://github.com/Thutmose/Pokecube/wiki/Vileplume
-[9]: https://github.com/Thutmose/Pokecube/wiki/Bellossom
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oddish.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OddishS.png
+[3]: pokemobList
+[4]: Home

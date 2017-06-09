@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Bergmite|2]]<- | ->[[Noibat|1]] |
+| [[Bergmite|Bergmite]]<- | ->[[Noibat|Noibat]] |
 # Avalugg
 | |
 | --- |
 | Type: Ice
 Number: 713| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Avalugg is a Ice Pokemob. 
-Avalugg evolves from [[Bergmite|5]].
+Avalugg evolves from [[Bergmite|Bergmite]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,27 +52,16 @@ Avalugg evolves from [[Bergmite|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
-| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+|[[Snorunt|Snorunt]]|[[Glalie|Glalie]]|[[Froslass|Froslass]]|[[Vanillite|Vanillite]]| 
+|[[Vanillish|Vanillish]]|[[Vanilluxe|Vanilluxe]]|[[Bergmite|Bergmite]]|[[Avalugg|Avalugg]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Cold Taiga M| Taiga M| Ice Mountains| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Noibat
-[2]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[6]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
-[7]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[8]: https://github.com/Thutmose/Pokecube/wiki/Froslass
-[9]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[10]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[12]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[13]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Avalugg.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AvaluggS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Lycanroc|2]]<- | ->[[Palossand|1]] |
+| [[Lycanroc|Lycanroc]]<- | ->[[Palossand|Palossand]] |
 # Sandygast
 | |
 | --- |
 | Type: Ghost/Ground
 Number: 769| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Sandygast is a Ghost/Ground Pokemob. 
-Sandygast evolves into [[Palossand|5]] at Level 42. 
+Sandygast evolves into [[Palossand|Palossand]] at Level 42. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Sandygast evolves into [[Palossand|5]] at Level 42.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Sandygast|6]]| [[Palossand|7]]| 
+|[[Sandygast|Sandygast]]|[[Palossand|Palossand]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -49,14 +49,9 @@ Sandygast evolves into [[Palossand|5]] at Level 42.
 | Desert M| DesertHills| Mesa| Mesa Plateau F| 
 | Beach| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Palossand
-[2]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandygast.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandygastS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Palossand
-[6]: https://github.com/Thutmose/Pokecube/wiki/Sandygast
-[7]: https://github.com/Thutmose/Pokecube/wiki/Palossand
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Sandygast.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SandygastS.png
+[3]: pokemobList
+[4]: Home

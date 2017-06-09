@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Nidorina|2]]<- | ->[[NidoranM|1]] |
+| [[Nidorina|Nidorina]]<- | ->[[NidoranM|NidoranM]] |
 # Nidoqueen
 | |
 | --- |
 | Type: Poison/Ground
 Number: 031| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Nidoqueen is a Poison/Ground Pokemob. 
-Nidoqueen evolves from [[Nidorina|5]].
+Nidoqueen evolves from [[Nidorina|Nidorina]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,61 +52,23 @@ Nidoqueen evolves from [[Nidorina|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Rattata|6]]| [[Rattata|7]]| [[Raticate|8]]| [[Raticate|9]]| 
-| [[Pikachu|10]]| [[Raichu|11]]| [[Raichu|12]]| [[Sandshrew|13]]| 
-| [[Sandshrew|14]]| [[Sandslash|15]]| [[Sandslash|16]]| [[NidoranF|17]]| 
-| [[Nidorina|18]]| [[Nidoqueen|19]]| [[NidoranM|20]]| [[Nidorino|21]]| 
-| [[Nidoking|22]]| [[Rhydon|23]]| [[Cyndaquil|24]]| [[Sentret|25]]| 
-| [[Pichu|26]]| [[Marill|27]]| [[Azumarill|28]]| [[Whismur|29]]| 
-| [[Loudred|30]]| [[Exploud|31]]| [[Azurill|32]]| [[Plusle|33]]| 
-| [[Minun|34]]| [[Bidoof|35]]| [[Bibarel|36]]| [[Pachirisu|37]]| 
-| [[Emolga|38]]| [[Dedenne|39]]| [[Rhyhorn|40]]| 
+|[[Rattata|Rattata]]|[[Rattata|Rattata]]|[[Raticate|Raticate]]|[[Raticate|Raticate]]| 
+|[[Pikachu|Pikachu]]|[[Raichu|Raichu]]|[[Raichu|Raichu]]|[[Sandshrew|Sandshrew]]| 
+|[[Sandshrew|Sandshrew]]|[[Sandslash|Sandslash]]|[[Sandslash|Sandslash]]|[[NidoranF|NidoranF]]| 
+|[[Nidorina|Nidorina]]|[[Nidoqueen|Nidoqueen]]|[[NidoranM|NidoranM]]|[[Nidorino|Nidorino]]| 
+|[[Nidoking|Nidoking]]|[[Rhyhorn|Rhyhorn]]|[[Rhydon|Rhydon]]|[[Cyndaquil|Cyndaquil]]| 
+|[[Sentret|Sentret]]|[[Pichu|Pichu]]|[[Marill|Marill]]|[[Azumarill|Azumarill]]| 
+|[[Whismur|Whismur]]|[[Loudred|Loudred]]|[[Exploud|Exploud]]|[[Azurill|Azurill]]| 
+|[[Plusle|Plusle]]|[[Minun|Minun]]|[[Bidoof|Bidoof]]|[[Bibarel|Bibarel]]| 
+|[[Pachirisu|Pachirisu]]|[[Emolga|Emolga]]|[[Dedenne|Dedenne]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|41]]-------[[Home|42]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
-[2]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidoqueen.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidoqueenS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
-[6]: https://github.com/Thutmose/Pokecube/wiki/Rattata
-[7]: https://github.com/Thutmose/Pokecube/wiki/Rattata%20Alola
-[8]: https://github.com/Thutmose/Pokecube/wiki/Raticate%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Raticate
-[10]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
-[11]: https://github.com/Thutmose/Pokecube/wiki/Raichu
-[12]: https://github.com/Thutmose/Pokecube/wiki/Raichu%20Alola
-[13]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew
-[14]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew%20Alola
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sandslash%20Alola
-[16]: https://github.com/Thutmose/Pokecube/wiki/Sandslash
-[17]: https://github.com/Thutmose/Pokecube/wiki/NidoranF
-[18]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
-[19]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
-[20]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
-[21]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
-[22]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
-[23]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[24]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[25]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[26]: https://github.com/Thutmose/Pokecube/wiki/Pichu
-[27]: https://github.com/Thutmose/Pokecube/wiki/Marill
-[28]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
-[29]: https://github.com/Thutmose/Pokecube/wiki/Whismur
-[30]: https://github.com/Thutmose/Pokecube/wiki/Loudred
-[31]: https://github.com/Thutmose/Pokecube/wiki/Exploud
-[32]: https://github.com/Thutmose/Pokecube/wiki/Azurill
-[33]: https://github.com/Thutmose/Pokecube/wiki/Plusle
-[34]: https://github.com/Thutmose/Pokecube/wiki/Minun
-[35]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
-[36]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
-[37]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
-[38]: https://github.com/Thutmose/Pokecube/wiki/Emolga
-[39]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
-[40]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
-[41]: pokemobList
-[42]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Nidoqueen.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/NidoqueenS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Unfezant|2]]<- | ->[[Zebstrika|1]] |
+| [[Unfezant|Unfezant]]<- | ->[[Zebstrika|Zebstrika]] |
 # Blitzle
 | |
 | --- |
 | Type: Electric
 Number: 522| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Blitzle is a Electric Pokemob. 
-Blitzle evolves into [[Zebstrika|5]] at Level 27. 
+Blitzle evolves into [[Zebstrika|Zebstrika]] at Level 27. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,20 +40,15 @@ Blitzle evolves into [[Zebstrika|5]] at Level 27.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Blitzle|6]]| [[Zebstrika|7]]| 
+|[[Blitzle|Blitzle]]|[[Zebstrika|Zebstrika]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika
-[2]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blitzle.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlitzleS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika
-[6]: https://github.com/Thutmose/Pokecube/wiki/Blitzle
-[7]: https://github.com/Thutmose/Pokecube/wiki/Zebstrika
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Blitzle.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BlitzleS.png
+[3]: pokemobList
+[4]: Home

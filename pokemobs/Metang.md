@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Beldum|2]]<- | ->[[Metagross|1]] |
+| [[Beldum|Beldum]]<- | ->[[Metagross|Metagross]] |
 # Metang
 | |
 | --- |
 | Type: Steel/Psychic
 Number: 375| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Metang is a Steel/Psychic Pokemob. 
-Metang evolves into [[Metagross|5]] at Level 45. Metang evolves from [[Beldum|6]].
+Metang evolves into [[Metagross|Metagross]] at Level 45. Metang evolves from [[Beldum|Beldum]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,7 +53,7 @@ Metang evolves into [[Metagross|5]] at Level 45. Metang evolves from [[Beldum|6]
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Metang|7]]| [[Mega Metagross|8]]| [[Metagross|9]]| [[Beldum|10]]| 
+|[[Beldum|Beldum]]|[[Metang|Metang]]|[[Mega Metagross|Mega Metagross]]|[[Metagross|Metagross]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,17 +63,9 @@ Metang evolves into [[Metagross|5]] at Level 45. Metang evolves from [[Beldum|6]
 | JungleEdge M| TaigaHills| Cold Taiga Hills| DesertHills| 
 | Meteor Area| Cave| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Metagross
-[2]: https://github.com/Thutmose/Pokecube/wiki/Beldum
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metang.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetangS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Metagross
-[6]: https://github.com/Thutmose/Pokecube/wiki/Beldum
-[7]: https://github.com/Thutmose/Pokecube/wiki/Metang
-[8]: https://github.com/Thutmose/Pokecube/wiki/Metagross%20Mega
-[9]: https://github.com/Thutmose/Pokecube/wiki/Metagross
-[10]: https://github.com/Thutmose/Pokecube/wiki/Beldum
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Metang.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MetangS.png
+[3]: pokemobList
+[4]: Home

@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Blissey|2]]<- | ->[[Entei|1]] |
+| [[Blissey|Blissey]]<- | ->[[Entei|Entei]] |
 # Raikou
 | |
 | --- |
 | Type: Electric
 Number: 243| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Raikou is a Electric Pokemob. 
 
@@ -48,7 +48,7 @@ Raikou is a Electric Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Raikou|5]]| 
+|[[Raikou|Raikou]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,12 +60,9 @@ Raikou is a Electric Pokemob.
 | Mega Taiga| Birch Forest| Taiga| Savanna| 
 | JungleEdge| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Entei
-[2]: https://github.com/Thutmose/Pokecube/wiki/Blissey
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Raikou.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaikouS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Raikou
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Raikou.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaikouS.png
+[3]: pokemobList
+[4]: Home

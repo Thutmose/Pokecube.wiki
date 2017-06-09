@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Diglett|2]]<- | ->[[Meowth|1]] |
+| [[Diglett|Diglett]]<- | ->[[Meowth|Meowth]] |
 # Dugtrio
 | |
 | --- |
 | Type: Ground
 Number: 051| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Dugtrio is a Ground Pokemob. 
-Dugtrio evolves from [[Diglett|5]].
+Dugtrio evolves from [[Diglett|Diglett]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -50,7 +50,7 @@ Dugtrio evolves from [[Diglett|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Diglett|6]]| [[Diglett|7]]| [[Dugtrio|8]]| [[Dugtrio|9]]| 
+|[[Diglett|Diglett]]|[[Diglett|Diglett]]|[[Dugtrio|Dugtrio]]|[[Dugtrio|Dugtrio]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -71,24 +71,17 @@ Dugtrio evolves from [[Diglett|5]].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 ## Alternate Formes
-##Dugtrio
+## Dugtrio
 | |
 | --- |
 | Type: Ground/Steel |
-![][10]![][11]
+![][3]![][4]
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Meowth
-[2]: https://github.com/Thutmose/Pokecube/wiki/Diglett
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Diglett
-[6]: https://github.com/Thutmose/Pokecube/wiki/Diglett%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Diglett
-[8]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Dugtrio
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio%20Alola.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio%20AlolaS.png
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DugtrioS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio%20Alola.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Dugtrio%20AlolaS.png
+[5]: pokemobList
+[6]: Home

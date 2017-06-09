@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Gabite|2]]<- | ->[[Munchlax|1]] |
+| [[Gabite|Gabite]]<- | ->[[Munchlax|Munchlax]] |
 # Garchomp
 | |
 | --- |
 | Type: Dragon/Ground
 Number: 445| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Garchomp is a Dragon/Ground Pokemob. 
-Garchomp evolves from [[Gabite|5]].
+Garchomp evolves from [[Gabite|Gabite]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,62 +52,30 @@ Garchomp evolves from [[Gabite|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Charizard|6]]| [[Horsea|7]]| [[Seadra|8]]| [[Gyarados|9]]| 
-| [[Dratini|10]]| [[Dragonair|11]]| [[Dragonite|12]]| [[Kingdra|13]]| 
-| [[Vibrava|14]]| [[Flygon|15]]| [[Altaria|16]]| [[Mega Altaria|17]]| 
-| [[Feebas|18]]| [[Milotic|19]]| [[Bagon|20]]| [[Shelgon|21]]| 
-| [[Mega Salamence|22]]| [[Salamence|23]]| [[Gible|24]]| [[Gabite|25]]| 
-| [[Garchomp|26]]| [[Axew|27]]| [[Fraxure|28]]| [[Haxorus|29]]| 
-| [[Deino|30]]| [[Zweilous|31]]| [[Hydreigon|32]]| [[Sliggoo|33]]| 
-| [[Goodra|34]]| 
+|[[Charmeleon|Charmeleon]]|[[Charizard|Charizard]]|[[Horsea|Horsea]]|[[Seadra|Seadra]]| 
+|[[Gyarados|Gyarados]]|[[Dratini|Dratini]]|[[Dragonair|Dragonair]]|[[Dragonite|Dragonite]]| 
+|[[Kingdra|Kingdra]]|[[Flygon|Flygon]]|[[Swablu|Swablu]]|[[Mega Altaria|Mega Altaria]]| 
+|[[Altaria|Altaria]]|[[Feebas|Feebas]]|[[Milotic|Milotic]]|[[Bagon|Bagon]]| 
+|[[Shelgon|Shelgon]]|[[Mega Salamence|Mega Salamence]]|[[Salamence|Salamence]]|[[Gible|Gible]]| 
+|[[Gabite|Gabite]]|[[Garchomp|Garchomp]]|[[Axew|Axew]]|[[Fraxure|Fraxure]]| 
+|[[Haxorus|Haxorus]]|[[Deino|Deino]]|[[Zweilous|Zweilous]]|[[Hydreigon|Hydreigon]]| 
+|[[Sliggoo|Sliggoo]]|[[Goodra|Goodra]]|[[Goomy|Goomy]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Desert M| DesertHills| Cave| 
 ## Alternate Formes
-##Mega Garchomp
+## Mega Garchomp
 | |
 | --- |
 | Type: Dragon/Ground |
-![][35]![][36]
+![][3]![][4]
 
-[[List of Pokemobs|37]]-------[[Home|38]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Munchlax
-[2]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Garchomp.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GarchompS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[6]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[7]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[8]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[10]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[12]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[13]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[14]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[15]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[16]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[17]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
-[18]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[19]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[20]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[21]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[22]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
-[23]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[24]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[25]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[26]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[27]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[28]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[29]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[30]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[31]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[32]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[33]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[34]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[35]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Garchomp%20Mega.png
-[36]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Garchomp%20MegaS.png
-[37]: pokemobList
-[38]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Garchomp.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GarchompS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Garchomp%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Garchomp%20MegaS.png
+[5]: pokemobList
+[6]: Home

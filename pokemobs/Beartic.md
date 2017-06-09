@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Cubchoo|2]]<- | ->[[Stunfisk|1]] |
+| [[Cubchoo|Cubchoo]]<- | ->[[Stunfisk|Stunfisk]] |
 # Beartic
 | |
 | --- |
 | Type: Ice
 Number: 614| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Beartic is a Ice Pokemob. 
-Beartic evolves from [[Cubchoo|5]].
+Beartic evolves from [[Cubchoo|Cubchoo]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,7 +55,7 @@ Beartic evolves from [[Cubchoo|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Teddiursa|6]]| [[Ursaring|7]]| [[Cubchoo|8]]| [[Beartic|9]]| 
+|[[Teddiursa|Teddiursa]]|[[Ursaring|Ursaring]]|[[Cubchoo|Cubchoo]]|[[Beartic|Beartic]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,16 +63,9 @@ Beartic evolves from [[Cubchoo|5]].
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[2]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beartic.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BearticS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
-[6]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa
-[7]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
-[8]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
-[9]: https://github.com/Thutmose/Pokecube/wiki/Beartic
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Beartic.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BearticS.png
+[3]: pokemobList
+[4]: Home

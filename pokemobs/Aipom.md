@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Jumpluff|2]]<- | ->[[Sunkern|1]] |
+| [[Jumpluff|Jumpluff]]<- | ->[[Sunkern|Sunkern]] |
 # Aipom
 | |
 | --- |
 | Type: Normal
 Number: 190| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Aipom is a Normal Pokemob. 
-Aipom evolves into [[Ambipom|5]] when given a Air. 
+Aipom evolves into [[Ambipom|Ambipom]] when given a Air. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,31 +53,18 @@ Aipom evolves into [[Ambipom|5]] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mankey|6]]| [[Primeape|7]]| [[Aipom|8]]| [[Slakoth|9]]| 
-| [[Vigoroth|10]]| [[Slaking|11]]| [[Chimchar|12]]| [[Monferno|13]]| 
-| [[Infernape|14]]| [[Ambipom|15]]| 
+|[[Mankey|Mankey]]|[[Primeape|Primeape]]|[[Aipom|Aipom]]|[[Slakoth|Slakoth]]| 
+|[[Vigoroth|Vigoroth]]|[[Slaking|Slaking]]|[[Chimchar|Chimchar]]|[[Monferno|Monferno]]| 
+|[[Infernape|Infernape]]|[[Ambipom|Ambipom]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | JungleHills| JungleEdge M| Jungle| Jungle M| 
 | JungleEdge| 
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Sunkern
-[2]: https://github.com/Thutmose/Pokecube/wiki/Jumpluff
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aipom.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AipomS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
-[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
-[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
-[8]: https://github.com/Thutmose/Pokecube/wiki/Aipom
-[9]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
-[10]: https://github.com/Thutmose/Pokecube/wiki/Vigoroth
-[11]: https://github.com/Thutmose/Pokecube/wiki/Slaking
-[12]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
-[13]: https://github.com/Thutmose/Pokecube/wiki/Monferno
-[14]: https://github.com/Thutmose/Pokecube/wiki/Infernape
-[15]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aipom.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AipomS.png
+[3]: pokemobList
+[4]: Home

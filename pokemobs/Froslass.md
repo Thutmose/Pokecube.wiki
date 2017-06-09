@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Dusknoir|2]]<- | ->[[Rotom|1]] |
+| [[Dusknoir|Dusknoir]]<- | ->[[Rotom|Rotom]] |
 # Froslass
 | |
 | --- |
 | Type: Ice/Ghost
 Number: 478| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Froslass is a Ice/Ghost Pokemob. 
-Froslass evolves from [[Snorunt|5]].
+Froslass evolves from [[Snorunt|Snorunt]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,8 +52,8 @@ Froslass evolves from [[Snorunt|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
-| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+|[[Snorunt|Snorunt]]|[[Glalie|Glalie]]|[[Froslass|Froslass]]|[[Vanillite|Vanillite]]| 
+|[[Vanillish|Vanillish]]|[[Vanilluxe|Vanilluxe]]|[[Bergmite|Bergmite]]|[[Avalugg|Avalugg]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,20 +61,9 @@ Froslass evolves from [[Snorunt|5]].
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Rotom
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Froslass.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FroslassS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
-[6]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
-[7]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[8]: https://github.com/Thutmose/Pokecube/wiki/Froslass
-[9]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[10]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[12]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[13]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Froslass.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FroslassS.png
+[3]: pokemobList
+[4]: Home

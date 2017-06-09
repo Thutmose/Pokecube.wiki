@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Sigilyph|2]]<- | ->[[Cofagrigus|1]] |
+| [[Sigilyph|Sigilyph]]<- | ->[[Cofagrigus|Cofagrigus]] |
 # Yamask
 | |
 | --- |
 | Type: Ghost
 Number: 562| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Yamask is a Ghost Pokemob. 
-Yamask evolves into [[Cofagrigus|5]] at Level 34. 
+Yamask evolves into [[Cofagrigus|Cofagrigus]] at Level 34. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,21 +46,16 @@ Yamask evolves into [[Cofagrigus|5]] at Level 34.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Yamask|6]]| [[Cofagrigus|7]]| 
+|[[Yamask|Yamask]]|[[Cofagrigus|Cofagrigus]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| Desert M| DesertHills| 
 | Mesa| Hell| Mesa Plateau F| Cave| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Cofagrigus
-[2]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yamask.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YamaskS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Cofagrigus
-[6]: https://github.com/Thutmose/Pokecube/wiki/Yamask
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cofagrigus
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Yamask.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/YamaskS.png
+[3]: pokemobList
+[4]: Home

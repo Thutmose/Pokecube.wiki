@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Registeel|2]]<- | ->[[Latios|1]] |
+| [[Registeel|Registeel]]<- | ->[[Latios|Latios]] |
 # Latias
 | |
 | --- |
 | Type: Dragon/Psychic
 Number: 380| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Latias is a Dragon/Psychic Pokemob. 
 
@@ -59,27 +59,23 @@ Latias is a Dragon/Psychic Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Latias|5]]| [[Latios|6]]| 
+|[[Latias|Latias]]|[[Latios|Latios]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
 ## Alternate Formes
-##Mega Latias
+## Mega Latias
 | |
 | --- |
 | Type: Dragon/Psychic |
-![][7]![][8]
+![][3]![][4]
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Latios
-[2]: https://github.com/Thutmose/Pokecube/wiki/Registeel
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LatiasS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Latias
-[6]: https://github.com/Thutmose/Pokecube/wiki/Latios
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias%20Mega.png
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias%20MegaS.png
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LatiasS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Latias%20MegaS.png
+[5]: pokemobList
+[6]: Home

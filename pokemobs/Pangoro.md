@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Pancham|2]]<- | ->[[Espurr|1]] |
+| [[Pancham|Pancham]]<- | ->[[Espurr|Espurr]] |
 # Pangoro
 | |
 | --- |
 | Type: Fighting/Dark
 Number: 675| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Pangoro is a Fighting/Dark Pokemob. 
-Pangoro evolves from [[Pancham|5]].
+Pangoro evolves from [[Pancham|Pancham]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -60,7 +60,7 @@ Pangoro evolves from [[Pancham|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Pancham|6]]| [[Pangoro|7]]| 
+|[[Pangoro|Pangoro]]|[[Pancham|Pancham]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,14 +70,9 @@ Pangoro evolves from [[Pancham|5]].
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Espurr
-[2]: https://github.com/Thutmose/Pokecube/wiki/Pancham
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Pancham
-[6]: https://github.com/Thutmose/Pokecube/wiki/Pancham
-[7]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pangoro.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PangoroS.png
+[3]: pokemobList
+[4]: Home

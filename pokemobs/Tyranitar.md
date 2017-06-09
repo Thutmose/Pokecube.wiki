@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Pupitar|2]]<- | ->[[Lugia|1]] |
+| [[Pupitar|Pupitar]]<- | ->[[Lugia|Lugia]] |
 # Tyranitar
 | |
 | --- |
 | Type: Rock/Dark
 Number: 248| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Tyranitar is a Rock/Dark Pokemob. 
-Tyranitar evolves from [[Pupitar|5]].
+Tyranitar evolves from [[Pupitar|Pupitar]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -63,7 +63,8 @@ Tyranitar evolves from [[Pupitar|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Donphan|6]]| [[Tyranitar|7]]| [[Larvitar|8]]| [[Pupitar|9]]| 
+|[[Phanpy|Phanpy]]|[[Donphan|Donphan]]|[[Pupitar|Pupitar]]|[[Tyranitar|Tyranitar]]| 
+|[[Larvitar|Larvitar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,24 +73,17 @@ Tyranitar evolves from [[Pupitar|5]].
 | Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
 | Mesa Plateau M| Jungle M| Cave| 
 ## Alternate Formes
-##Mega Tyranitar
+## Mega Tyranitar
 | |
 | --- |
 | Type: Rock/Dark |
-![][10]![][11]
+![][3]![][4]
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Lugia
-[2]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
-[6]: https://github.com/Thutmose/Pokecube/wiki/Donphan
-[7]: https://github.com/Thutmose/Pokecube/wiki/Tyranitar
-[8]: https://github.com/Thutmose/Pokecube/wiki/Larvitar
-[9]: https://github.com/Thutmose/Pokecube/wiki/Pupitar
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20Mega.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20MegaS.png
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TyranitarS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Tyranitar%20MegaS.png
+[5]: pokemobList
+[6]: Home

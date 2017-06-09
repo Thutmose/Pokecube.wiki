@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Piloswine|2]]<- | ->[[Remoraid|1]] |
+| [[Piloswine|Piloswine]]<- | ->[[Remoraid|Remoraid]] |
 # Corsola
 | |
 | --- |
 | Type: Water/Rock
 Number: 222| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Corsola is a Water/Rock Pokemob. 
 
@@ -53,19 +53,16 @@ Corsola is a Water/Rock Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Corsola|5]]| 
+|[[Corsola|Corsola]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[2]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Corsola.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CorsolaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Corsola
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Corsola.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CorsolaS.png
+[3]: pokemobList
+[4]: Home

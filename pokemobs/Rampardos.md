@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Cranidos|2]]<- | ->[[Shieldon|1]] |
+| [[Cranidos|Cranidos]]<- | ->[[Shieldon|Shieldon]] |
 # Rampardos
 | |
 | --- |
 | Type: Rock
 Number: 409| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Rampardos is a Rock Pokemob. 
-Rampardos evolves from [[Cranidos|5]].
+Rampardos evolves from [[Cranidos|Cranidos]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,25 +52,13 @@ Rampardos evolves from [[Cranidos|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
-| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
-| [[Aurorus|14]]| 
+|[[Tropius|Tropius]]|[[Cranidos|Cranidos]]|[[Rampardos|Rampardos]]|[[Shieldon|Shieldon]]| 
+|[[Bastiodon|Bastiodon]]|[[Tyrunt|Tyrunt]]|[[Tyrantrum|Tyrantrum]]|[[Amaura|Amaura]]| 
+|[[Aurorus|Aurorus]]| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[2]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rampardos.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RampardosS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[6]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[9]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[10]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[12]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
-[13]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[14]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rampardos.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RampardosS.png
+[3]: pokemobList
+[4]: Home

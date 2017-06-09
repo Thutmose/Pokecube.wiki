@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Charjabug|2]]<- | ->[[Rockruff|1]] |
+| [[Charjabug|Charjabug]]<- | ->[[Rockruff|Rockruff]] |
 # Vikavolt
 | |
 | --- |
 | Type: Bug/Electric
 Number: 738| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Vikavolt is a Bug/Electric Pokemob. 
-Vikavolt evolves from [[Charjabug|5]].
+Vikavolt evolves from [[Charjabug|Charjabug]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -48,7 +48,7 @@ Vikavolt evolves from [[Charjabug|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Grubbin|6]]| [[Vikavolt|7]]| [[Charjabug|8]]| 
+|[[Grubbin|Grubbin]]|[[Charjabug|Charjabug]]|[[Vikavolt|Vikavolt]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,15 +58,9 @@ Vikavolt evolves from [[Charjabug|5]].
 | Mega Spruce Taiga| Jungle| Birch Forest| Jungle M| 
 | JungleEdge| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Rockruff
-[2]: https://github.com/Thutmose/Pokecube/wiki/Charjabug
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vikavolt.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VikavoltS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Charjabug
-[6]: https://github.com/Thutmose/Pokecube/wiki/Grubbin
-[7]: https://github.com/Thutmose/Pokecube/wiki/Vikavolt
-[8]: https://github.com/Thutmose/Pokecube/wiki/Charjabug
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Vikavolt.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VikavoltS.png
+[3]: pokemobList
+[4]: Home

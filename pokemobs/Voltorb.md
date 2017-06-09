@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Kingler|2]]<- | ->[[Electrode|1]] |
+| [[Kingler|Kingler]]<- | ->[[Electrode|Electrode]] |
 # Voltorb
 | |
 | --- |
 | Type: Electric
 Number: 100| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Voltorb is a Electric Pokemob. 
-Voltorb evolves into [[Electrode|5]] at Level 30. 
+Voltorb evolves into [[Electrode|Electrode]] at Level 30. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,20 +46,15 @@ Voltorb evolves into [[Electrode|5]] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Voltorb|6]]| [[Electrode|7]]| 
+|[[Voltorb|Voltorb]]|[[Electrode|Electrode]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Electrode
-[2]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Voltorb.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VoltorbS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Electrode
-[6]: https://github.com/Thutmose/Pokecube/wiki/Voltorb
-[7]: https://github.com/Thutmose/Pokecube/wiki/Electrode
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Voltorb.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/VoltorbS.png
+[3]: pokemobList
+[4]: Home

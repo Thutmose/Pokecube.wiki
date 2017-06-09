@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Sableye|2]]<- | ->[[Aron|1]] |
+| [[Sableye|Sableye]]<- | ->[[Aron|Aron]] |
 # Mawile
 | |
 | --- |
 | Type: Steel/Fairy
 Number: 303| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mawile is a Steel/Fairy Pokemob. 
 
@@ -58,7 +58,7 @@ Mawile is a Steel/Fairy Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mawile|5]]| 
+|[[Mawile|Mawile]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,20 +67,17 @@ Mawile is a Steel/Fairy Pokemob.
 | Ice Mountains| Birch Forest Hills M| Ice Plains| Extreme Hills+ M| 
 | Mesa (Bryce)| Mesa Plateau M| Jungle M| 
 ## Alternate Formes
-##Mega Mawile
+## Mega Mawile
 | |
 | --- |
 | Type: Steel/Fairy |
-![][6]![][7]
+![][3]![][4]
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Aron
-[2]: https://github.com/Thutmose/Pokecube/wiki/Sableye
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MawileS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Mawile
-[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile%20Mega.png
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile%20MegaS.png
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MawileS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mawile%20MegaS.png
+[5]: pokemobList
+[6]: Home

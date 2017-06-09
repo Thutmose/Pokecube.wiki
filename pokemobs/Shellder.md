@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Muk|2]]<- | ->[[Cloyster|1]] |
+| [[Muk|Muk]]<- | ->[[Cloyster|Cloyster]] |
 # Shellder
 | |
 | --- |
 | Type: Water
 Number: 090| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Shellder is a Water Pokemob. 
-Shellder evolves into [[Cloyster|5]] when given a Water Stone. 
+Shellder evolves into [[Cloyster|Cloyster]] when given a Water Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,22 +44,16 @@ Shellder evolves into [[Cloyster|5]] when given a Water Stone.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Shellder|6]]| [[Cloyster|7]]| [[Clamperl|8]]| 
+|[[Shellder|Shellder]]|[[Cloyster|Cloyster]]|[[Clamperl|Clamperl]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
-[2]: https://github.com/Thutmose/Pokecube/wiki/Muk
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shellder.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShellderS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
-[6]: https://github.com/Thutmose/Pokecube/wiki/Shellder
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
-[8]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shellder.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShellderS.png
+[3]: pokemobList
+[4]: Home

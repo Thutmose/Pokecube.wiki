@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Tangela|2]]<- | ->[[Horsea|1]] |
+| [[Tangela|Tangela]]<- | ->[[Horsea|Horsea]] |
 # Kangaskhan
 | |
 | --- |
 | Type: Normal
 Number: 115| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Kangaskhan is a Normal Pokemob. 
 
@@ -55,27 +55,24 @@ Kangaskhan is a Normal Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Kangaskhan|5]]| 
+|[[Kangaskhan|Kangaskhan]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna M| Savanna Plateau M| Savanna Plateau| Mesa (Bryce)| 
 | Mesa Plateau M| Savanna| 
 ## Alternate Formes
-##Mega Kangaskhan
+## Mega Kangaskhan
 | |
 | --- |
 | Type: Normal |
-![][6]![][7]
+![][3]![][4]
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[2]: https://github.com/Thutmose/Pokecube/wiki/Tangela
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KangaskhanS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Kangaskhan
-[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan%20Mega.png
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan%20MegaS.png
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KangaskhanS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Kangaskhan%20MegaS.png
+[5]: pokemobList
+[6]: Home

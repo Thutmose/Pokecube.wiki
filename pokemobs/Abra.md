@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Poliwrath|2]]<- | ->[[Kadabra|1]] |
+| [[Poliwrath|Poliwrath]]<- | ->[[Kadabra|Kadabra]] |
 # Abra
 | |
 | --- |
 | Type: Psychic
 Number: 063| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Abra is a Psychic Pokemob. 
-Abra evolves into [[Kadabra|5]] at Level 16. 
+Abra evolves into [[Kadabra|Kadabra]] at Level 16. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,13 +40,13 @@ Abra evolves into [[Kadabra|5]] at Level 16.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Meowth|6]]| [[Meowth|7]]| [[Persian|8]]| [[Persian|9]]| 
-| [[Abra|10]]| [[Kadabra|11]]| [[Alakazam|12]]| [[Machop|13]]| 
-| [[Machoke|14]]| [[Machamp|15]]| [[Mr. Mime|16]]| [[Jynx|17]]| 
-| [[Mew|18]]| [[Ralts|19]]| [[Kirlia|20]]| [[Gardevoir|21]]| 
-| [[Skitty|22]]| [[Delcatty|23]]| [[Absol|24]]| [[Shinx|25]]| 
-| [[Luxio|26]]| [[Luxray|27]]| [[Purrloin|28]]| [[Liepard|29]]| 
-| [[Smoochum|30]]| [[Mime Jr.|31]]| 
+|[[Meowth|Meowth]]|[[Meowth|Meowth]]|[[Persian|Persian]]|[[Persian|Persian]]| 
+|[[Abra|Abra]]|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]| 
+|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Mr. Mime|Mr. Mime]]|[[Jynx|Jynx]]| 
+|[[Mew|Mew]]|[[Smoochum|Smoochum]]|[[Ralts|Ralts]]|[[Kirlia|Kirlia]]| 
+|[[Gardevoir|Gardevoir]]|[[Skitty|Skitty]]|[[Delcatty|Delcatty]]|[[Absol|Absol]]| 
+|[[Shinx|Shinx]]|[[Luxio|Luxio]]|[[Luxray|Luxray]]|[[Purrloin|Purrloin]]| 
+|[[Liepard|Liepard]]|[[Mime Jr.|Mime Jr.]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,38 +67,9 @@ Abra evolves into [[Kadabra|5]] at Level 16.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|32]]-------[[Home|33]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[2]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth
-[7]: https://github.com/Thutmose/Pokecube/wiki/Meowth%20Alola
-[8]: https://github.com/Thutmose/Pokecube/wiki/Persian%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Persian
-[10]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[11]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[12]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[13]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[14]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[15]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[16]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[17]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[18]: https://github.com/Thutmose/Pokecube/wiki/Mew
-[19]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[20]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[21]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[22]: https://github.com/Thutmose/Pokecube/wiki/Skitty
-[23]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
-[24]: https://github.com/Thutmose/Pokecube/wiki/Absol
-[25]: https://github.com/Thutmose/Pokecube/wiki/Shinx
-[26]: https://github.com/Thutmose/Pokecube/wiki/Luxio
-[27]: https://github.com/Thutmose/Pokecube/wiki/Luxray
-[28]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
-[29]: https://github.com/Thutmose/Pokecube/wiki/Liepard
-[30]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[31]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[32]: pokemobList
-[33]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Abra.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AbraS.png
+[3]: pokemobList
+[4]: Home

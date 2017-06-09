@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Porygon-Z|2]]<- | ->[[Probopass|1]] |
+| [[Porygon-Z|Porygon-Z]]<- | ->[[Probopass|Probopass]] |
 # Gallade
 | |
 | --- |
 | Type: Psychic/Fighting
 Number: 475| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Gallade is a Psychic/Fighting Pokemob. 
-Gallade evolves from [[Kirlia|5]].
+Gallade evolves from [[Kirlia|Kirlia]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -67,32 +67,24 @@ Gallade evolves from [[Kirlia|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Ralts|6]]| [[Kirlia|7]]| [[Gardevoir|8]]| [[Mega Gallade|9]]| 
-| [[Gallade|10]]| 
+|[[Mega Gallade|Mega Gallade]]|[[Gallade|Gallade]]|[[Ralts|Ralts]]|[[Gardevoir|Gardevoir]]| 
+|[[Kirlia|Kirlia]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 ## Alternate Formes
-##Mega Gallade
+## Mega Gallade
 | |
 | --- |
 | Type: Psychic/Fighting |
-![][11]![][12]
+![][3]![][4]
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[2]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[6]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[7]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[8]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[9]: https://github.com/Thutmose/Pokecube/wiki/Gallade%20Mega
-[10]: https://github.com/Thutmose/Pokecube/wiki/Gallade
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20Mega.png
-[12]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20MegaS.png
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GalladeS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gallade%20MegaS.png
+[5]: pokemobList
+[6]: Home

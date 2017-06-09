@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Tauros|2]]<- | ->[[Gyarados|1]] |
+| [[Tauros|Tauros]]<- | ->[[Gyarados|Gyarados]] |
 # Magikarp
 | |
 | --- |
 | Type: Water
 Number: 129| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Magikarp is a Water Pokemob. 
-Magikarp evolves into [[Gyarados|5]] at Level 20. 
+Magikarp evolves into [[Gyarados|Gyarados]] at Level 20. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -20,12 +20,12 @@ Magikarp evolves into [[Gyarados|5]] at Level 20.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Seadra|6]]| [[Goldeen|7]]| [[Seaking|8]]| [[Magikarp|9]]| 
-| [[Gyarados|10]]| [[Dratini|11]]| [[Chinchou|12]]| [[Lanturn|13]]| 
-| [[Qwilfish|14]]| [[Remoraid|15]]| [[Carvanha|16]]| [[Sharpedo|17]]| 
-| [[Barboach|18]]| [[Whiscash|19]]| [[Feebas|20]]| [[Huntail|21]]| 
-| [[Gorebyss|22]]| [[Relicanth|23]]| [[Alomomola|24]]| [[Stunfisk|25]]| 
-| [[Horsea|26]]| 
+|[[Charmeleon|Charmeleon]]|[[Goldeen|Goldeen]]|[[Seaking|Seaking]]|[[Magikarp|Magikarp]]| 
+|[[Gyarados|Gyarados]]|[[Chinchou|Chinchou]]|[[Lanturn|Lanturn]]|[[Qwilfish|Qwilfish]]| 
+|[[Remoraid|Remoraid]]|[[Carvanha|Carvanha]]|[[Sharpedo|Sharpedo]]|[[Barboach|Barboach]]| 
+|[[Whiscash|Whiscash]]|[[Feebas|Feebas]]|[[Clamperl|Clamperl]]|[[Huntail|Huntail]]| 
+|[[Gorebyss|Gorebyss]]|[[Relicanth|Relicanth]]|[[Bagon|Bagon]]|[[Alomomola|Alomomola]]| 
+|[[Stunfisk|Stunfisk]]|[[Zweilous|Zweilous]]|[[Deino|Deino]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -46,33 +46,9 @@ Magikarp evolves into [[Gyarados|5]] at Level 20.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| 
 
-[[List of Pokemobs|27]]-------[[Home|28]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[2]: https://github.com/Thutmose/Pokecube/wiki/Tauros
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magikarp.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagikarpS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[6]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Goldeen
-[8]: https://github.com/Thutmose/Pokecube/wiki/Seaking
-[9]: https://github.com/Thutmose/Pokecube/wiki/Magikarp
-[10]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[11]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[12]: https://github.com/Thutmose/Pokecube/wiki/Chinchou
-[13]: https://github.com/Thutmose/Pokecube/wiki/Lanturn
-[14]: https://github.com/Thutmose/Pokecube/wiki/Qwilfish
-[15]: https://github.com/Thutmose/Pokecube/wiki/Remoraid
-[16]: https://github.com/Thutmose/Pokecube/wiki/Carvanha
-[17]: https://github.com/Thutmose/Pokecube/wiki/Sharpedo
-[18]: https://github.com/Thutmose/Pokecube/wiki/Barboach
-[19]: https://github.com/Thutmose/Pokecube/wiki/Whiscash
-[20]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[21]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[22]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[23]: https://github.com/Thutmose/Pokecube/wiki/Relicanth
-[24]: https://github.com/Thutmose/Pokecube/wiki/Alomomola
-[25]: https://github.com/Thutmose/Pokecube/wiki/Stunfisk
-[26]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[27]: pokemobList
-[28]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Magikarp.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MagikarpS.png
+[3]: pokemobList
+[4]: Home

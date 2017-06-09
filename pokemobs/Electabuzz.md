@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Jynx|2]]<- | ->[[Magmar|1]] |
+| [[Jynx|Jynx]]<- | ->[[Magmar|Magmar]] |
 # Electabuzz
 | |
 | --- |
 | Type: Electric
 Number: 125| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Electabuzz is a Electric Pokemob. 
-Electabuzz evolves from [[Elekid|5]].
+Electabuzz evolves from [[Elekid|Elekid]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -50,21 +50,15 @@ Electabuzz evolves from [[Elekid|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Electabuzz|6]]| [[Zapdos|7]]| [[Elekid|8]]| 
+|[[Electabuzz|Electabuzz]]|[[Zapdos|Zapdos]]|[[Elekid|Elekid]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Magmar
-[2]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electabuzz.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectabuzzS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Elekid
-[6]: https://github.com/Thutmose/Pokecube/wiki/Electabuzz
-[7]: https://github.com/Thutmose/Pokecube/wiki/Zapdos
-[8]: https://github.com/Thutmose/Pokecube/wiki/Elekid
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Electabuzz.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ElectabuzzS.png
+[3]: pokemobList
+[4]: Home

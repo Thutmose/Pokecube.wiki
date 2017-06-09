@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Volcarona|2]]<- | ->[[Zekrom|1]] |
+| [[Volcarona|Volcarona]]<- | ->[[Zekrom|Zekrom]] |
 # Reshiram
 | |
 | --- |
 | Type: Dragon/Fire
 Number: 643| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Reshiram is a Dragon/Fire Pokemob. 
 
@@ -49,14 +49,11 @@ Reshiram is a Dragon/Fire Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Reshiram|5]]| 
+|[[Reshiram|Reshiram]]| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Zekrom
-[2]: https://github.com/Thutmose/Pokecube/wiki/Volcarona
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Reshiram.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ReshiramS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Reshiram
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Reshiram.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ReshiramS.png
+[3]: pokemobList
+[4]: Home

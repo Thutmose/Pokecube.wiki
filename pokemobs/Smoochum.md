@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Hitmontop|2]]<- | ->[[Elekid|1]] |
+| [[Hitmontop|Hitmontop]]<- | ->[[Elekid|Elekid]] |
 # Smoochum
 | |
 | --- |
 | Type: Ice/Psychic
 Number: 238| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Smoochum is a Ice/Psychic Pokemob. 
-Smoochum evolves into [[Jynx|5]] at Level 30. 
+Smoochum evolves into [[Jynx|Jynx]] at Level 30. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,30 +51,14 @@ Smoochum evolves into [[Jynx|5]] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Abra|6]]| [[Kadabra|7]]| [[Alakazam|8]]| [[Machop|9]]| 
-| [[Machoke|10]]| [[Machamp|11]]| [[Mr. Mime|12]]| [[Jynx|13]]| 
-| [[Smoochum|14]]| [[Ralts|15]]| [[Kirlia|16]]| [[Gardevoir|17]]| 
-| [[Mime Jr.|18]]| 
+|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]|[[Machoke|Machoke]]| 
+|[[Machamp|Machamp]]|[[Mr. Mime|Mr. Mime]]|[[Jynx|Jynx]]|[[Smoochum|Smoochum]]| 
+|[[Ralts|Ralts]]|[[Kirlia|Kirlia]]|[[Gardevoir|Gardevoir]]|[[Abra|Abra]]| 
+|[[Mime Jr.|Mime Jr.]]| 
 
-[[List of Pokemobs|19]]-------[[Home|20]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Elekid
-[2]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smoochum.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmoochumS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[6]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[8]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[9]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[11]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[12]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[13]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[14]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[15]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[16]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[17]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[18]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[19]: pokemobList
-[20]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Smoochum.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SmoochumS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Sudowoodo|2]]<- | ->[[Hoppip|1]] |
+| [[Sudowoodo|Sudowoodo]]<- | ->[[Hoppip|Hoppip]] |
 # Politoed
 | |
 | --- |
 | Type: Water
 Number: 186| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Politoed is a Water Pokemob. 
-Politoed evolves from [[Poliwhirl|5]].
+Politoed evolves from [[Poliwhirl|Poliwhirl]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -43,32 +43,17 @@ Politoed evolves from [[Poliwhirl|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Bulbasaur|6]]| [[Ivysaur|7]]| [[Venusaur|8]]| [[Politoed|9]]| 
-| [[Croagunk|10]]| [[Toxicroak|11]]| [[Froakie|12]]| [[Frogadier|13]]| 
-| [[Greninja|14]]| [[Poliwag|15]]| [[Poliwrath|16]]| [[Poliwhirl|17]]| 
+|[[Bulbasaur|Bulbasaur]]|[[Ivysaur|Ivysaur]]|[[Venusaur|Venusaur]]|[[Politoed|Politoed]]| 
+|[[Croagunk|Croagunk]]|[[Toxicroak|Toxicroak]]|[[Froakie|Froakie]]|[[Frogadier|Frogadier]]| 
+|[[Greninja|Greninja]]|[[Poliwrath|Poliwrath]]|[[Poliwhirl|Poliwhirl]]|[[Poliwag|Poliwag]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| River| Swampland| 
 
-[[List of Pokemobs|18]]-------[[Home|19]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Hoppip
-[2]: https://github.com/Thutmose/Pokecube/wiki/Sudowoodo
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Politoed.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PolitoedS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[6]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
-[7]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
-[8]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
-[9]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[10]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
-[11]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
-[12]: https://github.com/Thutmose/Pokecube/wiki/Froakie
-[13]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
-[14]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[15]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[16]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[17]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[18]: pokemobList
-[19]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Politoed.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PolitoedS.png
+[3]: pokemobList
+[4]: Home

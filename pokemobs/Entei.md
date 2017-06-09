@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Raikou|2]]<- | ->[[Suicune|1]] |
+| [[Raikou|Raikou]]<- | ->[[Suicune|Suicune]] |
 # Entei
 | |
 | --- |
 | Type: Fire
 Number: 244| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Entei is a Fire Pokemob. 
 
@@ -50,19 +50,16 @@ Entei is a Fire Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Entei|5]]| 
+|[[Entei|Entei]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Hell| 
 | Savanna| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Suicune
-[2]: https://github.com/Thutmose/Pokecube/wiki/Raikou
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Entei.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EnteiS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Entei
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Entei.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/EnteiS.png
+[3]: pokemobList
+[4]: Home

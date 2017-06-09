@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Mewtwo|2]]<- | ->[[Chikorita|1]] |
+| [[Mewtwo|Mewtwo]]<- | ->[[Chikorita|Chikorita]] |
 # Mew
 | |
 | --- |
 | Type: Psychic
 Number: 151| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mew is a Psychic Pokemob. 
 
@@ -83,34 +83,18 @@ Mew is a Psychic Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Meowth|5]]| [[Meowth|6]]| [[Persian|7]]| [[Persian|8]]| 
-| [[Abra|9]]| [[Mew|10]]| [[Skitty|11]]| [[Delcatty|12]]| 
-| [[Absol|13]]| [[Shinx|14]]| [[Luxio|15]]| [[Luxray|16]]| 
-| [[Purrloin|17]]| [[Liepard|18]]| 
+|[[Meowth|Meowth]]|[[Meowth|Meowth]]|[[Persian|Persian]]|[[Persian|Persian]]| 
+|[[Abra|Abra]]|[[Mew|Mew]]|[[Skitty|Skitty]]|[[Delcatty|Delcatty]]| 
+|[[Absol|Absol]]|[[Shinx|Shinx]]|[[Luxio|Luxio]]|[[Luxray|Luxray]]| 
+|[[Purrloin|Purrloin]]|[[Liepard|Liepard]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | JungleHills| JungleEdge M| 
 
-[[List of Pokemobs|19]]-------[[Home|20]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Chikorita
-[2]: https://github.com/Thutmose/Pokecube/wiki/Mewtwo
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mew.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Meowth
-[6]: https://github.com/Thutmose/Pokecube/wiki/Meowth%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Persian
-[8]: https://github.com/Thutmose/Pokecube/wiki/Persian%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[10]: https://github.com/Thutmose/Pokecube/wiki/Mew
-[11]: https://github.com/Thutmose/Pokecube/wiki/Skitty
-[12]: https://github.com/Thutmose/Pokecube/wiki/Delcatty
-[13]: https://github.com/Thutmose/Pokecube/wiki/Absol
-[14]: https://github.com/Thutmose/Pokecube/wiki/Shinx
-[15]: https://github.com/Thutmose/Pokecube/wiki/Luxio
-[16]: https://github.com/Thutmose/Pokecube/wiki/Luxray
-[17]: https://github.com/Thutmose/Pokecube/wiki/Purrloin
-[18]: https://github.com/Thutmose/Pokecube/wiki/Liepard
-[19]: pokemobList
-[20]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mew.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MewS.png
+[3]: pokemobList
+[4]: Home

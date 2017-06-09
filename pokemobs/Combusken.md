@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Torchic|2]]<- | ->[[Blaziken|1]] |
+| [[Torchic|Torchic]]<- | ->[[Blaziken|Blaziken]] |
 # Combusken
 | |
 | --- |
 | Type: Fire/Fighting
 Number: 256| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Combusken is a Fire/Fighting Pokemob. 
-Combusken evolves into [[Blaziken|5]] at Level 36. Combusken evolves from [[Torchic|6]].
+Combusken evolves into [[Blaziken|Blaziken]] at Level 36. Combusken evolves from [[Torchic|Torchic]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,19 +53,16 @@ Combusken evolves into [[Blaziken|5]] at Level 36. Combusken evolves from [[Torc
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Pidgey|7]]| [[Pidgeotto|8]]| [[Pidgeot|9]]| [[Spearow|10]]| 
-| [[Fearow|11]]| [[Psyduck|12]]| [[Golduck|13]]| [[Machop|14]]| 
-| [[Machoke|15]]| [[Machamp|16]]| [[Farfetch'd|17]]| [[Doduo|18]]| 
-| [[Dodrio|19]]| [[Hitmonlee|20]]| [[Hitmonchan|21]]| [[Aerodactyl|22]]| 
-| [[Hoothoot|23]]| [[Noctowl|24]]| [[Natu|25]]| [[Xatu|26]]| 
-| [[Delibird|27]]| [[Skarmory|28]]| [[Tyrogue|29]]| [[Torchic|30]]| 
-| [[Combusken|31]]| [[Blaziken|32]]| [[Taillow|33]]| [[Swellow|34]]| 
-| [[Wingull|35]]| [[Pelipper|36]]| [[Shroomish|37]]| [[Breloom|38]]| 
-| [[Makuhita|39]]| [[Hariyama|40]]| [[Meditite|41]]| [[Meditite|42]]| 
-| [[Medicham|43]]| [[Swablu|44]]| [[Piplup|45]]| [[Prinplup|46]]| 
-| [[Empoleon|47]]| [[Starly|48]]| [[Staravia|49]]| [[Staraptor|50]]| 
-| [[Honchkrow|51]]| [[Pidove|52]]| [[Tranquill|53]]| [[Unfezant|54]]| 
-| [[Sigilyph|55]]| [[Fletchling|56]]| [[Fletchinder|57]]| [[Talonflame|58]]| 
+|[[Pidgey|Pidgey]]|[[Pidgeotto|Pidgeotto]]|[[Pidgeot|Pidgeot]]|[[Spearow|Spearow]]| 
+|[[Fearow|Fearow]]|[[Psyduck|Psyduck]]|[[Golduck|Golduck]]|[[Farfetch'd|Farfetch'd]]| 
+|[[Doduo|Doduo]]|[[Dodrio|Dodrio]]|[[Aerodactyl|Aerodactyl]]|[[Hoothoot|Hoothoot]]| 
+|[[Noctowl|Noctowl]]|[[Natu|Natu]]|[[Xatu|Xatu]]|[[Delibird|Delibird]]| 
+|[[Skarmory|Skarmory]]|[[Torchic|Torchic]]|[[Combusken|Combusken]]|[[Blaziken|Blaziken]]| 
+|[[Taillow|Taillow]]|[[Swellow|Swellow]]|[[Wingull|Wingull]]|[[Pelipper|Pelipper]]| 
+|[[Swablu|Swablu]]|[[Piplup|Piplup]]|[[Prinplup|Prinplup]]|[[Empoleon|Empoleon]]| 
+|[[Starly|Starly]]|[[Staravia|Staravia]]|[[Staraptor|Staraptor]]|[[Honchkrow|Honchkrow]]| 
+|[[Pidove|Pidove]]|[[Tranquill|Tranquill]]|[[Unfezant|Unfezant]]|[[Sigilyph|Sigilyph]]| 
+|[[Fletchling|Fletchling]]|[[Fletchinder|Fletchinder]]|[[Talonflame|Talonflame]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -76,65 +73,9 @@ Combusken evolves into [[Blaziken|5]] at Level 36. Combusken evolves from [[Torc
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|59]]-------[[Home|60]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[2]: https://github.com/Thutmose/Pokecube/wiki/Torchic
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Combusken.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CombuskenS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[6]: https://github.com/Thutmose/Pokecube/wiki/Torchic
-[7]: https://github.com/Thutmose/Pokecube/wiki/Pidgey
-[8]: https://github.com/Thutmose/Pokecube/wiki/Pidgeotto
-[9]: https://github.com/Thutmose/Pokecube/wiki/Pidgeot
-[10]: https://github.com/Thutmose/Pokecube/wiki/Spearow
-[11]: https://github.com/Thutmose/Pokecube/wiki/Fearow
-[12]: https://github.com/Thutmose/Pokecube/wiki/Psyduck
-[13]: https://github.com/Thutmose/Pokecube/wiki/Golduck
-[14]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[15]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[16]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[17]: https://github.com/Thutmose/Pokecube/wiki/Farfetch'd
-[18]: https://github.com/Thutmose/Pokecube/wiki/Doduo
-[19]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
-[20]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[21]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[22]: https://github.com/Thutmose/Pokecube/wiki/Aerodactyl
-[23]: https://github.com/Thutmose/Pokecube/wiki/Hoothoot
-[24]: https://github.com/Thutmose/Pokecube/wiki/Noctowl
-[25]: https://github.com/Thutmose/Pokecube/wiki/Natu
-[26]: https://github.com/Thutmose/Pokecube/wiki/Xatu
-[27]: https://github.com/Thutmose/Pokecube/wiki/Delibird
-[28]: https://github.com/Thutmose/Pokecube/wiki/Skarmory
-[29]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[30]: https://github.com/Thutmose/Pokecube/wiki/Torchic
-[31]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[32]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[33]: https://github.com/Thutmose/Pokecube/wiki/Taillow
-[34]: https://github.com/Thutmose/Pokecube/wiki/Swellow
-[35]: https://github.com/Thutmose/Pokecube/wiki/Wingull
-[36]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
-[37]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[38]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[39]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[40]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[41]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[42]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[43]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[44]: https://github.com/Thutmose/Pokecube/wiki/Swablu
-[45]: https://github.com/Thutmose/Pokecube/wiki/Piplup
-[46]: https://github.com/Thutmose/Pokecube/wiki/Prinplup
-[47]: https://github.com/Thutmose/Pokecube/wiki/Empoleon
-[48]: https://github.com/Thutmose/Pokecube/wiki/Starly
-[49]: https://github.com/Thutmose/Pokecube/wiki/Staravia
-[50]: https://github.com/Thutmose/Pokecube/wiki/Staraptor
-[51]: https://github.com/Thutmose/Pokecube/wiki/Honchkrow
-[52]: https://github.com/Thutmose/Pokecube/wiki/Pidove
-[53]: https://github.com/Thutmose/Pokecube/wiki/Tranquill
-[54]: https://github.com/Thutmose/Pokecube/wiki/Unfezant
-[55]: https://github.com/Thutmose/Pokecube/wiki/Sigilyph
-[56]: https://github.com/Thutmose/Pokecube/wiki/Fletchling
-[57]: https://github.com/Thutmose/Pokecube/wiki/Fletchinder
-[58]: https://github.com/Thutmose/Pokecube/wiki/Talonflame
-[59]: pokemobList
-[60]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Combusken.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CombuskenS.png
+[3]: pokemobList
+[4]: Home

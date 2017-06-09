@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Charmeleon|2]]<- | ->[[Squirtle|1]] |
+| [[Charmeleon|Charmeleon]]<- | ->[[Squirtle|Squirtle]] |
 # Charizard
 | |
 | --- |
 | Type: Fire/Flying
 Number: 006| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Charizard is a Fire/Flying Pokemob. 
-Charizard evolves from [[Charmeleon|5]].
+Charizard evolves from [[Charmeleon|Charmeleon]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -62,16 +62,16 @@ Charizard evolves from [[Charmeleon|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Charmander|6]]| [[Charmeleon|7]]| [[Charizard|8]]| [[Slowpoke|9]]| 
-| [[Slowbro|10]]| [[Mega Slowbro|11]]| [[Horsea|12]]| [[Seadra|13]]| 
-| [[Gyarados|14]]| [[Dratini|15]]| [[Dragonair|16]]| [[Dragonite|17]]| 
-| [[Kingdra|18]]| [[Treecko|19]]| [[Grovyle|20]]| [[Sceptile|21]]| 
-| [[Mega Sceptile|22]]| [[Vibrava|23]]| [[Flygon|24]]| [[Mega Altaria|25]]| 
-| [[Altaria|26]]| [[Feebas|27]]| [[Milotic|28]]| [[Bagon|29]]| 
-| [[Shelgon|30]]| [[Mega Salamence|31]]| [[Salamence|32]]| [[Gible|33]]| 
-| [[Gabite|34]]| [[Garchomp|35]]| [[Axew|36]]| [[Fraxure|37]]| 
-| [[Haxorus|38]]| [[Deino|39]]| [[Zweilous|40]]| [[Hydreigon|41]]| 
-| [[Sliggoo|42]]| [[Goodra|43]]| 
+|[[Charmander|Charmander]]|[[Charmeleon|Charmeleon]]|[[Charizard|Charizard]]|[[Slowpoke|Slowpoke]]| 
+|[[Mega Slowbro|Mega Slowbro]]|[[Slowbro|Slowbro]]|[[Horsea|Horsea]]|[[Seadra|Seadra]]| 
+|[[Gyarados|Gyarados]]|[[Dratini|Dratini]]|[[Dragonair|Dragonair]]|[[Dragonite|Dragonite]]| 
+|[[Kingdra|Kingdra]]|[[Treecko|Treecko]]|[[Grovyle|Grovyle]]|[[Mega Sceptile|Mega Sceptile]]| 
+|[[Sceptile|Sceptile]]|[[Flygon|Flygon]]|[[Altaria|Altaria]]|[[Mega Altaria|Mega Altaria]]| 
+|[[Milotic|Milotic]]|[[Bagon|Bagon]]|[[Shelgon|Shelgon]]|[[Mega Salamence|Mega Salamence]]| 
+|[[Salamence|Salamence]]|[[Gible|Gible]]|[[Gabite|Gabite]]|[[Garchomp|Garchomp]]| 
+|[[Axew|Axew]]|[[Fraxure|Fraxure]]|[[Haxorus|Haxorus]]|[[Deino|Deino]]| 
+|[[Zweilous|Zweilous]]|[[Hydreigon|Hydreigon]]|[[Sliggoo|Sliggoo]]|[[Goodra|Goodra]]| 
+|[[Feebas|Feebas]]|[[Swablu|Swablu]]|[[Goomy|Goomy]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -82,65 +82,24 @@ Charizard evolves from [[Charmeleon|5]].
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 ## Alternate Formes
-##Mega Charizard
+## Mega Charizard
 | |
 | --- |
 | Type: Fire/Dragon |
-![][44]![][45]
-##Mega Charizard
+![][3]![][4]
+## Mega Charizard
 | |
 | --- |
 | Type: Fire/Flying |
-![][46]![][47]
+![][5]![][6]
 
-[[List of Pokemobs|48]]-------[[Home|49]]
+[[List of Pokemobs|7]]-------[[Home|8]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
-[2]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharizardS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
-[6]: https://github.com/Thutmose/Pokecube/wiki/Charmander
-[7]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
-[8]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[9]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[10]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[11]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[12]: https://github.com/Thutmose/Pokecube/wiki/Horsea
-[13]: https://github.com/Thutmose/Pokecube/wiki/Seadra
-[14]: https://github.com/Thutmose/Pokecube/wiki/Gyarados
-[15]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[16]: https://github.com/Thutmose/Pokecube/wiki/Dragonair
-[17]: https://github.com/Thutmose/Pokecube/wiki/Dragonite
-[18]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[19]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[20]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[21]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[22]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
-[23]: https://github.com/Thutmose/Pokecube/wiki/Vibrava
-[24]: https://github.com/Thutmose/Pokecube/wiki/Flygon
-[25]: https://github.com/Thutmose/Pokecube/wiki/Altaria%20Mega
-[26]: https://github.com/Thutmose/Pokecube/wiki/Altaria
-[27]: https://github.com/Thutmose/Pokecube/wiki/Feebas
-[28]: https://github.com/Thutmose/Pokecube/wiki/Milotic
-[29]: https://github.com/Thutmose/Pokecube/wiki/Bagon
-[30]: https://github.com/Thutmose/Pokecube/wiki/Shelgon
-[31]: https://github.com/Thutmose/Pokecube/wiki/Salamence%20Mega
-[32]: https://github.com/Thutmose/Pokecube/wiki/Salamence
-[33]: https://github.com/Thutmose/Pokecube/wiki/Gible
-[34]: https://github.com/Thutmose/Pokecube/wiki/Gabite
-[35]: https://github.com/Thutmose/Pokecube/wiki/Garchomp
-[36]: https://github.com/Thutmose/Pokecube/wiki/Axew
-[37]: https://github.com/Thutmose/Pokecube/wiki/Fraxure
-[38]: https://github.com/Thutmose/Pokecube/wiki/Haxorus
-[39]: https://github.com/Thutmose/Pokecube/wiki/Deino
-[40]: https://github.com/Thutmose/Pokecube/wiki/Zweilous
-[41]: https://github.com/Thutmose/Pokecube/wiki/Hydreigon
-[42]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[43]: https://github.com/Thutmose/Pokecube/wiki/Goodra
-[44]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-X.png
-[45]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-XS.png
-[46]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-Y.png
-[47]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-YS.png
-[48]: pokemobList
-[49]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/CharizardS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-X.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-XS.png
+[5]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-Y.png
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Charizard%20Mega-YS.png
+[7]: pokemobList
+[8]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Slowking|2]]<- | ->[[Unown|1]] |
+| [[Slowking|Slowking]]<- | ->[[Unown|Unown]] |
 # Misdreavus
 | |
 | --- |
 | Type: Ghost
 Number: 200| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Misdreavus is a Ghost Pokemob. 
-Misdreavus evolves into [[Mismagius|5]] when given a Dusk Stone. 
+Misdreavus evolves into [[Mismagius|Mismagius]] when given a Dusk Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,20 +49,15 @@ Misdreavus evolves into [[Mismagius|5]] when given a Dusk Stone.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Misdreavus|6]]| [[Mismagius|7]]| 
+|[[Misdreavus|Misdreavus]]|[[Duskull|Duskull]]|[[Dusclops|Dusclops]]|[[Mismagius|Mismagius]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Unown
-[2]: https://github.com/Thutmose/Pokecube/wiki/Slowking
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Misdreavus.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MisdreavusS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[6]: https://github.com/Thutmose/Pokecube/wiki/Misdreavus
-[7]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Misdreavus.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MisdreavusS.png
+[3]: pokemobList
+[4]: Home

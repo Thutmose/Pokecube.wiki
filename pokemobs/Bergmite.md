@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Trevenant|2]]<- | ->[[Avalugg|1]] |
+| [[Trevenant|Trevenant]]<- | ->[[Avalugg|Avalugg]] |
 # Bergmite
 | |
 | --- |
 | Type: Ice
 Number: 712| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Bergmite is a Ice Pokemob. 
-Bergmite evolves into [[Avalugg|5]] at Level 37. 
+Bergmite evolves into [[Avalugg|Avalugg]] at Level 37. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,27 +44,16 @@ Bergmite evolves into [[Avalugg|5]] at Level 37.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Snorunt|6]]| [[Glalie|7]]| [[Froslass|8]]| [[Vanillite|9]]| 
-| [[Vanillish|10]]| [[Vanilluxe|11]]| [[Bergmite|12]]| [[Avalugg|13]]| 
+|[[Snorunt|Snorunt]]|[[Glalie|Glalie]]|[[Froslass|Froslass]]|[[Vanillite|Vanillite]]| 
+|[[Vanillish|Vanillish]]|[[Vanilluxe|Vanilluxe]]|[[Bergmite|Bergmite]]|[[Avalugg|Avalugg]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Cold Taiga M| Taiga M| Ice Mountains| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[2]: https://github.com/Thutmose/Pokecube/wiki/Trevenant
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bergmite.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BergmiteS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[6]: https://github.com/Thutmose/Pokecube/wiki/Snorunt
-[7]: https://github.com/Thutmose/Pokecube/wiki/Glalie
-[8]: https://github.com/Thutmose/Pokecube/wiki/Froslass
-[9]: https://github.com/Thutmose/Pokecube/wiki/Vanillite
-[10]: https://github.com/Thutmose/Pokecube/wiki/Vanillish
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vanilluxe
-[12]: https://github.com/Thutmose/Pokecube/wiki/Bergmite
-[13]: https://github.com/Thutmose/Pokecube/wiki/Avalugg
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bergmite.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BergmiteS.png
+[3]: pokemobList
+[4]: Home

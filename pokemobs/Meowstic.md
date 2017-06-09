@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Espurr|2]]<- | ->[[Inkay|1]] |
+| [[Espurr|Espurr]]<- | ->[[Inkay|Inkay]] |
 # Meowstic
 | |
 | --- |
 | Type: Psychic
 Number: 678| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Meowstic is a Psychic Pokemob. 
-Meowstic evolves from [[Espurr|5]].
+Meowstic evolves from [[Espurr|Espurr]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,20 +55,15 @@ Meowstic evolves from [[Espurr|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Espurr|6]]| [[Meowstic|7]]| 
+|[[Espurr|Espurr]]|[[Meowstic|Meowstic]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Inkay
-[2]: https://github.com/Thutmose/Pokecube/wiki/Espurr
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meowstic.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeowsticS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Espurr
-[6]: https://github.com/Thutmose/Pokecube/wiki/Espurr
-[7]: https://github.com/Thutmose/Pokecube/wiki/Meowstic
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Meowstic.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MeowsticS.png
+[3]: pokemobList
+[4]: Home

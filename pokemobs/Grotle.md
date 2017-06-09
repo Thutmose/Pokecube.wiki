@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Turtwig|2]]<- | ->[[Torterra|1]] |
+| [[Turtwig|Turtwig]]<- | ->[[Torterra|Torterra]] |
 # Grotle
 | |
 | --- |
 | Type: Grass
 Number: 388| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Grotle is a Grass Pokemob. 
-Grotle evolves into [[Torterra|5]] at Level 32. Grotle evolves from [[Turtwig|6]].
+Grotle evolves into [[Torterra|Torterra]] at Level 32. Grotle evolves from [[Turtwig|Turtwig]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -45,8 +45,8 @@ Grotle evolves into [[Torterra|5]] at Level 32. Grotle evolves from [[Turtwig|6]
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Squirtle|7]]| [[Wartortle|8]]| [[Blastoise|9]]| [[Torkoal|10]]| 
-| [[Turtwig|11]]| [[Grotle|12]]| [[Torterra|13]]| 
+|[[Squirtle|Squirtle]]|[[Wartortle|Wartortle]]|[[Blastoise|Blastoise]]|[[Torkoal|Torkoal]]| 
+|[[Turtwig|Turtwig]]|[[Grotle|Grotle]]|[[Torterra|Torterra]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,20 +57,9 @@ Grotle evolves into [[Torterra|5]] at Level 32. Grotle evolves from [[Turtwig|6]
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Torterra
-[2]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grotle.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrotleS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Torterra
-[6]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[7]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
-[8]: https://github.com/Thutmose/Pokecube/wiki/Wartortle
-[9]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
-[10]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
-[11]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[12]: https://github.com/Thutmose/Pokecube/wiki/Grotle
-[13]: https://github.com/Thutmose/Pokecube/wiki/Torterra
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Grotle.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GrotleS.png
+[3]: pokemobList
+[4]: Home

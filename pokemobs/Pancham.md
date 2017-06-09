@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Vivillon|2]]<- | ->[[Pangoro|1]] |
+| [[Vivillon|Vivillon]]<- | ->[[Pangoro|Pangoro]] |
 # Pancham
 | |
 | --- |
 | Type: Fighting
 Number: 674| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Pancham is a Fighting Pokemob. 
-Pancham evolves into [[Pangoro|5]] when given a Dusk Stone. 
+Pancham evolves into [[Pangoro|Pangoro]] when given a Dusk Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,7 +51,7 @@ Pancham evolves into [[Pangoro|5]] when given a Dusk Stone.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Pancham|6]]| [[Pangoro|7]]| 
+|[[Pancham|Pancham]]|[[Pangoro|Pangoro]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,14 +61,9 @@ Pancham evolves into [[Pangoro|5]] when given a Dusk Stone.
 | Roofed Forest| TaigaHills| Cold Taiga Hills| Cold Taiga| 
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
-[2]: https://github.com/Thutmose/Pokecube/wiki/Vivillon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pancham.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PanchamS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
-[6]: https://github.com/Thutmose/Pokecube/wiki/Pancham
-[7]: https://github.com/Thutmose/Pokecube/wiki/Pangoro
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pancham.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PanchamS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Dodrio|2]]<- | ->[[Dewgong|1]] |
+| [[Dodrio|Dodrio]]<- | ->[[Dewgong|Dewgong]] |
 # Seel
 | |
 | --- |
 | Type: Water
 Number: 086| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Seel is a Water Pokemob. 
-Seel evolves into [[Dewgong|5]] at Level 34. 
+Seel evolves into [[Dewgong|Dewgong]] at Level 34. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,25 +46,17 @@ Seel evolves into [[Dewgong|5]] at Level 34.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Seel|6]]| [[Dewgong|7]]| [[Spheal|8]]| [[Sealeo|9]]| 
-| [[Walrein|10]]| 
+|[[Seel|Seel]]|[[Dewgong|Dewgong]]|[[Spheal|Spheal]]|[[Sealeo|Sealeo]]| 
+|[[Walrein|Walrein]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dodrio
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seel.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeelS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
-[6]: https://github.com/Thutmose/Pokecube/wiki/Seel
-[7]: https://github.com/Thutmose/Pokecube/wiki/Dewgong
-[8]: https://github.com/Thutmose/Pokecube/wiki/Spheal
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sealeo
-[10]: https://github.com/Thutmose/Pokecube/wiki/Walrein
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Seel.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SeelS.png
+[3]: pokemobList
+[4]: Home

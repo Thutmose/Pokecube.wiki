@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Porygon2|2]]<- | ->[[Smeargle|1]] |
+| [[Porygon2|Porygon2]]<- | ->[[Smeargle|Smeargle]] |
 # Stantler
 | |
 | --- |
 | Type: Normal
 Number: 234| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Stantler is a Normal Pokemob. 
 
@@ -52,10 +52,10 @@ Stantler is a Normal Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Slowpoke|5]]| [[Mega Slowbro|6]]| [[Slowbro|7]]| [[Mareep|8]]| 
-| [[Flaaffy|9]]| [[Ampharos|10]]| [[Girafarig|11]]| [[Stantler|12]]| 
-| [[Numel|13]]| [[Camerupt|14]]| [[Hippopotas|15]]| [[Hippowdon|16]]| 
-| [[Hippowdon|17]]| [[Deerling|18]]| [[Sawsbuck|19]]| 
+|[[Slowpoke|Slowpoke]]|[[Slowbro|Slowbro]]|[[Mega Slowbro|Mega Slowbro]]|[[Mareep|Mareep]]| 
+|[[Flaaffy|Flaaffy]]|[[Ampharos|Ampharos]]|[[Girafarig|Girafarig]]|[[Stantler|Stantler]]| 
+|[[Numel|Numel]]|[[Camerupt|Camerupt]]|[[Hippopotas|Hippopotas]]|[[Hippowdon|Hippowdon]]| 
+|[[Hippowdon|Hippowdon]]|[[Deerling|Deerling]]|[[Sawsbuck|Sawsbuck]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,26 +66,9 @@ Stantler is a Normal Pokemob.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|20]]-------[[Home|21]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Smeargle
-[2]: https://github.com/Thutmose/Pokecube/wiki/Porygon2
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Stantler.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StantlerS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[6]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[8]: https://github.com/Thutmose/Pokecube/wiki/Mareep
-[9]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
-[10]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
-[11]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
-[12]: https://github.com/Thutmose/Pokecube/wiki/Stantler
-[13]: https://github.com/Thutmose/Pokecube/wiki/Numel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
-[15]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
-[16]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon%20Female
-[17]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Deerling
-[19]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
-[20]: pokemobList
-[21]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Stantler.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StantlerS.png
+[3]: pokemobList
+[4]: Home

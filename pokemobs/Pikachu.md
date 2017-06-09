@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Arbok|2]]<- | ->[[Raichu|1]] |
+| [[Arbok|Arbok]]<- | ->[[Raichu|Raichu]] |
 # Pikachu
 | |
 | --- |
 | Type: Electric
 Number: 025| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Pikachu is a Electric Pokemob. 
-Pikachu evolves into [[Raichu|5]] when given a Thunder Stone. Pikachu evolves into [[Raichu|6]] when given a Thunder Stone. Pikachu evolves from [[Pichu|7]].
+Pikachu evolves into [[Raichu|Raichu]] when given a Thunder Stone. Pikachu evolves into [[Raichu|Raichu]] when given a Thunder Stone. Pikachu evolves from [[Pichu|Pichu]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -56,15 +56,15 @@ Pikachu evolves into [[Raichu|5]] when given a Thunder Stone. Pikachu evolves in
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Rattata|8]]| [[Rattata|9]]| [[Raticate|10]]| [[Raticate|11]]| 
-| [[Pikachu|12]]| [[Raichu|13]]| [[Raichu|14]]| [[Sandshrew|15]]| 
-| [[Sandshrew|16]]| [[Sandslash|17]]| [[Sandslash|18]]| [[NidoranF|19]]| 
-| [[Nidorina|20]]| [[Nidoqueen|21]]| [[NidoranM|22]]| [[Nidorino|23]]| 
-| [[Nidoking|24]]| [[Cyndaquil|25]]| [[Sentret|26]]| [[Pichu|27]]| 
-| [[Marill|28]]| [[Azumarill|29]]| [[Whismur|30]]| [[Loudred|31]]| 
-| [[Exploud|32]]| [[Azurill|33]]| [[Plusle|34]]| [[Minun|35]]| 
-| [[Bidoof|36]]| [[Bibarel|37]]| [[Pachirisu|38]]| [[Emolga|39]]| 
-| [[Bunnelby|40]]| [[Diggersby|41]]| [[Dedenne|42]]| 
+|[[Rattata|Rattata]]|[[Rattata|Rattata]]|[[Raticate|Raticate]]|[[Raticate|Raticate]]| 
+|[[Pikachu|Pikachu]]|[[Raichu|Raichu]]|[[Raichu|Raichu]]|[[Sandshrew|Sandshrew]]| 
+|[[Sandshrew|Sandshrew]]|[[Sandslash|Sandslash]]|[[Sandslash|Sandslash]]|[[NidoranF|NidoranF]]| 
+|[[Nidorina|Nidorina]]|[[Nidoqueen|Nidoqueen]]|[[NidoranM|NidoranM]]|[[Nidorino|Nidorino]]| 
+|[[Nidoking|Nidoking]]|[[Cyndaquil|Cyndaquil]]|[[Sentret|Sentret]]|[[Pichu|Pichu]]| 
+|[[Marill|Marill]]|[[Azumarill|Azumarill]]|[[Whismur|Whismur]]|[[Loudred|Loudred]]| 
+|[[Exploud|Exploud]]|[[Azurill|Azurill]]|[[Plusle|Plusle]]|[[Minun|Minun]]| 
+|[[Bidoof|Bidoof]]|[[Bibarel|Bibarel]]|[[Pachirisu|Pachirisu]]|[[Emolga|Emolga]]| 
+|[[Bunnelby|Bunnelby]]|[[Diggersby|Diggersby]]|[[Dedenne|Dedenne]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,49 +72,9 @@ Pikachu evolves into [[Raichu|5]] when given a Thunder Stone. Pikachu evolves in
 | Roofed Forest M| Birch Forest M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 
-[[List of Pokemobs|43]]-------[[Home|44]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Raichu
-[2]: https://github.com/Thutmose/Pokecube/wiki/Arbok
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pikachu.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PikachuS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Raichu%20Alola
-[6]: https://github.com/Thutmose/Pokecube/wiki/Raichu
-[7]: https://github.com/Thutmose/Pokecube/wiki/Pichu
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rattata
-[9]: https://github.com/Thutmose/Pokecube/wiki/Rattata%20Alola
-[10]: https://github.com/Thutmose/Pokecube/wiki/Raticate%20Alola
-[11]: https://github.com/Thutmose/Pokecube/wiki/Raticate
-[12]: https://github.com/Thutmose/Pokecube/wiki/Pikachu
-[13]: https://github.com/Thutmose/Pokecube/wiki/Raichu%20Alola
-[14]: https://github.com/Thutmose/Pokecube/wiki/Raichu
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew%20Alola
-[16]: https://github.com/Thutmose/Pokecube/wiki/Sandshrew
-[17]: https://github.com/Thutmose/Pokecube/wiki/Sandslash
-[18]: https://github.com/Thutmose/Pokecube/wiki/Sandslash%20Alola
-[19]: https://github.com/Thutmose/Pokecube/wiki/NidoranF
-[20]: https://github.com/Thutmose/Pokecube/wiki/Nidorina
-[21]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
-[22]: https://github.com/Thutmose/Pokecube/wiki/NidoranM
-[23]: https://github.com/Thutmose/Pokecube/wiki/Nidorino
-[24]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
-[25]: https://github.com/Thutmose/Pokecube/wiki/Cyndaquil
-[26]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[27]: https://github.com/Thutmose/Pokecube/wiki/Pichu
-[28]: https://github.com/Thutmose/Pokecube/wiki/Marill
-[29]: https://github.com/Thutmose/Pokecube/wiki/Azumarill
-[30]: https://github.com/Thutmose/Pokecube/wiki/Whismur
-[31]: https://github.com/Thutmose/Pokecube/wiki/Loudred
-[32]: https://github.com/Thutmose/Pokecube/wiki/Exploud
-[33]: https://github.com/Thutmose/Pokecube/wiki/Azurill
-[34]: https://github.com/Thutmose/Pokecube/wiki/Plusle
-[35]: https://github.com/Thutmose/Pokecube/wiki/Minun
-[36]: https://github.com/Thutmose/Pokecube/wiki/Bidoof
-[37]: https://github.com/Thutmose/Pokecube/wiki/Bibarel
-[38]: https://github.com/Thutmose/Pokecube/wiki/Pachirisu
-[39]: https://github.com/Thutmose/Pokecube/wiki/Emolga
-[40]: https://github.com/Thutmose/Pokecube/wiki/Bunnelby
-[41]: https://github.com/Thutmose/Pokecube/wiki/Diggersby
-[42]: https://github.com/Thutmose/Pokecube/wiki/Dedenne
-[43]: pokemobList
-[44]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Pikachu.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PikachuS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Poochyena|2]]<- | ->[[Zigzagoon|1]] |
+| [[Poochyena|Poochyena]]<- | ->[[Zigzagoon|Zigzagoon]] |
 # Mightyena
 | |
 | --- |
 | Type: Dark
 Number: 262| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mightyena is a Dark Pokemob. 
-Mightyena evolves from [[Poochyena|5]].
+Mightyena evolves from [[Poochyena|Poochyena]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,8 +53,8 @@ Mightyena evolves from [[Poochyena|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Growlithe|6]]| [[Arcanine|7]]| [[Houndour|8]]| [[Houndoom|9]]| 
-| [[Poochyena|10]]| [[Mightyena|11]]| [[Electrike|12]]| [[Manectric|13]]| 
+|[[Growlithe|Growlithe]]|[[Arcanine|Arcanine]]|[[Houndour|Houndour]]|[[Houndoom|Houndoom]]| 
+|[[Poochyena|Poochyena]]|[[Mightyena|Mightyena]]|[[Electrike|Electrike]]|[[Manectric|Manectric]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,20 +63,9 @@ Mightyena evolves from [[Poochyena|5]].
 | Birch Forest Hills M| Roofed Forest| Mega Spruce Taiga| Birch Forest| 
 | JungleEdge| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[2]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mightyena.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MightyenaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
-[6]: https://github.com/Thutmose/Pokecube/wiki/Growlithe
-[7]: https://github.com/Thutmose/Pokecube/wiki/Arcanine
-[8]: https://github.com/Thutmose/Pokecube/wiki/Houndour
-[9]: https://github.com/Thutmose/Pokecube/wiki/Houndoom
-[10]: https://github.com/Thutmose/Pokecube/wiki/Poochyena
-[11]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
-[12]: https://github.com/Thutmose/Pokecube/wiki/Electrike
-[13]: https://github.com/Thutmose/Pokecube/wiki/Manectric
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mightyena.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MightyenaS.png
+[3]: pokemobList
+[4]: Home

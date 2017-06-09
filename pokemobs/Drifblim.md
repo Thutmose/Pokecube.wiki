@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Drifloon|2]]<- | ->[[Mismagius|1]] |
+| [[Drifloon|Drifloon]]<- | ->[[Mismagius|Mismagius]] |
 # Drifblim
 | |
 | --- |
 | Type: Ghost/Flying
 Number: 426| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Drifblim is a Ghost/Flying Pokemob. 
-Drifblim evolves from [[Drifloon|5]].
+Drifblim evolves from [[Drifloon|Drifloon]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,8 +55,8 @@ Drifblim evolves from [[Drifloon|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Jigglypuff|6]]| [[Wigglytuff|7]]| [[Igglybuff|8]]| [[Drifloon|9]]| 
-| [[Drifblim|10]]| 
+|[[Jigglypuff|Jigglypuff]]|[[Wigglytuff|Wigglytuff]]|[[Igglybuff|Igglybuff]]|[[Drifloon|Drifloon]]| 
+|[[Drifblim|Drifblim]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -77,17 +77,9 @@ Drifblim evolves from [[Drifloon|5]].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Village| 
 
-[[List of Pokemobs|11]]-------[[Home|12]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[2]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifblim.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifblimS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
-[6]: https://github.com/Thutmose/Pokecube/wiki/Jigglypuff
-[7]: https://github.com/Thutmose/Pokecube/wiki/Wigglytuff
-[8]: https://github.com/Thutmose/Pokecube/wiki/Igglybuff
-[9]: https://github.com/Thutmose/Pokecube/wiki/Drifloon
-[10]: https://github.com/Thutmose/Pokecube/wiki/Drifblim
-[11]: pokemobList
-[12]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Drifblim.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DrifblimS.png
+[3]: pokemobList
+[4]: Home

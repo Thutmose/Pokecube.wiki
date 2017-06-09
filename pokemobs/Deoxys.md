@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Jirachi|2]]<- | ->[[Turtwig|1]] |
+| [[Jirachi|Jirachi]]<- | ->[[Turtwig|Turtwig]] |
 # Deoxys
 | |
 | --- |
 | Type: Psychic
 Number: 386| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Deoxys is a Psychic Pokemob. 
 
@@ -51,40 +51,37 @@ Deoxys is a Psychic Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Deoxys|5]]| 
+|[[Deoxys|Deoxys]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| 
 ## Alternate Formes
-##Deoxys
+## Deoxys
 | |
 | --- |
 | Type: Psychic |
-![][6]![][7]
-##Deoxys
+![][3]![][4]
+## Deoxys
 | |
 | --- |
 | Type: Psychic |
-![][8]![][9]
-##Deoxys
+![][5]![][6]
+## Deoxys
 | |
 | --- |
 | Type: Psychic |
-![][10]![][11]
+![][7]![][8]
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|9]]-------[[Home|10]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[2]: https://github.com/Thutmose/Pokecube/wiki/Jirachi
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DeoxysS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Deoxys
-[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20Speed.png
-[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20SpeedS.png
-[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20Attack.png
-[9]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20AttackS.png
-[10]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20Defense.png
-[11]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20DefenseS.png
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/DeoxysS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20Speed.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20SpeedS.png
+[5]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20Attack.png
+[6]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20AttackS.png
+[7]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20Defense.png
+[8]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Deoxys%20DefenseS.png
+[9]: pokemobList
+[10]: Home

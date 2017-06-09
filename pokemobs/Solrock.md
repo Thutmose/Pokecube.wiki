@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Lunatone|2]]<- | ->[[Barboach|1]] |
+| [[Lunatone|Lunatone]]<- | ->[[Barboach|Barboach]] |
 # Solrock
 | |
 | --- |
 | Type: Rock/Psychic
 Number: 338| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Solrock is a Rock/Psychic Pokemob. 
 
@@ -53,19 +53,15 @@ Solrock is a Rock/Psychic Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Lunatone|5]]| [[Solrock|6]]| 
+|[[Lunatone|Lunatone]]|[[Solrock|Solrock]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Meteor Area| Cave| 
 
-[[List of Pokemobs|7]]-------[[Home|8]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Barboach
-[2]: https://github.com/Thutmose/Pokecube/wiki/Lunatone
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Solrock.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SolrockS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Lunatone
-[6]: https://github.com/Thutmose/Pokecube/wiki/Solrock
-[7]: pokemobList
-[8]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Solrock.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SolrockS.png
+[3]: pokemobList
+[4]: Home

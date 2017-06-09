@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Marowak|2]]<- | ->[[Hitmonchan|1]] |
+| [[Marowak|Marowak]]<- | ->[[Hitmonchan|Hitmonchan]] |
 # Hitmonlee
 | |
 | --- |
 | Type: Fighting
 Number: 106| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Hitmonlee is a Fighting Pokemob. 
-Hitmonlee evolves from [[Tyrogue|5]].
+Hitmonlee evolves from [[Tyrogue|Tyrogue]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,37 +55,18 @@ Hitmonlee evolves from [[Tyrogue|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Machop|6]]| [[Machoke|7]]| [[Machamp|8]]| [[Hitmonlee|9]]| 
-| [[Hitmonchan|10]]| [[Tyrogue|11]]| [[Hitmontop|12]]| [[Blaziken|13]]| 
-| [[Breloom|14]]| [[Makuhita|15]]| [[Hariyama|16]]| [[Meditite|17]]| 
-| [[Meditite|18]]| [[Medicham|19]]| [[Shroomish|20]]| [[Combusken|21]]| 
+|[[Machop|Machop]]|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Hitmonlee|Hitmonlee]]| 
+|[[Hitmonchan|Hitmonchan]]|[[Tyrogue|Tyrogue]]|[[Hitmontop|Hitmontop]]|[[Blaziken|Blaziken]]| 
+|[[Shroomish|Shroomish]]|[[Breloom|Breloom]]|[[Makuhita|Makuhita]]|[[Hariyama|Hariyama]]| 
+|[[Meditite|Meditite]]|[[Meditite|Meditite]]|[[Medicham|Medicham]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[[List of Pokemobs|22]]-------[[Home|23]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[2]: https://github.com/Thutmose/Pokecube/wiki/Marowak
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonlee.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonleeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[6]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[7]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[9]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[10]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[12]: https://github.com/Thutmose/Pokecube/wiki/Hitmontop
-[13]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[14]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[15]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[16]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[17]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[18]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[19]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[20]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[21]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[22]: pokemobList
-[23]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Hitmonlee.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/HitmonleeS.png
+[3]: pokemobList
+[4]: Home

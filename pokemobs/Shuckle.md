@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Scizor|2]]<- | ->[[Heracross|1]] |
+| [[Scizor|Scizor]]<- | ->[[Heracross|Heracross]] |
 # Shuckle
 | |
 | --- |
 | Type: Bug/Rock
 Number: 213| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Shuckle is a Bug/Rock Pokemob. 
 
@@ -52,9 +52,9 @@ Shuckle is a Bug/Rock Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Geodude|5]]| [[Geodude|6]]| [[Graveler|7]]| [[Graveler|8]]| 
-| [[Golem|9]]| [[Golem|10]]| [[Shuckle|11]]| [[Nosepass|12]]| 
-| [[Probopass|13]]| 
+|[[Geodude|Geodude]]|[[Geodude|Geodude]]|[[Graveler|Graveler]]|[[Graveler|Graveler]]| 
+|[[Golem|Golem]]|[[Golem|Golem]]|[[Shuckle|Shuckle]]|[[Nosepass|Nosepass]]| 
+|[[Probopass|Probopass]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -75,20 +75,9 @@ Shuckle is a Bug/Rock Pokemob.
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Heracross
-[2]: https://github.com/Thutmose/Pokecube/wiki/Scizor
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuckle.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuckleS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[7]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
-[9]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[10]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
-[11]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[12]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
-[13]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shuckle.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShuckleS.png
+[3]: pokemobList
+[4]: Home

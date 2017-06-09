@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Machop|2]]<- | ->[[Machamp|1]] |
+| [[Machop|Machop]]<- | ->[[Machamp|Machamp]] |
 # Machoke
 | |
 | --- |
 | Type: Fighting
 Number: 067| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Machoke is a Fighting Pokemob. 
-Machoke evolves into [[Machamp|5]] when given a Air. Machoke evolves from [[Machop|6]].
+Machoke evolves into [[Machamp|Machamp]] when given a Air. Machoke evolves from [[Machop|Machop]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,13 +55,12 @@ Machoke evolves into [[Machamp|5]] when given a Air. Machoke evolves from [[Mach
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Abra|7]]| [[Kadabra|8]]| [[Alakazam|9]]| [[Machop|10]]| 
-| [[Machoke|11]]| [[Machamp|12]]| [[Hitmonlee|13]]| [[Hitmonchan|14]]| 
-| [[Mr. Mime|15]]| [[Jynx|16]]| [[Tyrogue|17]]| [[Smoochum|18]]| 
-| [[Combusken|19]]| [[Blaziken|20]]| [[Ralts|21]]| [[Kirlia|22]]| 
-| [[Gardevoir|23]]| [[Shroomish|24]]| [[Breloom|25]]| [[Makuhita|26]]| 
-| [[Hariyama|27]]| [[Meditite|28]]| [[Meditite|29]]| [[Medicham|30]]| 
-| [[Mime Jr.|31]]| 
+|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]|[[Machoke|Machoke]]| 
+|[[Machamp|Machamp]]|[[Hitmonlee|Hitmonlee]]|[[Hitmonchan|Hitmonchan]]|[[Mr. Mime|Mr. Mime]]| 
+|[[Jynx|Jynx]]|[[Smoochum|Smoochum]]|[[Blaziken|Blaziken]]|[[Ralts|Ralts]]| 
+|[[Kirlia|Kirlia]]|[[Gardevoir|Gardevoir]]|[[Breloom|Breloom]]|[[Makuhita|Makuhita]]| 
+|[[Hariyama|Hariyama]]|[[Meditite|Meditite]]|[[Meditite|Meditite]]|[[Medicham|Medicham]]| 
+|[[Shroomish|Shroomish]]|[[Abra|Abra]]|[[Mime Jr.|Mime Jr.]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,38 +69,9 @@ Machoke evolves into [[Machamp|5]] when given a Air. Machoke evolves from [[Mach
 | Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
 | Mesa Plateau M| Jungle M| Cave| 
 
-[[List of Pokemobs|32]]-------[[Home|33]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[2]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machoke.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachokeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[6]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[7]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[8]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[9]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[11]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[12]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[13]: https://github.com/Thutmose/Pokecube/wiki/Hitmonlee
-[14]: https://github.com/Thutmose/Pokecube/wiki/Hitmonchan
-[15]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[16]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[17]: https://github.com/Thutmose/Pokecube/wiki/Tyrogue
-[18]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[19]: https://github.com/Thutmose/Pokecube/wiki/Combusken
-[20]: https://github.com/Thutmose/Pokecube/wiki/Blaziken
-[21]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[22]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[23]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[24]: https://github.com/Thutmose/Pokecube/wiki/Shroomish
-[25]: https://github.com/Thutmose/Pokecube/wiki/Breloom
-[26]: https://github.com/Thutmose/Pokecube/wiki/Makuhita
-[27]: https://github.com/Thutmose/Pokecube/wiki/Hariyama
-[28]: https://github.com/Thutmose/Pokecube/wiki/Meditite%20Female
-[29]: https://github.com/Thutmose/Pokecube/wiki/Meditite
-[30]: https://github.com/Thutmose/Pokecube/wiki/Medicham
-[31]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[32]: pokemobList
-[33]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Machoke.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MachokeS.png
+[3]: pokemobList
+[4]: Home

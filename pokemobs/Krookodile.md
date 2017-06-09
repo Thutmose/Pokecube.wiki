@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Krokorok|2]]<- | ->[[Darumaka|1]] |
+| [[Krokorok|Krokorok]]<- | ->[[Darumaka|Darumaka]] |
 # Krookodile
 | |
 | --- |
 | Type: Ground/Dark
 Number: 553| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Krookodile is a Ground/Dark Pokemob. 
-Krookodile evolves from [[Krokorok|5]].
+Krookodile evolves from [[Krokorok|Krokorok]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,26 +55,17 @@ Krookodile evolves from [[Krokorok|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Totodile|6]]| [[Croconaw|7]]| [[Feraligatr|8]]| [[Sandile|9]]| 
-| [[Krokorok|10]]| [[Krookodile|11]]| 
+|[[Totodile|Totodile]]|[[Croconaw|Croconaw]]|[[Feraligatr|Feraligatr]]|[[Sandile|Sandile]]| 
+|[[Krokorok|Krokorok]]|[[Krookodile|Krookodile]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| Desert M| DesertHills| 
 | Mesa| Mesa Plateau F| Cave| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Darumaka
-[2]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krookodile.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrookodileS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
-[6]: https://github.com/Thutmose/Pokecube/wiki/Totodile
-[7]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
-[8]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sandile
-[10]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
-[11]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krookodile.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrookodileS.png
+[3]: pokemobList
+[4]: Home

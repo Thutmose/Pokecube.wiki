@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Litten|2]]<- | ->[[Incineroar|1]] |
+| [[Litten|Litten]]<- | ->[[Incineroar|Incineroar]] |
 # Torracat
 | |
 | --- |
 | Type: Fire
 Number: 726| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Torracat is a Fire Pokemob. 
-Torracat evolves into [[Incineroar|5]] at Level 34. Torracat evolves from [[Litten|6]].
+Torracat evolves into [[Incineroar|Incineroar]] at Level 34. Torracat evolves from [[Litten|Litten]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -47,7 +47,7 @@ Torracat evolves into [[Incineroar|5]] at Level 34. Torracat evolves from [[Litt
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Litten|7]]| [[Torracat|8]]| [[Incineroar|9]]| 
+|[[Litten|Litten]]|[[Torracat|Torracat]]|[[Incineroar|Incineroar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -58,16 +58,9 @@ Torracat evolves into [[Incineroar|5]] at Level 34. Torracat evolves from [[Litt
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Incineroar
-[2]: https://github.com/Thutmose/Pokecube/wiki/Litten
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torracat.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorracatS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Incineroar
-[6]: https://github.com/Thutmose/Pokecube/wiki/Litten
-[7]: https://github.com/Thutmose/Pokecube/wiki/Litten
-[8]: https://github.com/Thutmose/Pokecube/wiki/Torracat
-[9]: https://github.com/Thutmose/Pokecube/wiki/Incineroar
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torracat.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorracatS.png
+[3]: pokemobList
+[4]: Home

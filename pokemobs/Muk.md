@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Grimer|2]]<- | ->[[Shellder|1]] |
+| [[Grimer|Grimer]]<- | ->[[Shellder|Shellder]] |
 # Muk
 | |
 | --- |
 | Type: Poison
 Number: 089| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Muk is a Poison Pokemob. 
-Muk evolves from [[Grimer|5]].
+Muk evolves from [[Grimer|Grimer]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -55,30 +55,17 @@ Muk evolves from [[Grimer|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Grimer|6]]| [[Muk|7]]| [[Gulpin|8]]| [[Swalot|9]]| 
-| [[Castform|10]]| [[Solosis|11]]| [[Duosion|12]]| [[Reuniclus|13]]| 
-| [[Goomy|14]]| [[Sliggoo|15]]| 
+|[[Grimer|Grimer]]|[[Muk|Muk]]|[[Gulpin|Gulpin]]|[[Swalot|Swalot]]| 
+|[[Castform|Castform]]|[[Solosis|Solosis]]|[[Duosion|Duosion]]|[[Reuniclus|Reuniclus]]| 
+|[[Goomy|Goomy]]|[[Sliggoo|Sliggoo]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Industrial Area| 
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Shellder
-[2]: https://github.com/Thutmose/Pokecube/wiki/Grimer
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Muk.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MukS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Grimer
-[6]: https://github.com/Thutmose/Pokecube/wiki/Grimer
-[7]: https://github.com/Thutmose/Pokecube/wiki/Muk
-[8]: https://github.com/Thutmose/Pokecube/wiki/Gulpin
-[9]: https://github.com/Thutmose/Pokecube/wiki/Swalot
-[10]: https://github.com/Thutmose/Pokecube/wiki/Castform
-[11]: https://github.com/Thutmose/Pokecube/wiki/Solosis
-[12]: https://github.com/Thutmose/Pokecube/wiki/Duosion
-[13]: https://github.com/Thutmose/Pokecube/wiki/Reuniclus
-[14]: https://github.com/Thutmose/Pokecube/wiki/Goomy
-[15]: https://github.com/Thutmose/Pokecube/wiki/Sliggoo
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Muk.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MukS.png
+[3]: pokemobList
+[4]: Home

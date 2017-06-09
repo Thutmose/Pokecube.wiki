@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Snivy|2]]<- | ->[[Serperior|1]] |
+| [[Snivy|Snivy]]<- | ->[[Serperior|Serperior]] |
 # Servine
 | |
 | --- |
 | Type: Grass
 Number: 496| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Servine is a Grass Pokemob. 
-Servine evolves into [[Serperior|5]] at Level 36. Servine evolves from [[Snivy|6]].
+Servine evolves into [[Serperior|Serperior]] at Level 36. Servine evolves from [[Snivy|Snivy]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,8 +49,8 @@ Servine evolves into [[Serperior|5]] at Level 36. Servine evolves from [[Snivy|6
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Ekans|7]]| [[Arbok|8]]| [[Dunsparce|9]]| [[Snivy|10]]| 
-| [[Servine|11]]| [[Serperior|12]]| 
+|[[Ekans|Ekans]]|[[Arbok|Arbok]]|[[Dunsparce|Dunsparce]]|[[Snivy|Snivy]]| 
+|[[Servine|Servine]]|[[Serperior|Serperior]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,19 +61,9 @@ Servine evolves into [[Serperior|5]] at Level 36. Servine evolves from [[Snivy|6
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Serperior
-[2]: https://github.com/Thutmose/Pokecube/wiki/Snivy
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Serperior
-[6]: https://github.com/Thutmose/Pokecube/wiki/Snivy
-[7]: https://github.com/Thutmose/Pokecube/wiki/Ekans
-[8]: https://github.com/Thutmose/Pokecube/wiki/Arbok
-[9]: https://github.com/Thutmose/Pokecube/wiki/Dunsparce
-[10]: https://github.com/Thutmose/Pokecube/wiki/Snivy
-[11]: https://github.com/Thutmose/Pokecube/wiki/Servine
-[12]: https://github.com/Thutmose/Pokecube/wiki/Serperior
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Servine.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ServineS.png
+[3]: pokemobList
+[4]: Home

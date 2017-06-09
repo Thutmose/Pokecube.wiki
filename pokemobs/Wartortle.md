@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Squirtle|2]]<- | ->[[Blastoise|1]] |
+| [[Squirtle|Squirtle]]<- | ->[[Blastoise|Blastoise]] |
 # Wartortle
 | |
 | --- |
 | Type: Water
 Number: 008| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Wartortle is a Water Pokemob. 
-Wartortle evolves into [[Blastoise|5]] at Level 36. Wartortle evolves from [[Squirtle|6]].
+Wartortle evolves into [[Blastoise|Blastoise]] at Level 36. Wartortle evolves from [[Squirtle|Squirtle]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,27 +51,16 @@ Wartortle evolves into [[Blastoise|5]] at Level 36. Wartortle evolves from [[Squ
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Squirtle|7]]| [[Wartortle|8]]| [[Blastoise|9]]| [[Torkoal|10]]| 
-| [[Turtwig|11]]| [[Grotle|12]]| [[Torterra|13]]| 
+|[[Squirtle|Squirtle]]|[[Wartortle|Wartortle]]|[[Blastoise|Blastoise]]|[[Torkoal|Torkoal]]| 
+|[[Turtwig|Turtwig]]|[[Grotle|Grotle]]|[[Torterra|Torterra]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Lake| 
 
-[[List of Pokemobs|14]]-------[[Home|15]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
-[2]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wartortle.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WartortleS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
-[6]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
-[7]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
-[8]: https://github.com/Thutmose/Pokecube/wiki/Wartortle
-[9]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
-[10]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
-[11]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[12]: https://github.com/Thutmose/Pokecube/wiki/Grotle
-[13]: https://github.com/Thutmose/Pokecube/wiki/Torterra
-[14]: pokemobList
-[15]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Wartortle.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/WartortleS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Vikavolt|2]]<- | ->[[Lycanroc|1]] |
+| [[Vikavolt|Vikavolt]]<- | ->[[Lycanroc|Lycanroc]] |
 # Rockruff
 | |
 | --- |
 | Type: Rock
 Number: 744| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Rockruff is a Rock Pokemob. 
-Rockruff evolves into [[Lycanroc|5]] at Level 25. Rockruff evolves into [[Lycanroc|6]] at Level 25. 
+Rockruff evolves into [[Lycanroc|Lycanroc]] at Level 25. Rockruff evolves into [[Lycanroc|Lycanroc]] at Level 25. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -41,7 +41,7 @@ Rockruff evolves into [[Lycanroc|5]] at Level 25. Rockruff evolves into [[Lycanr
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Rockruff|7]]| [[Lycanroc|8]]| [[Lycanroc|9]]| 
+|[[Rockruff|Rockruff]]|[[Lycanroc|Lycanroc]]|[[Lycanroc|Lycanroc]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -51,16 +51,9 @@ Rockruff evolves into [[Lycanroc|5]] at Level 25. Rockruff evolves into [[Lycanr
 | Roofed Forest| Mega Spruce Taiga| Birch Forest| Savanna| 
 | JungleEdge| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc
-[2]: https://github.com/Thutmose/Pokecube/wiki/Vikavolt
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rockruff.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RockruffS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc
-[6]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc%20Midnight
-[7]: https://github.com/Thutmose/Pokecube/wiki/Rockruff
-[8]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc%20Midnight
-[9]: https://github.com/Thutmose/Pokecube/wiki/Lycanroc
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rockruff.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RockruffS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Xatu|2]]<- | ->[[Flaaffy|1]] |
+| [[Xatu|Xatu]]<- | ->[[Flaaffy|Flaaffy]] |
 # Mareep
 | |
 | --- |
 | Type: Electric
 Number: 179| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mareep is a Electric Pokemob. 
-Mareep evolves into [[Flaaffy|5]] at Level 15. 
+Mareep evolves into [[Flaaffy|Flaaffy]] at Level 15. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,36 +45,18 @@ Mareep evolves into [[Flaaffy|5]] at Level 15.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Slowpoke|6]]| [[Slowbro|7]]| [[Mega Slowbro|8]]| [[Mareep|9]]| 
-| [[Flaaffy|10]]| [[Ampharos|11]]| [[Girafarig|12]]| [[Stantler|13]]| 
-| [[Numel|14]]| [[Camerupt|15]]| [[Hippopotas|16]]| [[Hippowdon|17]]| 
-| [[Hippowdon|18]]| [[Deerling|19]]| [[Sawsbuck|20]]| 
+|[[Slowpoke|Slowpoke]]|[[Slowbro|Slowbro]]|[[Mega Slowbro|Mega Slowbro]]|[[Mareep|Mareep]]| 
+|[[Flaaffy|Flaaffy]]|[[Ampharos|Ampharos]]|[[Girafarig|Girafarig]]|[[Stantler|Stantler]]| 
+|[[Numel|Numel]]|[[Camerupt|Camerupt]]|[[Hippopotas|Hippopotas]]|[[Hippowdon|Hippowdon]]| 
+|[[Hippowdon|Hippowdon]]|[[Deerling|Deerling]]|[[Sawsbuck|Sawsbuck]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
-[2]: https://github.com/Thutmose/Pokecube/wiki/Xatu
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mareep.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MareepS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
-[6]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[7]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[8]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[9]: https://github.com/Thutmose/Pokecube/wiki/Mareep
-[10]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
-[11]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
-[12]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
-[13]: https://github.com/Thutmose/Pokecube/wiki/Stantler
-[14]: https://github.com/Thutmose/Pokecube/wiki/Numel
-[15]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
-[16]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
-[17]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon%20Female
-[18]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
-[19]: https://github.com/Thutmose/Pokecube/wiki/Deerling
-[20]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mareep.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MareepS.png
+[3]: pokemobList
+[4]: Home

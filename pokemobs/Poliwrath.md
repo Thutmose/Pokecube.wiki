@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Poliwhirl|2]]<- | ->[[Abra|1]] |
+| [[Poliwhirl|Poliwhirl]]<- | ->[[Abra|Abra]] |
 # Poliwrath
 | |
 | --- |
 | Type: Water/Fighting
 Number: 062| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Poliwrath is a Water/Fighting Pokemob. 
-Poliwrath evolves from [[Poliwhirl|5]].
+Poliwrath evolves from [[Poliwhirl|Poliwhirl]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,26 +46,16 @@ Poliwrath evolves from [[Poliwhirl|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Poliwag|6]]| [[Poliwhirl|7]]| [[Poliwrath|8]]| [[Tympole|9]]| 
-| [[Palpitoad|10]]| [[Seismitoad|11]]| [[Politoed|12]]| 
+|[[Poliwag|Poliwag]]|[[Poliwhirl|Poliwhirl]]|[[Poliwrath|Poliwrath]]|[[Politoed|Politoed]]| 
+|[[Tympole|Tympole]]|[[Palpitoad|Palpitoad]]|[[Seismitoad|Seismitoad]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| River| Swampland| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[2]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwrath.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwrathS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[6]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[7]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[8]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[9]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[10]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[11]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[12]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwrath.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwrathS.png
+[3]: pokemobList
+[4]: Home

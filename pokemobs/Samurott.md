@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Dewott|2]]<- | ->[[Patrat|1]] |
+| [[Dewott|Dewott]]<- | ->[[Patrat|Patrat]] |
 # Samurott
 | |
 | --- |
 | Type: Water
 Number: 503| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Samurott is a Water Pokemob. 
-Samurott evolves from [[Dewott|5]].
+Samurott evolves from [[Dewott|Dewott]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,36 +53,18 @@ Samurott evolves from [[Dewott|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Quilava|6]]| [[Typhlosion|7]]| [[Furret|8]]| [[Sneasel|9]]| 
-| [[Zigzagoon|10]]| [[Linoone|11]]| [[Buizel|12]]| [[Floatzel|13]]| 
-| [[Weavile|14]]| [[Oshawott|15]]| [[Dewott|16]]| [[Samurott|17]]| 
-| [[Patrat|18]]| [[Watchog|19]]| [[Sentret|20]]| 
+|[[Quilava|Quilava]]|[[Typhlosion|Typhlosion]]|[[Sentret|Sentret]]|[[Furret|Furret]]| 
+|[[Sneasel|Sneasel]]|[[Zigzagoon|Zigzagoon]]|[[Linoone|Linoone]]|[[Buizel|Buizel]]| 
+|[[Floatzel|Floatzel]]|[[Weavile|Weavile]]|[[Oshawott|Oshawott]]|[[Dewott|Dewott]]| 
+|[[Samurott|Samurott]]|[[Patrat|Patrat]]|[[Watchog|Watchog]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Samurott.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SamurottS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[6]: https://github.com/Thutmose/Pokecube/wiki/Quilava
-[7]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[8]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[10]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[12]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[13]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[15]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[16]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Samurott.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SamurottS.png
+[3]: pokemobList
+[4]: Home

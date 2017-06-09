@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Shieldon|2]]<- | ->[[Burmy|1]] |
+| [[Shieldon|Shieldon]]<- | ->[[Burmy|Burmy]] |
 # Bastiodon
 | |
 | --- |
 | Type: Rock/Steel
 Number: 411| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Bastiodon is a Rock/Steel Pokemob. 
-Bastiodon evolves from [[Shieldon|5]].
+Bastiodon evolves from [[Shieldon|Shieldon]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,25 +49,13 @@ Bastiodon evolves from [[Shieldon|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
-| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
-| [[Aurorus|14]]| 
+|[[Tropius|Tropius]]|[[Cranidos|Cranidos]]|[[Rampardos|Rampardos]]|[[Shieldon|Shieldon]]| 
+|[[Bastiodon|Bastiodon]]|[[Tyrunt|Tyrunt]]|[[Tyrantrum|Tyrantrum]]|[[Amaura|Amaura]]| 
+|[[Aurorus|Aurorus]]| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Burmy
-[2]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bastiodon.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BastiodonS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[6]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[9]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[10]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[12]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
-[13]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[14]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Bastiodon.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BastiodonS.png
+[3]: pokemobList
+[4]: Home

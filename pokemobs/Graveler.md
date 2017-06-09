@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Geodude|2]]<- | ->[[Golem|1]] |
+| [[Geodude|Geodude]]<- | ->[[Golem|Golem]] |
 # Graveler
 | |
 | --- |
 | Type: Rock/Ground
 Number: 075| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Graveler is a Rock/Ground Pokemob. 
-Graveler evolves into [[Golem|5]] when given a Air. Graveler evolves from [[Geodude|6]].
+Graveler evolves into [[Golem|Golem]] when given a Air. Graveler evolves from [[Geodude|Geodude]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,9 +52,9 @@ Graveler evolves into [[Golem|5]] when given a Air. Graveler evolves from [[Geod
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Geodude|7]]| [[Geodude|8]]| [[Graveler|9]]| [[Graveler|10]]| 
-| [[Golem|11]]| [[Golem|12]]| [[Shuckle|13]]| [[Nosepass|14]]| 
-| [[Probopass|15]]| 
+|[[Geodude|Geodude]]|[[Geodude|Geodude]]|[[Graveler|Graveler]]|[[Graveler|Graveler]]| 
+|[[Golem|Golem]]|[[Golem|Golem]]|[[Shuckle|Shuckle]]|[[Nosepass|Nosepass]]| 
+|[[Probopass|Probopass]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -75,30 +75,17 @@ Graveler evolves into [[Golem|5]] when given a Air. Graveler evolves from [[Geod
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 ## Alternate Formes
-##Graveler
+## Graveler
 | |
 | --- |
 | Type: Rock/Electric |
-![][16]![][17]
+![][3]![][4]
 
-[[List of Pokemobs|18]]-------[[Home|19]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[2]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GravelerS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[7]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
-[8]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[9]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
-[10]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[11]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
-[12]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[13]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[14]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
-[15]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler%20Alola.png
-[17]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler%20AlolaS.png
-[18]: pokemobList
-[19]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GravelerS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler%20Alola.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Graveler%20AlolaS.png
+[5]: pokemobList
+[6]: Home

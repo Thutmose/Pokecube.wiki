@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Weezing|2]]<- | ->[[Rhydon|1]] |
+| [[Weezing|Weezing]]<- | ->[[Rhydon|Rhydon]] |
 # Rhyhorn
 | |
 | --- |
 | Type: Ground/Rock
 Number: 111| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Rhyhorn is a Ground/Rock Pokemob. 
-Rhyhorn evolves into [[Rhydon|5]] at Level 42. 
+Rhyhorn evolves into [[Rhydon|Rhydon]] at Level 42. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,7 +50,8 @@ Rhyhorn evolves into [[Rhydon|5]] at Level 42.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Nidoqueen|6]]| [[Nidoking|7]]| [[Rhyhorn|8]]| [[Rhydon|9]]| 
+|[[Nidoqueen|Nidoqueen]]|[[Nidoking|Nidoking]]|[[Rhyhorn|Rhyhorn]]|[[Rhydon|Rhydon]]| 
+|[[Nidorino|Nidorino]]|[[Nidorina|Nidorina]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,16 +60,9 @@ Rhyhorn evolves into [[Rhydon|5]] at Level 42.
 | Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
 | Mesa Plateau M| Jungle M| Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[2]: https://github.com/Thutmose/Pokecube/wiki/Weezing
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[6]: https://github.com/Thutmose/Pokecube/wiki/Nidoqueen
-[7]: https://github.com/Thutmose/Pokecube/wiki/Nidoking
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rhyhorn
-[9]: https://github.com/Thutmose/Pokecube/wiki/Rhydon
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Rhyhorn.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RhyhornS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Kingdra|2]]<- | ->[[Donphan|1]] |
+| [[Kingdra|Kingdra]]<- | ->[[Donphan|Donphan]] |
 # Phanpy
 | |
 | --- |
 | Type: Ground
 Number: 231| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Phanpy is a Ground Pokemob. 
-Phanpy evolves into [[Donphan|5]] at Level 25. 
+Phanpy evolves into [[Donphan|Donphan]] at Level 25. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,20 +43,16 @@ Phanpy evolves into [[Donphan|5]] at Level 25.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Phanpy|6]]| [[Donphan|7]]| 
+|[[Phanpy|Phanpy]]|[[Donphan|Donphan]]|[[Tyranitar|Tyranitar]]|[[Pupitar|Pupitar]]| 
+|[[Larvitar|Larvitar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| Savanna Plateau| Savanna| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Donphan
-[2]: https://github.com/Thutmose/Pokecube/wiki/Kingdra
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phanpy.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhanpyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Donphan
-[6]: https://github.com/Thutmose/Pokecube/wiki/Phanpy
-[7]: https://github.com/Thutmose/Pokecube/wiki/Donphan
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Phanpy.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PhanpyS.png
+[3]: pokemobList
+[4]: Home

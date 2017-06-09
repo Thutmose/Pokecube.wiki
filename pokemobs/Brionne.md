@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Popplio|2]]<- | ->[[Primarina|1]] |
+| [[Popplio|Popplio]]<- | ->[[Primarina|Primarina]] |
 # Brionne
 | |
 | --- |
 | Type: Water
 Number: 729| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Brionne is a Water Pokemob. 
-Brionne evolves into [[Primarina|5]] at Level 34. Brionne evolves from [[Popplio|6]].
+Brionne evolves into [[Primarina|Primarina]] at Level 34. Brionne evolves from [[Popplio|Popplio]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,22 +46,15 @@ Brionne evolves into [[Primarina|5]] at Level 34. Brionne evolves from [[Popplio
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Brionne|7]]| [[Primarina|8]]| [[Popplio|9]]| 
+|[[Popplio|Popplio]]|[[Brionne|Brionne]]|[[Primarina|Primarina]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | MushroomIslandShore| Stone Beach| Cold Beach| Beach| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Primarina
-[2]: https://github.com/Thutmose/Pokecube/wiki/Popplio
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Brionne.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BrionneS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Primarina
-[6]: https://github.com/Thutmose/Pokecube/wiki/Popplio
-[7]: https://github.com/Thutmose/Pokecube/wiki/Brionne
-[8]: https://github.com/Thutmose/Pokecube/wiki/Primarina
-[9]: https://github.com/Thutmose/Pokecube/wiki/Popplio
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Brionne.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/BrionneS.png
+[3]: pokemobList
+[4]: Home

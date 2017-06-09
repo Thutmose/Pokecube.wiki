@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Swoobat|2]]<- | ->[[Tympole|1]] |
+| [[Swoobat|Swoobat]]<- | ->[[Tympole|Tympole]] |
 # Audino
 | |
 | --- |
 | Type: Normal
 Number: 531| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Audino is a Normal Pokemob. 
 
@@ -57,7 +57,7 @@ Audino is a Normal Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Audino|5]]| 
+|[[Audino|Audino]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -68,12 +68,9 @@ Audino is a Normal Pokemob.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[2]: https://github.com/Thutmose/Pokecube/wiki/Swoobat
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AudinoS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Audino
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Audino.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AudinoS.png
+[3]: pokemobList
+[4]: Home

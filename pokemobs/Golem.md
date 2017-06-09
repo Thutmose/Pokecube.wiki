@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Graveler|2]]<- | ->[[Ponyta|1]] |
+| [[Graveler|Graveler]]<- | ->[[Ponyta|Ponyta]] |
 # Golem
 | |
 | --- |
 | Type: Rock/Ground
 Number: 076| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Golem is a Rock/Ground Pokemob. 
-Golem evolves from [[Graveler|5]].
+Golem evolves from [[Graveler|Graveler]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -56,9 +56,9 @@ Golem evolves from [[Graveler|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Geodude|6]]| [[Geodude|7]]| [[Graveler|8]]| [[Graveler|9]]| 
-| [[Golem|10]]| [[Golem|11]]| [[Shuckle|12]]| [[Nosepass|13]]| 
-| [[Probopass|14]]| 
+|[[Geodude|Geodude]]|[[Geodude|Geodude]]|[[Graveler|Graveler]]|[[Graveler|Graveler]]| 
+|[[Golem|Golem]]|[[Golem|Golem]]|[[Shuckle|Shuckle]]|[[Nosepass|Nosepass]]| 
+|[[Probopass|Probopass]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,29 +79,17 @@ Golem evolves from [[Graveler|5]].
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Cave| 
 ## Alternate Formes
-##Golem
+## Golem
 | |
 | --- |
 | Type: Rock/Electric |
-![][15]![][16]
+![][3]![][4]
 
-[[List of Pokemobs|17]]-------[[Home|18]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Ponyta
-[2]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[6]: https://github.com/Thutmose/Pokecube/wiki/Geodude%20Alola
-[7]: https://github.com/Thutmose/Pokecube/wiki/Geodude
-[8]: https://github.com/Thutmose/Pokecube/wiki/Graveler
-[9]: https://github.com/Thutmose/Pokecube/wiki/Graveler%20Alola
-[10]: https://github.com/Thutmose/Pokecube/wiki/Golem
-[11]: https://github.com/Thutmose/Pokecube/wiki/Golem%20Alola
-[12]: https://github.com/Thutmose/Pokecube/wiki/Shuckle
-[13]: https://github.com/Thutmose/Pokecube/wiki/Nosepass
-[14]: https://github.com/Thutmose/Pokecube/wiki/Probopass
-[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem%20Alola.png
-[16]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem%20AlolaS.png
-[17]: pokemobList
-[18]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GolemS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem%20Alola.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Golem%20AlolaS.png
+[5]: pokemobList
+[6]: Home

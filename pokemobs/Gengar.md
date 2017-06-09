@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Haunter|2]]<- | ->[[Onix|1]] |
+| [[Haunter|Haunter]]<- | ->[[Onix|Onix]] |
 # Gengar
 | |
 | --- |
 | Type: Ghost/Poison
 Number: 094| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Gengar is a Ghost/Poison Pokemob. 
-Gengar evolves from [[Haunter|5]].
+Gengar evolves from [[Haunter|Haunter]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -58,35 +58,24 @@ Gengar evolves from [[Haunter|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Gastly|6]]| [[Haunter|7]]| [[Gengar|8]]| [[Duskull|9]]| 
-| [[Dusclops|10]]| [[Mismagius|11]]| [[Spiritomb|12]]| [[Dusknoir|13]]| 
+|[[Gastly|Gastly]]|[[Haunter|Haunter]]|[[Gengar|Gengar]]|[[Duskull|Duskull]]| 
+|[[Dusclops|Dusclops]]|[[Mismagius|Mismagius]]|[[Spiritomb|Spiritomb]]|[[Dusknoir|Dusknoir]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| Hell| 
 ## Alternate Formes
-##Mega Gengar
+## Mega Gengar
 | |
 | --- |
 | Type: Ghost/Poison |
-![][14]![][15]
+![][3]![][4]
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|5]]-------[[Home|6]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Onix
-[2]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GengarS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[6]: https://github.com/Thutmose/Pokecube/wiki/Gastly
-[7]: https://github.com/Thutmose/Pokecube/wiki/Haunter
-[8]: https://github.com/Thutmose/Pokecube/wiki/Gengar
-[9]: https://github.com/Thutmose/Pokecube/wiki/Duskull
-[10]: https://github.com/Thutmose/Pokecube/wiki/Dusclops
-[11]: https://github.com/Thutmose/Pokecube/wiki/Mismagius
-[12]: https://github.com/Thutmose/Pokecube/wiki/Spiritomb
-[13]: https://github.com/Thutmose/Pokecube/wiki/Dusknoir
-[14]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar%20Mega.png
-[15]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar%20MegaS.png
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/GengarS.png
+[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar%20Mega.png
+[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Gengar%20MegaS.png
+[5]: pokemobList
+[6]: Home

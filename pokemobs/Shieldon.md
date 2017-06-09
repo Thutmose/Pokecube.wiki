@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Rampardos|2]]<- | ->[[Bastiodon|1]] |
+| [[Rampardos|Rampardos]]<- | ->[[Bastiodon|Bastiodon]] |
 # Shieldon
 | |
 | --- |
 | Type: Rock/Steel
 Number: 410| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Shieldon is a Rock/Steel Pokemob. 
-Shieldon evolves into [[Bastiodon|5]] at Level 30. 
+Shieldon evolves into [[Bastiodon|Bastiodon]] at Level 30. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -44,25 +44,13 @@ Shieldon evolves into [[Bastiodon|5]] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
-| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
-| [[Aurorus|14]]| 
+|[[Tropius|Tropius]]|[[Cranidos|Cranidos]]|[[Rampardos|Rampardos]]|[[Shieldon|Shieldon]]| 
+|[[Bastiodon|Bastiodon]]|[[Tyrunt|Tyrunt]]|[[Tyrantrum|Tyrantrum]]|[[Amaura|Amaura]]| 
+|[[Aurorus|Aurorus]]| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[2]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shieldon.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShieldonS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[6]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[9]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[10]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[12]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
-[13]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[14]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Shieldon.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ShieldonS.png
+[3]: pokemobList
+[4]: Home

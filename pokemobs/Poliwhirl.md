@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Poliwag|2]]<- | ->[[Poliwrath|1]] |
+| [[Poliwag|Poliwag]]<- | ->[[Poliwrath|Poliwrath]] |
 # Poliwhirl
 | |
 | --- |
 | Type: Water
 Number: 061| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Poliwhirl is a Water Pokemob. 
-Poliwhirl evolves into [[Poliwrath|5]] when given a Water Stone. Poliwhirl evolves into [[Politoed|6]] when given a King's Rock. Poliwhirl evolves from [[Poliwag|7]].
+Poliwhirl evolves into [[Poliwrath|Poliwrath]] when given a Water Stone. Poliwhirl evolves into [[Politoed|Politoed]] when given a King's Rock. Poliwhirl evolves from [[Poliwag|Poliwag]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,38 +49,18 @@ Poliwhirl evolves into [[Poliwrath|5]] when given a Water Stone. Poliwhirl evolv
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Bulbasaur|8]]| [[Ivysaur|9]]| [[Venusaur|10]]| [[Poliwag|11]]| 
-| [[Poliwhirl|12]]| [[Poliwrath|13]]| [[Politoed|14]]| [[Croagunk|15]]| 
-| [[Toxicroak|16]]| [[Tympole|17]]| [[Palpitoad|18]]| [[Seismitoad|19]]| 
-| [[Froakie|20]]| [[Frogadier|21]]| [[Greninja|22]]| 
+|[[Bulbasaur|Bulbasaur]]|[[Ivysaur|Ivysaur]]|[[Venusaur|Venusaur]]|[[Poliwag|Poliwag]]| 
+|[[Poliwhirl|Poliwhirl]]|[[Poliwrath|Poliwrath]]|[[Politoed|Politoed]]|[[Croagunk|Croagunk]]| 
+|[[Toxicroak|Toxicroak]]|[[Tympole|Tympole]]|[[Palpitoad|Palpitoad]]|[[Seismitoad|Seismitoad]]| 
+|[[Froakie|Froakie]]|[[Frogadier|Frogadier]]|[[Greninja|Greninja]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| River| Swampland| 
 
-[[List of Pokemobs|23]]-------[[Home|24]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[2]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwhirl.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwhirlS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[6]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[7]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[8]: https://github.com/Thutmose/Pokecube/wiki/Bulbasaur
-[9]: https://github.com/Thutmose/Pokecube/wiki/Ivysaur
-[10]: https://github.com/Thutmose/Pokecube/wiki/Venusaur
-[11]: https://github.com/Thutmose/Pokecube/wiki/Poliwag
-[12]: https://github.com/Thutmose/Pokecube/wiki/Poliwhirl
-[13]: https://github.com/Thutmose/Pokecube/wiki/Poliwrath
-[14]: https://github.com/Thutmose/Pokecube/wiki/Politoed
-[15]: https://github.com/Thutmose/Pokecube/wiki/Croagunk
-[16]: https://github.com/Thutmose/Pokecube/wiki/Toxicroak
-[17]: https://github.com/Thutmose/Pokecube/wiki/Tympole
-[18]: https://github.com/Thutmose/Pokecube/wiki/Palpitoad
-[19]: https://github.com/Thutmose/Pokecube/wiki/Seismitoad
-[20]: https://github.com/Thutmose/Pokecube/wiki/Froakie
-[21]: https://github.com/Thutmose/Pokecube/wiki/Frogadier
-[22]: https://github.com/Thutmose/Pokecube/wiki/Greninja
-[23]: pokemobList
-[24]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Poliwhirl.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PoliwhirlS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Gliscor|2]]<- | ->[[Porygon-Z|1]] |
+| [[Gliscor|Gliscor]]<- | ->[[Porygon-Z|Porygon-Z]] |
 # Mamoswine
 | |
 | --- |
 | Type: Ice/Ground
 Number: 473| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mamoswine is a Ice/Ground Pokemob. 
-Mamoswine evolves from [[Piloswine|5]].
+Mamoswine evolves from [[Piloswine|Piloswine]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,9 +52,9 @@ Mamoswine evolves from [[Piloswine|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mankey|6]]| [[Primeape|7]]| [[Swinub|8]]| [[Piloswine|9]]| 
-| [[Spoink|10]]| [[Grumpig|11]]| [[Mamoswine|12]]| [[Tepig|13]]| 
-| [[Pignite|14]]| [[Emboar|15]]| 
+|[[Mankey|Mankey]]|[[Primeape|Primeape]]|[[Swinub|Swinub]]|[[Piloswine|Piloswine]]| 
+|[[Spoink|Spoink]]|[[Grumpig|Grumpig]]|[[Mamoswine|Mamoswine]]|[[Tepig|Tepig]]| 
+|[[Pignite|Pignite]]|[[Emboar|Emboar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,22 +62,9 @@ Mamoswine evolves from [[Piloswine|5]].
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Porygon-Z
-[2]: https://github.com/Thutmose/Pokecube/wiki/Gliscor
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mamoswine.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MamoswineS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
-[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
-[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
-[8]: https://github.com/Thutmose/Pokecube/wiki/Swinub
-[9]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
-[10]: https://github.com/Thutmose/Pokecube/wiki/Spoink
-[11]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
-[12]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
-[13]: https://github.com/Thutmose/Pokecube/wiki/Tepig
-[14]: https://github.com/Thutmose/Pokecube/wiki/Pignite
-[15]: https://github.com/Thutmose/Pokecube/wiki/Emboar
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mamoswine.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MamoswineS.png
+[3]: pokemobList
+[4]: Home

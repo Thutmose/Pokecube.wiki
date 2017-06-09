@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Camerupt|2]]<- | ->[[Spoink|1]] |
+| [[Camerupt|Camerupt]]<- | ->[[Spoink|Spoink]] |
 # Torkoal
 | |
 | --- |
 | Type: Fire
 Number: 324| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Torkoal is a Fire Pokemob. 
 
@@ -50,8 +50,8 @@ Torkoal is a Fire Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Squirtle|5]]| [[Wartortle|6]]| [[Blastoise|7]]| [[Torkoal|8]]| 
-| [[Turtwig|9]]| [[Grotle|10]]| [[Torterra|11]]| 
+|[[Squirtle|Squirtle]]|[[Wartortle|Wartortle]]|[[Blastoise|Blastoise]]|[[Torkoal|Torkoal]]| 
+|[[Turtwig|Turtwig]]|[[Grotle|Grotle]]|[[Torterra|Torterra]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,18 +60,9 @@ Torkoal is a Fire Pokemob.
 | Mesa (Bryce)| Mesa Plateau M| Hell| Jungle M| 
 | Cave| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Spoink
-[2]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torkoal.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorkoalS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Squirtle
-[6]: https://github.com/Thutmose/Pokecube/wiki/Wartortle
-[7]: https://github.com/Thutmose/Pokecube/wiki/Blastoise
-[8]: https://github.com/Thutmose/Pokecube/wiki/Torkoal
-[9]: https://github.com/Thutmose/Pokecube/wiki/Turtwig
-[10]: https://github.com/Thutmose/Pokecube/wiki/Grotle
-[11]: https://github.com/Thutmose/Pokecube/wiki/Torterra
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Torkoal.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TorkoalS.png
+[3]: pokemobList
+[4]: Home

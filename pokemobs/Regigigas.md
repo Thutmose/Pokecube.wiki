@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Palkia|2]]<- | ->[[Giratina|1]] |
+| [[Palkia|Palkia]]<- | ->[[Giratina|Giratina]] |
 # Regigigas
 | |
 | --- |
 | Type: Normal
 Number: 486| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Regigigas is a Normal Pokemob. 
 
@@ -49,14 +49,11 @@ Regigigas is a Normal Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Regigigas|5]]| 
+|[[Regigigas|Regigigas]]| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Giratina
-[2]: https://github.com/Thutmose/Pokecube/wiki/Palkia
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regigigas.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegigigasS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Regigigas
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regigigas.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegigigasS.png
+[3]: pokemobList
+[4]: Home

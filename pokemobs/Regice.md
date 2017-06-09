@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Regirock|2]]<- | ->[[Registeel|1]] |
+| [[Regirock|Regirock]]<- | ->[[Registeel|Registeel]] |
 # Regice
 | |
 | --- |
 | Type: Ice
 Number: 378| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Regice is a Ice Pokemob. 
 
@@ -52,18 +52,15 @@ Regice is a Ice Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Regice|5]]| 
+|[[Regice|Regice]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Cold Taiga M| Taiga M| Ice Mountains| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Registeel
-[2]: https://github.com/Thutmose/Pokecube/wiki/Regirock
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regice.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegiceS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Regice
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Regice.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RegiceS.png
+[3]: pokemobList
+[4]: Home

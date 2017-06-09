@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Mightyena|2]]<- | ->[[Linoone|1]] |
+| [[Mightyena|Mightyena]]<- | ->[[Linoone|Linoone]] |
 # Zigzagoon
 | |
 | --- |
 | Type: Normal
 Number: 263| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Zigzagoon is a Normal Pokemob. 
-Zigzagoon evolves into [[Linoone|5]] at Level 20. 
+Zigzagoon evolves into [[Linoone|Linoone]] at Level 20. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,10 +50,10 @@ Zigzagoon evolves into [[Linoone|5]] at Level 20.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Quilava|6]]| [[Typhlosion|7]]| [[Sentret|8]]| [[Furret|9]]| 
-| [[Sneasel|10]]| [[Zigzagoon|11]]| [[Linoone|12]]| [[Buizel|13]]| 
-| [[Floatzel|14]]| [[Weavile|15]]| [[Oshawott|16]]| [[Dewott|17]]| 
-| [[Samurott|18]]| [[Patrat|19]]| [[Watchog|20]]| 
+|[[Quilava|Quilava]]|[[Typhlosion|Typhlosion]]|[[Sentret|Sentret]]|[[Furret|Furret]]| 
+|[[Sneasel|Sneasel]]|[[Zigzagoon|Zigzagoon]]|[[Linoone|Linoone]]|[[Buizel|Buizel]]| 
+|[[Floatzel|Floatzel]]|[[Weavile|Weavile]]|[[Oshawott|Oshawott]]|[[Dewott|Dewott]]| 
+|[[Samurott|Samurott]]|[[Patrat|Patrat]]|[[Watchog|Watchog]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,27 +63,9 @@ Zigzagoon evolves into [[Linoone|5]] at Level 20.
 | Roofed Forest| Mega Spruce Taiga| Birch Forest| Savanna| 
 | JungleEdge| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[2]: https://github.com/Thutmose/Pokecube/wiki/Mightyena
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zigzagoon.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZigzagoonS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[6]: https://github.com/Thutmose/Pokecube/wiki/Quilava
-[7]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[8]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[9]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[11]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[12]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[13]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[15]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[16]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[17]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[18]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[19]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[20]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Zigzagoon.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ZigzagoonS.png
+[3]: pokemobList
+[4]: Home

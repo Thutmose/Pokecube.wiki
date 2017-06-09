@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Chesnaught|2]]<- | ->[[Braixen|1]] |
+| [[Chesnaught|Chesnaught]]<- | ->[[Braixen|Braixen]] |
 # Fennekin
 | |
 | --- |
 | Type: Fire
 Number: 653| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Fennekin is a Fire Pokemob. 
-Fennekin evolves into [[Braixen|5]] at Level 16. 
+Fennekin evolves into [[Braixen|Braixen]] at Level 16. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,11 +45,11 @@ Fennekin evolves into [[Braixen|5]] at Level 16.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Vulpix|6]]| [[Vulpix|7]]| [[Ninetales|8]]| [[Ninetales|9]]| 
-| [[Eevee|10]]| [[Vaporeon|11]]| [[Jolteon|12]]| [[Flareon|13]]| 
-| [[Espeon|14]]| [[Umbreon|15]]| [[Leafeon|16]]| [[Glaceon|17]]| 
-| [[Zorua|18]]| [[Zoroark|19]]| [[Fennekin|20]]| [[Braixen|21]]| 
-| [[Delphox|22]]| [[Sylveon|23]]| 
+|[[Vulpix|Vulpix]]|[[Vulpix|Vulpix]]|[[Ninetales|Ninetales]]|[[Ninetales|Ninetales]]| 
+|[[Eevee|Eevee]]|[[Vaporeon|Vaporeon]]|[[Jolteon|Jolteon]]|[[Flareon|Flareon]]| 
+|[[Espeon|Espeon]]|[[Umbreon|Umbreon]]|[[Leafeon|Leafeon]]|[[Glaceon|Glaceon]]| 
+|[[Zorua|Zorua]]|[[Zoroark|Zoroark]]|[[Fennekin|Fennekin]]|[[Braixen|Braixen]]| 
+|[[Delphox|Delphox]]|[[Sylveon|Sylveon]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,30 +60,9 @@ Fennekin evolves into [[Braixen|5]] at Level 16.
 | Mega Spruce Taiga| Mega Taiga| Birch Forest| Taiga| 
 | JungleEdge| 
 
-[[List of Pokemobs|24]]-------[[Home|25]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Braixen
-[2]: https://github.com/Thutmose/Pokecube/wiki/Chesnaught
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Fennekin.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FennekinS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Braixen
-[6]: https://github.com/Thutmose/Pokecube/wiki/Vulpix
-[7]: https://github.com/Thutmose/Pokecube/wiki/Vulpix%20Alola
-[8]: https://github.com/Thutmose/Pokecube/wiki/Ninetales
-[9]: https://github.com/Thutmose/Pokecube/wiki/Ninetales%20Alola
-[10]: https://github.com/Thutmose/Pokecube/wiki/Eevee
-[11]: https://github.com/Thutmose/Pokecube/wiki/Vaporeon
-[12]: https://github.com/Thutmose/Pokecube/wiki/Jolteon
-[13]: https://github.com/Thutmose/Pokecube/wiki/Flareon
-[14]: https://github.com/Thutmose/Pokecube/wiki/Espeon
-[15]: https://github.com/Thutmose/Pokecube/wiki/Umbreon
-[16]: https://github.com/Thutmose/Pokecube/wiki/Leafeon
-[17]: https://github.com/Thutmose/Pokecube/wiki/Glaceon
-[18]: https://github.com/Thutmose/Pokecube/wiki/Zorua
-[19]: https://github.com/Thutmose/Pokecube/wiki/Zoroark
-[20]: https://github.com/Thutmose/Pokecube/wiki/Fennekin
-[21]: https://github.com/Thutmose/Pokecube/wiki/Braixen
-[22]: https://github.com/Thutmose/Pokecube/wiki/Delphox
-[23]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
-[24]: pokemobList
-[25]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Fennekin.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/FennekinS.png
+[3]: pokemobList
+[4]: Home

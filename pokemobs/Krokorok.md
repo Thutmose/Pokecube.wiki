@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Sandile|2]]<- | ->[[Krookodile|1]] |
+| [[Sandile|Sandile]]<- | ->[[Krookodile|Krookodile]] |
 # Krokorok
 | |
 | --- |
 | Type: Ground/Dark
 Number: 552| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Krokorok is a Ground/Dark Pokemob. 
-Krokorok evolves into [[Krookodile|5]] at Level 40. Krokorok evolves from [[Sandile|6]].
+Krokorok evolves into [[Krookodile|Krookodile]] at Level 40. Krokorok evolves from [[Sandile|Sandile]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,27 +52,17 @@ Krokorok evolves into [[Krookodile|5]] at Level 40. Krokorok evolves from [[Sand
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Totodile|7]]| [[Croconaw|8]]| [[Feraligatr|9]]| [[Sandile|10]]| 
-| [[Krokorok|11]]| [[Krookodile|12]]| 
+|[[Totodile|Totodile]]|[[Croconaw|Croconaw]]|[[Feraligatr|Feraligatr]]|[[Sandile|Sandile]]| 
+|[[Krokorok|Krokorok]]|[[Krookodile|Krookodile]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Desert| Mesa Plateau| Desert M| DesertHills| 
 | Mesa| Mesa Plateau F| Cave| 
 
-[[List of Pokemobs|13]]-------[[Home|14]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
-[2]: https://github.com/Thutmose/Pokecube/wiki/Sandile
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
-[6]: https://github.com/Thutmose/Pokecube/wiki/Sandile
-[7]: https://github.com/Thutmose/Pokecube/wiki/Totodile
-[8]: https://github.com/Thutmose/Pokecube/wiki/Croconaw
-[9]: https://github.com/Thutmose/Pokecube/wiki/Feraligatr
-[10]: https://github.com/Thutmose/Pokecube/wiki/Sandile
-[11]: https://github.com/Thutmose/Pokecube/wiki/Krokorok
-[12]: https://github.com/Thutmose/Pokecube/wiki/Krookodile
-[13]: pokemobList
-[14]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Krokorok.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/KrokorokS.png
+[3]: pokemobList
+[4]: Home

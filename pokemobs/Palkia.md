@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Dialga|2]]<- | ->[[Regigigas|1]] |
+| [[Dialga|Dialga]]<- | ->[[Regigigas|Regigigas]] |
 # Palkia
 | |
 | --- |
 | Type: Water/Dragon
 Number: 484| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Palkia is a Water/Dragon Pokemob. 
 
@@ -51,14 +51,11 @@ Palkia is a Water/Dragon Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Palkia|5]]| 
+|[[Palkia|Palkia]]| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Regigigas
-[2]: https://github.com/Thutmose/Pokecube/wiki/Dialga
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palkia.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalkiaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Palkia
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palkia.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalkiaS.png
+[3]: pokemobList
+[4]: Home

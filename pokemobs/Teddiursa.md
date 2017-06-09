@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Sneasel|2]]<- | ->[[Ursaring|1]] |
+| [[Sneasel|Sneasel]]<- | ->[[Ursaring|Ursaring]] |
 # Teddiursa
 | |
 | --- |
 | Type: Normal
 Number: 216| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Teddiursa is a Normal Pokemob. 
-Teddiursa evolves into [[Ursaring|5]] at Level 30. 
+Teddiursa evolves into [[Ursaring|Ursaring]] at Level 30. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,7 +52,7 @@ Teddiursa evolves into [[Ursaring|5]] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Teddiursa|6]]| [[Ursaring|7]]| [[Cubchoo|8]]| [[Beartic|9]]| 
+|[[Teddiursa|Teddiursa]]|[[Ursaring|Ursaring]]|[[Cubchoo|Cubchoo]]|[[Beartic|Beartic]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,16 +60,9 @@ Teddiursa evolves into [[Ursaring|5]] at Level 30.
 | Cold Taiga Hills| Cold Taiga| Mega Taiga| Taiga| 
 | Cave| 
 
-[[List of Pokemobs|10]]-------[[Home|11]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
-[2]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Teddiursa.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TeddiursaS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
-[6]: https://github.com/Thutmose/Pokecube/wiki/Teddiursa
-[7]: https://github.com/Thutmose/Pokecube/wiki/Ursaring
-[8]: https://github.com/Thutmose/Pokecube/wiki/Cubchoo
-[9]: https://github.com/Thutmose/Pokecube/wiki/Beartic
-[10]: pokemobList
-[11]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Teddiursa.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/TeddiursaS.png
+[3]: pokemobList
+[4]: Home

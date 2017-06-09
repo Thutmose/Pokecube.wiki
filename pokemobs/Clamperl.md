@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Walrein|2]]<- | ->[[Huntail|1]] |
+| [[Walrein|Walrein]]<- | ->[[Huntail|Huntail]] |
 # Clamperl
 | |
 | --- |
 | Type: Water
 Number: 366| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Clamperl is a Water Pokemob. 
-Clamperl evolves into [[Huntail|5]] when given a Flint. Clamperl evolves into [[Gorebyss|6]] when given a Feather. 
+Clamperl evolves into [[Huntail|Huntail]] when given a Flint. Clamperl evolves into [[Gorebyss|Gorebyss]] when given a Feather. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -33,25 +33,19 @@ Clamperl evolves into [[Huntail|5]] when given a Flint. Clamperl evolves into [[
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Shellder|7]]| [[Cloyster|8]]| [[Clamperl|9]]| [[Huntail|10]]| 
-| [[Gorebyss|11]]| 
+|[[Shellder|Shellder]]|[[Cloyster|Cloyster]]|[[Goldeen|Goldeen]]|[[Seaking|Seaking]]| 
+|[[Magikarp|Magikarp]]|[[Chinchou|Chinchou]]|[[Lanturn|Lanturn]]|[[Qwilfish|Qwilfish]]| 
+|[[Remoraid|Remoraid]]|[[Carvanha|Carvanha]]|[[Sharpedo|Sharpedo]]|[[Barboach|Barboach]]| 
+|[[Whiscash|Whiscash]]|[[Feebas|Feebas]]|[[Clamperl|Clamperl]]|[[Huntail|Huntail]]| 
+|[[Gorebyss|Gorebyss]]|[[Relicanth|Relicanth]]|[[Alomomola|Alomomola]]|[[Stunfisk|Stunfisk]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| Deep Ocean| Cave| 
 
-[[List of Pokemobs|12]]-------[[Home|13]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[2]: https://github.com/Thutmose/Pokecube/wiki/Walrein
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clamperl.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClamperlS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[6]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[7]: https://github.com/Thutmose/Pokecube/wiki/Shellder
-[8]: https://github.com/Thutmose/Pokecube/wiki/Cloyster
-[9]: https://github.com/Thutmose/Pokecube/wiki/Clamperl
-[10]: https://github.com/Thutmose/Pokecube/wiki/Huntail
-[11]: https://github.com/Thutmose/Pokecube/wiki/Gorebyss
-[12]: pokemobList
-[13]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Clamperl.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/ClamperlS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Seaking|2]]<- | ->[[Starmie|1]] |
+| [[Seaking|Seaking]]<- | ->[[Starmie|Starmie]] |
 # Staryu
 | |
 | --- |
 | Type: Water
 Number: 120| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Staryu is a Water Pokemob. 
-Staryu evolves into [[Starmie|5]] when given a Water Stone. 
+Staryu evolves into [[Starmie|Starmie]] when given a Water Stone. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,22 +51,16 @@ Staryu evolves into [[Starmie|5]] when given a Water Stone.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Staryu|6]]| [[Starmie|7]]| [[Cleffa|8]]| 
+|[[Staryu|Staryu]]|[[Starmie|Starmie]]|[[Cleffa|Cleffa]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Ocean| MushroomIslandShore| Stone Beach| 
 | Cold Beach| Deep Ocean| Beach| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Starmie
-[2]: https://github.com/Thutmose/Pokecube/wiki/Seaking
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Staryu.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StaryuS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Starmie
-[6]: https://github.com/Thutmose/Pokecube/wiki/Staryu
-[7]: https://github.com/Thutmose/Pokecube/wiki/Starmie
-[8]: https://github.com/Thutmose/Pokecube/wiki/Cleffa
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Staryu.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/StaryuS.png
+[3]: pokemobList
+[4]: Home

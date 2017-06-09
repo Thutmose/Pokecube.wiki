@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Emboar|2]]<- | ->[[Dewott|1]] |
+| [[Emboar|Emboar]]<- | ->[[Dewott|Dewott]] |
 # Oshawott
 | |
 | --- |
 | Type: Water
 Number: 501| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Oshawott is a Water Pokemob. 
-Oshawott evolves into [[Dewott|5]] at Level 17. 
+Oshawott evolves into [[Dewott|Dewott]] at Level 17. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,36 +45,18 @@ Oshawott evolves into [[Dewott|5]] at Level 17.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Quilava|6]]| [[Typhlosion|7]]| [[Furret|8]]| [[Sneasel|9]]| 
-| [[Zigzagoon|10]]| [[Linoone|11]]| [[Buizel|12]]| [[Floatzel|13]]| 
-| [[Weavile|14]]| [[Oshawott|15]]| [[Dewott|16]]| [[Samurott|17]]| 
-| [[Patrat|18]]| [[Watchog|19]]| [[Sentret|20]]| 
+|[[Quilava|Quilava]]|[[Typhlosion|Typhlosion]]|[[Furret|Furret]]|[[Sneasel|Sneasel]]| 
+|[[Zigzagoon|Zigzagoon]]|[[Linoone|Linoone]]|[[Buizel|Buizel]]|[[Floatzel|Floatzel]]| 
+|[[Weavile|Weavile]]|[[Oshawott|Oshawott]]|[[Dewott|Dewott]]|[[Samurott|Samurott]]| 
+|[[Patrat|Patrat]]|[[Watchog|Watchog]]|[[Sentret|Sentret]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[[List of Pokemobs|21]]-------[[Home|22]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[2]: https://github.com/Thutmose/Pokecube/wiki/Emboar
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oshawott.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OshawottS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[6]: https://github.com/Thutmose/Pokecube/wiki/Quilava
-[7]: https://github.com/Thutmose/Pokecube/wiki/Typhlosion
-[8]: https://github.com/Thutmose/Pokecube/wiki/Furret
-[9]: https://github.com/Thutmose/Pokecube/wiki/Sneasel
-[10]: https://github.com/Thutmose/Pokecube/wiki/Zigzagoon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Linoone
-[12]: https://github.com/Thutmose/Pokecube/wiki/Buizel
-[13]: https://github.com/Thutmose/Pokecube/wiki/Floatzel
-[14]: https://github.com/Thutmose/Pokecube/wiki/Weavile
-[15]: https://github.com/Thutmose/Pokecube/wiki/Oshawott
-[16]: https://github.com/Thutmose/Pokecube/wiki/Dewott
-[17]: https://github.com/Thutmose/Pokecube/wiki/Samurott
-[18]: https://github.com/Thutmose/Pokecube/wiki/Patrat
-[19]: https://github.com/Thutmose/Pokecube/wiki/Watchog
-[20]: https://github.com/Thutmose/Pokecube/wiki/Sentret
-[21]: pokemobList
-[22]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Oshawott.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/OshawottS.png
+[3]: pokemobList
+[4]: Home

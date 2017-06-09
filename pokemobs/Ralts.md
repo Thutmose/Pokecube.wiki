@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Pelipper|2]]<- | ->[[Kirlia|1]] |
+| [[Pelipper|Pelipper]]<- | ->[[Kirlia|Kirlia]] |
 # Ralts
 | |
 | --- |
 | Type: Psychic/Fairy
 Number: 280| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Ralts is a Psychic/Fairy Pokemob. 
-Ralts evolves into [[Kirlia|5]] at Level 20. 
+Ralts evolves into [[Kirlia|Kirlia]] at Level 20. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,35 +54,18 @@ Ralts evolves into [[Kirlia|5]] at Level 20.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Kadabra|6]]| [[Alakazam|7]]| [[Machop|8]]| [[Machoke|9]]| 
-| [[Machamp|10]]| [[Mr. Mime|11]]| [[Jynx|12]]| [[Ralts|13]]| 
-| [[Kirlia|14]]| [[Gardevoir|15]]| [[Gallade|16]]| [[Abra|17]]| 
-| [[Smoochum|18]]| [[Mime Jr.|19]]| 
+|[[Abra|Abra]]|[[Kadabra|Kadabra]]|[[Alakazam|Alakazam]]|[[Machop|Machop]]| 
+|[[Machoke|Machoke]]|[[Machamp|Machamp]]|[[Mr. Mime|Mr. Mime]]|[[Jynx|Jynx]]| 
+|[[Smoochum|Smoochum]]|[[Ralts|Ralts]]|[[Kirlia|Kirlia]]|[[Gardevoir|Gardevoir]]| 
+|[[Mime Jr.|Mime Jr.]]|[[Gallade|Gallade]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Village| 
 
-[[List of Pokemobs|20]]-------[[Home|21]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[2]: https://github.com/Thutmose/Pokecube/wiki/Pelipper
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ralts.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaltsS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[6]: https://github.com/Thutmose/Pokecube/wiki/Kadabra
-[7]: https://github.com/Thutmose/Pokecube/wiki/Alakazam
-[8]: https://github.com/Thutmose/Pokecube/wiki/Machop
-[9]: https://github.com/Thutmose/Pokecube/wiki/Machoke
-[10]: https://github.com/Thutmose/Pokecube/wiki/Machamp
-[11]: https://github.com/Thutmose/Pokecube/wiki/Mr.%20Mime
-[12]: https://github.com/Thutmose/Pokecube/wiki/Jynx
-[13]: https://github.com/Thutmose/Pokecube/wiki/Ralts
-[14]: https://github.com/Thutmose/Pokecube/wiki/Kirlia
-[15]: https://github.com/Thutmose/Pokecube/wiki/Gardevoir
-[16]: https://github.com/Thutmose/Pokecube/wiki/Gallade
-[17]: https://github.com/Thutmose/Pokecube/wiki/Abra
-[18]: https://github.com/Thutmose/Pokecube/wiki/Smoochum
-[19]: https://github.com/Thutmose/Pokecube/wiki/Mime%20Jr.
-[20]: pokemobList
-[21]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Ralts.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/RaltsS.png
+[3]: pokemobList
+[4]: Home

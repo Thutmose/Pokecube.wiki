@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Sandygast|2]]<- | ->[[Mimikyu|1]] |
+| [[Sandygast|Sandygast]]<- | ->[[Mimikyu|Mimikyu]] |
 # Palossand
 | |
 | --- |
 | Type: Ghost/Ground
 Number: 770| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Palossand is a Ghost/Ground Pokemob. 
-Palossand evolves from [[Sandygast|5]].
+Palossand evolves from [[Sandygast|Sandygast]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,7 +46,7 @@ Palossand evolves from [[Sandygast|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Sandygast|6]]| [[Palossand|7]]| 
+|[[Palossand|Palossand]]|[[Sandygast|Sandygast]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -54,14 +54,9 @@ Palossand evolves from [[Sandygast|5]].
 | Desert M| DesertHills| Mesa| Mesa Plateau F| 
 | Beach| 
 
-[[List of Pokemobs|8]]-------[[Home|9]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Mimikyu
-[2]: https://github.com/Thutmose/Pokecube/wiki/Sandygast
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palossand.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalossandS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Sandygast
-[6]: https://github.com/Thutmose/Pokecube/wiki/Sandygast
-[7]: https://github.com/Thutmose/Pokecube/wiki/Palossand
-[8]: pokemobList
-[9]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Palossand.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/PalossandS.png
+[3]: pokemobList
+[4]: Home

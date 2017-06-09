@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Golduck|2]]<- | ->[[Primeape|1]] |
+| [[Golduck|Golduck]]<- | ->[[Primeape|Primeape]] |
 # Mankey
 | |
 | --- |
 | Type: Fighting
 Number: 056| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Mankey is a Fighting Pokemob. 
-Mankey evolves into [[Primeape|5]] at Level 28. 
+Mankey evolves into [[Primeape|Primeape]] at Level 28. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -55,11 +55,11 @@ Mankey evolves into [[Primeape|5]] at Level 28.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mankey|6]]| [[Primeape|7]]| [[Aipom|8]]| [[Swinub|9]]| 
-| [[Piloswine|10]]| [[Slakoth|11]]| [[Vigoroth|12]]| [[Slaking|13]]| 
-| [[Spoink|14]]| [[Grumpig|15]]| [[Chimchar|16]]| [[Monferno|17]]| 
-| [[Infernape|18]]| [[Ambipom|19]]| [[Mamoswine|20]]| [[Tepig|21]]| 
-| [[Pignite|22]]| [[Emboar|23]]| 
+|[[Mankey|Mankey]]|[[Primeape|Primeape]]|[[Aipom|Aipom]]|[[Swinub|Swinub]]| 
+|[[Piloswine|Piloswine]]|[[Slakoth|Slakoth]]|[[Vigoroth|Vigoroth]]|[[Slaking|Slaking]]| 
+|[[Spoink|Spoink]]|[[Grumpig|Grumpig]]|[[Chimchar|Chimchar]]|[[Monferno|Monferno]]| 
+|[[Infernape|Infernape]]|[[Ambipom|Ambipom]]|[[Mamoswine|Mamoswine]]|[[Tepig|Tepig]]| 
+|[[Pignite|Pignite]]|[[Emboar|Emboar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,30 +67,9 @@ Mankey evolves into [[Primeape|5]] at Level 28.
 | Roofed Forest M| Birch Forest M| ForestHills| Birch Forest Hills M| 
 | Roofed Forest| Mega Spruce Taiga| Birch Forest| JungleEdge| 
 
-[[List of Pokemobs|24]]-------[[Home|25]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Primeape
-[2]: https://github.com/Thutmose/Pokecube/wiki/Golduck
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mankey.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MankeyS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Primeape
-[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
-[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
-[8]: https://github.com/Thutmose/Pokecube/wiki/Aipom
-[9]: https://github.com/Thutmose/Pokecube/wiki/Swinub
-[10]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
-[11]: https://github.com/Thutmose/Pokecube/wiki/Slakoth
-[12]: https://github.com/Thutmose/Pokecube/wiki/Vigoroth
-[13]: https://github.com/Thutmose/Pokecube/wiki/Slaking
-[14]: https://github.com/Thutmose/Pokecube/wiki/Spoink
-[15]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
-[16]: https://github.com/Thutmose/Pokecube/wiki/Chimchar
-[17]: https://github.com/Thutmose/Pokecube/wiki/Monferno
-[18]: https://github.com/Thutmose/Pokecube/wiki/Infernape
-[19]: https://github.com/Thutmose/Pokecube/wiki/Ambipom
-[20]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
-[21]: https://github.com/Thutmose/Pokecube/wiki/Tepig
-[22]: https://github.com/Thutmose/Pokecube/wiki/Pignite
-[23]: https://github.com/Thutmose/Pokecube/wiki/Emboar
-[24]: pokemobList
-[25]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Mankey.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MankeyS.png
+[3]: pokemobList
+[4]: Home

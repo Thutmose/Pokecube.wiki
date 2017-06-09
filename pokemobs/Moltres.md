@@ -1,13 +1,13 @@
 | | | 
 | --- | --- | 
-| [[Zapdos|2]]<- | ->[[Dratini|1]] |
+| [[Zapdos|Zapdos]]<- | ->[[Dratini|Dratini]] |
 # Moltres
 | |
 | --- |
 | Type: Fire/Flying
 Number: 146| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Moltres is a Fire/Flying Pokemob. 
 
@@ -50,7 +50,7 @@ Moltres is a Fire/Flying Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Moltres|5]]| 
+|[[Moltres|Moltres]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,12 +59,9 @@ Moltres is a Fire/Flying Pokemob.
 | Ice Mountains| Birch Forest Hills M| Extreme Hills+ M| Mesa (Bryce)| 
 | Mesa Plateau M| Jungle M| 
 
-[[List of Pokemobs|6]]-------[[Home|7]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Dratini
-[2]: https://github.com/Thutmose/Pokecube/wiki/Zapdos
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Moltres.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MoltresS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Moltres
-[6]: pokemobList
-[7]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Moltres.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/MoltresS.png
+[3]: pokemobList
+[4]: Home

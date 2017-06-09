@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Magcargo|2]]<- | ->[[Piloswine|1]] |
+| [[Magcargo|Magcargo]]<- | ->[[Piloswine|Piloswine]] |
 # Swinub
 | |
 | --- |
 | Type: Ice/Ground
 Number: 220| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Swinub is a Ice/Ground Pokemob. 
-Swinub evolves into [[Piloswine|5]] at Level 33. 
+Swinub evolves into [[Piloswine|Piloswine]] at Level 33. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,9 +45,9 @@ Swinub evolves into [[Piloswine|5]] at Level 33.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Mankey|6]]| [[Primeape|7]]| [[Swinub|8]]| [[Piloswine|9]]| 
-| [[Spoink|10]]| [[Grumpig|11]]| [[Mamoswine|12]]| [[Tepig|13]]| 
-| [[Pignite|14]]| [[Emboar|15]]| 
+|[[Mankey|Mankey]]|[[Primeape|Primeape]]|[[Swinub|Swinub]]|[[Piloswine|Piloswine]]| 
+|[[Spoink|Spoink]]|[[Grumpig|Grumpig]]|[[Mamoswine|Mamoswine]]|[[Tepig|Tepig]]| 
+|[[Pignite|Pignite]]|[[Emboar|Emboar]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -55,22 +55,9 @@ Swinub evolves into [[Piloswine|5]] at Level 33.
 | Cold Beach| Ice Mountains| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga| Cave| 
 
-[[List of Pokemobs|16]]-------[[Home|17]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
-[2]: https://github.com/Thutmose/Pokecube/wiki/Magcargo
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swinub.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwinubS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
-[6]: https://github.com/Thutmose/Pokecube/wiki/Mankey
-[7]: https://github.com/Thutmose/Pokecube/wiki/Primeape
-[8]: https://github.com/Thutmose/Pokecube/wiki/Swinub
-[9]: https://github.com/Thutmose/Pokecube/wiki/Piloswine
-[10]: https://github.com/Thutmose/Pokecube/wiki/Spoink
-[11]: https://github.com/Thutmose/Pokecube/wiki/Grumpig
-[12]: https://github.com/Thutmose/Pokecube/wiki/Mamoswine
-[13]: https://github.com/Thutmose/Pokecube/wiki/Tepig
-[14]: https://github.com/Thutmose/Pokecube/wiki/Pignite
-[15]: https://github.com/Thutmose/Pokecube/wiki/Emboar
-[16]: pokemobList
-[17]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Swinub.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SwinubS.png
+[3]: pokemobList
+[4]: Home

@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Eelektross|2]]<- | ->[[Lampent|1]] |
+| [[Eelektross|Eelektross]]<- | ->[[Lampent|Lampent]] |
 # Litwick
 | |
 | --- |
 | Type: Ghost/Fire
 Number: 607| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Litwick is a Ghost/Fire Pokemob. 
-Litwick evolves into [[Lampent|5]] at Level 41. 
+Litwick evolves into [[Lampent|Lampent]] at Level 41. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,21 +47,15 @@ Litwick evolves into [[Lampent|5]] at Level 41.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Litwick|6]]| [[Lampent|7]]| [[Chandelure|8]]| 
+|[[Litwick|Litwick]]|[[Lampent|Lampent]]|[[Chandelure|Chandelure]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest M| Roofed Forest| Hell| 
 
-[[List of Pokemobs|9]]-------[[Home|10]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Lampent
-[2]: https://github.com/Thutmose/Pokecube/wiki/Eelektross
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Litwick.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LitwickS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Lampent
-[6]: https://github.com/Thutmose/Pokecube/wiki/Litwick
-[7]: https://github.com/Thutmose/Pokecube/wiki/Lampent
-[8]: https://github.com/Thutmose/Pokecube/wiki/Chandelure
-[9]: pokemobList
-[10]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Litwick.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/LitwickS.png
+[3]: pokemobList
+[4]: Home

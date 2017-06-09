@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Rapidash|2]]<- | ->[[Slowbro|1]] |
+| [[Rapidash|Rapidash]]<- | ->[[Slowbro|Slowbro]] |
 # Slowpoke
 | |
 | --- |
 | Type: Water/Psychic
 Number: 079| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Slowpoke is a Water/Psychic Pokemob. 
-Slowpoke evolves into [[Slowbro|5]] at Level 37. Slowpoke evolves into [[Slowking|6]] when given a King's Rock. 
+Slowpoke evolves into [[Slowbro|Slowbro]] at Level 37. Slowpoke evolves into [[Slowking|Slowking]] when given a King's Rock. 
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,14 +52,14 @@ Slowpoke evolves into [[Slowbro|5]] at Level 37. Slowpoke evolves into [[Slowkin
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Charmander|7]]| [[Charmeleon|8]]| [[Charizard|9]]| [[Slowpoke|10]]| 
-| [[Slowbro|11]]| [[Mega Slowbro|12]]| [[Krabby|13]]| [[Kingler|14]]| 
-| [[Mareep|15]]| [[Flaaffy|16]]| [[Ampharos|17]]| [[Slowking|18]]| 
-| [[Girafarig|19]]| [[Stantler|20]]| [[Treecko|21]]| [[Grovyle|22]]| 
-| [[Sceptile|23]]| [[Mega Sceptile|24]]| [[Numel|25]]| [[Camerupt|26]]| 
-| [[Corphish|27]]| [[Crawdaunt|28]]| [[Hippopotas|29]]| [[Hippowdon|30]]| 
-| [[Hippowdon|31]]| [[Dwebble|32]]| [[Crustle|33]]| [[Deerling|34]]| 
-| [[Sawsbuck|35]]| 
+|[[Charmander|Charmander]]|[[Charmeleon|Charmeleon]]|[[Charizard|Charizard]]|[[Slowpoke|Slowpoke]]| 
+|[[Mega Slowbro|Mega Slowbro]]|[[Slowbro|Slowbro]]|[[Krabby|Krabby]]|[[Kingler|Kingler]]| 
+|[[Mareep|Mareep]]|[[Flaaffy|Flaaffy]]|[[Ampharos|Ampharos]]|[[Slowking|Slowking]]| 
+|[[Girafarig|Girafarig]]|[[Stantler|Stantler]]|[[Treecko|Treecko]]|[[Grovyle|Grovyle]]| 
+|[[Sceptile|Sceptile]]|[[Mega Sceptile|Mega Sceptile]]|[[Numel|Numel]]|[[Camerupt|Camerupt]]| 
+|[[Corphish|Corphish]]|[[Crawdaunt|Crawdaunt]]|[[Hippopotas|Hippopotas]]|[[Hippowdon|Hippowdon]]| 
+|[[Hippowdon|Hippowdon]]|[[Dwebble|Dwebble]]|[[Crustle|Crustle]]|[[Deerling|Deerling]]| 
+|[[Sawsbuck|Sawsbuck]]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -80,42 +80,9 @@ Slowpoke evolves into [[Slowbro|5]] at Level 37. Slowpoke evolves into [[Slowkin
 | Taiga| Savanna| Mesa Plateau F| Beach| 
 | Jungle M| JungleEdge| Lake| Cave| 
 
-[[List of Pokemobs|36]]-------[[Home|37]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[2]: https://github.com/Thutmose/Pokecube/wiki/Rapidash
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowpoke.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowpokeS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[6]: https://github.com/Thutmose/Pokecube/wiki/Slowking
-[7]: https://github.com/Thutmose/Pokecube/wiki/Charmander
-[8]: https://github.com/Thutmose/Pokecube/wiki/Charmeleon
-[9]: https://github.com/Thutmose/Pokecube/wiki/Charizard
-[10]: https://github.com/Thutmose/Pokecube/wiki/Slowpoke
-[11]: https://github.com/Thutmose/Pokecube/wiki/Slowbro
-[12]: https://github.com/Thutmose/Pokecube/wiki/Slowbro%20Mega
-[13]: https://github.com/Thutmose/Pokecube/wiki/Krabby
-[14]: https://github.com/Thutmose/Pokecube/wiki/Kingler
-[15]: https://github.com/Thutmose/Pokecube/wiki/Mareep
-[16]: https://github.com/Thutmose/Pokecube/wiki/Flaaffy
-[17]: https://github.com/Thutmose/Pokecube/wiki/Ampharos
-[18]: https://github.com/Thutmose/Pokecube/wiki/Slowking
-[19]: https://github.com/Thutmose/Pokecube/wiki/Girafarig
-[20]: https://github.com/Thutmose/Pokecube/wiki/Stantler
-[21]: https://github.com/Thutmose/Pokecube/wiki/Treecko
-[22]: https://github.com/Thutmose/Pokecube/wiki/Grovyle
-[23]: https://github.com/Thutmose/Pokecube/wiki/Sceptile
-[24]: https://github.com/Thutmose/Pokecube/wiki/Sceptile%20Mega
-[25]: https://github.com/Thutmose/Pokecube/wiki/Numel
-[26]: https://github.com/Thutmose/Pokecube/wiki/Camerupt
-[27]: https://github.com/Thutmose/Pokecube/wiki/Corphish
-[28]: https://github.com/Thutmose/Pokecube/wiki/Crawdaunt
-[29]: https://github.com/Thutmose/Pokecube/wiki/Hippopotas
-[30]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon
-[31]: https://github.com/Thutmose/Pokecube/wiki/Hippowdon%20Female
-[32]: https://github.com/Thutmose/Pokecube/wiki/Dwebble
-[33]: https://github.com/Thutmose/Pokecube/wiki/Crustle
-[34]: https://github.com/Thutmose/Pokecube/wiki/Deerling
-[35]: https://github.com/Thutmose/Pokecube/wiki/Sawsbuck
-[36]: pokemobList
-[37]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Slowpoke.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/SlowpokeS.png
+[3]: pokemobList
+[4]: Home

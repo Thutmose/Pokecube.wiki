@@ -1,16 +1,16 @@
 | | | 
 | --- | --- | 
-| [[Amaura|2]]<- | ->[[Sylveon|1]] |
+| [[Amaura|Amaura]]<- | ->[[Sylveon|Sylveon]] |
 # Aurorus
 | |
 | --- |
 | Type: Rock/Ice
 Number: 699| 
 
-![][3]![][4]
+![][1]![][2]
 ## Description
 Aurorus is a Rock/Ice Pokemob. 
-Aurorus evolves from [[Amaura|5]].
+Aurorus evolves from [[Amaura|Amaura]].
 
 ## Natural Moves List
 | Level | Move | 
@@ -54,25 +54,13 @@ Aurorus evolves from [[Amaura|5]].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [[Tropius|6]]| [[Cranidos|7]]| [[Rampardos|8]]| [[Shieldon|9]]| 
-| [[Bastiodon|10]]| [[Tyrunt|11]]| [[Tyrantrum|12]]| [[Amaura|13]]| 
-| [[Aurorus|14]]| 
+|[[Tropius|Tropius]]|[[Cranidos|Cranidos]]|[[Rampardos|Rampardos]]|[[Shieldon|Shieldon]]| 
+|[[Bastiodon|Bastiodon]]|[[Tyrunt|Tyrunt]]|[[Tyrantrum|Tyrantrum]]|[[Amaura|Amaura]]| 
+|[[Aurorus|Aurorus]]| 
 
-[[List of Pokemobs|15]]-------[[Home|16]]
+[[List of Pokemobs|3]]-------[[Home|4]]
 
-[1]: https://github.com/Thutmose/Pokecube/wiki/Sylveon
-[2]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[3]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aurorus.png
-[4]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AurorusS.png
-[5]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[6]: https://github.com/Thutmose/Pokecube/wiki/Tropius
-[7]: https://github.com/Thutmose/Pokecube/wiki/Cranidos
-[8]: https://github.com/Thutmose/Pokecube/wiki/Rampardos
-[9]: https://github.com/Thutmose/Pokecube/wiki/Shieldon
-[10]: https://github.com/Thutmose/Pokecube/wiki/Bastiodon
-[11]: https://github.com/Thutmose/Pokecube/wiki/Tyrunt
-[12]: https://github.com/Thutmose/Pokecube/wiki/Tyrantrum
-[13]: https://github.com/Thutmose/Pokecube/wiki/Amaura
-[14]: https://github.com/Thutmose/Pokecube/wiki/Aurorus
-[15]: pokemobList
-[16]: Home
+[1]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/Aurorus.png
+[2]: https://raw.githubusercontent.com/wiki/Thutmose/Pokecube/pokemobs/img/AurorusS.png
+[3]: pokemobList
+[4]: Home
