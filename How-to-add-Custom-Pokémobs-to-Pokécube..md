@@ -1,10 +1,11 @@
 # How to add new Pokémobs to Pokécube, using only resource packs.
 
 ## Step 1: Prepare a basic resource pack.
-Here are some sample packs:
-[<Adding New Mobs>](https://github.com/Thutmose/Pokecube-Mobs/raw/master/Adding%20New%20Mobs.zip)
+Here is a sample pack:
 
-The most important thing to have in the packs, are the _mobs_.<json/xml> (database file) to define the new pokedex entries to add, only 1 of these is needed per pack, but you may use multiple if you wish, even if the pack needs to have multiple locations to put the rest of the files.
+[Adding New Mobs](https://github.com/Thutmose/Pokecube-Mobs/raw/master/Adding%20New%20Mobs.zip)
+
+The most important thing to have in the packs, are the \_mobs\_.<json/xml> (database file) to define the new pokedex entries to add, only 1 of these is needed per pack, but you may use multiple if you wish, even if the pack needs to have multiple locations to put the rest of the files.
 
 If you are adding a form for an existing pokemob, you only need to define the parts of the entry which are different from the base, as the rest will be copied over.  Required values are pokedex number (to know who the base is, or who this new mob is) and name.
 
@@ -52,7 +53,7 @@ If your mob is an alternate form, and uses the same model, then you will need to
 Then you need to add the customTex file, and format it as you see above, that is an example for bulbasaur, where the custom textures are "bulbasaur red.png", "bulbasaur blue.png" and "bulbasaur yellow.png".
 
 ### Lang file.
-To prevent the mobs from being called "pkmn.<name>.name" you need to make a custom lang file and include it in the resource pack.  The provided template pack has an example of this.
+To prevent the mobs from being called "pkmn.\<name\>.name" you need to make a custom lang file and include it in the resource pack.  The provided template pack has an example of this.
 
 ## Step 3: assembling your resource pack.
 Once you have all the needed files, you should place them in their corresponding locations, then make the zip for the resource file, and place it in the resourcepacks folder for minecraft.  If you are doing this for a server, you will need to make the resourcepacks folder first, then place it in there.
