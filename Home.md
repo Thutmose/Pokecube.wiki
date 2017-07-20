@@ -16,7 +16,7 @@ More to be added here eventually.
 
 [Adding your own Pokémobs](https://github.com/Thutmose/Pokecube/wiki/How-to-add-Custom-Pok%C3%A9mobs-to-Pok%C3%A9cube.)
 
-[Help add animations for your favorite pokemon](https://github.com/Thutmose/Pokecube/wiki/Making-Animations-for-a-pokemon)
+[How to help add animations for your favorite pokemon](https://github.com/Thutmose/Pokecube/wiki/Making-Animations-for-a-pokemon)
 
 [How to help me animate the moves in Pokecube](https://github.com/Thutmose/Pokecube/wiki/Animating-Moves)
 
