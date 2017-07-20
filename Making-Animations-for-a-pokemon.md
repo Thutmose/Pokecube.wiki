@@ -4,11 +4,12 @@ The Resource Pack should have a "pack.mcmeta" and a "pack.png" in the top folder
 Then you nest the following folders within each other "pokecube_mobs" within "assets", the "gen_#" folder where # is whichever gen the Pokemon you're editing is part of. For example for this I'll be using Vulpix so it'll be "gen_1".
 Then you make an "entity" folder within that and a "models" folder within the "entity" folder.
 
-Now get a copy of the .xml file for the Pokemon you're editing into the models folder. This can be gotten from the 'Thutmose/Pokecube-Models' github or copied out of the Pokemon Mobs jar file with a program such as 7-Zip.
+Now get a copy of the .xml file for the Pokemon you're editing into the models folder. This can be gotten from the 
+	Thutmose/Pokecube-Models
+github or copied out of the Pokemon Mobs jar file with a program such as 7-Zip.
 The URI bar of the file should look something like 
-'
-"Minecraft>resourcepacks>SleepyVulpix>assets>pokecube_mobs>gen_1>entity>models>vulpix.xml"
-'
+	"Minecraft>resourcepacks>SleepyVulpix>assets>pokecube_mobs>gen_1>entity>models>vulpix.xml"
+
 Now you're going to want to load up your instance of minecraft with the Pokecube mods and start up a testing world.
 Load up the resource pack you've created with Esc > Options > Resource Packs
 
@@ -22,15 +23,21 @@ For Vulpix my setup looked like this to start.
 ![img2](http://imgur.com/tuUrC9S.png)
 
 Now you want to give it a Phase so the game knows when to use your pose/animation. in your .xml add 
-`
+
 	<phase type="sitting">
 	</phase>
-`
+
 ![img3](http://imgur.com/fSKDbxa.png)
 
-This tells the game tat when the pokemob is sitting do the bits between the ' <phase type="sitting"> ' and the </phase>
+This tells the game tat when the pokemob is sitting do the bits between the  
+	<phase type="sitting"> 
+and the 
+	</phase>
 Now we need to tell it how to move when it's sitting. So first we get the name of the body part we want from the blender file or the .x3d file. First I'm going to angle the body and move it to the ground.
-to to this I'll tell the game what part to be moving with a <part name="Body"> and when the change to the body ends with ' </part> '
+to to this I'll tell the game what part to be moving with a 
+	<part name="Body"> 
+and when the change to the body ends with 
+	</part>
 
 ![img4](http://imgur.com/gBBUulg.png)
 
@@ -40,7 +47,9 @@ This means that it is the first part of the "animation" and that it begins at th
 
 ![img5](http://imgur.com/zh1ZNJd.png)
 
-Now I'm going to spin the body around so I'll need to look at Vulpix from the side ingame. That's just a simple drag to the left until it's the angle I want it to be. Then to actually angle Vulpix I'll add a rotation offset with   ' rotOffset="90,0,0" ' and change one of the 0's to 90 to see which axis that number will rotate around. I'll save the .xml and reload the model by clicking the F5 on the bottom left of the screen.
+Now I'm going to spin the body around so I'll need to look at Vulpix from the side ingame. That's just a simple drag to the left until it's the angle I want it to be. Then to actually angle Vulpix I'll add a rotation offset with 
+	rotOffset="90,0,0"
+and change one of the 0's to 90 to see which axis that number will rotate around. I'll save the .xml and reload the model by clicking the F5 on the bottom left of the screen.
 
 ![img6](http://imgur.com/oqWGazC.png)
 
@@ -64,7 +73,9 @@ First I'm going to add a part linked to the Chest piece and not give it any offs
 
 ![img10](http://imgur.com/oHMkh6z.png)
 
-Okay so now I can edit the Chest piece. Well to animate it I'm gonna try just moving it back and forth. To do this I add a second Component and tell it to start right after the first one ends. Then I need to add a ' posChange="0,0,0" ' and change the numbers to move forward for 30 ticks and then back to the beginning.
+Okay so now I can edit the Chest piece. Well to animate it I'm gonna try just moving it back and forth. To do this I add a second Component and tell it to start right after the first one ends. Then I need to add a 
+	posChange="0,0,0"
+and change the numbers to move forward for 30 ticks and then back to the beginning.
 
 ![img11](http://imgur.com/GHzjPO5.png)
 
