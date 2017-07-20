@@ -1,5 +1,3 @@
-Fixing!
-
 First You make a Resource pack with the proper folder structure. For an example of this structure look at the zip file included in the tutorial to add a new Pokemon.
 
 The Resource Pack should have a "pack.mcmeta" and a "pack.png" in the top folder along with an "assets" folder. 
