@@ -148,4 +148,17 @@ Action - Object - defined below.
 
 ### Action - what actually happens on right clicking the mob.
 values - set of action types, currently "type" and "forme", "forme" is only checked if "type": "forme"
-drops - a list of drops for this action (only checked if "type" is not "forme"
+drops - a list of drops for this action (only checked if "type" is not "forme")
+
+## MovesNode
+lvlupMoves - Object - a map of lvl(number) - moves (moves for same lvl separated by ","), this has same format as a Stats
+misc - Object - Has a single member "moves" which is a list of extra moves this can learn (egg moves, TMs, etc), separated by ","
+evolutionMoves - String - moves to learn on evolution, separated by ",".
+
+## BodyNode
+parts - list of Object (BodyPart) - not fully implemented.
+
+### BodyPart - a part of a body, not fully implemented.
+name - String - a unique name for this part.
+offset - String - 3 floats to specify the location of this part, separated by ","
+dimensions - two sets similar to offset, the two sets are separated by "->", this is how large the part is.
