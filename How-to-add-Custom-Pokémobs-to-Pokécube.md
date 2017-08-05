@@ -7,7 +7,7 @@ Here is a sample pack:
 
 The most important thing to have in the packs, are the \_mobs\_.<json/xml> (database file) to define the new pokedex entries to add, only 1 of these is needed per pack, but you may use multiple if you wish, even if the pack needs to have multiple locations to put the rest of the files.
 
-For formatting for \_mobs\_.json correctly, here is documentation on the json format used for the database: [Json Database for Pokecube.](https://github.com/Thutmose/Pokecube/wiki/Pokecube-Json-Database-format.)
+For formatting your \_mobs\_.json correctly, here is documentation on the json format used for the database: [Json Database for Pokecube.](https://github.com/Thutmose/Pokecube/wiki/Pokecube-Json-Database-format.)
 
 If you are adding a form for an existing pokemob, you only need to define the parts of the entry which are different from the base, as the rest will be copied over.  Required values are pokedex number (to know who the base is, or who this new mob is) and name.
 
