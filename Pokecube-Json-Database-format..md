@@ -139,3 +139,13 @@ Drop Objects define a chance based item. they have the following valid values:
 * d - damage value of the items
 * r - probability of the drop succeeding.
 * tag - nbt tag to apply to the item.
+
+### Interact Objects - define what happens when this mob is right clicked.
+male - Boolean - default true - whether males can interact this way.
+female - Boolean - default true - whether females can interact this way.
+key - Key - itemstack needed to be held for this interaction to occur.
+Action - Object - defined below.
+
+### Action - what actually happens on right clicking the mob.
+values - set of action types, currently "type" and "forme", "forme" is only checked if "type": "forme"
+drops - a list of drops for this action (only checked if "type" is not "forme"
