@@ -164,6 +164,7 @@ offset - String - 3 floats to specify the location of this part, separated by ",
 dimensions - two sets similar to offset, the two sets are separated by "->", this is how large the part is.
 
 ## Some examples:
+### Bulbasaur is a generic example.
 ```Json
     {
       "name": "Bulbasaur",
@@ -268,7 +269,7 @@ dimensions - two sets similar to offset, the two sets are separated by "->", thi
       }
     }
 ```
-
+### Giratina shows the legacy interact items, this will probably be deprecated soon.
 ```Json
     {
       "name": "Giratina",
@@ -352,7 +353,7 @@ dimensions - two sets similar to offset, the two sets are separated by "->", thi
       }
     }
 ```
-
+### Deoxys shows use of forme change via interact rule
 ```Json
 
     {
@@ -469,7 +470,7 @@ dimensions - two sets similar to offset, the two sets are separated by "->", thi
       }
     }
 ```
-
+### Eevee has a bunch of different evolutions, showing use of presets.
 ```Json
 
     {
@@ -630,7 +631,7 @@ dimensions - two sets similar to offset, the two sets are separated by "->", thi
       }
     }
 ```
-
+### NidoranF shows some usage of the specialEggRules
 ```Json
 
     {
@@ -755,6 +756,7 @@ dimensions - two sets similar to offset, the two sets are separated by "->", thi
       }
     }
 ```
+### Spewpa has many location based evolutions, then a generic evolution listed last.  This makes it lowest priority without having to use the priority tag.
 ```Json
 
     {
@@ -934,6 +936,206 @@ dimensions - two sets similar to offset, the two sets are separated by "->", thi
           "moves": "bugbite, electroweb, irondefense, protect"
         },
         "evolutionMoves":"protect"
+      }
+    }
+```
+### Charizard shows using presets for mega evolution, this case it is Mega-X and Mega-Y
+```Json
+
+    {
+      "name": "Charizard",
+      "number": 6,
+      "base": true,
+      "stats": {
+        "species": "Lizard Dragon",
+        "drops": [
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:coal",
+              "n": "3"
+            }
+          }
+        ],
+        "stats": {
+          "values": {
+            "spdef": "85",
+            "spatk": "109",
+            "def": "78",
+            "spd": "100",
+            "hp": "78",
+            "atk": "84"
+          }
+        },
+        "evs": {
+          "values": {
+            "spatk": "3"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "1.7",
+            "width": "1.7",
+            "height": "1.7"
+          }
+        },
+        "types": {
+          "values": {
+            "type2": "Flying",
+            "type1": "Fire"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Blaze",
+            "hidden": "Solar Power"
+          }
+        },
+        "mass": 90.5,
+        "captureRate": 45,
+        "baseExp": 240,
+        "expMode": "Medium Slow",
+        "genderRatio": 31,
+        "logics": {
+          "values": {
+            "shoulder": "FALSE"
+          }
+        },
+        "megaRules": [
+          {
+            "preset": "Mega-X"
+          },
+          {
+            "preset": "Mega-Y"
+          }
+        ],
+        "movementType": "flying",
+        "hatedMaterials": "water"
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "77": "flareblitz",
+            "56": "firespin",
+            "36": "wingattack",
+            "47": "flamethrower",
+            "17": "dragonrage",
+            "28": "firefang",
+            "1": "flareblitz,heatwave,dragonclaw,shadowclaw,airslash,scratch,growl,ember,smokescreen",
+            "7": "ember",
+            "71": "heatwave",
+            "62": "inferno",
+            "41": "slash",
+            "10": "smokescreen",
+            "21": "scaryface",
+            "32": "flameburst"
+          }
+        },
+        "misc": {
+          "moves": "aerialace, attract, blastburn, bodyslam, brickbreak, bulldoze, captivate, confide, cut, defensecurl, defog, dig, doubleedge, doubleteam, dragonclaw, dragonpulse, dragontail, dynamicpunch, earthquake, echoedvoice, endure, facade, fireblast, firepledge, firepunch, flamecharge, flamethrower, fling, fly, focusblast, focuspunch, frustration, furycutter, gigaimpact, headbutt, heatwave, hiddenpower, holdhands, honeclaws, hyperbeam, incinerate, irontail, megakick, megapunch, mimic, mudslap, naturalgift, ominouswind, outrage, overheat, poweruppunch, protect, rest, return, roar, rockslide, rocksmash, rocktomb, roost, round, secretpower, seismictoss, shadowclaw, skydrop, sleeptalk, snore, solarbeam, steelwing, strength, substitute, sunnyday, swagger, swift, swordsdance, tailwind, thunderpunch, toxic, twister, willowisp"
+        },
+        "evolutionMoves":"wingattack"
+      }
+    }
+```
+### Kyogre shows an example of a completely custom mega evolution, including a complete definition of the key item.
+```Json
+
+    {
+      "name": "Kyogre",
+      "number": 382,
+      "base": true,
+      "breed": false,
+      "legend": true,
+      "stats": {
+        "species": "Whale",
+        "spawnRules": [
+          {
+            "values": {
+              "types": "ocean,cave",
+              "rate": "0.0"
+            }
+          }
+        ],
+        "stats": {
+          "values": {
+            "spdef": "140",
+            "spatk": "150",
+            "def": "90",
+            "spd": "90",
+            "hp": "100",
+            "atk": "100"
+          }
+        },
+        "evs": {
+          "values": {
+            "spatk": "3"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "4.5",
+            "width": "4.5",
+            "height": "2.0"
+          }
+        },
+        "types": {
+          "values": {
+            "type1": "Water"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Drizzle",
+            "hidden": ""
+          }
+        },
+        "mass": 352.0,
+        "captureRate": 5,
+        "baseExp": 302,
+        "baseFriendship": 0,
+        "expMode": "Slow",
+        "genderRatio": 255,
+        "logics": {
+          "values": {
+            "dive": "TRUE",
+            "shoulder": "FALSE"
+          }
+        },
+        "megaRules": [
+          {
+            "name": "Kyogre Primal",
+            "item": {
+              "values": {
+                "tag": "{pokemon:\"alphaorb\"}",
+                "id": "pokecube:megastone"
+              }
+            }
+          }
+        ],
+        "movementType": "water"
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "45": "originpulse",
+            "35": "icebeam",
+            "15": "aquatail",
+            "1": "ancientpower,waterpulse",
+            "5": "scaryface",
+            "90": "waterspout",
+            "80": "doubleedge",
+            "60": "muddywater",
+            "50": "calmmind",
+            "30": "aquaring",
+            "20": "bodyslam",
+            "75": "hydropump",
+            "65": "sheercold"
+          }
+        },
+        "misc": {
+          "moves": "aquatail, avalanche, blizzard, block, brickbreak, brine, bulldoze, calmmind, confide, defensecurl, dive, doubleteam, earthquake, endure, facade, frustration, gigaimpact, hail, headbutt, hiddenpower, hyperbeam, icebeam, icywind, ironhead, mimic, mudslap, naturalgift, protect, psychup, raindance, rest, return, roar, rockslide, rocksmash, rocktomb, round, safeguard, scald, secretpower, shockwave, signalbeam, sleeptalk, snore, strength, substitute, surf, swagger, swift, thunder, thunderbolt, thunderwave, toxic, uproar, waterfall, waterpulse, whirlpool"
+        }
       }
     }
 ```
