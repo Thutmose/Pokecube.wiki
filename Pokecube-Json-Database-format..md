@@ -33,34 +33,63 @@ if gender is defined, it is to be "male" or "female", it will then register a ge
 
 ## StatsNode object - This contains most of the important defining information about the mob.
 * evolutions - List of Objects (Evolution Objects)
-* species - String
-* prey - String
-* foodMat - String
-* specialEggRules - String
+* species - String - seperated by spaces, things with the same entries here can breed. these are our "egg groups"
+* prey - String - species which will be hunted by this mob
+* foodMat - String - expanded on below.
+* specialEggRules - String - expanded on below.
 * drops - List of Objects (Drop Objects)
 * held - List of Objects (Drop Objects)
-* lootTable - String
-* overwrite - Boolean
+* lootTable - String - allows specifying a loot table for drops instead of the "drops" list.
+* overwrite - Boolean - Whether existing spawns are cleared before loading these spawns.
 * spawnRules - List of Objects (SpawnRule Objects)
 * stats - Object (Stats)
 * evs - Object (Stats)
 * sizes - Object (Stats)
 * types - Object (Stats)
 * abilities - Object (Stats)
-* mass - float
-* captureRate - Integer
-* baseExp - Integer
-* baseFriendship - Integer
-* expMode - String
-* genderRatio - Integer
+* mass - float - mass of the pokemob.
+* captureRate - Integer - how hard it is to capture (lower number are harder)
+* baseExp - Integer - base exp given on defeating
+* baseFriendship - Integer - initial friendship on capture.
+* expMode - String - [see here.](https://bulbapedia.bulbagarden.net/wiki/Experience#Relation_to_level)
+* genderRatio - Integer - the sexe ratio of the Pokemon, 254=Only female, 255=no sexe, 0=Only male
 * logics - Object (Stats)
 * formItems - Object (Stats)
 * megaRules - List of Objects (MegaRule Objects)
-* movementType - String
+* movementType - String - default "normal", options: "flying", "floating", "water", "normal".
 * interactions - List of Objects (Interaction Objects)
-* shadowReplacements - String
-* hatedMaterials - String
-* activeTimes - String
+* shadowReplacements - String - not used atm
+* hatedMaterials - String - Material this mob does not want to be in
+* activeTimes - String - if specified, times not here the mob will sleep, values: "day", "night", "dusk", "dawn"
+
+### SpawnRule - standardized object for whether a location is valid.  Also has extra variables when used for spawning.
+spawning specific values:
+* min - minimum number in a spawn group, default is 2
+* max - maximum number in a spawn group, default is 4
+* rate - chance of spawn succeeding if picked.
+* level - minimum level of spawn, defaults to using config value instead.
+* variance - variance in spawn levels, defaults to using config value instead.
+
+generic values use for location matching:
+* air - is air a valid material, defaults to true.
+* water- is water a valid material, defaults to false.
+* day - can it spawn at day - defaults to true.
+* night - can it spawn at night - defaults to true.
+* minLight - minimum light for spawn - defaults to 0 (no light)
+* maxLight - maximum light for spawn - defaults to 1 (full light)
+* biomes - names of specific biomes this can spawn in, separated by ","
+* types - names of biome types this can spawn in, separated by ",", if the type does not exist, it makes it.
+* biomesBlackList - specific biomes this cannot spawn in, even if other conditions match.
+* typesBlackList - specific types this cannot spawn in, even if other conditions match.
+
+### Stats Object.
+This object can contain a map of various values, which values are needed depend on specific usage.
+* evs, stats - values - hp, atk, def, spatk, spedf, spd - Integers.
+* sizes - values - length, width, height - Floats.
+* types - values - type1, type2 - Strings (names of the types)
+* abilities - values - normal, hidden - allowed abilities, only 2 can be in each, separated by ","
+* logics - values - fly, shoulder, dive, surf, stationary, dye - except dye are boolean, dye is "true#<default dye damage>
+* formItems - values - forme - somewhat deprecated, should use interacts instead, see giratina for example.
 
 ### evolutions is a list of Evolution Objects, these contain the following members:
 * clear - Boolean - whether this spawn rule overwrites an existing rule for the same name.
@@ -79,4 +108,34 @@ if gender is defined, it is to be "male" or "female", it will then register a ge
 * move - String - if specified, this move is needed to evolve.
 * chance - Float - a chance of this evolution occurring, defaults to 1.
 
-TODO finish this.
+### foodMat - This is a list of alternate (not-berry) foods for the mob, separated by spaces.
+Valid footMat options:
+* light - the mob will regenerate hunger when in sunlight
+* rock - the mob will eat stones to regenerate hunger (stone turns to cobblestone when eaten)
+* electricity - the mob will regenerate hunger in the presence of redstone blocks.
+* grass - the mob will eat grass-like plants to regenerate hunger
+* water - the mob regenerates hunger when in water
+* none - the mob never gets hungry.
+
+### specialEggRules - List of custom children that this mob may have on breeding.
+each egg rule is seperated by ";", and is of the following format:
+<matesnumber or name>:<childA number or name>`<childB number or name>`...
+This will result in a random child from the list when it mates with the given mate.
+
+### MegaRule - used to define a mega evolution.
+* name - name of the form to mega evolve to.
+* preset - a preset for the type of evolution.
+* move - an attack needed to mega evolve.
+* ability - an ability needed to mega evolve.
+* item - an item needed to hold to mega evolve.
+* item_preset - a preset item to hold for mega evolution.
+
+if preset starts with "Mega" then name can be null, and then will be "<base> <preset>", and item_preset will be automatically set to "<base><preset>" if it is null.  this allows easy defining of "standard" mega evolutions.
+
+### Drop Objects. Key objects also use this format, but without the r value.
+Drop Objects define a chance based item. they have the following valid values:
+* id - the item id in standard form (ie minecraft:stick for a stick)
+* n - number to drop
+* d - damage value of the items
+* r - probability of the drop succeeding.
+* tag - nbt tag to apply to the item.
