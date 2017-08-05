@@ -162,3 +162,778 @@ parts - list of Object (BodyPart) - not fully implemented.
 name - String - a unique name for this part.
 offset - String - 3 floats to specify the location of this part, separated by ","
 dimensions - two sets similar to offset, the two sets are separated by "->", this is how large the part is.
+
+## Some examples:
+```Json
+    {
+      "name": "Bulbasaur",
+      "number": 1,
+      "base": true,
+      "starter": true,
+      "stats": {
+        "evolutions": [
+          {
+            "name": "Ivysaur",
+            "level": 16,
+            "animation": "18"
+          }
+        ],
+        "species": "Plant Frog",
+        "foodMat": "light",
+        "drops": [
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:wheat_seeds",
+              "n": "1"
+            }
+          }
+        ],
+        "spawnRules": [
+          {
+            "values": {
+              "types": "forest",
+              "min": "1",
+              "rate": "0.01",
+              "max": "2"
+            }
+          }
+        ],
+        "stats": {
+          "values": {
+            "spdef": "65",
+            "spatk": "65",
+            "def": "49",
+            "spd": "45",
+            "hp": "45",
+            "atk": "49"
+          }
+        },
+        "evs": {
+          "values": {
+            "spatk": "1"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "0.7",
+            "width": "0.7",
+            "height": "0.7"
+          }
+        },
+        "types": {
+          "values": {
+            "type2": "Poison",
+            "type1": "Grass"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Overgrow",
+            "hidden": "Chlorophyll"
+          }
+        },
+        "mass": 6.9,
+        "captureRate": 45,
+        "baseExp": 64,
+        "expMode": "Medium Slow",
+        "genderRatio": 31,
+        "logics": {
+          "values": {
+            "shoulder": "FALSE"
+          }
+        }
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "33": "synthesis",
+            "13": "poisonpowder,sleeppowder",
+            "25": "growth",
+            "15": "takedown",
+            "37": "seedbomb",
+            "27": "doubleedge",
+            "19": "razorleaf",
+            "1": "tackle",
+            "3": "growl",
+            "7": "leechseed",
+            "9": "vinewhip",
+            "31": "worryseed",
+            "21": "sweetscent"
+          }
+        },
+        "misc": {
+          "moves": "attract, bind, bodyslam, bulletseed, captivate, celebrate, confide, cut, defensecurl, doubleteam, echoedvoice, energyball, facade, flash, frustration, furycutter, gigadrain, grassknot, grasspledge, headbutt, hiddenpower, knockoff, lightscreen, mimic, mudslap, naturalgift, naturepower, protect, rest, return, rocksmash, round, safeguard, secretpower, seedbomb, sleeptalk, sludgebomb, snore, solarbeam, strength, stringshot, substitute, sunnyday, swagger, swordsdance, synthesis, toxic, venoshock, worryseed"
+        }
+      }
+    }
+```
+
+```Json
+    {
+      "name": "Giratina",
+      "number": 487,
+      "base": true,
+      "breed": false,
+      "legend": true,
+      "stats": {
+        "species": "Renegade",
+        "stats": {
+          "values": {
+            "spdef": "120",
+            "spatk": "100",
+            "def": "120",
+            "spd": "90",
+            "hp": "150",
+            "atk": "100"
+          }
+        },
+        "evs": {
+          "values": {
+            "hp": "3"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "4.5",
+            "width": "4.5",
+            "height": "4.5"
+          }
+        },
+        "types": {
+          "values": {
+            "type2": "Dragon",
+            "type1": "Ghost"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Pressure",
+            "hidden": "Telepathy"
+          }
+        },
+        "mass": 750.0,
+        "captureRate": 3,
+        "baseExp": 306,
+        "baseFriendship": 0,
+        "expMode": "Slow",
+        "genderRatio": 255,
+        "logics": {
+          "values": {
+            "shoulder": "FALSE"
+          }
+        },
+        "formeItems": {
+          "values": {
+            "forme": "NGiratina Origin:Idiamond"
+          }
+        }
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "33": "earthpower",
+            "1": "dragonbreath,scaryface",
+            "24": "destinybond",
+            "46": "shadowforce",
+            "15": "slash",
+            "37": "aurasphere",
+            "6": "ominouswind",
+            "28": "dragonclaw",
+            "19": "shadowsneak",
+            "50": "hex",
+            "42": "shadowclaw",
+            "10": "ancientpower"
+          }
+        },
+        "misc": {
+          "moves": "aerialace, aircutter, bulldoze, calmmind, chargebeam, confide, cut, darkpulse, defog, doubleteam, dracometeor, dragonclaw, dragontail, dreameater, earthquake, echoedvoice, endure, energyball, facade, fly, frustration, furycutter, gigaimpact, headbutt, hiddenpower, honeclaws, hyperbeam, mudslap, naturalgift, payback, protect, psychic, psychup, raindance, rest, return, roar, rocksmash, round, safeguard, secretpower, shadowball, shadowclaw, silverwind, sleeptalk, steelwing, stoneedge, strength, substitute, sunnyday, swagger, swift, telekinesis, thunder, thunderbolt, thunderwave, toxic, twister, willowisp"
+        }
+      }
+    }
+```
+
+```Json
+
+    {
+      "name": "Deoxys",
+      "number": 386,
+      "base": true,
+      "breed": false,
+      "legend": true,
+      "stats": {
+        "species": "DNA",
+        "drops": [
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:nether_star",
+              "n": "1"
+            }
+          }
+        ],
+        "spawnRules": [
+          {
+            "values": {
+              "types": "meteor",
+              "min": "1",
+              "rate": "0.0001",
+              "max": "1"
+            }
+          }
+        ],
+        "stats": {
+          "values": {
+            "spdef": "50",
+            "spatk": "150",
+            "def": "50",
+            "spd": "150",
+            "hp": "50",
+            "atk": "150"
+          }
+        },
+        "evs": {
+          "values": {
+            "spatk": "1",
+            "spd": "1",
+            "atk": "1"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "0.8",
+            "width": "0.8",
+            "height": "1.7"
+          }
+        },
+        "types": {
+          "values": {
+            "type1": "Psychic"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Pressure",
+            "hidden": ""
+          }
+        },
+        "mass": 60.8,
+        "captureRate": 3,
+        "baseExp": 270,
+        "baseFriendship": 0,
+        "expMode": "Slow",
+        "genderRatio": 255,
+        "logics": {
+          "values": {
+            "shoulder": "FALSE"
+          }
+        },
+        "movementType": "flying",
+        "interactions": [
+          {
+            "key": {
+              "values": {
+                "id": "minecraft:diamond_hoe"
+              }
+            },
+            "action": {
+              "values": {
+                "forme": "deoxysattack",
+                "type": "forme"
+              }
+            }
+          }
+        ]
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "55": "agility",
+            "67": "psychoboost",
+            "13": "doubleteam",
+            "25": "pursuit",
+            "37": "swift",
+            "49": "zenheadbutt",
+            "19": "knockoff",
+            "1": "leer,wrap",
+            "7": "nightshade",
+            "61": "recover",
+            "73": "extremespeed",
+            "31": "psychic",
+            "43": "psychoshift"
+          }
+        },
+        "misc": {
+          "moves": "aerialace, allyswitch, avalanche, bodyslam, brickbreak, calmmind, chargebeam, confide, counter, cut, darkpulse, doubleedge, doubleteam, dreameater, dynamicpunch, endure, energyball, facade, flash, flashcannon, fling, focusblast, frustration, gigaimpact, grassknot, headbutt, hiddenpower, hyperbeam, icebeam, lightscreen, lowsweep, megakick, megapunch, mimic, mudslap, naturalgift, poisonjab, poweruppunch, protect, psychic, psychup, psyshock, raindance, reflect, rest, return, rockslide, rocksmash, rocktomb, round, safeguard, secretpower, seismictoss, shadowball, sleeptalk, solarbeam, strength, substitute, sunnyday, swagger, swift, taunt, telekinesis, thunder, thunderbolt, thunderwave, torment, toxic, trickroom"
+        }
+      }
+    }
+```
+
+```Json
+
+    {
+      "name": "Eevee",
+      "number": 133,
+      "base": true,
+      "stats": {
+        "evolutions": [
+          {
+            "name": "Vaporeon",
+            "animation": "splash",
+            "item_preset": "waterstone"
+          },
+          {
+            "name": "Jolteon",
+            "animation": "spark",
+            "item_preset": "thunderstone"
+          },
+          {
+            "name": "Flareon",
+            "animation": "flame",
+            "item_preset": "firestone"
+          },
+          {
+            "name": "Espeon",
+            "time": "day",
+            "happy": true
+          },
+          {
+            "name": "Umbreon",
+            "time": "night",
+            "happy": true
+          },
+          {
+            "name": "Leafeon",
+            "item": {
+              "values": {
+                "id": "minecraft:mossy_cobblestone"
+              }
+            }
+          },
+          {
+            "name": "Glaceon",
+            "item": {
+              "values": {
+                "id": "minecraft:packed_ice"
+              }
+            }
+          },
+          {
+            "name": "Sylveon",
+            "item": {
+              "values": {
+                "d": "60",
+                "id": "pokecube:berry"
+              }
+            }
+          }
+        ],
+        "species": "Fox",
+        "drops": [
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:rabbit",
+              "n": "1"
+            }
+          },
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:rabbit_hide",
+              "n": "2"
+            }
+          },
+          {
+            "values": {
+              "r": "0.1",
+              "id": "minecraft:rabbit_foot",
+              "n": "2"
+            }
+          }
+        ],
+        "spawnRules": [
+          {
+            "values": {
+              "types": "village",
+              "rate": "0.08"
+            }
+          }
+        ],
+        "stats": {
+          "values": {
+            "spdef": "65",
+            "spatk": "45",
+            "def": "50",
+            "spd": "55",
+            "hp": "55",
+            "atk": "55"
+          }
+        },
+        "evs": {
+          "values": {
+            "spdef": "1"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "0.3",
+            "width": "0.3",
+            "height": "0.3"
+          }
+        },
+        "types": {
+          "values": {
+            "type1": "Normal"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Run Away, Adaptability",
+            "hidden": "Anticipation"
+          }
+        },
+        "mass": 6.5,
+        "captureRate": 45,
+        "baseExp": 65,
+        "expMode": "Medium Fast",
+        "genderRatio": 31,
+        "logics": {
+          "values": {
+            "shoulder": "TRUE"
+          }
+        }
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "33": "batonpass",
+            "23": "covet",
+            "45": "trumpcard",
+            "13": "quickattack",
+            "25": "takedown",
+            "37": "doubleedge",
+            "17": "bite",
+            "29": "charm",
+            "1": "helpinghand,growl,tackle,tailwhip",
+            "5": "sandattack",
+            "9": "babydolleyes",
+            "41": "lastresort",
+            "20": "refresh",
+            "10": "swift"
+          }
+        },
+        "misc": {
+          "moves": "attract, bodyslam, celebrate, confide, covet, dig, doubleteam, echoedvoice, facade, frustration, headbutt, healbell, helpinghand, hiddenpower, hypervoice, irontail, lastresort, mimic, mudslap, protect, raindance, rest, retaliate, return, round, secretpower, shadowball, sleeptalk, snore, substitute, sunnyday, swagger, toxic, workup"
+        }
+      }
+    }
+```
+
+```Json
+
+    {
+      "name": "NidoranF",
+      "number": 29,
+      "base": true,
+      "stats": {
+        "evolutions": [
+          {
+            "name": "Nidorina",
+            "level": 16
+          }
+        ],
+        "species": "Rodent",
+        "foodMat": "grass",
+        "specialEggRules": "32:32`29;33:32`29;34:32`29",
+        "drops": [
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:rabbit",
+              "n": "1"
+            }
+          },
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:rabbit_hide",
+              "n": "1"
+            }
+          },
+          {
+            "values": {
+              "r": "0.05",
+              "id": "minecraft:rabbit_foot",
+              "n": "1"
+            }
+          }
+        ],
+        "held": [
+          {
+            "values": {
+              "r": "0.1",
+              "id": "moonstone",
+              "n": "1"
+            }
+          }
+        ],
+        "spawnRules": [
+          {
+            "values": {
+              "typesBlacklist": "wet,cold",
+              "types": "plains",
+              "rate": "0.25"
+            }
+          }
+        ],
+        "stats": {
+          "values": {
+            "spdef": "40",
+            "spatk": "40",
+            "def": "52",
+            "spd": "41",
+            "hp": "55",
+            "atk": "47"
+          }
+        },
+        "evs": {
+          "values": {
+            "hp": "1"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "0.4",
+            "width": "0.4",
+            "height": "0.4"
+          }
+        },
+        "types": {
+          "values": {
+            "type1": "Poison"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Poison Point, Rivalry",
+            "hidden": "Hustle"
+          }
+        },
+        "mass": 7.0,
+        "captureRate": 235,
+        "baseExp": 55,
+        "expMode": "Medium Slow",
+        "genderRatio": 254,
+        "logics": {
+          "values": {
+            "shoulder": "FALSE"
+          }
+        }
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "33": "flatter",
+            "45": "poisonfang",
+            "1": "growl,scratch",
+            "13": "poisonsting",
+            "25": "helpinghand",
+            "37": "crunch",
+            "7": "tailwhip",
+            "19": "furyswipes",
+            "9": "doublekick",
+            "31": "toxicspikes",
+            "21": "bite",
+            "43": "captivate"
+          }
+        },
+        "misc": {
+          "moves": "aerialace, attract, blizzard, bodyslam, confide, cut, defensecurl, dig, doubleedge, doubleteam, echoedvoice, facade, frustration, headbutt, helpinghand, hiddenpower, honeclaws, icebeam, irontail, mimic, mudslap, naturalgift, poisonjab, protect, raindance, rest, return, rocksmash, round, secretpower, shadowclaw, shockwave, sleeptalk, sludgebomb, snore, strength, substitute, sunnyday, superfang, swagger, thief, thunder, thunderbolt, toxic, venoshock, waterpulse"
+        }
+      }
+    }
+```
+```Json
+
+    {
+      "name": "Spewpa",
+      "number": 665,
+      "base": true,
+      "stats": {
+        "evolutions": [
+          {
+            "name": "Vivillon Elegant",
+            "level": 12,
+            "location": {
+              "values": {
+                "typesBlacklist": "cold,hot,mountain",
+                "types": "plains,forest"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Ocean",
+            "level": 12,
+            "location": {
+              "values": {
+                "typesBlacklist": "cold",
+                "types": "ocean,beach"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Sandstorm",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "sandy"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Hell",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "nether"
+              }
+            }
+          },
+          {
+            "name": "Vivillon End",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "end"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Polar",
+            "level": 12,
+            "location": {
+              "values": {
+                "biomes": "iceplainsspikes"
+              }
+            }
+          },
+          {
+            "name": "Vivillon IcySnow",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "cold"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Monsoon",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "swamp,jungle"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Sun",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "savanna"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Modern",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "village"
+              }
+            }
+          },
+          {
+            "name": "Vivillon Highplains",
+            "level": 12,
+            "location": {
+              "values": {
+                "types": "mountain"
+              }
+            }
+          },
+          {
+            "name": "Vivillon",
+            "level": 12
+          }
+        ],
+        "species": "Insecta",
+        "drops": [
+          {
+            "values": {
+              "r": "1",
+              "id": "minecraft:string",
+              "n": "2"
+            }
+          }
+        ],
+        "stats": {
+          "values": {
+            "spdef": "30",
+            "spatk": "27",
+            "def": "60",
+            "spd": "29",
+            "hp": "45",
+            "atk": "22"
+          }
+        },
+        "evs": {
+          "values": {
+            "def": "2"
+          }
+        },
+        "sizes": {
+          "values": {
+            "length": "0.3",
+            "width": "0.3",
+            "height": "0.3"
+          }
+        },
+        "types": {
+          "values": {
+            "type1": "Bug"
+          }
+        },
+        "abilities": {
+          "values": {
+            "normal": "Shed Skin",
+            "hidden": "Friend Guard"
+          }
+        },
+        "mass": 8.4,
+        "captureRate": 120,
+        "baseExp": 75,
+        "expMode": "Medium Fast",
+        "genderRatio": 127,
+        "logics": {
+          "values": {
+            "shoulder": "FALSE"
+          }
+        }
+      },
+      "moves": {
+        "lvlupMoves": {
+          "values": {
+            "1": "harden",
+            "9": "protect"
+          }
+        },
+        "misc": {
+          "moves": "bugbite, electroweb, irondefense, protect"
+        },
+        "evolutionMoves":"protect"
+      }
+    }
+```
