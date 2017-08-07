@@ -69,6 +69,7 @@ spawning specific values:
 * rate - chance of spawn succeeding if picked.
 * level - minimum level of spawn, defaults to using config value instead.
 * variance - variance in spawn levels, defaults to using config value instead.
+* command - anything placed here will be run as /pokemake arguments for the spawned pokemob.
 
 generic values use for location matching:
 * air - is air a valid material, defaults to true.
