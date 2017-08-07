@@ -18,6 +18,8 @@ More to be added here eventually.
 
 [How to help add animations for your favorite pokemon](https://github.com/Thutmose/Pokecube/wiki/Making-Animations-for-a-pokemon)
 
+[Pokecube Json Database Format](https://github.com/Thutmose/Pokecube/wiki/Pokecube-Json-Database-format.)
+
 [How to help me animate the moves in Pokecube](https://github.com/Thutmose/Pokecube/wiki/Animating-Moves)
 
 [How to download the curseforge pack](https://github.com/Thutmose/Pokecube/wiki/How-to-install-Pokecube-Pack)
