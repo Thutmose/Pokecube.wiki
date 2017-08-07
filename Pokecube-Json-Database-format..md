@@ -79,6 +79,7 @@ generic values use for location matching:
 * maxLight - maximum light for spawn - defaults to 1 (full light)
 * biomes - names of specific biomes this can spawn in, separated by ","
 * types - names of biome types this can spawn in, separated by ",", if the type does not exist, it makes it.
+* anyType - if this tag is present, a spawn rule is made for each type listed here, as if it had only that in "types"
 * biomesBlackList - specific biomes this cannot spawn in, even if other conditions match.
 * typesBlackList - specific types this cannot spawn in, even if other conditions match.
 
