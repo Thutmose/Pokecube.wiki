@@ -71,6 +71,10 @@ spawning specific values:
 * variance - variance in spawn levels, defaults to using config value instead.
 * command - anything placed here will be run as /pokemake arguments for the spawned pokemob.
 
+Spawn Values added by addons:
+* season - "SPRING,SUMMER,AUTUMN,WINTER" to specify which seasons a mob can spawn in, tough as nails mod needed.
+* subseason - "EARLY_SPRING,MID_SPRING,LATE_SPRING,etc" for which subseasons a mob can spawn in, tough as nails mod needed.
+
 generic values use for location matching:
 * air - is air a valid material, defaults to true.
 * water- is water a valid material, defaults to false.
