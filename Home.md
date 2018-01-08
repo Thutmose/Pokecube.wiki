@@ -1,5 +1,7 @@
 Welcome to the Pokecube wiki!
 
+For Additional Information, there is a playlist of informational videos located [here](https://www.youtube.com/playlist?list=PLXBbgX3jaxW7oVMSnD1iKg0Y2UqcxhiXy)
+
 [List of Pokémobs currently in Pokecube (as of last update to this page)](https://github.com/Thutmose/Pokecube/wiki/pokemobList)
 
 [Lista de Pokemobs Atualmente no Pokecube](https://github.com/Thutmose/Pokecube/wiki/pt_BR-pokemobList)
